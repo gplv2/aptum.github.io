@@ -76,6 +76,10 @@
       "street": "Duboisstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -85,18 +89,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
-      "street": "Duboisstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "14A"
-      ], 
-      "housenumber": "14A", 
-      "lat": 51.22856953691, 
-      "lon": 4.414861717685, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Duboisstraat"
     }, 
     {
@@ -328,7 +320,6 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
         "201"
       ], 
       "hnrlbls": [
@@ -337,6 +328,18 @@
       "housenumber": "34", 
       "lat": 51.228749692824, 
       "lon": 4.416354023198, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Duboisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "34A"
+      ], 
+      "housenumber": "34A", 
+      "lat": 51.228769274341, 
+      "lon": 4.416386110648, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -514,15 +517,21 @@
       "street": "Duboisstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.228706385083, 
-      "lon": 4.417832501721, 
+      "lat": 51.22870593669, 
+      "lon": 4.417830067577, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Duboisstraat"
     }, 
     {
@@ -763,27 +772,20 @@
       "street": "Duboisstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.229442755201, 
-      "lon": 4.419412046019, 
+      "lat": 51.229234639277, 
+      "lon": 4.419493560229, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Duboisstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "65A"
-      ], 
-      "housenumber": "65A", 
-      "lat": 51.229253992365, 
-      "lon": 4.419428873948, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Duboisstraat"
     }, 
     {

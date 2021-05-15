@@ -241,12 +241,6 @@
       "street": "Lange Elzenstraat"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "101", 
-        "201", 
-        "301"
-      ], 
       "hnrlbls": [
         "115"
       ], 
@@ -271,8 +265,10 @@
       "street": "Lange Elzenstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "117"
@@ -1240,6 +1236,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -1587,6 +1584,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lange Elzenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "88A"
+      ], 
+      "housenumber": "88A", 
+      "lat": 51.19956036765, 
+      "lon": 4.394438506902, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Elzenstraat"
     }, 
     {

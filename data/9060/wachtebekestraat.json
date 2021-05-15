@@ -2,15 +2,15 @@
   "addresses": [
     {
       "busnrs": [
-        "0101", 
-        "1"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.200611481671, 
-      "lon": 3.816244578929, 
+      "lat": 51.200611210021, 
+      "lon": 3.816244152918, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -97,7 +97,7 @@
       "lon": 3.820849151955, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -114,15 +114,15 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "1"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.19764138199, 
-      "lon": 3.820951081217, 
+      "lat": 51.197641292108, 
+      "lon": 3.820951082271, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -130,23 +130,23 @@
     }, 
     {
       "hnrlbls": [
-        "108-108A"
+        "108"
       ], 
       "housenumber": "108", 
-      "lat": 51.196920696768, 
-      "lon": 3.82148199955, 
+      "lat": 51.196942396562, 
+      "lon": 3.821451129793, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
       "hnrlbls": [
-        "108-108A"
+        "108A"
       ], 
       "housenumber": "108A", 
-      "lat": 51.196920696768, 
-      "lon": 3.82148199955, 
+      "lat": 51.196912621455, 
+      "lon": 3.821524011646, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "manueleAanduidingVanGebouw", 
@@ -238,7 +238,7 @@
     }, 
     {
       "hnrlbls": [
-        "115-119"
+        "115-117"
       ], 
       "housenumber": "115", 
       "lat": 51.197437220343, 
@@ -298,7 +298,7 @@
     }, 
     {
       "hnrlbls": [
-        "115-119"
+        "115-117"
       ], 
       "housenumber": "117", 
       "lat": 51.197437220343, 
@@ -318,18 +318,6 @@
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
-      "street": "Wachtebekestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "115-119"
-      ], 
-      "housenumber": "119", 
-      "lat": 51.197437220343, 
-      "lon": 3.821469509922, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -481,23 +469,11 @@
         "133"
       ], 
       "housenumber": "133", 
-      "lat": 51.19722956691, 
-      "lon": 3.822497426012, 
+      "lat": 51.197198892477, 
+      "lon": 3.822687201401, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Wachtebekestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "133A"
-      ], 
-      "housenumber": "133A", 
-      "lat": 51.197218388442, 
-      "lon": 3.822665656949, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -766,16 +742,14 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
         "0202", 
         "0301", 
-        "0302", 
-        "1", 
-        "2", 
-        "6", 
-        "7"
+        "0302"
       ], 
       "hnrlbls": [
         "155"
@@ -840,6 +814,11 @@
       "street": "Wachtebekestraat"
     }, 
     {
+      "busnrs": [
+        "A001", 
+        "A201", 
+        "B"
+      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -848,7 +827,7 @@
       "lon": 3.816788875577, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -918,22 +897,6 @@
       "housenumber": "168", 
       "lat": 51.194733127547, 
       "lon": 3.826640061447, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Wachtebekestraat"
-    }, 
-    {
-      "busnrs": [
-        "0201", 
-        "1"
-      ], 
-      "hnrlbls": [
-        "16A"
-      ], 
-      "housenumber": "16A", 
-      "lat": 51.199838812626, 
-      "lon": 3.816976662415, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -1017,7 +980,7 @@
         "0201"
       ], 
       "hnrlbls": [
-        "175-177"
+        "175"
       ], 
       "housenumber": "175", 
       "lat": 51.196132482326, 
@@ -1040,29 +1003,17 @@
       "street": "Wachtebekestraat"
     }, 
     {
-      "hnrlbls": [
-        "175-177"
-      ], 
-      "housenumber": "177", 
-      "lat": 51.196132482326, 
-      "lon": 3.82382040511, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Wachtebekestraat"
-    }, 
-    {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0102", 
-        "1"
+        "0102"
       ], 
       "hnrlbls": [
         "179"
       ], 
       "housenumber": "179", 
-      "lat": 51.196049790859, 
-      "lon": 3.823977591734, 
+      "lat": 51.196049430013, 
+      "lon": 3.823977309822, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -1232,11 +1183,11 @@
         "193A"
       ], 
       "housenumber": "193A", 
-      "lat": 51.195519956232, 
-      "lon": 3.825474300139, 
+      "lat": 51.195734261151, 
+      "lon": 3.825751488881, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -1560,11 +1511,11 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.200559884497, 
-      "lon": 3.816321161766, 
+      "lat": 51.200547536968, 
+      "lon": 3.816294839062, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -1572,8 +1523,8 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.199361594463, 
-      "lon": 3.817611524698, 
+      "lat": 51.199362316186, 
+      "lon": 3.817612088464, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -1697,6 +1648,22 @@
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Wachtebekestraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
+      "hnrlbls": [
+        "40"
+      ], 
+      "housenumber": "40", 
+      "lat": 51.19905821498, 
+      "lon": 3.818188527895, 
+      "municipality": "Zelzate", 
+      "pcode": "9060", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -2004,8 +1971,8 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.198311736699, 
-      "lon": 3.819201373826, 
+      "lat": 51.198297807136, 
+      "lon": 3.81918265282, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -2244,8 +2211,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.19757987818, 
-      "lon": 3.820364377026, 
+      "lat": 51.197579970051, 
+      "lon": 3.820364805143, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -2265,18 +2232,6 @@
     }, 
     {
       "hnrlbls": [
-        "84"
-      ], 
-      "housenumber": "84", 
-      "lat": 51.197533070265, 
-      "lon": 3.820427589034, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Wachtebekestraat"
-    }, 
-    {
-      "hnrlbls": [
         "85"
       ], 
       "housenumber": "85", 
@@ -2292,11 +2247,11 @@
         "86"
       ], 
       "housenumber": "86", 
-      "lat": 51.197483503205, 
-      "lon": 3.820360930414, 
+      "lat": 51.197531601267, 
+      "lon": 3.820440339064, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wachtebekestraat"
     }, 
     {
@@ -2316,8 +2271,8 @@
         "89"
       ], 
       "housenumber": "89", 
-      "lat": 51.198100444001, 
-      "lon": 3.82029317002, 
+      "lat": 51.198099810184, 
+      "lon": 3.820292175995, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -2328,8 +2283,8 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.198027654205, 
-      "lon": 3.820355400248, 
+      "lat": 51.198026567662, 
+      "lon": 3.820353696206, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 

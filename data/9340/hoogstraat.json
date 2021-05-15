@@ -2,7 +2,7 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
+        "1-96B"
       ], 
       "housenumber": "1", 
       "lat": 50.965112833379, 
@@ -50,12 +50,12 @@
     }, 
     {
       "busnrs": [
-        "02", 
+        "0002", 
+        "0012", 
+        "0021", 
+        "0022", 
         "1", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "11"
       ], 
       "hnrlbls": [
         "102"
@@ -82,11 +82,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "104"
@@ -113,12 +113,12 @@
     }, 
     {
       "busnrs": [
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
         "1", 
-        "11", 
-        "12", 
-        "2", 
-        "21", 
-        "22"
+        "2"
       ], 
       "hnrlbls": [
         "106"
@@ -277,7 +277,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "126"
@@ -532,8 +532,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11"
+        "0001", 
+        "0011"
       ], 
       "hnrlbls": [
         "15"
@@ -780,7 +780,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "176"
@@ -831,9 +831,9 @@
     }, 
     {
       "busnrs": [
-        "11", 
-        "21", 
-        "31"
+        "0011", 
+        "0021", 
+        "0031"
       ], 
       "hnrlbls": [
         "2"
@@ -944,13 +944,13 @@
     }, 
     {
       "busnrs": [
-        "01", 
+        "001", 
+        "011", 
+        "012", 
         "02", 
-        "11", 
-        "12", 
-        "21", 
+        "021", 
+        "031", 
         "22", 
-        "31", 
         "32"
       ], 
       "hnrlbls": [
@@ -966,10 +966,10 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "21", 
-        "31"
+        "0001", 
+        "0011", 
+        "0021", 
+        "0031"
       ], 
       "hnrlbls": [
         "29"
@@ -984,13 +984,13 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "12", 
-        "21", 
-        "22", 
-        "31", 
-        "32"
+        "001", 
+        "011", 
+        "012", 
+        "021", 
+        "022", 
+        "031", 
+        "032"
       ], 
       "hnrlbls": [
         "29A"
@@ -1005,12 +1005,13 @@
     }, 
     {
       "busnrs": [
+        "002", 
         "01", 
-        "11", 
-        "12", 
-        "21", 
-        "31", 
-        "32"
+        "011", 
+        "012", 
+        "021", 
+        "031", 
+        "032"
       ], 
       "hnrlbls": [
         "29B"
@@ -1212,7 +1213,7 @@
       "lon": 3.976093398611, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1344,7 +1345,7 @@
       "lon": 3.976276547737, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1385,7 +1386,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "6"
@@ -1508,8 +1509,8 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11"
+        "0011", 
+        "01"
       ], 
       "hnrlbls": [
         "7"
@@ -1548,10 +1549,10 @@
     }, 
     {
       "busnrs": [
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "72"
@@ -1691,16 +1692,44 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "1A", 
-        "1B", 
-        "2A", 
-        "2B"
+        "0001"
       ], 
       "hnrlbls": [
-        "81"
+        "81-81B"
       ], 
       "housenumber": "81", 
+      "lat": 50.961044973748, 
+      "lon": 3.976758721806, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "busnrs": [
+        "001", 
+        "002"
+      ], 
+      "hnrlbls": [
+        "81-81B"
+      ], 
+      "housenumber": "81A", 
+      "lat": 50.961044973748, 
+      "lon": 3.976758721806, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "busnrs": [
+        "001", 
+        "002"
+      ], 
+      "hnrlbls": [
+        "81-81B"
+      ], 
+      "housenumber": "81B", 
       "lat": 50.961044973748, 
       "lon": 3.976758721806, 
       "municipality": "Lede", 
@@ -1811,6 +1840,30 @@
       "housenumber": "95", 
       "lat": 50.960581114976, 
       "lon": 3.976539972559, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "1-96B"
+      ], 
+      "housenumber": "96", 
+      "lat": 50.965112833379, 
+      "lon": 3.977085640552, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "1-96B"
+      ], 
+      "housenumber": "96B", 
+      "lat": 50.965112833379, 
+      "lon": 3.977085640552, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 

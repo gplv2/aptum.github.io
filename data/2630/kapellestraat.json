@@ -344,11 +344,11 @@
         "125"
       ], 
       "housenumber": "125", 
-      "lat": 51.129053696875, 
-      "lon": 4.390843126209, 
+      "lat": 51.129065598158, 
+      "lon": 4.390654853785, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kapellestraat"
     }, 
     {
@@ -791,8 +791,8 @@
         "159"
       ], 
       "housenumber": "159", 
-      "lat": 51.127780108733, 
-      "lon": 4.390262115651, 
+      "lat": 51.12776141312, 
+      "lon": 4.390257392801, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanGebouw", 
@@ -1640,6 +1640,30 @@
     }, 
     {
       "busnrs": [
+        "A1", 
+        "A2", 
+        "A3", 
+        "A4", 
+        "B1", 
+        "B2", 
+        "B3", 
+        "B4", 
+        "C1", 
+        "C2"
+      ], 
+      "hnrlbls": [
+        "237"
+      ], 
+      "housenumber": "237", 
+      "lat": 51.124875519222, 
+      "lon": 4.389662384394, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "busnrs": [
         "A", 
         "B1", 
         "B2"
@@ -1665,18 +1689,6 @@
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kapellestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "241"
-      ], 
-      "housenumber": "241", 
-      "lat": 51.124943107346, 
-      "lon": 4.390185205866, 
-      "municipality": "Aartselaar", 
-      "pcode": "2630", 
-      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kapellestraat"
     }, 
     {
@@ -2074,6 +2086,10 @@
       "street": "Kapellestraat"
     }, 
     {
+      "busnrs": [
+        "A", 
+        "B"
+      ], 
       "hnrlbls": [
         "5"
       ], 
@@ -2342,22 +2358,6 @@
       "street": "Kapellestraat"
     }, 
     {
-      "busnrs": [
-        "A", 
-        "B"
-      ], 
-      "hnrlbls": [
-        "7"
-      ], 
-      "housenumber": "7", 
-      "lat": 51.133346399432, 
-      "lon": 4.388537814312, 
-      "municipality": "Aartselaar", 
-      "pcode": "2630", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kapellestraat"
-    }, 
-    {
       "hnrlbls": [
         "70"
       ], 
@@ -2507,6 +2507,54 @@
     }, 
     {
       "busnrs": [
+        "A1", 
+        "A2", 
+        "A3", 
+        "B1", 
+        "B2", 
+        "B3", 
+        "C1", 
+        "C2", 
+        "C3", 
+        "D"
+      ], 
+      "hnrlbls": [
+        "79-81"
+      ], 
+      "housenumber": "79", 
+      "lat": 51.13062194093, 
+      "lon": 4.389966325203, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "7A"
+      ], 
+      "housenumber": "7A", 
+      "lat": 51.133306686785, 
+      "lon": 4.388437648939, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "7B"
+      ], 
+      "housenumber": "7B", 
+      "lat": 51.133353223909, 
+      "lon": 4.388577676519, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "busnrs": [
         "A", 
         "B", 
         "C", 
@@ -2537,6 +2585,33 @@
     }, 
     {
       "busnrs": [
+        "A1", 
+        "A2", 
+        "A3", 
+        "B1", 
+        "B2", 
+        "B3", 
+        "C1", 
+        "C2", 
+        "C3", 
+        "D1", 
+        "D2", 
+        "D3", 
+        "E"
+      ], 
+      "hnrlbls": [
+        "79-81"
+      ], 
+      "housenumber": "81", 
+      "lat": 51.13062194093, 
+      "lon": 4.389966325203, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "busnrs": [
         "A", 
         "B", 
         "C"
@@ -2554,9 +2629,17 @@
     }, 
     {
       "busnrs": [
-        "A", 
-        "B", 
-        "C"
+        "A1", 
+        "A2", 
+        "A3", 
+        "B1", 
+        "B2", 
+        "B3", 
+        "C1", 
+        "C2", 
+        "C3", 
+        "D1", 
+        "D2"
       ], 
       "hnrlbls": [
         "83"
@@ -2586,6 +2669,14 @@
       "street": "Kapellestraat"
     }, 
     {
+      "busnrs": [
+        "A1", 
+        "A2", 
+        "B1", 
+        "B2", 
+        "C1", 
+        "C2"
+      ], 
       "hnrlbls": [
         "85"
       ], 
@@ -2616,47 +2707,11 @@
     }, 
     {
       "hnrlbls": [
-        "87"
-      ], 
-      "housenumber": "87", 
-      "lat": 51.130625424816, 
-      "lon": 4.389595900628, 
-      "municipality": "Aartselaar", 
-      "pcode": "2630", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kapellestraat"
-    }, 
-    {
-      "hnrlbls": [
         "88"
       ], 
       "housenumber": "88", 
       "lat": 51.130212692952, 
       "lon": 4.389436569941, 
-      "municipality": "Aartselaar", 
-      "pcode": "2630", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kapellestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "89"
-      ], 
-      "housenumber": "89", 
-      "lat": 51.130306798088, 
-      "lon": 4.38996217749, 
-      "municipality": "Aartselaar", 
-      "pcode": "2630", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kapellestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "9"
-      ], 
-      "housenumber": "9", 
-      "lat": 51.133308733101, 
-      "lon": 4.388559370331, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanGebouw", 
@@ -2748,6 +2803,18 @@
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanPerceelGrb", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "9B"
+      ], 
+      "housenumber": "9B", 
+      "lat": 51.133308733101, 
+      "lon": 4.388559370331, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kapellestraat"
     }
   ]

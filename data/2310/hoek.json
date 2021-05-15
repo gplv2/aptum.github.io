@@ -433,19 +433,31 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
-        "8"
+        "8A"
       ], 
-      "housenumber": "8", 
-      "lat": 51.347613538699, 
-      "lon": 4.760169980533, 
+      "housenumber": "8A", 
+      "lat": 51.347617697781, 
+      "lon": 4.760244074426, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hoek"
+    }, 
+    {
+      "hnrlbls": [
+        "8B"
+      ], 
+      "housenumber": "8B", 
+      "lat": 51.347580181651, 
+      "lon": 4.760173430883, 
+      "municipality": "Rijkevorsel", 
+      "pcode": "2310", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hoek"
     }
   ]

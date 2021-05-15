@@ -777,11 +777,11 @@
         "150"
       ], 
       "housenumber": "150", 
-      "lat": 50.913220415371, 
-      "lon": 3.59179121929, 
+      "lat": 50.913097091042, 
+      "lon": 3.591712061474, 
       "municipality": "Kruisem", 
       "pcode": "9750", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ouwegemsesteenweg"
     }, 
     {
@@ -1331,6 +1331,18 @@
       "housenumber": "25", 
       "lat": 50.909795107316, 
       "lon": 3.613110081022, 
+      "municipality": "Kruisem", 
+      "pcode": "9750", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Ouwegemsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "252A"
+      ], 
+      "housenumber": "252A", 
+      "lat": 50.918230825567, 
+      "lon": 3.572341138759, 
       "municipality": "Kruisem", 
       "pcode": "9750", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2061,9 +2073,9 @@
       "street": "Ouwegemsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "7"
@@ -2121,7 +2133,7 @@
       "lon": 3.605301939545, 
       "municipality": "Kruisem", 
       "pcode": "9750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ouwegemsesteenweg"
     }, 
     {
@@ -2133,7 +2145,7 @@
       "lon": 3.605018613757, 
       "municipality": "Kruisem", 
       "pcode": "9750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ouwegemsesteenweg"
     }, 
     {
@@ -2382,8 +2394,8 @@
       "street": "Ouwegemsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "0001"
       ], 
       "hnrlbls": [
         "9"

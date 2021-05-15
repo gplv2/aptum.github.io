@@ -1,18 +1,6 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -772,15 +760,20 @@
       "street": "Houthulststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.242914093933, 
-      "lon": 4.439973863782, 
+      "lat": 51.242938778501, 
+      "lon": 4.440028604481, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Houthulststraat"
     }, 
     {
@@ -1031,13 +1024,13 @@
       "street": "Houthulststraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "16-18"
@@ -1464,6 +1457,10 @@
       "street": "Houthulststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "34"
       ], 
@@ -1918,11 +1915,11 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 51.244465889303, 
-      "lon": 4.43854062585, 
+      "lat": 51.244384604458, 
+      "lon": 4.438440975452, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Houthulststraat"
     }, 
     {

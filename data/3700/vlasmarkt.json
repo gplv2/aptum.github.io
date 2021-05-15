@@ -1,15 +1,26 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402"
+      ], 
       "hnrlbls": [
-        "1-9B"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.780092535534, 
-      "lon": 5.464031429, 
+      "lat": 50.780178136765, 
+      "lon": 5.463963085196, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vlasmarkt"
     }, 
     {
@@ -28,25 +39,16 @@
       "street": "Vlasmarkt"
     }, 
     {
-      "hnrlbls": [
-        "13-13B"
-      ], 
-      "housenumber": "13", 
-      "lat": 50.779939107841, 
-      "lon": 5.46435344663, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Vlasmarkt"
-    }, 
-    {
       "busnrs": [
+        "1", 
+        "2", 
+        "3", 
         "4"
       ], 
       "hnrlbls": [
-        "13-13B"
+        "13"
       ], 
-      "housenumber": "13B", 
+      "housenumber": "13", 
       "lat": 50.779939107841, 
       "lon": 5.46435344663, 
       "municipality": "Tongeren", 
@@ -67,15 +69,25 @@
       "street": "Vlasmarkt"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "1-9B"
+        "3"
       ], 
       "housenumber": "3", 
-      "lat": 50.780092535534, 
-      "lon": 5.464031429, 
+      "lat": 50.780120612309, 
+      "lon": 5.46413432624, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vlasmarkt"
     }, 
     {
@@ -92,18 +104,6 @@
     }, 
     {
       "hnrlbls": [
-        "1-9B"
-      ], 
-      "housenumber": "5", 
-      "lat": 50.780092535534, 
-      "lon": 5.464031429, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Vlasmarkt"
-    }, 
-    {
-      "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
@@ -112,18 +112,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Vlasmarkt"
-    }, 
-    {
-      "hnrlbls": [
-        "1-9B"
-      ], 
-      "housenumber": "7", 
-      "lat": 50.780092535534, 
-      "lon": 5.464031429, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Vlasmarkt"
     }, 
     {
@@ -139,34 +127,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Vlasmarkt"
-    }, 
-    {
-      "hnrlbls": [
-        "1-9B"
-      ], 
-      "housenumber": "9", 
-      "lat": 50.780092535534, 
-      "lon": 5.464031429, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Vlasmarkt"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "1-9B"
-      ], 
-      "housenumber": "9B", 
-      "lat": 50.780092535534, 
-      "lon": 5.464031429, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Vlasmarkt"
     }
   ]

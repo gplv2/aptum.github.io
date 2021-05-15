@@ -338,6 +338,16 @@
       "street": "Provinciesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8"
+      ], 
       "hnrlbls": [
         "235"
       ], 
@@ -351,7 +361,12 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
       ], 
       "hnrlbls": [
         "237"
@@ -359,18 +374,6 @@
       "housenumber": "237", 
       "lat": 51.164889068041, 
       "lon": 4.500035478555, 
-      "municipality": "Boechout", 
-      "pcode": "2530", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Provinciesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "239"
-      ], 
-      "housenumber": "239", 
-      "lat": 51.164750058515, 
-      "lon": 4.500237232255, 
       "municipality": "Boechout", 
       "pcode": "2530", 
       "source": "afgeleidVanGebouw", 
@@ -389,6 +392,30 @@
       "housenumber": "243", 
       "lat": 51.164521347543, 
       "lon": 4.50035424094, 
+      "municipality": "Boechout", 
+      "pcode": "2530", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Provinciesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "249"
+      ], 
+      "housenumber": "249", 
+      "lat": 51.164358420456, 
+      "lon": 4.500882587076, 
+      "municipality": "Boechout", 
+      "pcode": "2530", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Provinciesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "251"
+      ], 
+      "housenumber": "251", 
+      "lat": 51.164334437048, 
+      "lon": 4.500948137299, 
       "municipality": "Boechout", 
       "pcode": "2530", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3377,11 +3404,11 @@
         "762"
       ], 
       "housenumber": "762", 
-      "lat": 51.153222136993, 
-      "lon": 4.524116344247, 
+      "lat": 51.153269913863, 
+      "lon": 4.524080629534, 
       "municipality": "Boechout", 
       "pcode": "2530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Provinciesteenweg"
     }
   ]

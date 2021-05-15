@@ -138,9 +138,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "4"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "20"
@@ -155,33 +155,19 @@
     }, 
     {
       "busnrs": [
-        "0202", 
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.22277663952, 
-      "lon": 2.943339770206, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Prins Albertlaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "22"
-      ], 
-      "housenumber": "22", 
-      "lat": 51.222768515051, 
-      "lon": 2.943411600942, 
+      "lat": 51.222798563677, 
+      "lon": 2.94340595826, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -424,8 +410,8 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.222485622675, 
-      "lon": 2.944742222109, 
+      "lat": 51.22248781078, 
+      "lon": 2.944737287732, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -859,7 +845,7 @@
       "lon": 2.947820406667, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Prins Albertlaan"
     }, 
     {
@@ -886,7 +872,7 @@
       "lon": 2.947921404593, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Prins Albertlaan"
     }, 
     {
@@ -939,18 +925,6 @@
     }, 
     {
       "hnrlbls": [
-        "78"
-      ], 
-      "housenumber": "78", 
-      "lat": 51.2216397564, 
-      "lon": 2.948548792922, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Prins Albertlaan"
-    }, 
-    {
-      "hnrlbls": [
         "79"
       ], 
       "housenumber": "79", 
@@ -966,8 +940,8 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.222974880932, 
-      "lon": 2.942296620611, 
+      "lat": 51.222970912842, 
+      "lon": 2.94230304125, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -987,17 +961,18 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101"
       ], 
       "hnrlbls": [
         "81"
       ], 
       "housenumber": "81", 
-      "lat": 51.221563849991, 
-      "lon": 2.948740935575, 
+      "lat": 51.221608111278, 
+      "lon": 2.948765929769, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Prins Albertlaan"
     }, 
     {

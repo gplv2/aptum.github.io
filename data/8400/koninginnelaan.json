@@ -150,8 +150,7 @@
         "0402", 
         "0501", 
         "0502", 
-        "0601", 
-        "0602"
+        "0601"
       ], 
       "hnrlbls": [
         "28"
@@ -167,10 +166,10 @@
     {
       "busnrs": [
         "0001", 
+        "0301", 
         "0401", 
         "0501", 
-        "0601", 
-        "0701"
+        "0601"
       ], 
       "hnrlbls": [
         "31"
@@ -257,8 +256,7 @@
         "0201", 
         "0301", 
         "0401", 
-        "0501", 
-        "0601"
+        "0501"
       ], 
       "hnrlbls": [
         "37"
@@ -441,26 +439,11 @@
         "0601"
       ], 
       "hnrlbls": [
-        "47-49"
+        "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.22506408412, 
-      "lon": 2.90712478561, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Koninginnelaan"
-    }, 
-    {
-      "busnrs": [
-        "0401"
-      ], 
-      "hnrlbls": [
-        "47A"
-      ], 
-      "housenumber": "47A", 
-      "lat": 51.225077298479, 
-      "lon": 2.907175627553, 
+      "lat": 51.225105099641, 
+      "lon": 2.907191937149, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -484,18 +467,6 @@
       "housenumber": "48", 
       "lat": 51.225264810132, 
       "lon": 2.907799716642, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Koninginnelaan"
-    }, 
-    {
-      "hnrlbls": [
-        "47-49"
-      ], 
-      "housenumber": "49", 
-      "lat": 51.22506408412, 
-      "lon": 2.90712478561, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -535,12 +506,6 @@
       "street": "Koninginnelaan"
     }, 
     {
-      "busnrs": [
-        "0A", 
-        "23", 
-        "9", 
-        "B0O3"
-      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -586,7 +551,7 @@
       "lon": 2.907921248352, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koninginnelaan"
     }, 
     {
@@ -864,6 +829,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -878,18 +844,21 @@
         "0701"
       ], 
       "hnrlbls": [
-        "67-69"
+        "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.224519312488, 
-      "lon": 2.907920425026, 
+      "lat": 51.224584105141, 
+      "lon": 2.908034794331, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koninginnelaan"
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
         "0201", 
         "0202", 
         "0301", 
@@ -913,18 +882,6 @@
       "street": "Koninginnelaan"
     }, 
     {
-      "hnrlbls": [
-        "67-69"
-      ], 
-      "housenumber": "69", 
-      "lat": 51.224519312488, 
-      "lon": 2.907920425026, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koninginnelaan"
-    }, 
-    {
       "busnrs": [
         "0001", 
         "0002", 
@@ -939,7 +896,9 @@
         "0501", 
         "0502", 
         "0601", 
-        "0602"
+        "0602", 
+        "0701", 
+        "0702"
       ], 
       "hnrlbls": [
         "70"
@@ -983,11 +942,12 @@
       "lon": 2.909499537521, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koninginnelaan"
     }, 
     {
       "busnrs": [
+        "0001", 
         "0201", 
         "0301", 
         "0401", 
@@ -997,11 +957,11 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.224490986587, 
-      "lon": 2.90820378963, 
+      "lat": 51.224484780251, 
+      "lon": 2.90819625272, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koninginnelaan"
     }, 
     {
@@ -1025,22 +985,23 @@
       "lon": 2.911381932975, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koninginnelaan"
     }, 
     {
       "busnrs": [
-        "2"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 51.224112507234, 
-      "lon": 2.908670207426, 
+      "lat": 51.224139754224, 
+      "lon": 2.908721754841, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koninginnelaan"
     }, 
     {

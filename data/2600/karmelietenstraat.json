@@ -1,21 +1,21 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.178247166868, 
-      "lon": 4.435337478882, 
+      "lat": 51.178270759632, 
+      "lon": 4.435262293777, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Karmelietenstraat"
     }, 
     {
@@ -476,11 +476,23 @@
         "1A"
       ], 
       "housenumber": "1A", 
-      "lat": 51.17824734615, 
-      "lon": 4.435338337152, 
+      "lat": 51.178323596241, 
+      "lon": 4.435290398304, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Karmelietenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "1B"
+      ], 
+      "housenumber": "1B", 
+      "lat": 51.178204102304, 
+      "lon": 4.435196130911, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Karmelietenstraat"
     }, 
     {
@@ -954,6 +966,10 @@
       "street": "Karmelietenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "54"
       ], 

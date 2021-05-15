@@ -529,14 +529,12 @@
       "street": "Albert I-laan"
     }, 
     {
-      "apptnrs": [
-        "3/2"
-      ], 
       "busnrs": [
         "00/1", 
+        "01/1", 
         "02/1", 
-        "04/1", 
-        "2"
+        "03/2", 
+        "04/1"
       ], 
       "hnrlbls": [
         "33"
@@ -562,10 +560,10 @@
       "street": "Albert I-laan"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1", 
-        "2"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1"
       ], 
       "hnrlbls": [
         "35"
@@ -592,9 +590,9 @@
     }, 
     {
       "busnrs": [
+        "00/1", 
         "01/1", 
-        "02/1", 
-        "03/1"
+        "02/1"
       ], 
       "hnrlbls": [
         "37"
@@ -642,6 +640,18 @@
       "housenumber": "4", 
       "lat": 50.921241357599, 
       "lon": 4.408745308627, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Albert I-laan"
+    }, 
+    {
+      "hnrlbls": [
+        "41"
+      ], 
+      "housenumber": "41", 
+      "lat": 50.920042670306, 
+      "lon": 4.404520760911, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 

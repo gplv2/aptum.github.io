@@ -144,6 +144,10 @@
       "street": "Grotesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "107"
       ], 
@@ -381,6 +385,11 @@
       "street": "Grotesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "127"
       ], 
@@ -390,18 +399,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
-      "street": "Grotesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "129-135"
-      ], 
-      "housenumber": "129", 
-      "lat": 51.194996609013, 
-      "lon": 4.418808783585, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Grotesteenweg"
     }, 
     {
@@ -426,38 +423,26 @@
         "26"
       ], 
       "hnrlbls": [
-        "129-135"
+        "131"
       ], 
       "housenumber": "131", 
-      "lat": 51.194996609013, 
-      "lon": 4.418808783585, 
+      "lat": 51.195143951813, 
+      "lon": 4.418967447486, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Grotesteenweg"
     }, 
     {
       "hnrlbls": [
-        "129-135"
+        "133"
       ], 
       "housenumber": "133", 
-      "lat": 51.194996609013, 
-      "lon": 4.418808783585, 
+      "lat": 51.195001688483, 
+      "lon": 4.419119501045, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Grotesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "129-135"
-      ], 
-      "housenumber": "135", 
-      "lat": 51.194996609013, 
-      "lon": 4.418808783585, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Grotesteenweg"
     }, 
     {
@@ -465,11 +450,11 @@
         "137"
       ], 
       "housenumber": "137", 
-      "lat": 51.19489184852, 
-      "lon": 4.419121240521, 
+      "lat": 51.194946298702, 
+      "lon": 4.419167506302, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Grotesteenweg"
     }, 
     {
@@ -1795,7 +1780,7 @@
     }, 
     {
       "hnrlbls": [
-        "263-265"
+        "263"
       ], 
       "housenumber": "263", 
       "lat": 51.188581660748, 
@@ -1807,11 +1792,11 @@
     }, 
     {
       "hnrlbls": [
-        "263-265"
+        "265"
       ], 
       "housenumber": "265", 
-      "lat": 51.188581660748, 
-      "lon": 4.425941333594, 
+      "lat": 51.18855944823, 
+      "lon": 4.425963619287, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -1943,15 +1928,14 @@
       "street": "Grotesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "283"
@@ -2446,12 +2430,12 @@
       "street": "Grotesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "353"
@@ -3363,6 +3347,7 @@
         "12", 
         "21", 
         "22", 
+        "31", 
         "32", 
         "41", 
         "42", 
@@ -4427,10 +4412,6 @@
       "street": "Grotesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "568"
       ], 
@@ -4676,14 +4657,14 @@
       "street": "Grotesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "604"
@@ -5027,6 +5008,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -5809,15 +5791,15 @@
       "street": "Grotesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301"
       ], 
       "hnrlbls": [
         "69"
@@ -5967,19 +5949,16 @@
       "street": "Grotesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
       ], 
       "hnrlbls": [
         "77"

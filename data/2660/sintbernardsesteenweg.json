@@ -194,18 +194,6 @@
     }, 
     {
       "hnrlbls": [
-        "1027"
-      ], 
-      "housenumber": "1027", 
-      "lat": 51.158268015958, 
-      "lon": 4.351417012552, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Sint-Bernardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "1028"
       ], 
       "housenumber": "1028", 
@@ -710,8 +698,8 @@
         "1071"
       ], 
       "housenumber": "1071", 
-      "lat": 51.158288209018, 
-      "lon": 4.348298464486, 
+      "lat": 51.158333595731, 
+      "lon": 4.348264282377, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -2992,8 +2980,8 @@
         "473"
       ], 
       "housenumber": "473", 
-      "lat": 51.179633273017, 
-      "lon": 4.370639156575, 
+      "lat": 51.179699517978, 
+      "lon": 4.370661898261, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -3004,11 +2992,11 @@
         "473A"
       ], 
       "housenumber": "473A", 
-      "lat": 51.179631475423, 
-      "lon": 4.370634008252, 
+      "lat": 51.179633273017, 
+      "lon": 4.370639156575, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -3173,14 +3161,14 @@
     }, 
     {
       "hnrlbls": [
-        "486-488"
+        "486"
       ], 
       "housenumber": "486", 
-      "lat": 51.185790090895, 
-      "lon": 4.374320105018, 
+      "lat": 51.185791702113, 
+      "lon": 4.374445538255, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -3196,13 +3184,27 @@
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
-        "486-488"
+        "488"
       ], 
       "housenumber": "488", 
+      "lat": 51.185760872664, 
+      "lon": 4.374424509359, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Bernardsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "488A"
+      ], 
+      "housenumber": "488A", 
       "lat": 51.185790090895, 
       "lon": 4.374320105018, 
       "municipality": "Antwerpen", 
@@ -4164,21 +4166,6 @@
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
-      "busnrs": [
-        "6"
-      ], 
-      "hnrlbls": [
-        "559"
-      ], 
-      "housenumber": "559", 
-      "lat": 51.177410345031, 
-      "lon": 4.368753586278, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Sint-Bernardsesteenweg"
-    }, 
-    {
       "hnrlbls": [
         "560-566"
       ], 
@@ -4944,9 +4931,9 @@
     }, 
     {
       "apptnrs": [
-        "01", 
-        "11", 
-        "21"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "631"
@@ -5932,11 +5919,11 @@
         "748"
       ], 
       "housenumber": "748", 
-      "lat": 51.179865011792, 
-      "lon": 4.369856492368, 
+      "lat": 51.179846405525, 
+      "lon": 4.369857349693, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -5956,8 +5943,8 @@
         "750"
       ], 
       "housenumber": "750", 
-      "lat": 51.179827260342, 
-      "lon": 4.369832036746, 
+      "lat": 51.179808115155, 
+      "lon": 4.369806580813, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -6139,8 +6126,7 @@
         "202", 
         "203", 
         "301", 
-        "302", 
-        "303"
+        "302"
       ], 
       "hnrlbls": [
         "767"
@@ -6682,8 +6668,8 @@
         "822"
       ], 
       "housenumber": "822", 
-      "lat": 51.178015814021, 
-      "lon": 4.36850062602, 
+      "lat": 51.178030015988, 
+      "lon": 4.368478031945, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -7902,9 +7888,6 @@
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
-      "busnrs": [
-        "A32"
-      ], 
       "hnrlbls": [
         "942-942B"
       ], 

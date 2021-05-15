@@ -272,11 +272,6 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -411,9 +406,11 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "26"
@@ -517,6 +514,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Van Kerckhovenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "31A"
+      ], 
+      "housenumber": "31A", 
+      "lat": 51.225800677662, 
+      "lon": 4.423187854179, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Kerckhovenstraat"
     }, 
     {
@@ -886,12 +895,6 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "53"
       ], 
@@ -904,9 +907,11 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "54"
@@ -932,8 +937,9 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "56"
@@ -944,6 +950,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Van Kerckhovenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "56A"
+      ], 
+      "housenumber": "56A", 
+      "lat": 51.225923072975, 
+      "lon": 4.424576393866, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Kerckhovenstraat"
     }, 
     {
@@ -1277,9 +1295,6 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "79"
       ], 
@@ -1362,9 +1377,6 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "81"
       ], 
@@ -1671,9 +1683,6 @@
       "street": "Van Kerckhovenstraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "91"
       ], 

@@ -98,14 +98,14 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "21", 
-        "22", 
-        "31", 
-        "32"
+        "0002", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032", 
+        "01"
       ], 
       "hnrlbls": [
         "17"
@@ -115,18 +115,18 @@
       "lon": 3.975917451339, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Molenbergstraat"
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "13", 
-        "21", 
-        "22"
+        "001", 
+        "002", 
+        "011", 
+        "012", 
+        "013", 
+        "021", 
+        "022"
       ], 
       "hnrlbls": [
         "17A"
@@ -136,17 +136,17 @@
       "lon": 3.975882253228, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Molenbergstraat"
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "001", 
+        "002", 
+        "012", 
+        "021", 
+        "022", 
+        "11"
       ], 
       "hnrlbls": [
         "17B"
@@ -156,7 +156,7 @@
       "lon": 3.975656161044, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Molenbergstraat"
     }, 
     {
@@ -192,7 +192,7 @@
       "lon": 3.976209817357, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Molenbergstraat"
     }, 
     {
@@ -320,11 +320,23 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 50.963949040103, 
-      "lon": 3.974998950415, 
+      "lat": 50.964031018038, 
+      "lon": 3.974970647177, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Molenbergstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "30A"
+      ], 
+      "housenumber": "30A", 
+      "lat": 50.964014231534, 
+      "lon": 3.97487014603, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Molenbergstraat"
     }, 
     {
@@ -437,11 +449,11 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "12", 
-        "13", 
-        "14"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0013", 
+        "0014"
       ], 
       "hnrlbls": [
         "4"
@@ -552,11 +564,11 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "21"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0021"
       ], 
       "hnrlbls": [
         "53"
@@ -583,7 +595,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "55"
@@ -649,8 +661,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "68"
@@ -738,7 +750,7 @@
     {
       "busnrs": [
         "01", 
-        "11"
+        "011"
       ], 
       "hnrlbls": [
         "8A"

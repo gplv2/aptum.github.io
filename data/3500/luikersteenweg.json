@@ -379,7 +379,8 @@
         "0.02"
       ], 
       "hnrlbls": [
-        "134-134A"
+        "134-134A", 
+        "134"
       ], 
       "housenumber": "134", 
       "lat": 50.921609564972, 
@@ -395,7 +396,8 @@
         "0.02"
       ], 
       "hnrlbls": [
-        "134-134A"
+        "134-134A", 
+        "134A"
       ], 
       "housenumber": "134A", 
       "lat": 50.921609564972, 
@@ -609,6 +611,7 @@
         "3.01"
       ], 
       "hnrlbls": [
+        "148A", 
         "148A-148B"
       ], 
       "housenumber": "148A", 
@@ -1560,6 +1563,12 @@
       "street": "Luikersteenweg"
     }, 
     {
+      "busnrs": [
+        "2.01", 
+        "2.02", 
+        "2.03", 
+        "2.04"
+      ], 
       "hnrlbls": [
         "230"
       ], 
@@ -1589,24 +1598,18 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7A", 
-        "7B", 
-        "7C", 
-        "8", 
-        "9"
+        "2.01", 
+        "2.02", 
+        "2.03", 
+        "3.01", 
+        "3.02", 
+        "3.03", 
+        "3.04", 
+        "3.05", 
+        "3.06", 
+        "3.07", 
+        "4.01", 
+        "4.02"
       ], 
       "hnrlbls": [
         "232"
@@ -1781,18 +1784,6 @@
       "housenumber": "248", 
       "lat": 50.912667545107, 
       "lon": 5.351834667725, 
-      "municipality": "Hasselt", 
-      "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Luikersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "248A"
-      ], 
-      "housenumber": "248A", 
-      "lat": 50.912306377703, 
-      "lon": 5.352246458583, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -2056,6 +2047,26 @@
     }, 
     {
       "apptnrs": [
+        "00.01", 
+        "00.02", 
+        "01.01", 
+        "01.02", 
+        "02.01", 
+        "02.02"
+      ], 
+      "hnrlbls": [
+        "264A"
+      ], 
+      "housenumber": "264A", 
+      "lat": 50.910320824414, 
+      "lon": 5.354388709971, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "apptnrs": [
         "0.2", 
         "1.1", 
         "1.2", 
@@ -2090,6 +2101,18 @@
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "264_1"
+      ], 
+      "housenumber": "264_1", 
+      "lat": 50.910625007053, 
+      "lon": 5.354447430832, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -4233,6 +4256,18 @@
     }, 
     {
       "hnrlbls": [
+        "414E"
+      ], 
+      "housenumber": "414E", 
+      "lat": 50.889767996251, 
+      "lon": 5.354693876852, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "414F"
       ], 
       "housenumber": "414F", 
@@ -4383,18 +4418,6 @@
       "street": "Luikersteenweg"
     }, 
     {
-      "hnrlbls": [
-        "427"
-      ], 
-      "housenumber": "427", 
-      "lat": 50.896992186954, 
-      "lon": 5.354411240232, 
-      "municipality": "Hasselt", 
-      "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Luikersteenweg"
-    }, 
-    {
       "apptnrs": [
         "1", 
         "2"
@@ -4439,8 +4462,8 @@
         "467"
       ], 
       "housenumber": "467", 
-      "lat": 50.897245415531, 
-      "lon": 5.354328563453, 
+      "lat": 50.896992186954, 
+      "lon": 5.354411240232, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -5067,8 +5090,8 @@
         "675A"
       ], 
       "housenumber": "675A", 
-      "lat": 50.886663831357, 
-      "lon": 5.353091707214, 
+      "lat": 50.886678496667, 
+      "lon": 5.353079649777, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -5096,6 +5119,18 @@
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "681"
+      ], 
+      "housenumber": "681", 
+      "lat": 50.88624897839, 
+      "lon": 5.352818510924, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {

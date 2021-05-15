@@ -669,13 +669,11 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "002", 
         "101", 
         "102", 
         "201", 
-        "202", 
-        "301"
+        "202"
       ], 
       "hnrlbls": [
         "45"
@@ -845,7 +843,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "201", 
         "301", 
@@ -967,6 +964,13 @@
       "street": "Hoogstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "63"
       ], 
@@ -976,6 +980,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "63A"
+      ], 
+      "housenumber": "63A", 
+      "lat": 51.218780695056, 
+      "lon": 4.397434994832, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {

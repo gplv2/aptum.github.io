@@ -90,7 +90,7 @@
       "lon": 4.429370996932, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -138,7 +138,7 @@
     {
       "busnrs": [
         "00/1", 
-        "0001", 
+        "01/1", 
         "02/1"
       ], 
       "hnrlbls": [
@@ -613,8 +613,9 @@
       "street": "Leuvensestraat"
     }, 
     {
-      "apptnrs": [
-        "1"
+      "busnrs": [
+        "00/1", 
+        "01/1"
       ], 
       "hnrlbls": [
         "14"
@@ -699,6 +700,11 @@
       "street": "Leuvensestraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "00/2", 
+        "02/1"
+      ], 
       "hnrlbls": [
         "145"
       ], 
@@ -946,7 +952,6 @@
     }, 
     {
       "busnrs": [
-        "00/1", 
         "01/1", 
         "01/2", 
         "02/1", 
@@ -994,9 +999,6 @@
       "street": "Leuvensestraat"
     }, 
     {
-      "busnrs": [
-        "02/1"
-      ], 
       "hnrlbls": [
         "161"
       ], 
@@ -1077,21 +1079,6 @@
       "housenumber": "164A", 
       "lat": 50.927583496543, 
       "lon": 4.433278776283, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Leuvensestraat"
-    }, 
-    {
-      "busnrs": [
-        "01/1"
-      ], 
-      "hnrlbls": [
-        "165"
-      ], 
-      "housenumber": "165", 
-      "lat": 50.92817062203, 
-      "lon": 4.434660315217, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 
@@ -1560,7 +1547,8 @@
     }, 
     {
       "busnrs": [
-        "01/1"
+        "00/1", 
+        "00/2"
       ], 
       "hnrlbls": [
         "4"
@@ -1991,8 +1979,20 @@
       "street": "Leuvensestraat"
     }, 
     {
-      "apptnrs": [
-        "1"
+      "hnrlbls": [
+        "70A"
+      ], 
+      "housenumber": "70A", 
+      "lat": 50.927922713389, 
+      "lon": 4.427596223985, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Leuvensestraat"
+    }, 
+    {
+      "busnrs": [
+        "01/1"
       ], 
       "hnrlbls": [
         "71"
@@ -2015,18 +2015,6 @@
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
-      "street": "Leuvensestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "72A"
-      ], 
-      "housenumber": "72A", 
-      "lat": 50.927919931751, 
-      "lon": 4.427586263716, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {

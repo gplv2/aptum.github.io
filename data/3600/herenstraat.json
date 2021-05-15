@@ -181,15 +181,23 @@
       "street": "Herenstraat"
     }, 
     {
+      "apptnrs": [
+        "BU02", 
+        "BU03", 
+        "BU11"
+      ], 
+      "busnrs": [
+        "BU01"
+      ], 
       "hnrlbls": [
-        "118-120"
+        "118"
       ], 
       "housenumber": "118", 
-      "lat": 50.988799756454, 
-      "lon": 5.523965234553, 
+      "lat": 50.988799144937, 
+      "lon": 5.524027466242, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herenstraat"
     }, 
     {
@@ -206,14 +214,14 @@
     }, 
     {
       "hnrlbls": [
-        "118-120"
+        "120"
       ], 
       "housenumber": "120", 
-      "lat": 50.988799756454, 
-      "lon": 5.523965234553, 
+      "lat": 50.98876874576, 
+      "lon": 5.523909772256, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herenstraat"
     }, 
     {
@@ -477,8 +485,8 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 50.993538933901, 
-      "lon": 5.531454512471, 
+      "lat": 50.993454628396, 
+      "lon": 5.531479485766, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -542,6 +550,18 @@
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Herenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "169"
+      ], 
+      "housenumber": "169", 
+      "lat": 50.984991918781, 
+      "lon": 5.518622218454, 
+      "municipality": "Genk", 
+      "pcode": "3600", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herenstraat"
     }, 
     {
@@ -820,11 +840,11 @@
         "204"
       ], 
       "housenumber": "204", 
-      "lat": 50.984734082533, 
-      "lon": 5.516441573644, 
+      "lat": 50.984670014666, 
+      "lon": 5.516484298929, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herenstraat"
     }, 
     {
@@ -1286,8 +1306,8 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 50.991492453185, 
-      "lon": 5.52941097569, 
+      "lat": 50.991486204656, 
+      "lon": 5.529451988716, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "afgeleidVanGebouw", 

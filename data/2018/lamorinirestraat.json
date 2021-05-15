@@ -1,6 +1,10 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -25,9 +29,6 @@
       "street": "Lamorini\u00e8restraat"
     }, 
     {
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
         "100"
       ], 
@@ -209,15 +210,19 @@
       "street": "Lamorini\u00e8restraat"
     }, 
     {
-      "busnrs": [
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "113"
@@ -485,6 +490,10 @@
       "street": "Lamorini\u00e8restraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "136"
       ], 
@@ -494,6 +503,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lamorini\u00e8restraat"
+    }, 
+    {
+      "hnrlbls": [
+        "136A"
+      ], 
+      "housenumber": "136A", 
+      "lat": 51.204275309755, 
+      "lon": 4.421059969307, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lamorini\u00e8restraat"
     }, 
     {
@@ -1064,7 +1085,6 @@
     {
       "apptnrs": [
         "001", 
-        "002", 
         "101", 
         "102", 
         "201", 
@@ -1076,11 +1096,11 @@
         "178"
       ], 
       "housenumber": "178", 
-      "lat": 51.202881015354, 
-      "lon": 4.41965193283, 
+      "lat": 51.202854180207, 
+      "lon": 4.419559475111, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Lamorini\u00e8restraat"
     }, 
     {
@@ -1109,24 +1129,24 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "102", 
         "201", 
         "202", 
         "301", 
         "302", 
-        "401", 
         "402"
       ], 
       "hnrlbls": [
         "180"
       ], 
       "housenumber": "180", 
-      "lat": 51.20275986738, 
-      "lon": 4.419614455695, 
+      "lat": 51.202726275474, 
+      "lon": 4.419557330818, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Lamorini\u00e8restraat"
     }, 
     {
@@ -2147,11 +2167,11 @@
         "256"
       ], 
       "housenumber": "256", 
-      "lat": 51.201036578292, 
-      "lon": 4.416039187804, 
+      "lat": 51.201016186521, 
+      "lon": 4.416009550964, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Lamorini\u00e8restraat"
     }, 
     {
@@ -2615,11 +2635,11 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.206074166407, 
-      "lon": 4.422835580932, 
+      "lat": 51.206059402751, 
+      "lon": 4.422884356362, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Lamorini\u00e8restraat"
     }, 
     {
@@ -3156,14 +3176,14 @@
     }, 
     {
       "hnrlbls": [
-        "96-98"
+        "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.205397494021, 
-      "lon": 4.421906449082, 
+      "lat": 51.205426678726, 
+      "lon": 4.42196729405, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lamorini\u00e8restraat"
     }, 
     {
@@ -3173,7 +3193,7 @@
         "301"
       ], 
       "hnrlbls": [
-        "96-98"
+        "98"
       ], 
       "housenumber": "98", 
       "lat": 51.205397494021, 

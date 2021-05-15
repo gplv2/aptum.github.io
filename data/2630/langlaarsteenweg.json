@@ -461,11 +461,11 @@
         "170"
       ], 
       "housenumber": "170", 
-      "lat": 51.124468385523, 
-      "lon": 4.376537866896, 
+      "lat": 51.124523594604, 
+      "lon": 4.376278055371, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Langlaarsteenweg"
     }, 
     {
@@ -485,8 +485,8 @@
         "172"
       ], 
       "housenumber": "172", 
-      "lat": 51.124511644963, 
-      "lon": 4.376200921, 
+      "lat": 51.124499785168, 
+      "lon": 4.376123643847, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanGebouw", 
@@ -917,11 +917,11 @@
         "C"
       ], 
       "hnrlbls": [
-        "49"
+        "49-51"
       ], 
       "housenumber": "49", 
-      "lat": 51.124239075525, 
-      "lon": 4.385583388024, 
+      "lat": 51.124363851755, 
+      "lon": 4.385496447033, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanGebouw", 
@@ -945,14 +945,14 @@
         "B"
       ], 
       "hnrlbls": [
-        "51"
+        "49-51"
       ], 
       "housenumber": "51", 
-      "lat": 51.124187425962, 
-      "lon": 4.3853424034, 
+      "lat": 51.124363851755, 
+      "lon": 4.385496447033, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Langlaarsteenweg"
     }, 
     {
@@ -984,8 +984,8 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.124783328516, 
-      "lon": 4.385674723013, 
+      "lat": 51.124714298532, 
+      "lon": 4.385652414237, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
       "source": "afgeleidVanGebouw", 
@@ -1008,11 +1008,11 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.124738489346, 
-      "lon": 4.385577290435, 
+      "lat": 51.124699927453, 
+      "lon": 4.38557941855, 
       "municipality": "Aartselaar", 
       "pcode": "2630", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Langlaarsteenweg"
     }, 
     {
@@ -1112,6 +1112,24 @@
       "street": "Langlaarsteenweg"
     }, 
     {
+      "busnrs": [
+        "A1", 
+        "A2", 
+        "B2", 
+        "C"
+      ], 
+      "hnrlbls": [
+        "73"
+      ], 
+      "housenumber": "73", 
+      "lat": 51.124294717287, 
+      "lon": 4.383650111796, 
+      "municipality": "Aartselaar", 
+      "pcode": "2630", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Langlaarsteenweg"
+    }, 
+    {
       "hnrlbls": [
         "74"
       ], 
@@ -1124,6 +1142,11 @@
       "street": "Langlaarsteenweg"
     }, 
     {
+      "busnrs": [
+        "A", 
+        "B1", 
+        "C"
+      ], 
       "hnrlbls": [
         "75"
       ], 

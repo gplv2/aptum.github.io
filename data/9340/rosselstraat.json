@@ -50,7 +50,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "001"
       ], 
       "hnrlbls": [
         "12A"
@@ -101,10 +101,10 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "12", 
-        "21"
+        "0011", 
+        "0012", 
+        "0021", 
+        "01"
       ], 
       "hnrlbls": [
         "15"
@@ -136,6 +136,18 @@
       "housenumber": "19", 
       "lat": 50.965642286717, 
       "lon": 3.975219357596, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rosselstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2-2_1"
+      ], 
+      "housenumber": "2", 
+      "lat": 50.965384266801, 
+      "lon": 3.975992512752, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 
@@ -191,8 +203,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11"
+        "0001", 
+        "0011"
       ], 
       "hnrlbls": [
         "25"
@@ -246,7 +258,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "2A-2_1"
+        "2-2_1"
       ], 
       "housenumber": "2A", 
       "lat": 50.965384266801, 
@@ -265,7 +277,7 @@
       "lon": 3.975924838279, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Rosselstraat"
     }, 
     {
@@ -285,7 +297,7 @@
     }, 
     {
       "hnrlbls": [
-        "2A-2_1"
+        "2-2_1"
       ], 
       "housenumber": "2_1", 
       "lat": 50.965384266801, 
@@ -321,6 +333,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
         "37/01", 
         "37/02", 
         "37/03"

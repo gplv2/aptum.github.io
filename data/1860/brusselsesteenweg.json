@@ -475,6 +475,12 @@
       "street": "Brusselsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0.1", 
+        "1.1", 
+        "2.1", 
+        "2.2"
+      ], 
       "hnrlbls": [
         "135"
       ], 
@@ -946,11 +952,23 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.926068949273, 
-      "lon": 4.333461031828, 
+      "lat": 50.93281996822, 
+      "lon": 4.329595849297, 
       "municipality": "Meise", 
       "pcode": "1860", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "32A"
+      ], 
+      "housenumber": "32A", 
+      "lat": 50.932872869477, 
+      "lon": 4.329731231874, 
+      "municipality": "Meise", 
+      "pcode": "1860", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {

@@ -94,8 +94,8 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.300615750661, 
-      "lon": 3.079549667081, 
+      "lat": 51.300606046459, 
+      "lon": 3.079483971967, 
       "municipality": "De Haan", 
       "pcode": "8420", 
       "source": "manueleAanduidingVanGebouw", 
@@ -137,8 +137,8 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.300579324166, 
-      "lon": 3.079605740913, 
+      "lat": 51.300553266272, 
+      "lon": 3.07954895915, 
       "municipality": "De Haan", 
       "pcode": "8420", 
       "source": "manueleAanduidingVanGebouw", 
@@ -276,8 +276,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.300450636441, 
-      "lon": 3.08052705706, 
+      "lat": 51.300378479462, 
+      "lon": 3.080389095977, 
       "municipality": "De Haan", 
       "pcode": "8420", 
       "source": "manueleAanduidingVanGebouw", 
@@ -391,6 +391,7 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -485,11 +486,8 @@
       "street": "Kerkstraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0201", 
-        "0301", 
-        "0401"
+      "apptnrs": [
+        "0001"
       ], 
       "hnrlbls": [
         "37"
@@ -528,20 +526,9 @@
     }, 
     {
       "apptnrs": [
-        "0001"
+        "0001", 
+        "0002"
       ], 
-      "hnrlbls": [
-        "39"
-      ], 
-      "housenumber": "39", 
-      "lat": 51.299879413266, 
-      "lon": 3.080532247547, 
-      "municipality": "De Haan", 
-      "pcode": "8420", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kerkstraat"
-    }, 
-    {
       "hnrlbls": [
         "4"
       ], 
@@ -669,6 +656,12 @@
       "street": "Kerkstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "51"
       ], 
@@ -682,6 +675,8 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
+        "0002", 
         "0102", 
         "0202", 
         "0302", 
@@ -781,6 +776,14 @@
       "street": "Kerkstraat"
     }, 
     {
+      "apptnrs": [
+        "0102", 
+        "0202", 
+        "0302", 
+        "0402", 
+        "0502", 
+        "0602"
+      ], 
       "busnrs": [
         "0101", 
         "0201", 
@@ -1045,8 +1048,18 @@
       "street": "Kerkstraat"
     }, 
     {
-      "busnrs": [
-        "0301"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
         "74"

@@ -110,10 +110,10 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "12", 
-        "21"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021"
       ], 
       "hnrlbls": [
         "19"
@@ -135,7 +135,7 @@
       "lon": 3.9273792289, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Smetlededorp"
     }, 
     {
@@ -224,7 +224,19 @@
     }, 
     {
       "hnrlbls": [
-        "26_1"
+        "26-26_1"
+      ], 
+      "housenumber": "26", 
+      "lat": 50.966463220396, 
+      "lon": 3.928545583728, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Smetlededorp"
+    }, 
+    {
+      "hnrlbls": [
+        "26-26_1"
       ], 
       "housenumber": "26_1", 
       "lat": 50.966463220396, 

@@ -179,6 +179,10 @@
       "street": "Dorpstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -247,10 +251,9 @@
       "street": "Dorpstraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "26"
@@ -261,6 +264,30 @@
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dorpstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "26A"
+      ], 
+      "housenumber": "26A", 
+      "lat": 51.278889273143, 
+      "lon": 4.418620463764, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Dorpstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "26C"
+      ], 
+      "housenumber": "26C", 
+      "lat": 51.278916950723, 
+      "lon": 4.418634538307, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dorpstraat"
     }, 
     {

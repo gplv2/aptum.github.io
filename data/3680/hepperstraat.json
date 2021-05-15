@@ -19,7 +19,7 @@
         "3"
       ], 
       "hnrlbls": [
-        "1-12"
+        "8-12"
       ], 
       "housenumber": "10", 
       "lat": 51.093806767435, 
@@ -31,7 +31,7 @@
     }, 
     {
       "hnrlbls": [
-        "1-12"
+        "8-12"
       ], 
       "housenumber": "12", 
       "lat": 51.093806767435, 
@@ -67,14 +67,43 @@
     }, 
     {
       "hnrlbls": [
-        "14"
+        "14-14B"
       ], 
       "housenumber": "14", 
-      "lat": 51.093702279783, 
-      "lon": 5.791753369568, 
+      "lat": 51.093711191212, 
+      "lon": 5.791663124974, 
       "municipality": "Maaseik", 
       "pcode": "3680", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hepperstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "14-14B"
+      ], 
+      "housenumber": "14A", 
+      "lat": 51.093711191212, 
+      "lon": 5.791663124974, 
+      "municipality": "Maaseik", 
+      "pcode": "3680", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hepperstraat"
+    }, 
+    {
+      "busnrs": [
+        "11", 
+        "21", 
+        "31"
+      ], 
+      "hnrlbls": [
+        "14-14B"
+      ], 
+      "housenumber": "14B", 
+      "lat": 51.093711191212, 
+      "lon": 5.791663124974, 
+      "municipality": "Maaseik", 
+      "pcode": "3680", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hepperstraat"
     }, 
     {
@@ -254,7 +283,8 @@
     }, 
     {
       "busnrs": [
-        "11"
+        "11", 
+        "21"
       ], 
       "hnrlbls": [
         "4"
@@ -362,7 +392,7 @@
         "4"
       ], 
       "hnrlbls": [
-        "1-12"
+        "8-12"
       ], 
       "housenumber": "8", 
       "lat": 51.093806767435, 

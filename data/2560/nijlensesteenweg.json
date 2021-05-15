@@ -453,11 +453,11 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.138687596577, 
-      "lon": 4.681877821483, 
+      "lat": 51.138776150059, 
+      "lon": 4.681669522303, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nijlensesteenweg"
     }, 
     {
@@ -561,11 +561,11 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.139003373613, 
-      "lon": 4.682248581406, 
+      "lat": 51.139048303574, 
+      "lon": 4.682152437414, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nijlensesteenweg"
     }, 
     {
@@ -589,7 +589,7 @@
       "lon": 4.682311389789, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nijlensesteenweg"
     }, 
     {
@@ -597,8 +597,8 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.13919532201, 
-      "lon": 4.682470342059, 
+      "lat": 51.139200299986, 
+      "lon": 4.68245751603, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -773,19 +773,30 @@
       "street": "Nijlensesteenweg"
     }, 
     {
-      "busnrs": [
-        "B", 
-        "C"
-      ], 
       "hnrlbls": [
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.140179269287, 
-      "lon": 4.683399013156, 
+      "lat": 51.140204205851, 
+      "lon": 4.683553070592, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Nijlensesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "C"
+      ], 
+      "hnrlbls": [
+        "51B"
+      ], 
+      "housenumber": "51B", 
+      "lat": 51.14014621761, 
+      "lon": 4.683456230449, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nijlensesteenweg"
     }, 
     {
@@ -853,8 +864,8 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.140251868625, 
-      "lon": 4.684585465006, 
+      "lat": 51.140273619994, 
+      "lon": 4.684552462612, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -1065,6 +1076,22 @@
       "street": "Nijlensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
+      "hnrlbls": [
+        "74"
+      ], 
+      "housenumber": "74", 
+      "lat": 51.141762443743, 
+      "lon": 4.685482772575, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Nijlensesteenweg"
+    }, 
+    {
       "hnrlbls": [
         "77"
       ], 
@@ -1210,18 +1237,6 @@
     }, 
     {
       "hnrlbls": [
-        "88"
-      ], 
-      "housenumber": "88", 
-      "lat": 51.143074906924, 
-      "lon": 4.684404685295, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Nijlensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "89"
       ], 
       "housenumber": "89", 
@@ -1237,8 +1252,8 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.138388282643, 
-      "lon": 4.680552301786, 
+      "lat": 51.138330540043, 
+      "lon": 4.680701226199, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 

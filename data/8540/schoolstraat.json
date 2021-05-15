@@ -200,11 +200,11 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.852855219364, 
-      "lon": 3.356741502818, 
+      "lat": 50.853002308103, 
+      "lon": 3.356617189948, 
       "municipality": "Deerlijk", 
       "pcode": "8540", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelKadaster", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schoolstraat"
     }, 
     {
@@ -221,8 +221,8 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 50.853435210417, 
-      "lon": 3.356431618166, 
+      "lat": 50.853399287129, 
+      "lon": 3.356446452057, 
       "municipality": "Deerlijk", 
       "pcode": "8540", 
       "source": "afgeleidVanPerceelKadaster", 
@@ -240,8 +240,8 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 50.852974302603, 
-      "lon": 3.356674460816, 
+      "lat": 50.853020445183, 
+      "lon": 3.356750019671, 
       "municipality": "Deerlijk", 
       "pcode": "8540", 
       "source": "manueleAanduidingVanGebouw", 
@@ -261,11 +261,11 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 50.85343124711, 
-      "lon": 3.356555834968, 
+      "lat": 50.853454318581, 
+      "lon": 3.356551929774, 
       "municipality": "Deerlijk", 
       "pcode": "8540", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Schoolstraat"
     }, 
     {
@@ -330,12 +330,13 @@
     }, 
     {
       "busnrs": [
-        "A", 
-        "B", 
-        "C"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
-        "35"
+        "35-35A"
       ], 
       "housenumber": "35", 
       "lat": 50.853279787258, 
@@ -343,6 +344,18 @@
       "municipality": "Deerlijk", 
       "pcode": "8540", 
       "source": "afgeleidVanGebouw", 
+      "street": "Schoolstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "35-35A"
+      ], 
+      "housenumber": "35A", 
+      "lat": 50.853279787258, 
+      "lon": 3.357142965278, 
+      "municipality": "Deerlijk", 
+      "pcode": "8540", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Schoolstraat"
     }, 
     {

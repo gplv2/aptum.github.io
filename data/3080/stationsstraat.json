@@ -608,15 +608,18 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "7a"
+      ], 
       "hnrlbls": [
         "7"
       ], 
       "housenumber": "7", 
-      "lat": 50.836547636256, 
-      "lon": 4.560154803771, 
+      "lat": 50.836213102832, 
+      "lon": 4.559734648715, 
       "municipality": "Tervuren", 
       "pcode": "3080", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -645,7 +648,8 @@
     }, 
     {
       "busnrs": [
-        "01"
+        "01", 
+        "11"
       ], 
       "hnrlbls": [
         "71A"
@@ -660,7 +664,11 @@
     }, 
     {
       "busnrs": [
-        "01"
+        "01", 
+        "02", 
+        "11", 
+        "12", 
+        "13"
       ], 
       "hnrlbls": [
         "71B"

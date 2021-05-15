@@ -244,7 +244,7 @@
       "lon": 4.420522896029, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van Wesenbekestraat"
     }, 
     {
@@ -294,7 +294,7 @@
       "lon": 4.420481018585, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van Wesenbekestraat"
     }, 
     {
@@ -483,6 +483,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -785,17 +786,29 @@
       "street": "Van Wesenbekestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
-        "58"
+        "58-58A"
       ], 
       "housenumber": "58", 
+      "lat": 51.220744351955, 
+      "lon": 4.421029881027, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Van Wesenbekestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "58-58A"
+      ], 
+      "housenumber": "58A", 
       "lat": 51.220744351955, 
       "lon": 4.421029881027, 
       "municipality": "Antwerpen", 

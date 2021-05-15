@@ -332,8 +332,8 @@
         "125"
       ], 
       "housenumber": "125", 
-      "lat": 51.229833555679, 
-      "lon": 4.449265976773, 
+      "lat": 51.229718615232, 
+      "lon": 4.449235856124, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -356,11 +356,11 @@
         "127"
       ], 
       "housenumber": "127", 
-      "lat": 51.229828631715, 
-      "lon": 4.448975066475, 
+      "lat": 51.229814177906, 
+      "lon": 4.448949558863, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Van Dornestraat"
     }, 
     {
@@ -843,15 +843,19 @@
       "street": "Van Dornestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102"
+      ], 
       "hnrlbls": [
-        "82-200"
+        "200"
       ], 
       "housenumber": "200", 
-      "lat": 51.230117533669, 
-      "lon": 4.447358991871, 
+      "lat": 51.229861122497, 
+      "lon": 4.447720465179, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Van Dornestraat"
     }, 
     {
@@ -1228,14 +1232,6 @@
       "street": "Van Dornestraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
-      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -1704,11 +1700,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.23095812169, 
-      "lon": 4.453306871988, 
+      "lat": 51.231165854503, 
+      "lon": 4.453290358461, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van Dornestraat"
     }, 
     {
@@ -1724,6 +1720,10 @@
       "street": "Van Dornestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "66"
       ], 
@@ -2064,9 +2064,9 @@
       "street": "Van Dornestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "92"

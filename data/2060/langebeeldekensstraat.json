@@ -1245,18 +1245,6 @@
       "street": "Lange Beeldekensstraat"
     }, 
     {
-      "hnrlbls": [
-        "175A"
-      ], 
-      "housenumber": "175A", 
-      "lat": 51.221316982111, 
-      "lon": 4.42943622589, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Lange Beeldekensstraat"
-    }, 
-    {
       "apptnrs": [
         "101", 
         "201", 
@@ -1420,15 +1408,32 @@
       "street": "Lange Beeldekensstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "187"
       ], 
       "housenumber": "187", 
-      "lat": 51.221446441018, 
-      "lon": 4.429903587387, 
+      "lat": 51.221298739744, 
+      "lon": 4.429945759168, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Beeldekensstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "187A"
+      ], 
+      "housenumber": "187A", 
+      "lat": 51.22129751282, 
+      "lon": 4.429885641232, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Beeldekensstraat"
     }, 
     {
@@ -1964,10 +1969,6 @@
       "street": "Lange Beeldekensstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "221"
       ], 
@@ -2022,7 +2023,6 @@
     {
       "apptnrs": [
         "001", 
-        "002", 
         "101", 
         "201"
       ], 
@@ -2030,11 +2030,11 @@
         "225"
       ], 
       "housenumber": "225", 
-      "lat": 51.221679106101, 
-      "lon": 4.431513881165, 
+      "lat": 51.221524059127, 
+      "lon": 4.431676128121, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lange Beeldekensstraat"
     }, 
     {
@@ -2157,7 +2157,9 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201"
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "235"
@@ -2561,8 +2563,8 @@
         "264"
       ], 
       "housenumber": "264", 
-      "lat": 51.221756093928, 
-      "lon": 4.435014077843, 
+      "lat": 51.221634318213, 
+      "lon": 4.435301032007, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -2876,8 +2878,8 @@
         "29A"
       ], 
       "housenumber": "29A", 
-      "lat": 51.221384159453, 
-      "lon": 4.423162593599, 
+      "lat": 51.221381563892, 
+      "lon": 4.423138830235, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3055,6 +3057,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lange Beeldekensstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "31A"
+      ], 
+      "housenumber": "31A", 
+      "lat": 51.221386583381, 
+      "lon": 4.423168894374, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Beeldekensstraat"
     }, 
     {
@@ -3471,6 +3485,12 @@
       "street": "Lange Beeldekensstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -3532,6 +3552,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 

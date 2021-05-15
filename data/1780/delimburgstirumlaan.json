@@ -300,9 +300,6 @@
         "1", 
         "2"
       ], 
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "121"
       ], 
@@ -756,6 +753,13 @@
       "street": "de Limburg Stirumlaan"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "2"
+      ], 
+      "busnrs": [
+        "0"
+      ], 
       "hnrlbls": [
         "155"
       ], 
@@ -842,11 +846,11 @@
         "161"
       ], 
       "housenumber": "161", 
-      "lat": 50.902428230092, 
-      "lon": 4.315290401577, 
+      "lat": 50.90253238942, 
+      "lon": 4.315429461333, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "de Limburg Stirumlaan"
     }, 
     {
@@ -1279,8 +1283,8 @@
         "194"
       ], 
       "housenumber": "194", 
-      "lat": 50.902148894625, 
-      "lon": 4.3176646633, 
+      "lat": 50.902105815533, 
+      "lon": 4.317618080752, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 
@@ -1315,8 +1319,8 @@
         "198"
       ], 
       "housenumber": "198", 
-      "lat": 50.902050864572, 
-      "lon": 4.317767266443, 
+      "lat": 50.902029459706, 
+      "lon": 4.317743548534, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 
@@ -1764,10 +1768,16 @@
       "street": "de Limburg Stirumlaan"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "4", 
-        "B"
+      "apptnrs": [
+        "0A", 
+        "0B", 
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B", 
+        "3A", 
+        "3B", 
+        "4"
       ], 
       "hnrlbls": [
         "235"
@@ -1939,7 +1949,7 @@
         "3C"
       ], 
       "hnrlbls": [
-        "243-243_1"
+        "243"
       ], 
       "housenumber": "243", 
       "lat": 50.900854982416, 
@@ -1947,59 +1957,6 @@
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 
-      "street": "de Limburg Stirumlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "243-243_1"
-      ], 
-      "housenumber": "243A", 
-      "lat": 50.900854982416, 
-      "lon": 4.319412879234, 
-      "municipality": "Wemmel", 
-      "pcode": "1780", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "de Limburg Stirumlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "243-243_1"
-      ], 
-      "housenumber": "243B", 
-      "lat": 50.900854982416, 
-      "lon": 4.319412879234, 
-      "municipality": "Wemmel", 
-      "pcode": "1780", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "de Limburg Stirumlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "243-243_1"
-      ], 
-      "housenumber": "243C", 
-      "lat": 50.900854982416, 
-      "lon": 4.319412879234, 
-      "municipality": "Wemmel", 
-      "pcode": "1780", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "de Limburg Stirumlaan"
-    }, 
-    {
-      "busnrs": [
-        "A", 
-        "B", 
-        "C"
-      ], 
-      "hnrlbls": [
-        "243-243_1"
-      ], 
-      "housenumber": "243_1", 
-      "lat": 50.900854982416, 
-      "lon": 4.319412879234, 
-      "municipality": "Wemmel", 
-      "pcode": "1780", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "de Limburg Stirumlaan"
     }, 
     {
@@ -2185,13 +2142,17 @@
       "street": "de Limburg Stirumlaan"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4", 
-        "9", 
-        "B", 
-        "C"
+      "apptnrs": [
+        "1A", 
+        "1B", 
+        "1C", 
+        "2A", 
+        "2B", 
+        "2C", 
+        "3A", 
+        "3B", 
+        "3C", 
+        "4"
       ], 
       "hnrlbls": [
         "257"
@@ -2211,6 +2172,18 @@
       "housenumber": "258", 
       "lat": 50.901275617756, 
       "lon": 4.321012294304, 
+      "municipality": "Wemmel", 
+      "pcode": "1780", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "de Limburg Stirumlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "259"
+      ], 
+      "housenumber": "259", 
+      "lat": 50.900663139248, 
+      "lon": 4.320043968868, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2245,8 +2218,8 @@
         "261"
       ], 
       "housenumber": "261", 
-      "lat": 50.900660801953, 
-      "lon": 4.320043829101, 
+      "lat": 50.900640328671, 
+      "lon": 4.320098864605, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2265,12 +2238,21 @@
       "street": "de Limburg Stirumlaan"
     }, 
     {
+      "apptnrs": [
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B", 
+        "3A", 
+        "3B", 
+        "4"
+      ], 
       "hnrlbls": [
         "263"
       ], 
       "housenumber": "263", 
-      "lat": 50.900633143154, 
-      "lon": 4.320113514062, 
+      "lat": 50.900627495633, 
+      "lon": 4.320152186387, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2731,9 +2713,6 @@
         "2", 
         "3"
       ], 
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "45"
       ], 
@@ -2746,7 +2725,8 @@
       "street": "de Limburg Stirumlaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1", 
         "2"
       ], 

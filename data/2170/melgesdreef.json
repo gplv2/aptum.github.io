@@ -121,6 +121,10 @@
       "street": "Melgesdreef"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -193,10 +197,10 @@
       "street": "Melgesdreef"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "114"
@@ -207,6 +211,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Melgesdreef"
+    }, 
+    {
+      "hnrlbls": [
+        "114A"
+      ], 
+      "housenumber": "114A", 
+      "lat": 51.256153778205, 
+      "lon": 4.455549002243, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Melgesdreef"
     }, 
     {

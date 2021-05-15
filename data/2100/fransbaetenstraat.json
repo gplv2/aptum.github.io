@@ -1,6 +1,10 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -130,6 +134,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Frans Baetenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 51.209089060449, 
+      "lon": 4.45854201484, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Frans Baetenstraat"
     }, 
     {
@@ -431,9 +447,6 @@
       "street": "Frans Baetenstraat"
     }, 
     {
-      "busnrs": [
-        "9"
-      ], 
       "hnrlbls": [
         "41"
       ], 

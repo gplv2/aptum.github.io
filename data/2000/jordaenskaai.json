@@ -206,9 +206,12 @@
       "street": "Jordaenskaai"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "24"
@@ -289,7 +292,7 @@
     }, 
     {
       "hnrlbls": [
-        "1-6"
+        "1-5"
       ], 
       "housenumber": "5", 
       "lat": 51.224371095998, 
@@ -300,19 +303,15 @@
       "street": "Jordaenskaai"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
-        "1-6"
+        "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.224371095998, 
-      "lon": 4.399586241672, 
+      "lat": 51.224369684074, 
+      "lon": 4.399487758015, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jordaenskaai"
     }
   ]

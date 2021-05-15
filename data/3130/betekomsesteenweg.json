@@ -1,11 +1,13 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "0021"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "1"
@@ -386,8 +388,20 @@
         "138A"
       ], 
       "housenumber": "138A", 
-      "lat": 51.007406777427, 
-      "lon": 4.789456939893, 
+      "lat": 51.007436327327, 
+      "lon": 4.789413605964, 
+      "municipality": "Begijnendijk", 
+      "pcode": "3130", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Betekomsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "138B"
+      ], 
+      "housenumber": "138B", 
+      "lat": 51.007385412232, 
+      "lon": 4.789423691719, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
       "source": "afgeleidVanGebouw", 
@@ -570,10 +584,8 @@
     }, 
     {
       "apptnrs": [
-        "0011"
-      ], 
-      "busnrs": [
-        "2"
+        "0011", 
+        "0012"
       ], 
       "hnrlbls": [
         "16"
@@ -847,6 +859,18 @@
     }, 
     {
       "hnrlbls": [
+        "33"
+      ], 
+      "housenumber": "33", 
+      "lat": 51.017255365856, 
+      "lon": 4.783993400978, 
+      "municipality": "Begijnendijk", 
+      "pcode": "3130", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Betekomsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
@@ -870,9 +894,11 @@
       "street": "Betekomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0012"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [

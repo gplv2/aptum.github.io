@@ -164,11 +164,6 @@
       "street": "Laarstraat"
     }, 
     {
-      "busnrs": [
-        "A", 
-        "B", 
-        "C"
-      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -178,6 +173,33 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
+      "street": "Laarstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "20A"
+      ], 
+      "housenumber": "20A", 
+      "lat": 51.136405242463, 
+      "lon": 4.680258715166, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Laarstraat"
+    }, 
+    {
+      "apptnrs": [
+        "C"
+      ], 
+      "hnrlbls": [
+        "20B"
+      ], 
+      "housenumber": "20B", 
+      "lat": 51.136403745194, 
+      "lon": 4.680009102266, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Laarstraat"
     }, 
     {
@@ -201,7 +223,7 @@
       "lon": 4.679920342248, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Laarstraat"
     }, 
     {
@@ -249,8 +271,8 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.136393021959, 
-      "lon": 4.679372379134, 
+      "lat": 51.13639506331, 
+      "lon": 4.679314099689, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -314,18 +336,6 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
-      "street": "Laarstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "32"
-      ], 
-      "housenumber": "32", 
-      "lat": 51.135793170222, 
-      "lon": 4.675889274724, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Laarstraat"
     }, 
     {
@@ -477,8 +487,8 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.135091747968, 
-      "lon": 4.677447519817, 
+      "lat": 51.135114353148, 
+      "lon": 4.677362375428, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -537,11 +547,11 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.134709586762, 
-      "lon": 4.684014150395, 
+      "lat": 51.133908068123, 
+      "lon": 4.685484551412, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Laarstraat"
     }, 
     {

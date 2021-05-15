@@ -382,9 +382,6 @@
       "street": "Rotterdamstraat"
     }, 
     {
-      "busnrs": [
-        "33"
-      ], 
       "hnrlbls": [
         "31-33"
       ], 
@@ -413,8 +410,11 @@
       "street": "Rotterdamstraat"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "31-33"
@@ -750,18 +750,6 @@
       "street": "Rotterdamstraat"
     }, 
     {
-      "hnrlbls": [
-        "52"
-      ], 
-      "housenumber": "52", 
-      "lat": 51.222735153597, 
-      "lon": 4.419893905648, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Rotterdamstraat"
-    }, 
-    {
       "busnrs": [
         "5", 
         "55"
@@ -1038,6 +1026,12 @@
       "street": "Rotterdamstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "71"
       ], 

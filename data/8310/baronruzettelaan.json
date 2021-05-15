@@ -1142,7 +1142,7 @@
     }, 
     {
       "hnrlbls": [
-        "201"
+        "1-201"
       ], 
       "housenumber": "201", 
       "lat": 51.192518340336, 
@@ -1500,11 +1500,11 @@
     }, 
     {
       "hnrlbls": [
-        "234-236"
+        "234"
       ], 
       "housenumber": "234", 
-      "lat": 51.185100188367, 
-      "lon": 3.23372640456, 
+      "lat": 51.185120740822, 
+      "lon": 3.233722901092, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -1512,11 +1512,11 @@
     }, 
     {
       "hnrlbls": [
-        "234-236"
+        "236"
       ], 
       "housenumber": "236", 
-      "lat": 51.185100188367, 
-      "lon": 3.23372640456, 
+      "lat": 51.185080533286, 
+      "lon": 3.233729743169, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -1654,10 +1654,15 @@
       "street": "Baron Ruzettelaan"
     }, 
     {
-      "hnrlbls": [
-        "244"
+      "busnrs": [
+        "001", 
+        "101", 
+        "102"
       ], 
-      "housenumber": "244", 
+      "hnrlbls": [
+        "244A"
+      ], 
+      "housenumber": "244A", 
       "lat": 51.184386174535, 
       "lon": 3.233925848781, 
       "municipality": "Brugge", 
@@ -1667,6 +1672,7 @@
     }, 
     {
       "busnrs": [
+        "001", 
         "101", 
         "102"
       ], 
@@ -3312,15 +3318,13 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "40B"
@@ -3547,8 +3551,8 @@
         "439"
       ], 
       "housenumber": "439", 
-      "lat": 51.181869773716, 
-      "lon": 3.235842675813, 
+      "lat": 51.181898530131, 
+      "lon": 3.235719687595, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -4226,8 +4230,8 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.19595165265, 
-      "lon": 3.230706527013, 
+      "lat": 51.19594688403, 
+      "lon": 3.230734113299, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 

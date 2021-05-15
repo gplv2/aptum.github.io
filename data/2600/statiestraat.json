@@ -136,11 +136,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.199078162645, 
-      "lon": 4.428239119528, 
+      "lat": 51.199017826906, 
+      "lon": 4.428284536588, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -584,6 +584,18 @@
       "street": "Statiestraat"
     }, 
     {
+      "hnrlbls": [
+        "136A"
+      ], 
+      "housenumber": "136A", 
+      "lat": 51.199373799275, 
+      "lon": 4.429277450527, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
       "busnrs": [
         "2"
       ], 
@@ -676,12 +688,28 @@
       "street": "Statiestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "301"
+      ], 
       "hnrlbls": [
-        "143"
+        "143-143A"
       ], 
       "housenumber": "143", 
-      "lat": 51.199071185273, 
-      "lon": 4.42922411904, 
+      "lat": 51.198969057042, 
+      "lon": 4.429261325246, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "143-143A"
+      ], 
+      "housenumber": "143A", 
+      "lat": 51.198969057042, 
+      "lon": 4.429261325246, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -1175,14 +1203,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-4"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.197319641509, 
-      "lon": 4.423112138075, 
+      "lat": 51.19730529566, 
+      "lon": 4.423035440747, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1279,6 +1307,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "26A"
+      ], 
+      "housenumber": "26A", 
+      "lat": 51.197582866197, 
+      "lon": 4.424168956387, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1471,14 +1511,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-4"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.197319641509, 
-      "lon": 4.423112138075, 
+      "lat": 51.197212403975, 
+      "lon": 4.423123027159, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1521,18 +1561,22 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "43-45"
+        "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.197639650642, 
-      "lon": 4.424968309135, 
+      "lat": 51.197688599716, 
+      "lon": 4.424860643444, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1542,18 +1586,6 @@
       "housenumber": "44", 
       "lat": 51.19788229727, 
       "lon": 4.424868890769, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Statiestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "43-45"
-      ], 
-      "housenumber": "45", 
-      "lat": 51.197639650642, 
-      "lon": 4.424968309135, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -1613,10 +1645,6 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "50"
       ], 
@@ -1641,6 +1669,10 @@
       "street": "Statiestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -1670,6 +1702,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "201", 
         "301"
       ], 
@@ -1727,10 +1760,10 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "58"
@@ -1810,14 +1843,14 @@
     }, 
     {
       "hnrlbls": [
-        "63-65"
+        "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.197952262039, 
-      "lon": 4.426092875086, 
+      "lat": 51.198031198077, 
+      "lon": 4.42587423045, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1833,25 +1866,24 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
       ], 
       "hnrlbls": [
-        "63-65"
+        "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.197952262039, 
-      "lon": 4.426092875086, 
+      "lat": 51.198056326554, 
+      "lon": 4.425954376733, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1867,10 +1899,9 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "67"
@@ -1881,6 +1912,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "67A"
+      ], 
+      "housenumber": "67A", 
+      "lat": 51.198072574709, 
+      "lon": 4.425997172676, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -2327,6 +2370,10 @@
       "street": "Statiestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "96"
       ], 
@@ -2336,6 +2383,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "96A"
+      ], 
+      "housenumber": "96A", 
+      "lat": 51.1986897298, 
+      "lon": 4.427252902673, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Statiestraat"
     }, 
     {

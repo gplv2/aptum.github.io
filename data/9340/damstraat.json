@@ -38,9 +38,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "21"
+        "0001", 
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "12"
@@ -74,7 +74,7 @@
       "lon": 3.967112961343, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Damstraat"
     }, 
     {
@@ -462,13 +462,22 @@
       "street": "Damstraat"
     }, 
     {
-      "busnrs": [
-        "B"
-      ], 
       "hnrlbls": [
-        "48"
+        "48-48B"
       ], 
       "housenumber": "48", 
+      "lat": 50.964211819651, 
+      "lon": 3.968365599907, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Damstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "48-48B"
+      ], 
+      "housenumber": "48B", 
       "lat": 50.964211819651, 
       "lon": 3.968365599907, 
       "municipality": "Lede", 

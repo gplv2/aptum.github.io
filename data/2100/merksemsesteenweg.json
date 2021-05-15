@@ -245,10 +245,10 @@
       "street": "Merksemsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "114"
@@ -699,6 +699,11 @@
       "street": "Merksemsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "211"
       ], 
@@ -727,11 +732,23 @@
         "215"
       ], 
       "housenumber": "215", 
-      "lat": 51.23502612539, 
-      "lon": 4.454958261559, 
+      "lat": 51.235129509927, 
+      "lon": 4.455421057853, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Merksemsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "215A"
+      ], 
+      "housenumber": "215A", 
+      "lat": 51.235174212269, 
+      "lon": 4.455380049913, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Merksemsesteenweg"
     }, 
     {
@@ -883,6 +900,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Merksemsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "3"
+      ], 
+      "housenumber": "3", 
+      "lat": 51.228876352103, 
+      "lon": 4.458946758966, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Merksemsesteenweg"
     }, 
     {
@@ -1227,9 +1256,6 @@
       "street": "Merksemsesteenweg"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "75"
       ], 
@@ -1263,11 +1289,11 @@
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.230647363952, 
-      "lon": 4.45843196233, 
+      "lat": 51.230646780154, 
+      "lon": 4.458372548624, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Merksemsesteenweg"
     }, 
     {

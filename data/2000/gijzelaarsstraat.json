@@ -13,11 +13,10 @@
       "street": "Gijzelaarsstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "10"
@@ -28,6 +27,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Gijzelaarsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "10A"
+      ], 
+      "housenumber": "10A", 
+      "lat": 51.207571828435, 
+      "lon": 4.388729521373, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gijzelaarsstraat"
     }, 
     {
@@ -473,8 +484,8 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "34"
@@ -627,6 +638,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "002", 
         "101", 
         "102", 

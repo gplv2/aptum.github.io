@@ -101,8 +101,11 @@
       "street": "Lombardenvest"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "16-18"
@@ -238,8 +241,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.217596485666, 
-      "lon": 4.401453562782, 
+      "lat": 51.217563322846, 
+      "lon": 4.401438081795, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -337,12 +340,15 @@
       "street": "Lombardenvest"
     }, 
     {
+      "apptnrs": [
+        "301"
+      ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.217550310083, 
-      "lon": 4.401683241375, 
+      "lat": 51.217548604119, 
+      "lon": 4.401676799631, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -574,11 +580,11 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.217337903357, 
-      "lon": 4.402961309722, 
+      "lat": 51.217324420718, 
+      "lon": 4.402961442752, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lombardenvest"
     }, 
     {
@@ -699,6 +705,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"

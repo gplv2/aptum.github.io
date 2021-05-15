@@ -1263,10 +1263,10 @@
     }, 
     {
       "apptnrs": [
-        "BU11"
+        "0011"
       ], 
       "busnrs": [
-        "BU01"
+        "0001"
       ], 
       "hnrlbls": [
         "203"
@@ -1452,8 +1452,8 @@
         "224C"
       ], 
       "housenumber": "224C", 
-      "lat": 50.97040871574, 
-      "lon": 5.48446376498, 
+      "lat": 50.970389586467, 
+      "lon": 5.484433266397, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "afgeleidVanGebouw", 
@@ -1464,11 +1464,11 @@
         "225"
       ], 
       "housenumber": "225", 
-      "lat": 50.977214943061, 
-      "lon": 5.490948508539, 
+      "lat": 50.977278525695, 
+      "lon": 5.490578923942, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vennestraat"
     }, 
     {
@@ -2251,8 +2251,8 @@
         "329"
       ], 
       "housenumber": "329", 
-      "lat": 50.973230271132, 
-      "lon": 5.488133783281, 
+      "lat": 50.973209208824, 
+      "lon": 5.488098678587, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2284,6 +2284,8 @@
     }, 
     {
       "busnrs": [
+        "BU01", 
+        "BU02", 
         "BU11", 
         "BU12", 
         "BU13"
@@ -3089,6 +3091,16 @@
       "street": "Vennestraat"
     }, 
     {
+      "apptnrs": [
+        "BU01", 
+        "BU02", 
+        "BU03", 
+        "BU11", 
+        "BU12", 
+        "BU13", 
+        "BU21", 
+        "BU22"
+      ], 
       "hnrlbls": [
         "69"
       ], 
@@ -3097,7 +3109,7 @@
       "lon": 5.49397928796, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vennestraat"
     }, 
     {

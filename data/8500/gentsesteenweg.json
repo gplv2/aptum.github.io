@@ -86,11 +86,11 @@
         "105"
       ], 
       "housenumber": "105", 
-      "lat": 50.83478564399, 
-      "lon": 3.2792606039, 
+      "lat": 50.835125510732, 
+      "lon": 3.27877939306, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -331,18 +331,6 @@
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Gentsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "120"
-      ], 
-      "housenumber": "120", 
-      "lat": 50.834816549943, 
-      "lon": 3.28003307169, 
-      "municipality": "Kortrijk", 
-      "pcode": "8500", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -1042,11 +1030,11 @@
         "190"
       ], 
       "housenumber": "190", 
-      "lat": 50.836250558179, 
-      "lon": 3.282266123113, 
+      "lat": 50.83625649064, 
+      "lon": 3.282265986106, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -1054,11 +1042,23 @@
         "192"
       ], 
       "housenumber": "192", 
-      "lat": 50.836289673479, 
-      "lon": 3.282383344717, 
+      "lat": 50.836288054125, 
+      "lon": 3.282334683966, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Gentsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "192A"
+      ], 
+      "housenumber": "192A", 
+      "lat": 50.836327699615, 
+      "lon": 3.282373238097, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -1329,11 +1329,11 @@
         "222"
       ], 
       "housenumber": "222", 
-      "lat": 50.837533297306, 
-      "lon": 3.28470298907, 
+      "lat": 50.837607827376, 
+      "lon": 3.284625027843, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -1481,6 +1481,13 @@
       "street": "Gentsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0021", 
+        "0031", 
+        "0041"
+      ], 
       "hnrlbls": [
         "26"
       ], 
@@ -2389,6 +2396,9 @@
       "street": "Gentsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0011"
+      ], 
       "hnrlbls": [
         "99"
       ], 

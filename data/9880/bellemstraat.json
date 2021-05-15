@@ -1038,12 +1038,25 @@
       "street": "Bellemstraat"
     }, 
     {
+      "busnrs": [
+        "0A", 
+        "0B", 
+        "1A", 
+        "1B", 
+        "1C", 
+        "1D", 
+        "2A", 
+        "2B", 
+        "2C", 
+        "2D", 
+        "3A"
+      ], 
       "hnrlbls": [
-        "2"
+        "1-3"
       ], 
       "housenumber": "2", 
-      "lat": 51.083901456584, 
-      "lon": 3.449417008069, 
+      "lat": 51.083843578206, 
+      "lon": 3.449280416103, 
       "municipality": "Aalter", 
       "pcode": "9880", 
       "source": "afgeleidVanGebouw", 
@@ -1189,30 +1202,6 @@
       "municipality": "Aalter", 
       "pcode": "9880", 
       "source": "afgeleidVanGebouw", 
-      "street": "Bellemstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2A"
-      ], 
-      "housenumber": "2A", 
-      "lat": 51.083901807207, 
-      "lon": 3.449288977358, 
-      "municipality": "Aalter", 
-      "pcode": "9880", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bellemstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2B"
-      ], 
-      "housenumber": "2B", 
-      "lat": 51.083903435293, 
-      "lon": 3.449301790573, 
-      "municipality": "Aalter", 
-      "pcode": "9880", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Bellemstraat"
     }, 
     {
@@ -1369,8 +1358,8 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.083900873051, 
-      "lon": 3.449492092585, 
+      "lat": 51.083944641112, 
+      "lon": 3.449502222677, 
       "municipality": "Aalter", 
       "pcode": "9880", 
       "source": "afgeleidVanGebouw", 
@@ -1390,7 +1379,9 @@
     }, 
     {
       "busnrs": [
-        "1A"
+        "0A", 
+        "1A", 
+        "1B"
       ], 
       "hnrlbls": [
         "41"

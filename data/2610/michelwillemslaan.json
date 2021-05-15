@@ -90,19 +90,33 @@
       "street": "Michel Willemslaan"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "110"
       ], 
       "housenumber": "110", 
-      "lat": 51.18144760967, 
-      "lon": 4.375023998549, 
+      "lat": 51.181388376321, 
+      "lon": 4.375006685304, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Michel Willemslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "110A"
+      ], 
+      "housenumber": "110A", 
+      "lat": 51.181470173878, 
+      "lon": 4.374972660657, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Michel Willemslaan"
     }, 
     {
@@ -954,6 +968,11 @@
       "street": "Michel Willemslaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "6"
       ], 

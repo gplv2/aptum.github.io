@@ -2,6 +2,7 @@
   "addresses": [
     {
       "busnrs": [
+        "0", 
         "1", 
         "2", 
         "3", 
@@ -43,6 +44,11 @@
       "street": "Hulsterweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "101A"
       ], 
@@ -470,11 +476,23 @@
         "138"
       ], 
       "housenumber": "138", 
-      "lat": 51.06932059281, 
-      "lon": 5.122394203238, 
+      "lat": 51.069387619448, 
+      "lon": 5.122413546637, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Hulsterweg"
+    }, 
+    {
+      "hnrlbls": [
+        "138A"
+      ], 
+      "housenumber": "138A", 
+      "lat": 51.069308858351, 
+      "lon": 5.122528129779, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Hulsterweg"
     }, 
     {
@@ -1939,6 +1957,30 @@
     }, 
     {
       "hnrlbls": [
+        "58"
+      ], 
+      "housenumber": "58", 
+      "lat": 51.067383966505, 
+      "lon": 5.10962708056, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hulsterweg"
+    }, 
+    {
+      "hnrlbls": [
+        "58A"
+      ], 
+      "housenumber": "58A", 
+      "lat": 51.067402691842, 
+      "lon": 5.109708414098, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hulsterweg"
+    }, 
+    {
+      "hnrlbls": [
         "59"
       ], 
       "housenumber": "59", 
@@ -2046,6 +2088,12 @@
       "street": "Hulsterweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
       "hnrlbls": [
         "7"
       ], 

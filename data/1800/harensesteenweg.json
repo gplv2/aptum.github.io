@@ -37,15 +37,11 @@
       "street": "Harensesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0/1", 
-        "0/2", 
-        "1/1", 
-        "1/2", 
-        "2/1", 
-        "2/2"
-      ], 
       "busnrs": [
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2", 
         "O/01", 
         "O/02"
       ], 
@@ -777,6 +773,18 @@
     }, 
     {
       "hnrlbls": [
+        "209"
+      ], 
+      "housenumber": "209", 
+      "lat": 50.918171912894, 
+      "lon": 4.422788832309, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Harensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
@@ -1013,7 +1021,9 @@
     }, 
     {
       "busnrs": [
-        "00/2", 
+        "00/1", 
+        "01/1", 
+        "02/1", 
         "03/1", 
         "04/1"
       ], 
@@ -1475,66 +1485,6 @@
     }, 
     {
       "hnrlbls": [
-        "380"
-      ], 
-      "housenumber": "380", 
-      "lat": 50.915674583598, 
-      "lon": 4.419204704486, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Harensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "382"
-      ], 
-      "housenumber": "382", 
-      "lat": 50.915642245521, 
-      "lon": 4.419150632515, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Harensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "384"
-      ], 
-      "housenumber": "384", 
-      "lat": 50.915606666563, 
-      "lon": 4.419107364434, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Harensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "386"
-      ], 
-      "housenumber": "386", 
-      "lat": 50.915562366702, 
-      "lon": 4.419066930977, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Harensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "388"
-      ], 
-      "housenumber": "388", 
-      "lat": 50.91543155496, 
-      "lon": 4.418898564697, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Harensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "39"
       ], 
       "housenumber": "39", 
@@ -1834,11 +1784,9 @@
       "street": "Harensesteenweg"
     }, 
     {
-      "apptnrs": [
-        "2"
-      ], 
       "busnrs": [
-        "01/1"
+        "01/1", 
+        "02/1"
       ], 
       "hnrlbls": [
         "515"
@@ -2188,8 +2136,9 @@
       "street": "Harensesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0"
+      "busnrs": [
+        "00/1", 
+        "01/1"
       ], 
       "hnrlbls": [
         "68"

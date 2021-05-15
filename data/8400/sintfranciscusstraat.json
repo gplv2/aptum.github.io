@@ -355,19 +355,14 @@
       "busnrs": [
         "0001", 
         "0002", 
-        "0003", 
         "0101", 
         "0102", 
-        "0103", 
         "0201", 
         "0202", 
-        "0203", 
         "0301", 
         "0302", 
-        "0303", 
         "0401", 
-        "0402", 
-        "0403"
+        "0402"
       ], 
       "hnrlbls": [
         "34"
@@ -411,11 +406,17 @@
       "busnrs": [
         "0001", 
         "0002", 
+        "0003", 
         "0101", 
         "0102", 
+        "0103", 
         "0201", 
         "0202", 
-        "0301"
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0401"
       ], 
       "hnrlbls": [
         "36"
@@ -678,15 +679,20 @@
       "street": "Sint-Franciscusstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.230874288807, 
-      "lon": 2.92219179231, 
+      "lat": 51.230848731327, 
+      "lon": 2.922130869969, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Franciscusstraat"
     }, 
     {
@@ -806,8 +812,8 @@
         "5A"
       ], 
       "housenumber": "5A", 
-      "lat": 51.232509785309, 
-      "lon": 2.920165961202, 
+      "lat": 51.232470186616, 
+      "lon": 2.920103755646, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 

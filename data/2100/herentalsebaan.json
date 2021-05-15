@@ -42,15 +42,35 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 51.209021935596, 
-      "lon": 4.456618239056, 
+      "lat": 51.209122438798, 
+      "lon": 4.456721459553, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "104A"
+      ], 
+      "housenumber": "104A", 
+      "lat": 51.209129387675, 
+      "lon": 4.456684410698, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -517,9 +537,11 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
-        "301"
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "134"
@@ -562,10 +584,6 @@
       "street": "Herentalsebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "140"
       ], 
@@ -809,7 +827,8 @@
         "202", 
         "301", 
         "302", 
-        "401"
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "162"
@@ -1876,6 +1895,13 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "240"
       ], 
@@ -2020,15 +2046,23 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "hnrlbls": [
-        "250-252"
+        "250"
       ], 
       "housenumber": "250", 
-      "lat": 51.208297892813, 
-      "lon": 4.462906141986, 
+      "lat": 51.208354110976, 
+      "lon": 4.462855743982, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -2045,7 +2079,7 @@
     }, 
     {
       "hnrlbls": [
-        "250-252"
+        "252"
       ], 
       "housenumber": "252", 
       "lat": 51.208297892813, 
@@ -2185,6 +2219,12 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "260-262"
       ], 
@@ -2496,6 +2536,11 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "280"
       ], 
@@ -2505,6 +2550,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "280A"
+      ], 
+      "housenumber": "280A", 
+      "lat": 51.207986151386, 
+      "lon": 4.463936638255, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -2520,6 +2577,11 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "301"
+      ], 
       "hnrlbls": [
         "282"
       ], 
@@ -2697,6 +2759,10 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "294"
       ], 
@@ -2733,6 +2799,11 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "299"
       ], 
@@ -3080,6 +3151,9 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "101"
+      ], 
       "hnrlbls": [
         "325"
       ], 
@@ -3516,11 +3590,11 @@
         "352-356"
       ], 
       "housenumber": "352", 
-      "lat": 51.206719031197, 
-      "lon": 4.466259808716, 
+      "lat": 51.206788976123, 
+      "lon": 4.466350102437, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -3547,11 +3621,11 @@
         "352-356"
       ], 
       "housenumber": "354", 
-      "lat": 51.206719031197, 
-      "lon": 4.466259808716, 
+      "lat": 51.206788976123, 
+      "lon": 4.466350102437, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -3587,11 +3661,11 @@
         "352-356"
       ], 
       "housenumber": "356", 
-      "lat": 51.206719031197, 
-      "lon": 4.466259808716, 
+      "lat": 51.206788976123, 
+      "lon": 4.466350102437, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -3869,6 +3943,11 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "379"
       ], 
@@ -6102,14 +6181,14 @@
         "330"
       ], 
       "hnrlbls": [
-        "589-599"
+        "589"
       ], 
       "housenumber": "589", 
-      "lat": 51.204917817388, 
-      "lon": 4.478116669879, 
+      "lat": 51.205022854007, 
+      "lon": 4.477383181773, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -6143,7 +6222,7 @@
     }, 
     {
       "hnrlbls": [
-        "589-599"
+        "591-597"
       ], 
       "housenumber": "591", 
       "lat": 51.204917817388, 
@@ -6155,12 +6234,40 @@
     }, 
     {
       "apptnrs": [
-        "1101"
+        "01", 
+        "02", 
+        "03", 
+        "11", 
+        "12", 
+        "13", 
+        "21", 
+        "22", 
+        "23"
       ], 
       "hnrlbls": [
-        "592"
+        "592A"
       ], 
-      "housenumber": "592", 
+      "housenumber": "592A", 
+      "lat": 51.203622498833, 
+      "lon": 4.478782226206, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "apptnrs": [
+        "01", 
+        "02", 
+        "03", 
+        "11", 
+        "12", 
+        "13"
+      ], 
+      "hnrlbls": [
+        "592C"
+      ], 
+      "housenumber": "592C", 
       "lat": 51.203339366453, 
       "lon": 4.479065423014, 
       "municipality": "Antwerpen", 
@@ -6169,8 +6276,28 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "01", 
+        "02", 
+        "03", 
+        "11", 
+        "12", 
+        "13"
+      ], 
       "hnrlbls": [
-        "589-599"
+        "592D"
+      ], 
+      "housenumber": "592D", 
+      "lat": 51.203646790465, 
+      "lon": 4.479236705993, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "591-597"
       ], 
       "housenumber": "593", 
       "lat": 51.204917817388, 
@@ -6178,6 +6305,27 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "apptnrs": [
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
+      "hnrlbls": [
+        "594"
+      ], 
+      "housenumber": "594", 
+      "lat": 51.204173057039, 
+      "lon": 4.479244685175, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -6266,7 +6414,7 @@
     }, 
     {
       "hnrlbls": [
-        "589-599"
+        "591-597"
       ], 
       "housenumber": "597", 
       "lat": 51.204917817388, 
@@ -6341,14 +6489,14 @@
         "411"
       ], 
       "hnrlbls": [
-        "589-599"
+        "599"
       ], 
       "housenumber": "599", 
-      "lat": 51.204917817388, 
-      "lon": 4.478116669879, 
+      "lat": 51.204900508825, 
+      "lon": 4.478171143989, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -6686,6 +6834,10 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "624"
       ], 

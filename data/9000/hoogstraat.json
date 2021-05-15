@@ -2118,6 +2118,11 @@
       "street": "Hoogstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "85"
       ], 
@@ -2325,11 +2330,35 @@
         "93"
       ], 
       "housenumber": "93", 
-      "lat": 51.05554973849, 
-      "lon": 3.711852143739, 
+      "lat": 51.055544967946, 
+      "lon": 3.711883304544, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "93A-93B"
+      ], 
+      "housenumber": "93A", 
+      "lat": 51.055568643226, 
+      "lon": 3.711840895922, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "93A-93B"
+      ], 
+      "housenumber": "93B", 
+      "lat": 51.055568643226, 
+      "lon": 3.711840895922, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -2406,69 +2435,9 @@
     }, 
     {
       "hnrlbls": [
-        "97-97E"
+        "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.055619735679, 
-      "lon": 3.711733917979, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "97-97E"
-      ], 
-      "housenumber": "97A", 
-      "lat": 51.055619735679, 
-      "lon": 3.711733917979, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "97-97E"
-      ], 
-      "housenumber": "97B", 
-      "lat": 51.055619735679, 
-      "lon": 3.711733917979, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "97-97E"
-      ], 
-      "housenumber": "97C", 
-      "lat": 51.055619735679, 
-      "lon": 3.711733917979, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "97-97E"
-      ], 
-      "housenumber": "97D", 
-      "lat": 51.055619735679, 
-      "lon": 3.711733917979, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "97-97E"
-      ], 
-      "housenumber": "97E", 
       "lat": 51.055619735679, 
       "lon": 3.711733917979, 
       "municipality": "Gent", 

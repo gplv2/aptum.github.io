@@ -1,16 +1,14 @@
 {
   "addresses": [
     {
-      "apptnrs": [
-        "0/1", 
-        "2/1", 
-        "2/2", 
-        "3", 
-        "3/1", 
-        "3/2", 
-        "4", 
-        "5", 
-        "7"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2", 
+        "03/1", 
+        "03/2"
       ], 
       "hnrlbls": [
         "1"
@@ -72,8 +70,8 @@
       "street": "De Boeckstraat (August)"
     }, 
     {
-      "apptnrs": [
-        "0"
+      "busnrs": [
+        "00/1"
       ], 
       "hnrlbls": [
         "14"
@@ -123,10 +121,8 @@
       "street": "De Boeckstraat (August)"
     }, 
     {
-      "apptnrs": [
-        "0"
-      ], 
       "busnrs": [
+        "00/1", 
         "01/1"
       ], 
       "hnrlbls": [
@@ -153,19 +149,19 @@
       "street": "De Boeckstraat (August)"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "2"
+      "busnrs": [
+        "01/1", 
+        "02/1"
       ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 50.93471616277, 
-      "lon": 4.431767080072, 
+      "lat": 50.934725237931, 
+      "lon": 4.431774489903, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Boeckstraat (August)"
     }, 
     {
@@ -325,9 +321,6 @@
       "street": "De Boeckstraat (August)"
     }, 
     {
-      "apptnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "35"
       ], 

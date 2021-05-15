@@ -205,9 +205,6 @@
       "street": "Tulpstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "121"
       ], 
@@ -281,8 +278,13 @@
       "street": "Tulpstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
-        "15-17"
+        "15"
       ], 
       "housenumber": "15", 
       "lat": 51.226701963832, 
@@ -303,18 +305,6 @@
       "housenumber": "16", 
       "lat": 51.226380540291, 
       "lon": 4.424661549878, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Tulpstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "15-17"
-      ], 
-      "housenumber": "17", 
-      "lat": 51.226701963832, 
-      "lon": 4.424662655863, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -572,12 +562,15 @@
       "street": "Tulpstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "34"
@@ -882,9 +875,6 @@
       "street": "Tulpstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -1066,12 +1056,17 @@
       "street": "Tulpstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.227091669733, 
-      "lon": 4.427112886614, 
+      "lat": 51.22703215677, 
+      "lon": 4.427132852464, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 

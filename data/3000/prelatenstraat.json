@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
+        "1-23"
       ], 
       "housenumber": "1", 
-      "lat": 50.873865247482, 
-      "lon": 4.70149576843, 
+      "lat": 50.87383604783, 
+      "lon": 4.701490020198, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Prelatenstraat"
     }, 
     {
@@ -439,10 +439,11 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
         "0102", 
-        "0201"
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "9"

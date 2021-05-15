@@ -451,7 +451,7 @@
       "lon": 2.913872649799, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Langestraat"
     }, 
     {
@@ -562,8 +562,8 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.231733542614, 
-      "lon": 2.914373700465, 
+      "lat": 51.23172450106, 
+      "lon": 2.914391452055, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -856,9 +856,6 @@
       "street": "Langestraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "48"
       ], 
@@ -899,10 +896,11 @@
         "0201", 
         "0301", 
         "0401", 
-        "0501"
+        "0501", 
+        "0601"
       ], 
       "hnrlbls": [
-        "49A"
+        "48-49A"
       ], 
       "housenumber": "49A", 
       "lat": 51.232623220125, 
@@ -913,13 +911,6 @@
       "street": "Langestraat"
     }, 
     {
-      "busnrs": [
-        "0201", 
-        "0301", 
-        "0401", 
-        "0501", 
-        "0601"
-      ], 
       "hnrlbls": [
         "50"
       ], 
@@ -1103,7 +1094,7 @@
     }, 
     {
       "busnrs": [
-        "0101"
+        "0201"
       ], 
       "hnrlbls": [
         "60"
@@ -1186,10 +1177,6 @@
       "street": "Langestraat"
     }, 
     {
-      "busnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "65"
       ], 
@@ -1214,9 +1201,6 @@
       "street": "Langestraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "67"
       ], 
@@ -1296,11 +1280,11 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.233478822338, 
-      "lon": 2.918089405972, 
+      "lat": 51.233482589346, 
+      "lon": 2.918096019126, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Langestraat"
     }, 
     {
@@ -1433,6 +1417,7 @@
         "0303", 
         "0401", 
         "0402", 
+        "0403", 
         "0501", 
         "0502"
       ], 
@@ -1540,7 +1525,8 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "86"

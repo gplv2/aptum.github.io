@@ -53,14 +53,13 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "001", 
+        "002", 
         "101", 
         "102", 
-        "2", 
         "201", 
         "202", 
-        "301", 
-        "307"
+        "301"
       ], 
       "hnrlbls": [
         "103"
@@ -300,11 +299,11 @@
         "123"
       ], 
       "housenumber": "123", 
-      "lat": 50.815531725948, 
-      "lon": 5.173843715385, 
+      "lat": 50.81542224521, 
+      "lon": 5.173854043964, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensesteenweg"
     }, 
     {
@@ -726,6 +725,23 @@
       "street": "Tiensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "159"
+      ], 
+      "housenumber": "159", 
+      "lat": 50.81472697942, 
+      "lon": 5.168852323737, 
+      "municipality": "Sint-Truiden", 
+      "pcode": "3800", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Tiensesteenweg"
+    }, 
+    {
       "busnrs": [
         "101", 
         "201", 
@@ -790,11 +806,11 @@
         "168"
       ], 
       "housenumber": "168", 
-      "lat": 50.81385481595, 
-      "lon": 5.166551286352, 
+      "lat": 50.814089495154, 
+      "lon": 5.16613665584, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensesteenweg"
     }, 
     {
@@ -1197,6 +1213,9 @@
       "street": "Tiensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -3001,9 +3020,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "2"
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "87"
@@ -3041,45 +3059,33 @@
       "street": "Tiensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "90"
       ], 
       "housenumber": "90", 
-      "lat": 50.814837263617, 
-      "lon": 5.175016162651, 
+      "lat": 50.814897629947, 
+      "lon": 5.174944684419, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tiensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "101"
-      ], 
       "hnrlbls": [
         "91"
       ], 
       "housenumber": "91", 
       "lat": 50.815193262663, 
       "lon": 5.176374356233, 
-      "municipality": "Sint-Truiden", 
-      "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Tiensesteenweg"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "101", 
-        "201"
-      ], 
-      "hnrlbls": [
-        "92"
-      ], 
-      "housenumber": "92", 
-      "lat": 50.814895480346, 
-      "lon": 5.174917401649, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 

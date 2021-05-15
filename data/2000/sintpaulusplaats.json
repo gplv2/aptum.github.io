@@ -413,6 +413,11 @@
       "street": "Sint-Paulusplaats"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "6"
       ], 
@@ -422,6 +427,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Paulusplaats"
+    }, 
+    {
+      "hnrlbls": [
+        "6A"
+      ], 
+      "housenumber": "6A", 
+      "lat": 51.225052825401, 
+      "lon": 4.401366860853, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Paulusplaats"
     }, 
     {
@@ -446,9 +463,6 @@
       "street": "Sint-Paulusplaats"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "8"
       ], 

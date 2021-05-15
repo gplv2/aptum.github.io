@@ -13,6 +13,10 @@
       "street": "Wittenonnenstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -110,17 +114,18 @@
     }, 
     {
       "busnrs": [
+        "0101", 
         "0201"
       ], 
       "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.231174221397, 
-      "lon": 2.918404808259, 
+      "lat": 51.231204280379, 
+      "lon": 2.918378098892, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wittenonnenstraat"
     }, 
     {
@@ -292,6 +297,10 @@
       "street": "Wittenonnenstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "29"
       ], 
@@ -317,11 +326,11 @@
     }, 
     {
       "hnrlbls": [
-        "3"
+        "3-5"
       ], 
       "housenumber": "3", 
-      "lat": 51.231661480956, 
-      "lon": 2.919306949256, 
+      "lat": 51.231630896021, 
+      "lon": 2.919224704735, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -626,7 +635,7 @@
         "0501"
       ], 
       "hnrlbls": [
-        "5"
+        "3-5"
       ], 
       "housenumber": "5", 
       "lat": 51.231630896021, 

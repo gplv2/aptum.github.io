@@ -397,6 +397,12 @@
       "street": "Lange Herentalsestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -409,6 +415,11 @@
       "street": "Lange Herentalsestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -981,6 +992,11 @@
       "street": "Lange Herentalsestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "60"
       ], 
@@ -990,6 +1006,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lange Herentalsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "60A"
+      ], 
+      "housenumber": "60A", 
+      "lat": 51.214464228137, 
+      "lon": 4.417331288846, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Herentalsestraat"
     }, 
     {
@@ -1109,8 +1137,10 @@
       "street": "Lange Herentalsestraat"
     }, 
     {
-      "busnrs": [
-        "22"
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "76"

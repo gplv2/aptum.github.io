@@ -504,8 +504,8 @@
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.029962296778, 
-      "lon": 4.465559086191, 
+      "lat": 51.029946387072, 
+      "lon": 4.465558055218, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -891,8 +891,8 @@
         "176"
       ], 
       "housenumber": "176", 
-      "lat": 51.03016540956, 
-      "lon": 4.464295234666, 
+      "lat": 51.03017574493, 
+      "lon": 4.464297679257, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2017,11 +2017,11 @@
         "249"
       ], 
       "housenumber": "249", 
-      "lat": 51.030429100298, 
-      "lon": 4.46201596439, 
+      "lat": 51.030407705482, 
+      "lon": 4.461904446918, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2029,11 +2029,11 @@
         "249A"
       ], 
       "housenumber": "249A", 
-      "lat": 51.030450521184, 
-      "lon": 4.461982080309, 
+      "lat": 51.030449280773, 
+      "lon": 4.461846654666, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2041,11 +2041,11 @@
         "249B"
       ], 
       "housenumber": "249B", 
-      "lat": 51.030485804213, 
-      "lon": 4.461924275459, 
+      "lat": 51.030489594399, 
+      "lon": 4.461792851208, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2157,8 +2157,8 @@
         "259"
       ], 
       "housenumber": "259", 
-      "lat": 51.030617075694, 
-      "lon": 4.460061537007, 
+      "lat": 51.030700488318, 
+      "lon": 4.459953361804, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2462,8 +2462,8 @@
         "281"
       ], 
       "housenumber": "281", 
-      "lat": 51.03177584198, 
-      "lon": 4.459840430686, 
+      "lat": 51.03176920001, 
+      "lon": 4.459827730298, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2690,15 +2690,23 @@
       "street": "Battelsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "301"
       ], 
       "housenumber": "301", 
-      "lat": 51.032367025947, 
-      "lon": 4.458476040638, 
+      "lat": 51.032519809881, 
+      "lon": 4.458631010014, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2711,6 +2719,28 @@
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
+      "street": "Battelsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "303"
+      ], 
+      "housenumber": "303", 
+      "lat": 51.032559588696, 
+      "lon": 4.458569359736, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2727,23 +2757,35 @@
     }, 
     {
       "hnrlbls": [
+        "305"
+      ], 
+      "housenumber": "305", 
+      "lat": 51.032657133282, 
+      "lon": 4.458317079141, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Battelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "305A"
+      ], 
+      "housenumber": "305A", 
+      "lat": 51.032606862189, 
+      "lon": 4.458229166965, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Battelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "306"
       ], 
       "housenumber": "306", 
       "lat": 51.032117157495, 
       "lon": 4.460067193192, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Battelsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "305-307"
-      ], 
-      "housenumber": "307", 
-      "lat": 51.032556271013, 
-      "lon": 4.457971896532, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2925,11 +2967,11 @@
         "322B-322D"
       ], 
       "housenumber": "322B", 
-      "lat": 51.0328088311, 
-      "lon": 4.459645155548, 
+      "lat": 51.032892760137, 
+      "lon": 4.459565914848, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2937,11 +2979,11 @@
         "322B-322D"
       ], 
       "housenumber": "322C", 
-      "lat": 51.0328088311, 
-      "lon": 4.459645155548, 
+      "lat": 51.032892760137, 
+      "lon": 4.459565914848, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -2949,11 +2991,11 @@
         "322B-322D"
       ], 
       "housenumber": "322D", 
-      "lat": 51.0328088311, 
-      "lon": 4.459645155548, 
+      "lat": 51.032892760137, 
+      "lon": 4.459565914848, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -3461,8 +3503,8 @@
         "370"
       ], 
       "housenumber": "370", 
-      "lat": 51.034123623923, 
-      "lon": 4.457578584531, 
+      "lat": 51.03408438234, 
+      "lon": 4.45752547653, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -3521,8 +3563,8 @@
         "376"
       ], 
       "housenumber": "376", 
-      "lat": 51.034341355011, 
-      "lon": 4.45648469087, 
+      "lat": 51.034332730506, 
+      "lon": 4.456478116706, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -3905,8 +3947,8 @@
         "407"
       ], 
       "housenumber": "407", 
-      "lat": 51.035418759383, 
-      "lon": 4.453586937306, 
+      "lat": 51.035407268078, 
+      "lon": 4.45356681454, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -4188,11 +4230,11 @@
         "427"
       ], 
       "housenumber": "427", 
-      "lat": 51.035767804338, 
-      "lon": 4.452713069811, 
+      "lat": 51.035889540268, 
+      "lon": 4.453052885082, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Battelsesteenweg"
     }, 
     {
@@ -4248,8 +4290,8 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.029028304706, 
-      "lon": 4.468801924554, 
+      "lat": 51.029045183297, 
+      "lon": 4.468826193762, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5584,18 +5626,6 @@
       "housenumber": "94", 
       "lat": 51.029933246002, 
       "lon": 4.467513231723, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Battelsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "95"
-      ], 
-      "housenumber": "95", 
-      "lat": 51.029467836127, 
-      "lon": 4.467250953225, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 

@@ -286,11 +286,11 @@
         "121"
       ], 
       "housenumber": "121", 
-      "lat": 50.866165352968, 
-      "lon": 4.442002191302, 
+      "lat": 50.866138034681, 
+      "lon": 4.441986806682, 
       "municipality": "Zaventem", 
       "pcode": "1932", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -318,15 +318,19 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "123"
       ], 
       "housenumber": "123", 
-      "lat": 50.866180760469, 
-      "lon": 4.442088441285, 
+      "lat": 50.866155239906, 
+      "lon": 4.442073343546, 
       "municipality": "Zaventem", 
       "pcode": "1932", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1600,11 +1604,6 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "apptnrs": [
-        "x001", 
-        "x011", 
-        "x021"
-      ], 
       "hnrlbls": [
         "206"
       ], 
@@ -1633,7 +1632,8 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "001", 
         "011"
       ], 
       "hnrlbls": [
@@ -1835,7 +1835,8 @@
     {
       "apptnrs": [
         "001", 
-        "011"
+        "011", 
+        "021"
       ], 
       "hnrlbls": [
         "225"
@@ -1938,8 +1939,9 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "X001", 
+        "X011"
       ], 
       "hnrlbls": [
         "234"
@@ -2006,8 +2008,9 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "X001", 
+        "X011"
       ], 
       "hnrlbls": [
         "239"
@@ -3108,7 +3111,7 @@
       "lon": 4.464336067482, 
       "municipality": "Zaventem", 
       "pcode": "1932", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {

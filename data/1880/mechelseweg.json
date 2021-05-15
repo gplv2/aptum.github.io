@@ -863,7 +863,8 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "161"
@@ -1837,18 +1838,6 @@
       "street": "Mechelseweg"
     }, 
     {
-      "hnrlbls": [
-        "/ZN-2303"
-      ], 
-      "housenumber": "2303", 
-      "lat": 51.012635746968, 
-      "lon": 4.361378100413, 
-      "municipality": "Kapelle-op-den-Bos", 
-      "pcode": "1880", 
-      "source": "afgeleidVanStraat", 
-      "street": "Mechelseweg"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2", 
@@ -1898,11 +1887,11 @@
         "237"
       ], 
       "housenumber": "237", 
-      "lat": 51.012368207456, 
-      "lon": 4.360950366942, 
+      "lat": 51.012368117652, 
+      "lon": 4.360951791911, 
       "municipality": "Kapelle-op-den-Bos", 
       "pcode": "1880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelseweg"
     }, 
     {
@@ -2105,14 +2094,14 @@
     }, 
     {
       "hnrlbls": [
-        "255-257"
+        "255"
       ], 
       "housenumber": "255", 
-      "lat": 51.012358650202, 
-      "lon": 4.362045018992, 
+      "lat": 51.012278288853, 
+      "lon": 4.362061843756, 
       "municipality": "Kapelle-op-den-Bos", 
       "pcode": "1880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelseweg"
     }, 
     {
@@ -4811,18 +4800,6 @@
       "municipality": "Kapelle-op-den-Bos", 
       "pcode": "1880", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Mechelseweg"
-    }, 
-    {
-      "hnrlbls": [
-        "/ZN-2303"
-      ], 
-      "housenumber": "ZN", 
-      "lat": 51.012635746968, 
-      "lon": 4.361378100413, 
-      "municipality": "Kapelle-op-den-Bos", 
-      "pcode": "1880", 
-      "source": "afgeleidVanStraat", 
       "street": "Mechelseweg"
     }
   ]

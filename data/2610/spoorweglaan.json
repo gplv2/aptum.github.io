@@ -155,6 +155,11 @@
       "street": "Spoorweglaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "119"
       ], 
@@ -167,9 +172,10 @@
       "street": "Spoorweglaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "121"
@@ -224,9 +230,6 @@
       "street": "Spoorweglaan"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "131"
       ], 
@@ -735,8 +738,10 @@
       "street": "Spoorweglaan"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "205"
@@ -1030,6 +1035,11 @@
       "street": "Spoorweglaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "237"
       ], 
@@ -1070,6 +1080,10 @@
       "street": "Spoorweglaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "243"
       ], 
@@ -1115,18 +1129,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
-      "street": "Spoorweglaan"
-    }, 
-    {
-      "hnrlbls": [
-        "25-29"
-      ], 
-      "housenumber": "25", 
-      "lat": 51.173501022961, 
-      "lon": 4.416454287221, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Spoorweglaan"
     }, 
     {
@@ -1251,18 +1253,6 @@
     }, 
     {
       "hnrlbls": [
-        "25-29"
-      ], 
-      "housenumber": "27", 
-      "lat": 51.173501022961, 
-      "lon": 4.416454287221, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Spoorweglaan"
-    }, 
-    {
-      "hnrlbls": [
         "275"
       ], 
       "housenumber": "275", 
@@ -1323,14 +1313,14 @@
     }, 
     {
       "hnrlbls": [
-        "25-29"
+        "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.173501022961, 
-      "lon": 4.416454287221, 
+      "lat": 51.173382278143, 
+      "lon": 4.416469034764, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Spoorweglaan"
     }, 
     {
@@ -1475,12 +1465,12 @@
       "street": "Spoorweglaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "61"

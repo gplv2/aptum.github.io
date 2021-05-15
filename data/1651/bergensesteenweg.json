@@ -417,8 +417,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.778096940592, 
-      "lon": 4.272224876328, 
+      "lat": 50.778171933532, 
+      "lon": 4.272358003229, 
       "municipality": "Beersel", 
       "pcode": "1651", 
       "source": "afgeleidVanGebouw", 
@@ -429,8 +429,8 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 50.777481859384, 
-      "lon": 4.271450566173, 
+      "lat": 50.777504228925, 
+      "lon": 4.271432655385, 
       "municipality": "Beersel", 
       "pcode": "1651", 
       "source": "afgeleidVanGebouw", 
@@ -453,8 +453,8 @@
         "37A"
       ], 
       "housenumber": "37A", 
-      "lat": 50.777759706447, 
-      "lon": 4.271312464003, 
+      "lat": 50.777753948255, 
+      "lon": 4.271306662631, 
       "municipality": "Beersel", 
       "pcode": "1651", 
       "source": "afgeleidVanGebouw", 
@@ -804,8 +804,8 @@
       "street": "Bergensesteenweg"
     }, 
     {
-      "busnrs": [
-        "101"
+      "apptnrs": [
+        "0101"
       ], 
       "hnrlbls": [
         "97"
@@ -819,12 +819,13 @@
       "street": "Bergensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0002", 
+        "0101", 
+        "0102"
+      ], 
       "busnrs": [
-        "101", 
-        "102", 
-        "11", 
-        "12", 
-        "2"
+        "0001"
       ], 
       "hnrlbls": [
         "98"

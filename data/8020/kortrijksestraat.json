@@ -410,14 +410,14 @@
     }, 
     {
       "hnrlbls": [
-        "124-126"
+        "124"
       ], 
       "housenumber": "124", 
-      "lat": 51.149287419375, 
-      "lon": 3.232669217628, 
+      "lat": 51.149361417451, 
+      "lon": 3.232717301114, 
       "municipality": "Oostkamp", 
       "pcode": "8020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -442,14 +442,14 @@
         "3-02"
       ], 
       "hnrlbls": [
-        "124-126"
+        "126"
       ], 
       "housenumber": "126", 
-      "lat": 51.149287419375, 
-      "lon": 3.232669217628, 
+      "lat": 51.149324725839, 
+      "lon": 3.232697182457, 
       "municipality": "Oostkamp", 
       "pcode": "8020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -514,11 +514,13 @@
     }, 
     {
       "apptnrs": [
+        "0-01", 
+        "0-02", 
         "1-01", 
         "2-01"
       ], 
       "hnrlbls": [
-        "130A-132"
+        "130A"
       ], 
       "housenumber": "130A", 
       "lat": 51.149135006718, 
@@ -535,18 +537,6 @@
       "housenumber": "131", 
       "lat": 51.148420904239, 
       "lon": 3.23271601242, 
-      "municipality": "Oostkamp", 
-      "pcode": "8020", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kortrijksestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "130A-132"
-      ], 
-      "housenumber": "132", 
-      "lat": 51.149135006718, 
-      "lon": 3.232646624302, 
       "municipality": "Oostkamp", 
       "pcode": "8020", 
       "source": "manueleAanduidingVanGebouw", 
@@ -701,8 +691,8 @@
         "141A"
       ], 
       "housenumber": "141A", 
-      "lat": 51.146149953321, 
-      "lon": 3.231952430558, 
+      "lat": 51.146167759519, 
+      "lon": 3.231850380893, 
       "municipality": "Oostkamp", 
       "pcode": "8020", 
       "source": "afgeleidVanGebouw", 
@@ -4586,8 +4576,8 @@
         "522"
       ], 
       "housenumber": "522", 
-      "lat": 51.066905631448, 
-      "lon": 3.221592475658, 
+      "lat": 51.080674461286, 
+      "lon": 3.223443134822, 
       "municipality": "Oostkamp", 
       "pcode": "8020", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5254,6 +5244,7 @@
       "busnrs": [
         "2", 
         "3", 
+        "3-01", 
         "4", 
         "5"
       ], 
@@ -5296,6 +5287,8 @@
       "busnrs": [
         "2", 
         "3", 
+        "3-01", 
+        "3-02", 
         "4", 
         "5", 
         "6", 

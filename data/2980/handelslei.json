@@ -590,30 +590,15 @@
       "street": "Handelslei"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "b1", 
+        "b2", 
+        "b3"
       ], 
       "hnrlbls": [
-        "134-134B"
+        "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.266400851609, 
-      "lon": 4.638342117928, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Handelslei"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "134-134B"
-      ], 
-      "housenumber": "134B", 
       "lat": 51.266400851609, 
       "lon": 4.638342117928, 
       "municipality": "Zoersel", 
@@ -946,11 +931,11 @@
         "154"
       ], 
       "housenumber": "154", 
-      "lat": 51.2671629936, 
-      "lon": 4.639900797233, 
+      "lat": 51.267289628258, 
+      "lon": 4.639748660457, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Handelslei"
     }, 
     {
@@ -966,18 +951,15 @@
       "street": "Handelslei"
     }, 
     {
-      "apptnrs": [
-        "b1"
-      ], 
       "hnrlbls": [
-        "157B"
+        "157"
       ], 
-      "housenumber": "157B", 
-      "lat": 51.268605558557, 
-      "lon": 4.64097866074, 
+      "housenumber": "157", 
+      "lat": 51.268585232456, 
+      "lon": 4.641023101815, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Handelslei"
     }, 
     {
@@ -1188,6 +1170,18 @@
     }, 
     {
       "hnrlbls": [
+        "171"
+      ], 
+      "housenumber": "171", 
+      "lat": 51.271118998385, 
+      "lon": 4.644751405406, 
+      "municipality": "Zoersel", 
+      "pcode": "2980", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Handelslei"
+    }, 
+    {
+      "hnrlbls": [
         "172"
       ], 
       "housenumber": "172", 
@@ -1203,60 +1197,21 @@
         "173"
       ], 
       "housenumber": "173", 
-      "lat": 51.271136799116, 
-      "lon": 4.645018743586, 
+      "lat": 51.271214148267, 
+      "lon": 4.644882076526, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Handelslei"
     }, 
     {
+      "apptnrs": [
+        "b3"
+      ], 
       "hnrlbls": [
-        "174-176"
+        "174"
       ], 
       "housenumber": "174", 
-      "lat": 51.267643375549, 
-      "lon": 4.640778452479, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Handelslei"
-    }, 
-    {
-      "hnrlbls": [
-        "174-176"
-      ], 
-      "housenumber": "174A", 
-      "lat": 51.267643375549, 
-      "lon": 4.640778452479, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Handelslei"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "5"
-      ], 
-      "hnrlbls": [
-        "174-176"
-      ], 
-      "housenumber": "174B", 
-      "lat": 51.267643375549, 
-      "lon": 4.640778452479, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Handelslei"
-    }, 
-    {
-      "hnrlbls": [
-        "174-176"
-      ], 
-      "housenumber": "176", 
       "lat": 51.267643375549, 
       "lon": 4.640778452479, 
       "municipality": "Zoersel", 
@@ -1407,8 +1362,8 @@
         "187"
       ], 
       "housenumber": "187", 
-      "lat": 51.272186771159, 
-      "lon": 4.646222903337, 
+      "lat": 51.272171417941, 
+      "lon": 4.646215790366, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "afgeleidVanGebouw", 
@@ -1526,6 +1481,9 @@
       "street": "Handelslei"
     }, 
     {
+      "apptnrs": [
+        "b1"
+      ], 
       "hnrlbls": [
         "192"
       ], 
@@ -1606,6 +1564,10 @@
       "street": "Handelslei"
     }, 
     {
+      "apptnrs": [
+        "b2", 
+        "b3"
+      ], 
       "hnrlbls": [
         "198"
       ], 
@@ -2033,6 +1995,10 @@
       "street": "Handelslei"
     }, 
     {
+      "apptnrs": [
+        "b1", 
+        "b2"
+      ], 
       "hnrlbls": [
         "238"
       ], 
@@ -2161,8 +2127,8 @@
         "250"
       ], 
       "housenumber": "250", 
-      "lat": 51.269553363019, 
-      "lon": 4.643967802019, 
+      "lat": 51.269577154854, 
+      "lon": 4.643940862396, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "afgeleidVanPerceelGrb", 
@@ -2429,8 +2395,8 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.264363070377, 
-      "lon": 4.6341983231, 
+      "lat": 51.264395907802, 
+      "lon": 4.634144928714, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "afgeleidVanGebouw", 
@@ -2441,8 +2407,8 @@
         "290"
       ], 
       "housenumber": "290", 
-      "lat": 51.270333086165, 
-      "lon": 4.646696138678, 
+      "lat": 51.27033549391, 
+      "lon": 4.646666063081, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "afgeleidVanPerceelGrb", 
@@ -2465,6 +2431,7 @@
         "b20", 
         "b21", 
         "b22", 
+        "b23", 
         "b24", 
         "b25", 
         "b26", 
@@ -2486,15 +2453,12 @@
         "b8", 
         "b9"
       ], 
-      "busnrs": [
-        "b23"
-      ], 
       "hnrlbls": [
-        "292B"
+        "292"
       ], 
-      "housenumber": "292B", 
-      "lat": 51.270936801352, 
-      "lon": 4.645942905383, 
+      "housenumber": "292", 
+      "lat": 51.270913620688, 
+      "lon": 4.645939041609, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2656,8 +2620,8 @@
         "300"
       ], 
       "housenumber": "300", 
-      "lat": 51.270502209297, 
-      "lon": 4.647892587458, 
+      "lat": 51.270521029169, 
+      "lon": 4.64772591528, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2716,8 +2680,8 @@
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 51.264407749619, 
-      "lon": 4.634274939881, 
+      "lat": 51.26442056986, 
+      "lon": 4.634249654811, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "afgeleidVanGebouw", 
@@ -3300,6 +3264,7 @@
     }, 
     {
       "apptnrs": [
+        "b1", 
         "b2", 
         "b3", 
         "b4", 
@@ -3307,11 +3272,11 @@
         "b6"
       ], 
       "hnrlbls": [
-        "66B"
+        "66"
       ], 
-      "housenumber": "66B", 
-      "lat": 51.264503573487, 
-      "lon": 4.635268189345, 
+      "housenumber": "66", 
+      "lat": 51.26455771236, 
+      "lon": 4.635255175983, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3497,8 +3462,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.265079660046, 
-      "lon": 4.636249594588, 
+      "lat": 51.265143120297, 
+      "lon": 4.636327612109, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3543,8 +3508,8 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.266577175784, 
-      "lon": 4.637762451129, 
+      "lat": 51.266587514023, 
+      "lon": 4.637722250958, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "afgeleidVanGebouw", 
@@ -3637,15 +3602,21 @@
       "street": "Handelslei"
     }, 
     {
+      "apptnrs": [
+        "b1", 
+        "b2", 
+        "b3", 
+        "b4"
+      ], 
       "hnrlbls": [
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 51.265278278884, 
-      "lon": 4.636893304445, 
+      "lat": 51.265357714738, 
+      "lon": 4.636744045381, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handelslei"
     }, 
     {
@@ -3689,25 +3660,9 @@
     }, 
     {
       "hnrlbls": [
-        "98-98B"
+        "98"
       ], 
       "housenumber": "98", 
-      "lat": 51.265473274869, 
-      "lon": 4.636875661337, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Handelslei"
-    }, 
-    {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "98-98B"
-      ], 
-      "housenumber": "98B", 
       "lat": 51.265473274869, 
       "lon": 4.636875661337, 
       "municipality": "Zoersel", 

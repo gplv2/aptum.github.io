@@ -150,9 +150,6 @@
       "street": "Van Stralenstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "118"
       ], 
@@ -328,19 +325,15 @@
       "street": "Van Stralenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "3"
-      ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.219605523955, 
-      "lon": 4.418772303985, 
+      "lat": 51.21960117954, 
+      "lon": 4.418632462379, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Stralenstraat"
     }, 
     {
@@ -487,6 +480,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Van Stralenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.219632630328, 
+      "lon": 4.418652534542, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Stralenstraat"
     }, 
     {
@@ -643,6 +648,11 @@
       "street": "Van Stralenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "37"
       ], 
@@ -926,16 +936,16 @@
       "street": "Van Stralenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301"
       ], 
       "hnrlbls": [
         "54"

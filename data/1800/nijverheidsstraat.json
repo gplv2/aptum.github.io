@@ -1005,9 +1005,6 @@
       "street": "Nijverheidsstraat"
     }, 
     {
-      "apptnrs": [
-        "0/2"
-      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -1387,13 +1384,11 @@
       "street": "Nijverheidsstraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "2/1", 
-        "2/2"
-      ], 
       "busnrs": [
-        "01/1"
+        "00/1", 
+        "01/1", 
+        "02/1", 
+        "02/2"
       ], 
       "hnrlbls": [
         "236"
@@ -1449,21 +1444,14 @@
       "street": "Nijverheidsstraat"
     }, 
     {
-      "apptnrs": [
-        "0/1", 
-        "0/2", 
-        "1/1", 
-        "1/2", 
-        "2/1", 
-        "2/2", 
-        "3", 
-        "5", 
-        "7", 
-        "O/1", 
-        "O/2"
-      ], 
       "busnrs": [
-        "O/02"
+        "00/1", 
+        "00/2", 
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2", 
+        "03/1"
       ], 
       "hnrlbls": [
         "240"
@@ -2415,6 +2403,18 @@
     }, 
     {
       "hnrlbls": [
+        "357"
+      ], 
+      "housenumber": "357", 
+      "lat": 50.936609210315, 
+      "lon": 4.439735523307, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nijverheidsstraat"
+    }, 
+    {
+      "hnrlbls": [
         "359"
       ], 
       "housenumber": "359", 
@@ -3089,7 +3089,7 @@
     }, 
     {
       "hnrlbls": [
-        "90-92"
+        "90"
       ], 
       "housenumber": "90", 
       "lat": 50.931305269045, 
@@ -3106,18 +3106,6 @@
       "housenumber": "91", 
       "lat": 50.929890147683, 
       "lon": 4.435200442327, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Nijverheidsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "90-92"
-      ], 
-      "housenumber": "92", 
-      "lat": 50.931305269045, 
-      "lon": 4.436864367234, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 

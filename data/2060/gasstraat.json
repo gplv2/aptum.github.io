@@ -60,10 +60,10 @@
       "street": "Gasstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "102"
@@ -74,6 +74,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Gasstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "102A"
+      ], 
+      "housenumber": "102A", 
+      "lat": 51.224618516756, 
+      "lon": 4.425844502037, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gasstraat"
     }, 
     {
@@ -89,11 +101,14 @@
       "street": "Gasstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "104"
@@ -119,8 +134,9 @@
       "street": "Gasstraat"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "107"
@@ -430,13 +446,16 @@
       "street": "Gasstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "126-128"
+        "126"
       ], 
       "housenumber": "126", 
       "lat": 51.223980007321, 
@@ -453,24 +472,6 @@
       "housenumber": "127", 
       "lat": 51.223493739568, 
       "lon": 4.426518160063, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gasstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
-      "hnrlbls": [
-        "126-128"
-      ], 
-      "housenumber": "128", 
-      "lat": 51.223980007321, 
-      "lon": 4.42597740559, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -512,6 +513,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "102", 
         "201", 
@@ -818,19 +820,31 @@
       "street": "Gasstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "301"
       ], 
       "hnrlbls": [
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.226522878237, 
-      "lon": 4.425300315291, 
+      "lat": 51.22655377762, 
+      "lon": 4.425342868837, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Gasstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "17A"
+      ], 
+      "housenumber": "17A", 
+      "lat": 51.226531798328, 
+      "lon": 4.425255663402, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gasstraat"
     }, 
     {
@@ -1820,10 +1834,6 @@
       "street": "Gasstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
         "99"
       ], 

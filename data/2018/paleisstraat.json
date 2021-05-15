@@ -273,25 +273,6 @@
       "street": "Paleisstraat"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "002", 
-        "103", 
-        "203", 
-        "303"
-      ], 
-      "hnrlbls": [
-        "118"
-      ], 
-      "housenumber": "118", 
-      "lat": 51.205713804904, 
-      "lon": 4.397348497126, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
-      "street": "Paleisstraat"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2", 
@@ -349,9 +330,14 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "002", 
         "101", 
+        "102", 
         "201", 
-        "301"
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "120"
@@ -407,9 +393,7 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "101", 
-        "201"
+        "101"
       ], 
       "hnrlbls": [
         "125"
@@ -436,9 +420,7 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "101", 
-        "201"
+        "101"
       ], 
       "hnrlbls": [
         "127"
@@ -941,8 +923,15 @@
       "street": "Paleisstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
-        "28"
+        "28-28A"
       ], 
       "housenumber": "28", 
       "lat": 51.207681283491, 
@@ -950,6 +939,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Paleisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "28-28A"
+      ], 
+      "housenumber": "28A", 
+      "lat": 51.207681283491, 
+      "lon": 4.401736797794, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Paleisstraat"
     }, 
     {
@@ -1659,14 +1660,15 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "002", 
         "101", 
         "102", 
+        "103", 
         "201", 
         "202", 
+        "203", 
         "301", 
-        "302"
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "75"
@@ -2002,10 +2004,11 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "99"

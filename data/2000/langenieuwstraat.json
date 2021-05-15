@@ -658,11 +658,11 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.219728383393, 
-      "lon": 4.406391616327, 
+      "lat": 51.219714269348, 
+      "lon": 4.406398618054, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -726,8 +726,10 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "26"
@@ -754,6 +756,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "002", 
         "101", 
         "102", 
@@ -847,7 +850,9 @@
     {
       "apptnrs": [
         "001", 
-        "101"
+        "101", 
+        "102", 
+        "201"
       ], 
       "hnrlbls": [
         "31"
@@ -1339,12 +1344,8 @@
     }, 
     {
       "apptnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "60"

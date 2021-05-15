@@ -182,13 +182,13 @@
     }, 
     {
       "busnrs": [
-        "/01", 
-        "/11", 
-        "/12", 
         "/21", 
-        "/22", 
-        "/31", 
-        "/32"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0022", 
+        "0031", 
+        "0032"
       ], 
       "hnrlbls": [
         "37"
@@ -323,10 +323,10 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "21", 
-        "31"
+        "0011", 
+        "0021", 
+        "0031", 
+        "01"
       ], 
       "hnrlbls": [
         "49"
@@ -341,7 +341,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "0001", 
         "2"
       ], 
       "hnrlbls": [
@@ -369,7 +369,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "54"
@@ -391,7 +391,7 @@
       "lon": 3.903003143953, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Oordegemdorp"
     }, 
     {
@@ -435,11 +435,11 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 50.957226195236, 
-      "lon": 3.901417537823, 
+      "lat": 50.957123324697, 
+      "lon": 3.901296299554, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oordegemdorp"
     }, 
     {

@@ -2,33 +2,43 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-74"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.200027740767, 
-      "lon": 3.810629440168, 
+      "lat": 51.200089173939, 
+      "lon": 3.810657034518, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Marktstraat"
     }, 
     {
-      "busnrs": [
-        "A000"
-      ], 
       "hnrlbls": [
-        "2"
+        "2-2A"
       ], 
       "housenumber": "2", 
-      "lat": 51.200214607511, 
-      "lon": 3.81028468953, 
+      "lat": 51.200221904298, 
+      "lon": 3.810402351688, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Marktstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2-2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.200221904298, 
+      "lon": 3.810402351688, 
+      "municipality": "Zelzate", 
+      "pcode": "9060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Marktstraat"
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -38,39 +48,26 @@
         "0401", 
         "0402", 
         "0501", 
-        "0601", 
-        "1"
+        "0601"
       ], 
       "hnrlbls": [
-        "1-74"
+        "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.200027740767, 
-      "lon": 3.810629440168, 
+      "lat": 51.200064451203, 
+      "lon": 3.810522841395, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Marktstraat"
     }, 
     {
       "hnrlbls": [
-        "1-74"
+        "4"
       ], 
-      "housenumber": "3H", 
-      "lat": 51.200027740767, 
-      "lon": 3.810629440168, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "1-74"
-      ], 
-      "housenumber": "3J", 
-      "lat": 51.200027740767, 
-      "lon": 3.810629440168, 
+      "housenumber": "4", 
+      "lat": 51.200204833324, 
+      "lon": 3.810289670894, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "manueleAanduidingVanGebouw", 
@@ -79,7 +76,6 @@
     {
       "busnrs": [
         "0001", 
-        "0031", 
         "0101", 
         "0102", 
         "0103", 
@@ -114,15 +110,27 @@
       "street": "Marktstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501"
+      ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.200209344472, 
-      "lon": 3.810026648119, 
+      "lat": 51.200170451802, 
+      "lon": 3.810070750712, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Marktstraat"
     }
   ]

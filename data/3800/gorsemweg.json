@@ -1440,15 +1440,21 @@
       "street": "Gorsemweg"
     }, 
     {
+      "apptnrs": [
+        "101"
+      ], 
+      "busnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "216"
       ], 
       "housenumber": "216", 
-      "lat": 50.824982390605, 
-      "lon": 5.174236572104, 
+      "lat": 50.82505237696, 
+      "lon": 5.174360972579, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gorsemweg"
     }, 
     {
@@ -2326,11 +2332,11 @@
         "344"
       ], 
       "housenumber": "344", 
-      "lat": 50.828427203312, 
-      "lon": 5.171146829162, 
+      "lat": 50.828487397436, 
+      "lon": 5.171231321778, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gorsemweg"
     }, 
     {
@@ -2338,11 +2344,11 @@
         "348"
       ], 
       "housenumber": "348", 
-      "lat": 50.828598008555, 
-      "lon": 5.170924618245, 
+      "lat": 50.828654004753, 
+      "lon": 5.170992005543, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gorsemweg"
     }, 
     {
@@ -2644,8 +2650,8 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 50.820879937539, 
-      "lon": 5.178421696045, 
+      "lat": 50.821007597319, 
+      "lon": 5.178499683133, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -2668,11 +2674,11 @@
         "59"
       ], 
       "housenumber": "59", 
-      "lat": 50.821354296342, 
-      "lon": 5.178714855159, 
+      "lat": 50.821502992087, 
+      "lon": 5.178402910707, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Gorsemweg"
     }, 
     {
@@ -2689,9 +2695,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "001", 
         "101", 
-        "2", 
         "201"
       ], 
       "hnrlbls": [

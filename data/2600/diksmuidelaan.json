@@ -349,10 +349,10 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "128"
@@ -790,10 +790,10 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "157"
@@ -967,23 +967,35 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "169"
       ], 
       "housenumber": "169", 
-      "lat": 51.196267149668, 
-      "lon": 4.442951510001, 
+      "lat": 51.19630841036, 
+      "lon": 4.44294585394, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Diksmuidelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "169A"
+      ], 
+      "housenumber": "169A", 
+      "lat": 51.196308281206, 
+      "lon": 4.443007797596, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {
@@ -1837,7 +1849,7 @@
     }, 
     {
       "hnrlbls": [
-        "24-26"
+        "24"
       ], 
       "housenumber": "24", 
       "lat": 51.200524066157, 
@@ -1943,11 +1955,21 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "hnrlbls": [
+        "24A"
+      ], 
+      "housenumber": "24A", 
+      "lat": 51.200533819458, 
+      "lon": 4.439278732907, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Diksmuidelaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "250"
@@ -2080,20 +2102,15 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
-        "24-26"
+        "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.200524066157, 
-      "lon": 4.439503481526, 
+      "lat": 51.2004532636, 
+      "lon": 4.43931065763, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {
@@ -2206,10 +2223,9 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "273"
@@ -2473,13 +2489,13 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "301"
@@ -2493,8 +2509,12 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "303"
@@ -2939,6 +2959,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Diksmuidelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "336A"
+      ], 
+      "housenumber": "336A", 
+      "lat": 51.190845106327, 
+      "lon": 4.448963961288, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {
@@ -3431,8 +3463,8 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
         "0002", 
-        "0004", 
         "0102", 
         "0202", 
         "0302", 

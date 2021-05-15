@@ -321,7 +321,7 @@
       "lon": 4.552621419536, 
       "municipality": "Kortenberg", 
       "pcode": "3071", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Frans Mombaersstraat"
     }, 
     {
@@ -601,9 +601,9 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "163A"
@@ -993,9 +993,12 @@
       "street": "Frans Mombaersstraat"
     }, 
     {
+      "apptnrs": [
+        "0201"
+      ], 
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "207"
@@ -1181,20 +1184,11 @@
       "street": "Frans Mombaersstraat"
     }, 
     {
-      "hnrlbls": [
-        "233"
+      "apptnrs": [
+        "0101"
       ], 
-      "housenumber": "233", 
-      "lat": 50.892872441122, 
-      "lon": 4.538593730933, 
-      "municipality": "Kortenberg", 
-      "pcode": "3071", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Frans Mombaersstraat"
-    }, 
-    {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "234"
@@ -1245,7 +1239,7 @@
     }, 
     {
       "hnrlbls": [
-        "1-249"
+        "249"
       ], 
       "housenumber": "249", 
       "lat": 50.892871459253, 

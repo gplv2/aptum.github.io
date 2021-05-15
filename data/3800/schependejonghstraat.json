@@ -41,11 +41,11 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 50.81455767252, 
-      "lon": 5.189150197165, 
+      "lat": 50.814493143845, 
+      "lon": 5.189108769824, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schepen Dejonghstraat"
     }, 
     {
@@ -380,6 +380,7 @@
     }, 
     {
       "busnrs": [
+        "001", 
         "101", 
         "102", 
         "103", 
@@ -404,11 +405,14 @@
       "street": "Schepen Dejonghstraat"
     }, 
     {
+      "apptnrs": [
+        "302"
+      ], 
       "busnrs": [
         "001", 
         "101", 
-        "102", 
         "201", 
+        "202", 
         "301"
       ], 
       "hnrlbls": [

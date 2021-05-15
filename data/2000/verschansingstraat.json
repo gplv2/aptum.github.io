@@ -318,9 +318,11 @@
       "street": "Verschansingstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "3"
@@ -426,14 +428,14 @@
     }, 
     {
       "hnrlbls": [
-        "36"
+        "36-38"
       ], 
       "housenumber": "36", 
-      "lat": 51.208425745661, 
-      "lon": 4.390607586144, 
+      "lat": 51.20850558274, 
+      "lon": 4.39050345175, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Verschansingstraat"
     }, 
     {
@@ -450,14 +452,14 @@
     }, 
     {
       "hnrlbls": [
-        "38"
+        "36-38"
       ], 
       "housenumber": "38", 
-      "lat": 51.208405281881, 
-      "lon": 4.390450601627, 
+      "lat": 51.20850558274, 
+      "lon": 4.39050345175, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Verschansingstraat"
     }, 
     {
@@ -539,7 +541,7 @@
       "lon": 4.3902000904, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Verschansingstraat"
     }, 
     {
@@ -874,10 +876,6 @@
       "street": "Verschansingstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "63"
       ], 

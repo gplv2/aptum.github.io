@@ -34,15 +34,19 @@
       "street": "Jozef II-straat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.229027810415, 
-      "lon": 2.917573789384, 
+      "lat": 51.229005273575, 
+      "lon": 2.91756876326, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jozef II-straat"
     }, 
     {
@@ -259,6 +263,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -276,11 +282,11 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.228791953142, 
-      "lon": 2.917423339332, 
+      "lat": 51.22882467569, 
+      "lon": 2.917408575295, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jozef II-straat"
     }, 
     {
@@ -600,7 +606,8 @@
         "0503", 
         "0504", 
         "0505", 
-        "0601"
+        "0601", 
+        "0602"
       ], 
       "hnrlbls": [
         "47"

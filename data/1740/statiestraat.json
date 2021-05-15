@@ -865,9 +865,10 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "178"
@@ -1276,18 +1277,30 @@
       "street": "Statiestraat"
     }, 
     {
-      "apptnrs": [
-        "43 101"
+      "busnrs": [
+        "101"
       ], 
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 50.87272890015, 
-      "lon": 4.169896197376, 
+      "lat": 50.872765614385, 
+      "lon": 4.169918205848, 
       "municipality": "Ternat", 
       "pcode": "1740", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "43a"
+      ], 
+      "housenumber": "43a", 
+      "lat": 50.872695019811, 
+      "lon": 4.169848888092, 
+      "municipality": "Ternat", 
+      "pcode": "1740", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {

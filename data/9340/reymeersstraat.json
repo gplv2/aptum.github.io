@@ -2,13 +2,13 @@
   "addresses": [
     {
       "busnrs": [
-        "1", 
+        "0001", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0007", 
         "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "6"
       ], 
       "hnrlbls": [
         "1"
@@ -82,6 +82,12 @@
       "street": "Reymeersstraat"
     }, 
     {
+      "apptnrs": [
+        "0", 
+        "A", 
+        "A1", 
+        "A2"
+      ], 
       "busnrs": [
         "1", 
         "2"
@@ -94,23 +100,7 @@
       "lon": 3.973043422879, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Reymeersstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "11A"
-      ], 
-      "housenumber": "11A", 
-      "lat": 50.966070792512, 
-      "lon": 3.973041408734, 
-      "municipality": "Lede", 
-      "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Reymeersstraat"
     }, 
     {
@@ -134,7 +124,7 @@
       "lon": 3.970612683838, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Reymeersstraat"
     }, 
     {
@@ -146,7 +136,7 @@
       "lon": 3.969694760823, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Reymeersstraat"
     }, 
     {
@@ -343,14 +333,14 @@
     }, 
     {
       "busnrs": [
+        "011", 
+        "021", 
+        "022", 
+        "031", 
         "1", 
-        "11", 
         "12", 
         "2", 
-        "21", 
-        "22", 
         "3", 
-        "31", 
         "4", 
         "5", 
         "6", 
@@ -525,10 +515,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "4", 
-        "5"
+        "0001", 
+        "0002", 
+        "0004", 
+        "0005"
       ], 
       "hnrlbls": [
         "41"

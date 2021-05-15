@@ -13,6 +13,14 @@
       "street": "Sint Annastraat"
     }, 
     {
+      "apptnrs": [
+        "bus 1", 
+        "bus 2", 
+        "bus 3", 
+        "bus 4", 
+        "bus 5", 
+        "bus 6"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -212,7 +220,7 @@
       "lon": 4.6493341921, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint Annastraat"
     }, 
     {
@@ -408,15 +416,19 @@
       "street": "Sint Annastraat"
     }, 
     {
+      "apptnrs": [
+        "bus 1", 
+        "bus 2"
+      ], 
       "hnrlbls": [
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.399387279511, 
-      "lon": 4.649534070411, 
+      "lat": 51.39945922278, 
+      "lon": 4.649289237705, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Sint Annastraat"
     }
   ]

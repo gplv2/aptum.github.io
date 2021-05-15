@@ -366,6 +366,11 @@
       "street": "Kammerstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "27"
       ], 
@@ -675,11 +680,23 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.056251911432, 
-      "lon": 3.72656190594, 
+      "lat": 51.056256940962, 
+      "lon": 3.726544578213, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kammerstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "9A"
+      ], 
+      "housenumber": "9A", 
+      "lat": 51.05623313867, 
+      "lon": 3.726581133675, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kammerstraat"
     }
   ]

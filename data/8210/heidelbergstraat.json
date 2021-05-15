@@ -432,20 +432,18 @@
     }, 
     {
       "apptnrs": [
-        "103", 
-        "203", 
-        "3", 
-        "302", 
-        "303"
-      ], 
-      "busnrs": [
         "1", 
         "101", 
         "102", 
+        "103", 
         "2", 
         "201", 
         "202", 
-        "301"
+        "203", 
+        "3", 
+        "301", 
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "22A"
@@ -459,24 +457,26 @@
       "street": "Heidelbergstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
-        "101", 
         "102", 
         "103", 
         "2", 
-        "201", 
         "202", 
         "203", 
-        "3", 
+        "3"
+      ], 
+      "busnrs": [
+        "101", 
+        "201", 
         "301"
       ], 
       "hnrlbls": [
         "22B"
       ], 
       "housenumber": "22B", 
-      "lat": 51.155234958371, 
-      "lon": 3.182627531167, 
+      "lat": 51.155225511485, 
+      "lon": 3.182626770364, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "manueleAanduidingVanGebouw", 
@@ -678,11 +678,35 @@
     }, 
     {
       "hnrlbls": [
+        "29B"
+      ], 
+      "housenumber": "29B", 
+      "lat": 51.151694150491, 
+      "lon": 3.178872506092, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Heidelbergstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "29C"
+      ], 
+      "housenumber": "29C", 
+      "lat": 51.152004942388, 
+      "lon": 3.178686630722, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Heidelbergstraat"
+    }, 
+    {
+      "hnrlbls": [
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 51.151912407979, 
-      "lon": 3.178621234288, 
+      "lat": 51.151926806172, 
+      "lon": 3.178479928933, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -705,8 +729,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.153406005506, 
-      "lon": 3.180803968624, 
+      "lat": 51.153400907748, 
+      "lon": 3.18081553378, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -835,7 +859,7 @@
       "lon": 3.186883149671, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Heidelbergstraat"
     }, 
     {
@@ -1020,8 +1044,8 @@
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.15078799017, 
-      "lon": 3.174855488201, 
+      "lat": 51.150784830112, 
+      "lon": 3.174854139586, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 

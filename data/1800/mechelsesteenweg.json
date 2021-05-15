@@ -89,11 +89,11 @@
     }, 
     {
       "apptnrs": [
-        "1", 
         "2"
       ], 
       "busnrs": [
-        "00/1"
+        "00/1", 
+        "01/1"
       ], 
       "hnrlbls": [
         "109"
@@ -807,10 +807,6 @@
       "street": "Mechelsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "186"
       ], 
@@ -2276,8 +2272,8 @@
         "362"
       ], 
       "housenumber": "362", 
-      "lat": 50.937392027269, 
-      "lon": 4.431388012874, 
+      "lat": 50.937335869065, 
+      "lon": 4.431508722358, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -4083,8 +4079,8 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 50.931700070982, 
-      "lon": 4.423440328494, 
+      "lat": 50.931727036565, 
+      "lon": 4.423445196843, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -4116,8 +4112,10 @@
     }, 
     {
       "apptnrs": [
-        "0", 
-        "2"
+        "0"
+      ], 
+      "busnrs": [
+        "02/1"
       ], 
       "hnrlbls": [
         "95"

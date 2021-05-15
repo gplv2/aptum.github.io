@@ -69,13 +69,14 @@
       "street": "Quellinstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
       ], 
       "hnrlbls": [
         "13"
@@ -86,6 +87,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Quellinstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "13A"
+      ], 
+      "housenumber": "13A", 
+      "lat": 51.216904077132, 
+      "lon": 4.416592502317, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Quellinstraat"
     }, 
     {
@@ -725,11 +738,11 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 51.215909844459, 
-      "lon": 4.415771404226, 
+      "lat": 51.215880877936, 
+      "lon": 4.415830482084, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Quellinstraat"
     }, 
     {
@@ -757,6 +770,9 @@
       "street": "Quellinstraat"
     }, 
     {
+      "apptnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "49"
       ], 

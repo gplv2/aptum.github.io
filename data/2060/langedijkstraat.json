@@ -35,11 +35,11 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 51.229594281452, 
-      "lon": 4.420678602101, 
+      "lat": 51.229590058646, 
+      "lon": 4.420674732027, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Dijkstraat"
     }, 
     {
@@ -65,8 +65,8 @@
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.229643335555, 
-      "lon": 4.420728763356, 
+      "lat": 51.229640370228, 
+      "lon": 4.42072689893, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -89,8 +89,8 @@
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 51.229684844652, 
-      "lon": 4.420767177081, 
+      "lat": 51.229679363607, 
+      "lon": 4.42076301925, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -113,8 +113,8 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.229725274048, 
-      "lon": 4.420808023371, 
+      "lat": 51.22972212672, 
+      "lon": 4.420811169328, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -349,11 +349,10 @@
     }, 
     {
       "apptnrs": [
-        "11", 
-        "12", 
-        "21", 
-        "22", 
-        "31"
+        "101", 
+        "102", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "20-22"
@@ -810,9 +809,6 @@
       "street": "Lange Dijkstraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -877,6 +873,10 @@
       "street": "Lange Dijkstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "57"
       ], 
@@ -910,9 +910,7 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "59"
@@ -938,15 +936,33 @@
       "street": "Lange Dijkstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.22820746379, 
-      "lon": 4.419460503359, 
+      "lat": 51.228282566365, 
+      "lon": 4.41934591861, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Dijkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "60A"
+      ], 
+      "housenumber": "60A", 
+      "lat": 51.228258672104, 
+      "lon": 4.419311821334, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Dijkstraat"
     }, 
     {
@@ -1256,8 +1272,9 @@
       "street": "Lange Dijkstraat"
     }, 
     {
-      "busnrs": [
-        "4"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "82"

@@ -199,7 +199,6 @@ if ($arr['table_exists'] == 'f') {
 $postcodes_index_path = sprintf("%s","/var/www/aptum/data/");
 $file_list = bfglob($postcodes_index_path,'*.json',0,0);
 $known_filemaps=array();
-/*
 logtrace(3,sprintf("Found %d file(s)",count($file_list)));
 if (count($file_list)) {
     pg_query($conn, "BEGIN;");
@@ -221,7 +220,6 @@ if (count($file_list)) {
         pg_query($conn, "COMMIT;");
     }
 }
-*/
 
 $known=getMaps($conn);
 //print_r($known);
@@ -284,7 +282,7 @@ foreach ($known as $k => $file) {
 		//var_Dump($json_a);
 		//print_r($json_a);
 		$json_a = $json_a['addresses'];
-        pg_query($conn, "BEGIN;");
+        	pg_query($conn, "BEGIN;");
 		//$stmt->reset();
 		//$stmt->clear();
 		try {

@@ -141,15 +141,19 @@
       "street": "Smedenstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.211540448499, 
-      "lon": 2.909421636848, 
+      "lat": 51.211584322957, 
+      "lon": 2.909494693015, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Smedenstraat"
     }, 
     {
@@ -157,8 +161,8 @@
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 51.211624724347, 
-      "lon": 2.909891049908, 
+      "lat": 51.211625575359, 
+      "lon": 2.909887158734, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -287,8 +291,7 @@
     {
       "busnrs": [
         "0001", 
-        "0101", 
-        "0201"
+        "0101"
       ], 
       "hnrlbls": [
         "37"

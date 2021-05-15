@@ -55,6 +55,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0103", 
@@ -73,12 +75,10 @@
         "0404", 
         "0501", 
         "0502", 
-        "0503", 
-        "0504", 
         "0601", 
         "0602", 
         "0603", 
-        "0604"
+        "0701"
       ], 
       "hnrlbls": [
         "14"
@@ -112,19 +112,21 @@
       "lon": 2.915655612743, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ieperstraat"
     }, 
     {
       "busnrs": [
-        "0101"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.226198046419, 
-      "lon": 2.91545362742, 
+      "lat": 51.226200893627, 
+      "lon": 2.915465851877, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -162,11 +164,11 @@
     }, 
     {
       "hnrlbls": [
-        "17A-17B"
+        "17A"
       ], 
       "housenumber": "17A", 
-      "lat": 51.226022925545, 
-      "lon": 2.915498028116, 
+      "lat": 51.22608764151, 
+      "lon": 2.915570176839, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -184,11 +186,11 @@
         "0302"
       ], 
       "hnrlbls": [
-        "17A-17B"
+        "17B"
       ], 
       "housenumber": "17B", 
-      "lat": 51.226022925545, 
-      "lon": 2.915498028116, 
+      "lat": 51.226025547216, 
+      "lon": 2.915638258855, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -196,16 +198,16 @@
     }, 
     {
       "busnrs": [
-        "002D", 
-        "2", 
-        "2D"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.226189767114, 
-      "lon": 2.915745679015, 
+      "lat": 51.226188643009, 
+      "lon": 2.915741991448, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -279,13 +281,13 @@
     {
       "busnrs": [
         "0101", 
-        "0102", 
         "0201", 
         "0202", 
         "0301", 
-        "0302", 
         "0401", 
-        "0501"
+        "0402", 
+        "0501", 
+        "0601"
       ], 
       "hnrlbls": [
         "22"
@@ -579,15 +581,20 @@
       "street": "Ieperstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.225489029301, 
-      "lon": 2.9165615542, 
+      "lat": 51.225458254851, 
+      "lon": 2.91650066116, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ieperstraat"
     }, 
     {
@@ -715,6 +722,10 @@
       "street": "Ieperstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "49"
       ], 

@@ -1,7 +1,7 @@
 {
   "streets": [
     {
-      "b": 51.10578211939, 
+      "b": 51.105780622849, 
       "l": 5.262310242991, 
       "name": "5e Regiment Lansierslaan", 
       "numOfAddr": 16, 
@@ -10,7 +10,7 @@
       "t": 51.106166144782
     }, 
     {
-      "b": 51.133867505535, 
+      "b": 51.133857568996, 
       "l": 5.240482771023, 
       "name": "Aan 't Kanaal", 
       "numOfAddr": 5, 
@@ -107,7 +107,7 @@
     }, 
     {
       "b": 51.121097362773, 
-      "l": 5.258363741416, 
+      "l": 5.258349851364, 
       "name": "Bergstraat", 
       "numOfAddr": 23, 
       "r": 5.259637498142, 
@@ -154,7 +154,7 @@
       "b": 51.100498614854, 
       "l": 5.2575160187, 
       "name": "Boskantstraat", 
-      "numOfAddr": 161, 
+      "numOfAddr": 163, 
       "r": 5.287463143526, 
       "sanName": "boskantstraat", 
       "t": 51.105782533897
@@ -233,7 +233,7 @@
     }, 
     {
       "b": 51.105406294412, 
-      "l": 5.269984433273, 
+      "l": 5.269998492578, 
       "name": "Chapelielaan", 
       "numOfAddr": 21, 
       "r": 5.270296577848, 
@@ -244,7 +244,10 @@
       "b": 51.102144196058, 
       "l": 5.264777641822, 
       "name": "Corspelsestraat", 
-      "numOfAddr": 21, 
+      "numOfAddr": 24, 
+      "otherPCs": [
+        "3971"
+      ], 
       "r": 5.265436968019, 
       "sanName": "corspelsestraat", 
       "t": 51.104904569138
@@ -277,16 +280,16 @@
       "t": 51.114662590579
     }, 
     {
-      "b": 51.113684399823, 
-      "l": 5.243453526196, 
+      "b": 51.113659351378, 
+      "l": 5.243461340243, 
       "name": "Diestersteenweg", 
       "numOfAddr": 123, 
-      "r": 5.257839820915, 
+      "r": 5.257834681227, 
       "sanName": "diestersteenweg", 
       "t": 51.116356710005
     }, 
     {
-      "b": 51.11661794477, 
+      "b": 51.116625968956, 
       "l": 5.249482226018, 
       "name": "Dopheide", 
       "numOfAddr": 12, 
@@ -332,9 +335,9 @@
     }, 
     {
       "b": 51.13079749004, 
-      "l": 5.248966996695, 
+      "l": 5.248875264329, 
       "name": "Emiel Verhaerenstraat", 
-      "numOfAddr": 64, 
+      "numOfAddr": 65, 
       "r": 5.251002691913, 
       "sanName": "emielverhaerenstraat", 
       "t": 51.139435953423
@@ -407,12 +410,21 @@
     }, 
     {
       "b": 51.1200919133, 
-      "l": 5.257401174384, 
+      "l": 5.257381891793, 
       "name": "Generaal de Krahestraat", 
       "numOfAddr": 113, 
       "r": 5.263074726737, 
       "sanName": "generaaldekrahestraat", 
       "t": 51.124573025104
+    }, 
+    {
+      "b": 51.118238776124, 
+      "l": 5.262841572636, 
+      "name": "Generaal Lemanstraat", 
+      "numOfAddr": 13, 
+      "r": 5.263572294997, 
+      "sanName": "generaallemanstraat", 
+      "t": 51.118604961359
     }, 
     {
       "b": 51.131960646755, 
@@ -490,8 +502,8 @@
       "b": 51.13865884962, 
       "l": 5.253637108265, 
       "name": "Hendrik Consciencestraat", 
-      "numOfAddr": 7, 
-      "r": 5.254215018758, 
+      "numOfAddr": 8, 
+      "r": 5.254230018279, 
       "sanName": "hendrikconsciencestraat", 
       "t": 51.139992896524
     }, 
@@ -742,7 +754,7 @@
       "t": 51.117141113746
     }, 
     {
-      "b": 51.118648434204, 
+      "b": 51.11865665605, 
       "l": 5.261932809841, 
       "name": "Koningin Astridplein", 
       "numOfAddr": 40, 
@@ -850,17 +862,17 @@
       "t": 51.122448578849
     }, 
     {
-      "b": 51.118064757475, 
+      "b": 51.11800118536, 
       "l": 5.260500820268, 
       "name": "Leonardstraat", 
-      "numOfAddr": 52, 
+      "numOfAddr": 53, 
       "r": 5.261462352146, 
       "sanName": "leonardstraat", 
       "t": 51.120100247105
     }, 
     {
       "b": 51.136788131911, 
-      "l": 5.258226086901, 
+      "l": 5.258222135567, 
       "name": "Leoniastraat", 
       "numOfAddr": 20, 
       "r": 5.260864366327, 
@@ -937,19 +949,10 @@
       "b": 51.112619840074, 
       "l": 5.247784328165, 
       "name": "Marcel Torfsstraat", 
-      "numOfAddr": 31, 
+      "numOfAddr": 32, 
       "r": 5.25392934094, 
       "sanName": "marceltorfsstraat", 
       "t": 51.114142587043
-    }, 
-    {
-      "b": 51.118238776124, 
-      "l": 5.262841572636, 
-      "name": "Marktplein", 
-      "numOfAddr": 14, 
-      "r": 5.263547172205, 
-      "sanName": "marktplein", 
-      "t": 51.118648434204
     }, 
     {
       "b": 51.119716348795, 
@@ -985,7 +988,7 @@
       "numOfAddr": 13, 
       "r": 5.251848305381, 
       "sanName": "molenstraat", 
-      "t": 51.116174985469
+      "t": 51.116152526477
     }, 
     {
       "b": 51.114302666004, 
@@ -1009,8 +1012,8 @@
       "b": 51.115093571097, 
       "l": 5.256579801617, 
       "name": "Nicolaylaan", 
-      "numOfAddr": 109, 
-      "r": 5.259095829497, 
+      "numOfAddr": 108, 
+      "r": 5.259073330196, 
       "sanName": "nicolaylaan", 
       "t": 51.124015908286
     }, 
@@ -1075,7 +1078,7 @@
       "b": 51.130054605147, 
       "l": 5.257155723549, 
       "name": "Pater Asteerstraat", 
-      "numOfAddr": 76, 
+      "numOfAddr": 78, 
       "r": 5.260588276675, 
       "sanName": "paterasteerstraat", 
       "t": 51.132075696822
@@ -1084,7 +1087,7 @@
       "b": 51.119176362025, 
       "l": 5.271767479327, 
       "name": "Prins Boudewijnlaan", 
-      "numOfAddr": 5, 
+      "numOfAddr": 6, 
       "r": 5.272805608777, 
       "sanName": "prinsboudewijnlaan", 
       "t": 51.120386241601
@@ -1192,7 +1195,7 @@
       "b": 51.117346787504, 
       "l": 5.258536616291, 
       "name": "Stationsstraat", 
-      "numOfAddr": 66, 
+      "numOfAddr": 67, 
       "r": 5.262599713273, 
       "sanName": "stationsstraat", 
       "t": 51.118028003995

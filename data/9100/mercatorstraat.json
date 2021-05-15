@@ -846,10 +846,6 @@
       "street": "Mercatorstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -2157,6 +2153,18 @@
       "street": "Mercatorstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501"
+      ], 
       "hnrlbls": [
         "44"
       ], 
@@ -2532,9 +2540,21 @@
     }, 
     {
       "hnrlbls": [
-        "69"
+        "69-69B"
       ], 
-      "housenumber": "69", 
+      "housenumber": "69A", 
+      "lat": 51.169411591122, 
+      "lon": 4.147061657347, 
+      "municipality": "Sint-Niklaas", 
+      "pcode": "9100", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Mercatorstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "69-69B"
+      ], 
+      "housenumber": "69B", 
       "lat": 51.169411591122, 
       "lon": 4.147061657347, 
       "municipality": "Sint-Niklaas", 
@@ -2655,18 +2675,6 @@
       "street": "Mercatorstraat"
     }, 
     {
-      "hnrlbls": [
-        "79-79B"
-      ], 
-      "housenumber": "79", 
-      "lat": 51.169168823871, 
-      "lon": 4.147984279333, 
-      "municipality": "Sint-Niklaas", 
-      "pcode": "9100", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Mercatorstraat"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2", 
@@ -2698,7 +2706,7 @@
         "0302"
       ], 
       "hnrlbls": [
-        "79-79B"
+        "79B"
       ], 
       "housenumber": "79B", 
       "lat": 51.169168823871, 

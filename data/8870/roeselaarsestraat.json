@@ -803,15 +803,19 @@
       "street": "Roeselaarsestraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "151"
       ], 
       "housenumber": "151", 
-      "lat": 50.920241630239, 
-      "lon": 3.204986485998, 
+      "lat": 50.920163278552, 
+      "lon": 3.204945615653, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Roeselaarsestraat"
     }, 
     {
@@ -5367,18 +5371,6 @@
     }, 
     {
       "hnrlbls": [
-        "485"
-      ], 
-      "housenumber": "485", 
-      "lat": 50.926263566265, 
-      "lon": 3.185014426368, 
-      "municipality": "Izegem", 
-      "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Roeselaarsestraat"
-    }, 
-    {
-      "hnrlbls": [
         "486"
       ], 
       "housenumber": "486", 
@@ -6383,19 +6375,21 @@
       "street": "Roeselaarsestraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 50.91880824683, 
-      "lon": 3.21096290886, 
+      "lat": 50.918902735319, 
+      "lon": 3.211081473935, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Roeselaarsestraat"
     }, 
     {
@@ -6549,9 +6543,6 @@
       "street": "Roeselaarsestraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "620"
       ], 
@@ -6561,6 +6552,18 @@
       "municipality": "Izegem", 
       "pcode": "8870", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Roeselaarsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "620_1"
+      ], 
+      "housenumber": "620_1", 
+      "lat": 50.927563764711, 
+      "lon": 3.183916857506, 
+      "municipality": "Izegem", 
+      "pcode": "8870", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Roeselaarsestraat"
     }, 
     {

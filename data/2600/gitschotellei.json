@@ -246,12 +246,13 @@
       "street": "Gitschotellei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
       ], 
       "hnrlbls": [
         "120"
@@ -864,8 +865,8 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "201"
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "164"
@@ -1133,6 +1134,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "102", 
         "201", 
@@ -1152,7 +1154,8 @@
     {
       "apptnrs": [
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "71"
@@ -1163,6 +1166,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Gitschotellei"
+    }, 
+    {
+      "hnrlbls": [
+        "71A"
+      ], 
+      "housenumber": "71A", 
+      "lat": 51.199975337899, 
+      "lon": 4.439771610222, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gitschotellei"
     }, 
     {
@@ -1216,12 +1231,12 @@
       "street": "Gitschotellei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "80"
@@ -1252,6 +1267,12 @@
       "street": "Gitschotellei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "84"
       ], 
@@ -1333,11 +1354,6 @@
       "street": "Gitschotellei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "92"
       ], 
@@ -1347,6 +1363,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Gitschotellei"
+    }, 
+    {
+      "hnrlbls": [
+        "92A"
+      ], 
+      "housenumber": "92A", 
+      "lat": 51.200302886408, 
+      "lon": 4.440200035127, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gitschotellei"
     }, 
     {

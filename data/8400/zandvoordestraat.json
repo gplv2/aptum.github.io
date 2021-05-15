@@ -23,20 +23,19 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "0301", 
-        "1"
+        "0201"
       ], 
       "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.216982116583, 
-      "lon": 2.934943736499, 
+      "lat": 51.21701648819, 
+      "lon": 2.934961002935, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zandvoordestraat"
     }, 
     {
@@ -1183,11 +1182,6 @@
       "street": "Zandvoordestraat"
     }, 
     {
-      "busnrs": [
-        "0201", 
-        "0202", 
-        "0301"
-      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -1493,18 +1487,6 @@
     }, 
     {
       "hnrlbls": [
-        "27"
-      ], 
-      "housenumber": "27", 
-      "lat": 51.216667382395, 
-      "lon": 2.936970343655, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Zandvoordestraat"
-    }, 
-    {
-      "hnrlbls": [
         "270"
       ], 
       "housenumber": "270", 
@@ -1626,7 +1608,7 @@
         "0101"
       ], 
       "hnrlbls": [
-        "28"
+        "28-30"
       ], 
       "housenumber": "28", 
       "lat": 51.216574924248, 
@@ -1827,11 +1809,11 @@
     }, 
     {
       "hnrlbls": [
-        "30"
+        "28-30"
       ], 
       "housenumber": "30", 
-      "lat": 51.216552859859, 
-      "lon": 2.936666810309, 
+      "lat": 51.216574924248, 
+      "lon": 2.936618035853, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1898,6 +1880,10 @@
       "street": "Zandvoordestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "31"
       ], 
@@ -2627,7 +2613,7 @@
     }, 
     {
       "hnrlbls": [
-        "383"
+        "383-383B"
       ], 
       "housenumber": "383", 
       "lat": 51.211379384532, 
@@ -2642,11 +2628,11 @@
         "0001"
       ], 
       "hnrlbls": [
-        "383A"
+        "383-383B"
       ], 
       "housenumber": "383A", 
-      "lat": 51.211351154654, 
-      "lon": 2.955532536189, 
+      "lat": 51.211379384532, 
+      "lon": 2.955577768782, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2657,11 +2643,11 @@
         "0101"
       ], 
       "hnrlbls": [
-        "383B"
+        "383-383B"
       ], 
       "housenumber": "383B", 
-      "lat": 51.211348289795, 
-      "lon": 2.955608767809, 
+      "lat": 51.211379384532, 
+      "lon": 2.955577768782, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3203,8 +3189,8 @@
         "486"
       ], 
       "housenumber": "486", 
-      "lat": 51.207541916305, 
-      "lon": 2.971284063302, 
+      "lat": 51.207555779974, 
+      "lon": 2.971278066509, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -3311,8 +3297,32 @@
         "500"
       ], 
       "housenumber": "500", 
-      "lat": 51.207365345953, 
-      "lon": 2.972364157195, 
+      "lat": 51.207304293598, 
+      "lon": 2.972233887894, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zandvoordestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "500A"
+      ], 
+      "housenumber": "500A", 
+      "lat": 51.206858617054, 
+      "lon": 2.972329374828, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zandvoordestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "500B"
+      ], 
+      "housenumber": "500B", 
+      "lat": 51.20642506232, 
+      "lon": 2.972065854288, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3688,19 +3698,15 @@
       "street": "Zandvoordestraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "1"
-      ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.216111094685, 
-      "lon": 2.937818658509, 
+      "lat": 51.216195212095, 
+      "lon": 2.93789051366, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zandvoordestraat"
     }, 
     {
@@ -3740,9 +3746,6 @@
       "street": "Zandvoordestraat"
     }, 
     {
-      "busnrs": [
-        "0"
-      ], 
       "hnrlbls": [
         "64"
       ], 

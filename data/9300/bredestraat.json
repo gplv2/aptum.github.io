@@ -409,7 +409,7 @@
       "street": "Bredestraat"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "1", 
         "11"
       ], 
@@ -1099,7 +1099,7 @@
     }, 
     {
       "hnrlbls": [
-        "188"
+        "188-188T"
       ], 
       "housenumber": "188", 
       "lat": 50.953951663599, 
@@ -1107,6 +1107,18 @@
       "municipality": "Aalst", 
       "pcode": "9300", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Bredestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "188-188T"
+      ], 
+      "housenumber": "188T", 
+      "lat": 50.953951663599, 
+      "lon": 4.043675583757, 
+      "municipality": "Aalst", 
+      "pcode": "9300", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Bredestraat"
     }, 
     {
@@ -2617,15 +2629,43 @@
       "street": "Bredestraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "2", 
+        "21", 
+        "22"
+      ], 
       "hnrlbls": [
         "371"
       ], 
       "housenumber": "371", 
-      "lat": 50.959386132914, 
-      "lon": 4.053393834237, 
+      "lat": 50.959227907148, 
+      "lon": 4.053187086345, 
       "municipality": "Aalst", 
       "pcode": "9300", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
+      "street": "Bredestraat"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "2", 
+        "21", 
+        "22"
+      ], 
+      "hnrlbls": [
+        "371A"
+      ], 
+      "housenumber": "371A", 
+      "lat": 50.959329128772, 
+      "lon": 4.053288603685, 
+      "municipality": "Aalst", 
+      "pcode": "9300", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Bredestraat"
     }, 
     {
@@ -2731,6 +2771,18 @@
       "housenumber": "383", 
       "lat": 50.95962545294, 
       "lon": 4.05404199473, 
+      "municipality": "Aalst", 
+      "pcode": "9300", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bredestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "383A"
+      ], 
+      "housenumber": "383A", 
+      "lat": 50.959670158402, 
+      "lon": 4.054086389084, 
       "municipality": "Aalst", 
       "pcode": "9300", 
       "source": "manueleAanduidingVanGebouw", 

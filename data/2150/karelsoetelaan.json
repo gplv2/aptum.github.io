@@ -21,8 +21,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R"
       ], 
       "hnrlbls": [
         "10"
@@ -639,6 +641,23 @@
       "street": "Karel Soetelaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "gel0"
+      ], 
+      "hnrlbls": [
+        "39"
+      ], 
+      "housenumber": "39", 
+      "lat": 51.199481678043, 
+      "lon": 4.478702581179, 
+      "municipality": "Borsbeek", 
+      "pcode": "2150", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Karel Soetelaan"
+    }, 
+    {
       "hnrlbls": [
         "4"
       ], 
@@ -972,12 +991,10 @@
       "street": "Karel Soetelaan"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002", 
+        "Gel0"
       ], 
       "hnrlbls": [
         "62"
@@ -1336,7 +1353,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R", 
         "gelL", 
         "gelR"
       ], 

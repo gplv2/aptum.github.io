@@ -25,8 +25,8 @@
         "101"
       ], 
       "housenumber": "101", 
-      "lat": 50.974862663402, 
-      "lon": 3.535411372295, 
+      "lat": 50.974849766693, 
+      "lon": 3.535380133082, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -328,11 +328,11 @@
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 50.973744882556, 
-      "lon": 3.536936827807, 
+      "lat": 50.973731028692, 
+      "lon": 3.536910019895, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gaversesteenweg"
     }, 
     {
@@ -451,8 +451,8 @@
         "137"
       ], 
       "housenumber": "137", 
-      "lat": 50.973205998777, 
-      "lon": 3.537071253998, 
+      "lat": 50.973183573874, 
+      "lon": 3.537065528945, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1055,8 +1055,8 @@
         "194"
       ], 
       "housenumber": "194", 
-      "lat": 50.971945057208, 
-      "lon": 3.539192737447, 
+      "lat": 50.971934007382, 
+      "lon": 3.539168300813, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1128,8 +1128,8 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 50.977260175132, 
-      "lon": 3.533641213543, 
+      "lat": 50.977289790142, 
+      "lon": 3.5337607278, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1249,11 +1249,11 @@
         "208"
       ], 
       "housenumber": "208", 
-      "lat": 50.971688618415, 
-      "lon": 3.539529873009, 
+      "lat": 50.971731809964, 
+      "lon": 3.539637746291, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Gaversesteenweg"
     }, 
     {
@@ -1278,6 +1278,18 @@
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
+      "street": "Gaversesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "212"
+      ], 
+      "housenumber": "212", 
+      "lat": 50.971611773266, 
+      "lon": 3.539583342419, 
+      "municipality": "Deinze", 
+      "pcode": "9800", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Gaversesteenweg"
     }, 
     {
@@ -1382,11 +1394,11 @@
         "232"
       ], 
       "housenumber": "232", 
-      "lat": 50.970664187515, 
-      "lon": 3.540978588689, 
+      "lat": 50.970609358794, 
+      "lon": 3.540864799751, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gaversesteenweg"
     }, 
     {
@@ -1403,15 +1415,15 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "5"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "236"
       ], 
       "housenumber": "236", 
-      "lat": 50.970536938745, 
-      "lon": 3.541049032352, 
+      "lat": 50.970774341475, 
+      "lon": 3.542057151661, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1432,14 +1444,18 @@
         "238"
       ], 
       "housenumber": "238", 
-      "lat": 50.970700409141, 
-      "lon": 3.541680868561, 
+      "lat": 50.970536938745, 
+      "lon": 3.541049032352, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
       "street": "Gaversesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "24"
       ], 
@@ -1458,6 +1474,18 @@
       "housenumber": "240", 
       "lat": 50.970292871705, 
       "lon": 3.541446012264, 
+      "municipality": "Deinze", 
+      "pcode": "9800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gaversesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "244"
+      ], 
+      "housenumber": "244", 
+      "lat": 50.970208162732, 
+      "lon": 3.540994891775, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1748,9 +1776,6 @@
       "street": "Gaversesteenweg"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "294"
       ], 
@@ -1851,8 +1876,8 @@
         "307"
       ], 
       "housenumber": "307", 
-      "lat": 50.964300502233, 
-      "lon": 3.548408341599, 
+      "lat": 50.964323292556, 
+      "lon": 3.548427873343, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -2464,11 +2489,11 @@
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 50.976561943604, 
-      "lon": 3.533489318205, 
+      "lat": 50.976616234023, 
+      "lon": 3.533627614764, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Gaversesteenweg"
     }, 
     {
@@ -2481,8 +2506,8 @@
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 50.976530635313, 
-      "lon": 3.53363796707, 
+      "lat": 50.976552291582, 
+      "lon": 3.533535341463, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -2502,7 +2527,8 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "53"
@@ -2520,8 +2546,8 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 50.975768569512, 
-      "lon": 3.536403852027, 
+      "lat": 50.975773223896, 
+      "lon": 3.536426409977, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -2776,8 +2802,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 50.97497423949, 
-      "lon": 3.535908612692, 
+      "lat": 50.975032188961, 
+      "lon": 3.536005406589, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -2820,8 +2846,8 @@
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 50.974878945392, 
-      "lon": 3.536111502205, 
+      "lat": 50.974898008535, 
+      "lon": 3.536099487847, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 

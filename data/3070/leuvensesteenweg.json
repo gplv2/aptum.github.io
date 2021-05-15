@@ -65,11 +65,11 @@
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 50.88475412594, 
-      "lon": 4.531876902555, 
+      "lat": 50.884796438239, 
+      "lon": 4.531961320681, 
       "municipality": "Kortenberg", 
       "pcode": "3070", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -408,18 +408,6 @@
     }, 
     {
       "hnrlbls": [
-        "15"
-      ], 
-      "housenumber": "15", 
-      "lat": 50.881949215091, 
-      "lon": 4.520485176814, 
-      "municipality": "Kortenberg", 
-      "pcode": "3070", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Leuvensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "150"
       ], 
       "housenumber": "150", 
@@ -571,6 +559,18 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "hnrlbls": [
+        "17"
+      ], 
+      "housenumber": "17", 
+      "lat": 50.882118330866, 
+      "lon": 4.520743069977, 
+      "municipality": "Kortenberg", 
+      "pcode": "3070", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
       "busnrs": [
         "2"
       ], 
@@ -719,8 +719,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "201"
+        "0001", 
+        "0201"
       ], 
       "hnrlbls": [
         "189"
@@ -1830,15 +1830,21 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0101"
+      ], 
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "290"
       ], 
       "housenumber": "290", 
-      "lat": 50.888128773846, 
-      "lon": 4.543860490843, 
+      "lat": 50.888128781295, 
+      "lon": 4.543855516706, 
       "municipality": "Kortenberg", 
       "pcode": "3070", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2077,19 +2083,19 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "2", 
-        "3", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304"
       ], 
       "hnrlbls": [
         "310"
@@ -2099,7 +2105,7 @@
       "lon": 4.545797228781, 
       "municipality": "Kortenberg", 
       "pcode": "3070", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2115,20 +2121,23 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0004"
+      ], 
       "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304"
       ], 
       "hnrlbls": [
         "312"
@@ -3282,12 +3291,12 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "441"
@@ -3302,14 +3311,14 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "443"
@@ -3324,9 +3333,9 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "3", 
-        "8"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "445"
@@ -3341,9 +3350,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "447"
@@ -3992,8 +4001,8 @@
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 50.883644550409, 
-      "lon": 4.529221062393, 
+      "lat": 50.883623922348, 
+      "lon": 4.529251828468, 
       "municipality": "Kortenberg", 
       "pcode": "3070", 
       "source": "afgeleidVanGebouw", 

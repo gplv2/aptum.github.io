@@ -181,22 +181,15 @@
       "street": "Ketsstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
-        "51-55"
+        "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.214673763551, 
-      "lon": 4.42835398635, 
+      "lat": 51.214884083754, 
+      "lon": 4.428370859549, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ketsstraat"
     }, 
     {
@@ -212,21 +205,24 @@
       "street": "Ketsstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 51.214611700169, 
-      "lon": 4.428438915552, 
+      "lat": 51.214619830784, 
+      "lon": 4.428358496253, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ketsstraat"
     }, 
     {
@@ -236,18 +232,6 @@
       "housenumber": "54", 
       "lat": 51.214458500878, 
       "lon": 4.427803581376, 
-      "municipality": "Antwerpen", 
-      "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ketsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "51-55"
-      ], 
-      "housenumber": "55", 
-      "lat": 51.214673763551, 
-      "lon": 4.42835398635, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -266,6 +250,11 @@
       "street": "Ketsstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "57"
       ], 

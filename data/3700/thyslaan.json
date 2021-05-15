@@ -5,11 +5,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.773420937155, 
-      "lon": 5.451393705622, 
+      "lat": 50.773441818256, 
+      "lon": 5.45133293392, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Thyslaan"
     }, 
     {
@@ -17,11 +17,11 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 50.773312551744, 
-      "lon": 5.451321168763, 
+      "lat": 50.773353424022, 
+      "lon": 5.451286095251, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Thyslaan"
     }, 
     {
@@ -119,7 +119,8 @@
         "0605", 
         "0701", 
         "0702", 
-        "0703"
+        "0703", 
+        "305"
       ], 
       "hnrlbls": [
         "21"
@@ -146,6 +147,18 @@
     }, 
     {
       "hnrlbls": [
+        "23"
+      ], 
+      "housenumber": "23", 
+      "lat": 50.773712834429, 
+      "lon": 5.449432117627, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Thyslaan"
+    }, 
+    {
+      "hnrlbls": [
         "24"
       ], 
       "housenumber": "24", 
@@ -154,6 +167,18 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Thyslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "25"
+      ], 
+      "housenumber": "25", 
+      "lat": 50.773656581139, 
+      "lon": 5.44939013235, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Thyslaan"
     }, 
     {
@@ -170,6 +195,18 @@
     }, 
     {
       "hnrlbls": [
+        "27"
+      ], 
+      "housenumber": "27", 
+      "lat": 50.773594664932, 
+      "lon": 5.449348017112, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Thyslaan"
+    }, 
+    {
+      "hnrlbls": [
         "28"
       ], 
       "housenumber": "28", 
@@ -178,6 +215,18 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Thyslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "29"
+      ], 
+      "housenumber": "29", 
+      "lat": 50.773531481123, 
+      "lon": 5.449306865385, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Thyslaan"
     }, 
     {
@@ -194,6 +243,18 @@
     }, 
     {
       "hnrlbls": [
+        "31"
+      ], 
+      "housenumber": "31", 
+      "lat": 50.77347211838, 
+      "lon": 5.44926083896, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Thyslaan"
+    }, 
+    {
+      "hnrlbls": [
         "32"
       ], 
       "housenumber": "32", 
@@ -202,6 +263,47 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Thyslaan"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0107", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0206", 
+        "0207", 
+        "0208", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0305", 
+        "0306", 
+        "0401", 
+        "0402", 
+        "0403", 
+        "0404", 
+        "0405", 
+        "0406"
+      ], 
+      "hnrlbls": [
+        "33"
+      ], 
+      "housenumber": "33", 
+      "lat": 50.773424600684, 
+      "lon": 5.449226994808, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Thyslaan"
     }, 
     {
@@ -448,17 +550,38 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201"
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0107", 
+        "0108", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0206", 
+        "0207", 
+        "0208", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0305", 
+        "0306", 
+        "0307"
       ], 
       "hnrlbls": [
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.773289540701, 
-      "lon": 5.450095457753, 
+      "lat": 50.773173104555, 
+      "lon": 5.450057335024, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Thyslaan"
     }, 
     {

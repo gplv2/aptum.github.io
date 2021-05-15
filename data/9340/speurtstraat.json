@@ -17,11 +17,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.960134109803, 
-      "lon": 3.901288108392, 
+      "lat": 50.960157407745, 
+      "lon": 3.901314636348, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Speurtstraat"
     }, 
     {
@@ -261,7 +261,7 @@
       "lon": 3.901038906783, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Speurtstraat"
     }, 
     {
@@ -377,11 +377,11 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 50.959734561221, 
-      "lon": 3.900074522507, 
+      "lat": 50.959686173756, 
+      "lon": 3.900023194268, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Speurtstraat"
     }, 
     {
@@ -389,11 +389,11 @@
         "28A"
       ], 
       "housenumber": "28A", 
-      "lat": 50.959713965758, 
-      "lon": 3.900094655422, 
+      "lat": 50.959723866651, 
+      "lon": 3.89996232423, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Speurtstraat"
     }, 
     {
@@ -429,7 +429,7 @@
       "lon": 3.90120506605, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Speurtstraat"
     }, 
     {
@@ -573,7 +573,7 @@
       "lon": 3.901200787375, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Speurtstraat"
     }, 
     {
@@ -637,10 +637,10 @@
       "street": "Speurtstraat"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "01", 
+        "011", 
         "02", 
-        "11", 
         "12"
       ], 
       "hnrlbls": [
@@ -752,6 +752,18 @@
     }, 
     {
       "hnrlbls": [
+        "52A"
+      ], 
+      "housenumber": "52A", 
+      "lat": 50.961391332775, 
+      "lon": 3.899066138136, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Speurtstraat"
+    }, 
+    {
+      "hnrlbls": [
         "53"
       ], 
       "housenumber": "53", 
@@ -812,8 +824,8 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11"
+        "0011", 
+        "01"
       ], 
       "hnrlbls": [
         "58"

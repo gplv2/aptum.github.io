@@ -161,8 +161,11 @@
       "busnrs": [
         "0001", 
         "0101", 
+        "0102", 
         "0201", 
-        "0301"
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "118"
@@ -507,20 +510,19 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "1", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.215395412899, 
-      "lon": 2.905586180487, 
+      "lat": 51.215362942303, 
+      "lon": 2.905577608302, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gelijkheidstraat"
     }, 
     {
@@ -776,8 +778,8 @@
         "172"
       ], 
       "housenumber": "172", 
-      "lat": 51.216043116886, 
-      "lon": 2.897445345116, 
+      "lat": 51.216047345029, 
+      "lon": 2.897438340753, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -1042,7 +1044,8 @@
     {
       "busnrs": [
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "191"
@@ -1515,18 +1518,18 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.215552891596, 
-      "lon": 2.904015100453, 
+      "lat": 51.215535166612, 
+      "lon": 2.904013939264, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gelijkheidstraat"
     }, 
     {
@@ -1870,8 +1873,8 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.215706010553, 
-      "lon": 2.903000549839, 
+      "lat": 51.215702897144, 
+      "lon": 2.903003224269, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 

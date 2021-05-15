@@ -722,6 +722,11 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -1022,7 +1027,7 @@
     {
       "busnrs": [
         "0001", 
-        "0002"
+        "0101"
       ], 
       "hnrlbls": [
         "72"
@@ -1237,30 +1242,6 @@
     }, 
     {
       "hnrlbls": [
-        "86"
-      ], 
-      "housenumber": "86", 
-      "lat": 50.906107030641, 
-      "lon": 4.207372980659, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "88"
-      ], 
-      "housenumber": "88", 
-      "lat": 50.906094027809, 
-      "lon": 4.207396199416, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
         "89"
       ], 
       "housenumber": "89", 
@@ -1324,14 +1305,26 @@
     }, 
     {
       "hnrlbls": [
-        "96"
+        "96-98"
       ], 
       "housenumber": "96", 
-      "lat": 50.905740777591, 
-      "lon": 4.207814683858, 
+      "lat": 50.905856383381, 
+      "lon": 4.207948215849, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "96-98"
+      ], 
+      "housenumber": "98", 
+      "lat": 50.905856383381, 
+      "lon": 4.207948215849, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }
   ]

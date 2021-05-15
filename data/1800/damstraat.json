@@ -121,9 +121,10 @@
       "street": "Damstraat"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "2"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1"
       ], 
       "hnrlbls": [
         "109"
@@ -257,9 +258,6 @@
       "street": "Damstraat"
     }, 
     {
-      "busnrs": [
-        "AO/1"
-      ], 
       "hnrlbls": [
         "118"
       ], 
@@ -272,6 +270,10 @@
       "street": "Damstraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1"
+      ], 
       "hnrlbls": [
         "118A"
       ], 
@@ -380,10 +382,6 @@
       "street": "Damstraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "128"
       ], 
@@ -1032,9 +1030,6 @@
       "street": "Damstraat"
     }, 
     {
-      "apptnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "38"
       ], 
@@ -1155,10 +1150,10 @@
       "street": "Damstraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1/1", 
-        "1/2"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "01/2"
       ], 
       "hnrlbls": [
         "50"
@@ -1184,9 +1179,9 @@
       "street": "Damstraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
+      "busnrs": [
+        "00/1", 
+        "01/1"
       ], 
       "hnrlbls": [
         "52"
@@ -1381,8 +1376,11 @@
     }, 
     {
       "busnrs": [
-        "O/01", 
-        "O/02"
+        "00/1", 
+        "00/2", 
+        "01/1", 
+        "01/2", 
+        "01/3"
       ], 
       "hnrlbls": [
         "77"
@@ -1456,13 +1454,11 @@
       "street": "Damstraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "2", 
-        "3"
-      ], 
       "busnrs": [
-        "01/1"
+        "00/1", 
+        "01/1", 
+        "02/1", 
+        "03/1"
       ], 
       "hnrlbls": [
         "88"
@@ -1504,8 +1500,8 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 50.946630093486, 
-      "lon": 4.460345610017, 
+      "lat": 50.946630004375, 
+      "lon": 4.46034461377, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -1549,18 +1545,6 @@
     }, 
     {
       "hnrlbls": [
-        "95A"
-      ], 
-      "housenumber": "95A", 
-      "lat": 50.946865170088, 
-      "lon": 4.46033596944, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Damstraat"
-    }, 
-    {
-      "hnrlbls": [
         "96"
       ], 
       "housenumber": "96", 
@@ -1592,11 +1576,11 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 50.94737266345, 
-      "lon": 4.460615445375, 
+      "lat": 50.947366464572, 
+      "lon": 4.460610737304, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Damstraat"
     }
   ]

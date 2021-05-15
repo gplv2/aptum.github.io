@@ -31,9 +31,6 @@
       "street": "Kammenstraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "12"
       ], 
@@ -46,20 +43,10 @@
       "street": "Kammenstraat"
     }, 
     {
-      "hnrlbls": [
-        "12D"
-      ], 
-      "housenumber": "12D", 
-      "lat": 51.218424056211, 
-      "lon": 4.400122947855, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kammenstraat"
-    }, 
-    {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "13"
@@ -73,9 +60,6 @@
       "street": "Kammenstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "14-16"
       ], 
@@ -461,8 +445,9 @@
       "street": "Kammenstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "101", 
+        "301"
       ], 
       "hnrlbls": [
         "46-48"
@@ -1054,15 +1039,18 @@
       "street": "Kammenstraat"
     }, 
     {
+      "apptnrs": [
+        "201"
+      ], 
       "hnrlbls": [
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.215785670538, 
-      "lon": 4.401811203756, 
+      "lat": 51.215780150277, 
+      "lon": 4.401941722554, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kammenstraat"
     }, 
     {
@@ -1082,11 +1070,11 @@
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 51.215727474102, 
-      "lon": 4.401641138714, 
+      "lat": 51.21574365219, 
+      "lon": 4.401959728776, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kammenstraat"
     }, 
     {

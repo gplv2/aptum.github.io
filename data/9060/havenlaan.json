@@ -178,11 +178,11 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.20400371299, 
-      "lon": 3.808764316133, 
+      "lat": 51.203980809695, 
+      "lon": 3.808730107284, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Havenlaan"
     }, 
     {
@@ -205,15 +205,25 @@
       "street": "Havenlaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.204173453677, 
-      "lon": 3.80865754222, 
+      "lat": 51.204152277721, 
+      "lon": 3.808494535652, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Havenlaan"
     }, 
     {
@@ -463,8 +473,8 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "201"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "5"
@@ -743,21 +753,9 @@
     }, 
     {
       "hnrlbls": [
-        "70-71"
+        "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.207277406142, 
-      "lon": 3.806907895497, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Havenlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "70-71"
-      ], 
-      "housenumber": "71", 
       "lat": 51.207277406142, 
       "lon": 3.806907895497, 
       "municipality": "Zelzate", 
@@ -879,6 +877,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101"
       ], 
       "hnrlbls": [

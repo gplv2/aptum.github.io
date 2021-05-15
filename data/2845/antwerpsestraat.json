@@ -1259,6 +1259,11 @@
       "street": "Antwerpsestraat"
     }, 
     {
+      "apptnrs": [
+        "A000", 
+        "B000", 
+        "C000"
+      ], 
       "hnrlbls": [
         "19-21C"
       ], 
@@ -2781,6 +2786,13 @@
       "street": "Antwerpsestraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
+      ], 
       "hnrlbls": [
         "317"
       ], 
@@ -2793,25 +2805,9 @@
       "street": "Antwerpsestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "0004"
       ], 
-      "hnrlbls": [
-        "317B"
-      ], 
-      "housenumber": "317B", 
-      "lat": 51.115386788775, 
-      "lon": 4.331928339779, 
-      "municipality": "Niel", 
-      "pcode": "2845", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsestraat"
-    }, 
-    {
       "busnrs": [
         "1", 
         "11", 
@@ -2819,14 +2815,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "32-32B"
+        "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.108146337212, 
-      "lon": 4.330180505548, 
+      "lat": 51.108143460532, 
+      "lon": 4.330179651154, 
       "municipality": "Niel", 
       "pcode": "2845", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsestraat"
     }, 
     {
@@ -2847,7 +2843,6 @@
         "11", 
         "12", 
         "3", 
-        "4", 
         "5", 
         "6", 
         "7", 
@@ -2855,7 +2850,7 @@
         "9"
       ], 
       "hnrlbls": [
-        "32-32B"
+        "32B"
       ], 
       "housenumber": "32B", 
       "lat": 51.108146337212, 
@@ -3508,18 +3503,6 @@
     }, 
     {
       "hnrlbls": [
-        "74"
-      ], 
-      "housenumber": "74", 
-      "lat": 51.109470445846, 
-      "lon": 4.331232663238, 
-      "municipality": "Niel", 
-      "pcode": "2845", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Antwerpsestraat"
-    }, 
-    {
-      "hnrlbls": [
         "75"
       ], 
       "housenumber": "75", 
@@ -3531,6 +3514,11 @@
       "street": "Antwerpsestraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
         "76"
       ], 

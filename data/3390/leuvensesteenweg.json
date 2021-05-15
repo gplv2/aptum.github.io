@@ -356,15 +356,33 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0107", 
+        "0201", 
+        "0202", 
+        "0203"
+      ], 
       "hnrlbls": [
         "129"
       ], 
       "housenumber": "129", 
-      "lat": 50.909276310728, 
-      "lon": 4.884574986882, 
+      "lat": 50.909504525363, 
+      "lon": 4.884806702913, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1050,11 +1068,11 @@
         "184"
       ], 
       "housenumber": "184", 
-      "lat": 50.910512592937, 
-      "lon": 4.886178840543, 
+      "lat": 50.910562701747, 
+      "lon": 4.886292719012, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1089,11 +1107,11 @@
         "188"
       ], 
       "housenumber": "188", 
-      "lat": 50.910133566677, 
-      "lon": 4.885736289528, 
+      "lat": 50.910123868799, 
+      "lon": 4.885713432401, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1588,11 +1606,11 @@
         "217"
       ], 
       "housenumber": "217", 
-      "lat": 50.906118951653, 
-      "lon": 4.869147949355, 
+      "lat": 50.906066634552, 
+      "lon": 4.869105306821, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1752,15 +1770,19 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "B 0004", 
+        "B 0005"
+      ], 
       "hnrlbls": [
         "230"
       ], 
       "housenumber": "230", 
-      "lat": 50.907983869925, 
-      "lon": 4.877539246425, 
+      "lat": 50.907900713227, 
+      "lon": 4.877788583927, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1800,7 +1822,9 @@
         "2.05", 
         "3", 
         "3.01", 
-        "3.02"
+        "3.02", 
+        "4", 
+        "5"
       ], 
       "hnrlbls": [
         "230B"
@@ -1827,8 +1851,8 @@
         "230C"
       ], 
       "housenumber": "230C", 
-      "lat": 50.90796920282, 
-      "lon": 4.878039567909, 
+      "lat": 50.908007578164, 
+      "lon": 4.87795908316, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2055,18 +2079,6 @@
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
       "source": "afgeleidVanGebouw", 
-      "street": "Leuvensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "241_1"
-      ], 
-      "housenumber": "241_1", 
-      "lat": 50.905239864216, 
-      "lon": 4.864214526403, 
-      "municipality": "Tielt-Winge", 
-      "pcode": "3390", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -3168,8 +3180,8 @@
         "41"
       ], 
       "housenumber": "41", 
-      "lat": 50.917623999534, 
-      "lon": 4.904730330473, 
+      "lat": 50.91763337223, 
+      "lon": 4.904725175811, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
       "source": "afgeleidVanGebouw", 
@@ -3275,8 +3287,8 @@
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 50.915527099576, 
-      "lon": 4.900720058145, 
+      "lat": 50.915507430463, 
+      "lon": 4.900735904118, 
       "municipality": "Tielt-Winge", 
       "pcode": "3390", 
       "source": "afgeleidVanGebouw", 

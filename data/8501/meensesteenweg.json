@@ -927,6 +927,8 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
+        "0002", 
         "0011", 
         "0012", 
         "0021"
@@ -935,11 +937,11 @@
         "201"
       ], 
       "housenumber": "201", 
-      "lat": 50.825873763987, 
-      "lon": 3.238374901644, 
+      "lat": 50.825944626824, 
+      "lon": 3.23832067888, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Meensesteenweg"
     }, 
     {
@@ -1067,11 +1069,11 @@
         "210A"
       ], 
       "housenumber": "210A", 
-      "lat": 50.82570524114, 
-      "lon": 3.234106219379, 
+      "lat": 50.825714931471, 
+      "lon": 3.23407631888, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Meensesteenweg"
     }, 
     {
@@ -2956,6 +2958,11 @@
       "street": "Meensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0021"
+      ], 
       "hnrlbls": [
         "375"
       ], 
@@ -3331,13 +3338,16 @@
       "street": "Meensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002"
+      ], 
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "21", 
-        "22", 
-        "31"
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031"
       ], 
       "hnrlbls": [
         "401"

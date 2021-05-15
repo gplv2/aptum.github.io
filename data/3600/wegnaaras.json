@@ -106,11 +106,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.970372149427, 
-      "lon": 5.512978217517, 
+      "lat": 50.970445123885, 
+      "lon": 5.512888588562, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -135,11 +135,11 @@
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 50.970432334282, 
-      "lon": 5.513020267122, 
+      "lat": 50.970485375327, 
+      "lon": 5.512955780637, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -241,11 +241,11 @@
         "114"
       ], 
       "housenumber": "114", 
-      "lat": 50.970406663517, 
-      "lon": 5.513385284641, 
+      "lat": 50.970457687841, 
+      "lon": 5.513352501205, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -302,6 +302,7 @@
         "BU21", 
         "BU22", 
         "BU23", 
+        "BU24", 
         "BU25", 
         "BU26", 
         "BU27", 
@@ -697,6 +698,28 @@
       "street": "Weg Naar As"
     }, 
     {
+      "busnrs": [
+        "BU01", 
+        "BU02", 
+        "BU03", 
+        "BU11", 
+        "BU12", 
+        "BU13", 
+        "BU21", 
+        "BU22"
+      ], 
+      "hnrlbls": [
+        "141"
+      ], 
+      "housenumber": "141", 
+      "lat": 50.97172331061, 
+      "lon": 5.514259256578, 
+      "municipality": "Genk", 
+      "pcode": "3600", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Weg Naar As"
+    }, 
+    {
       "hnrlbls": [
         "142"
       ], 
@@ -739,6 +762,24 @@
       "housenumber": "145", 
       "lat": 50.971945310366, 
       "lon": 5.513951712272, 
+      "municipality": "Genk", 
+      "pcode": "3600", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Weg Naar As"
+    }, 
+    {
+      "busnrs": [
+        "BU01", 
+        "BU02", 
+        "BU11", 
+        "BU12"
+      ], 
+      "hnrlbls": [
+        "145A"
+      ], 
+      "housenumber": "145A", 
+      "lat": 50.972082958278, 
+      "lon": 5.513775665546, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1042,7 +1083,9 @@
         "BU10", 
         "BU11", 
         "BU12", 
-        "BU13"
+        "BU13", 
+        "BU14", 
+        "BU16"
       ], 
       "hnrlbls": [
         "17"
@@ -1090,8 +1133,8 @@
         "176"
       ], 
       "housenumber": "176", 
-      "lat": 50.97296070502, 
-      "lon": 5.517660091818, 
+      "lat": 50.972973067885, 
+      "lon": 5.517692148611, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "afgeleidVanGebouw", 
@@ -1775,6 +1818,18 @@
     }, 
     {
       "hnrlbls": [
+        "247"
+      ], 
+      "housenumber": "247", 
+      "lat": 50.978115249172, 
+      "lon": 5.526238039276, 
+      "municipality": "Genk", 
+      "pcode": "3600", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Weg Naar As"
+    }, 
+    {
+      "hnrlbls": [
         "248"
       ], 
       "housenumber": "248", 
@@ -1790,11 +1845,11 @@
         "249"
       ], 
       "housenumber": "249", 
-      "lat": 50.978363997202, 
-      "lon": 5.526275800723, 
+      "lat": 50.978181248678, 
+      "lon": 5.526355590982, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -1845,7 +1900,7 @@
       "lon": 5.526610839088, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -2079,11 +2134,11 @@
         "268"
       ], 
       "housenumber": "268", 
-      "lat": 50.978616524586, 
-      "lon": 5.528009904816, 
+      "lat": 50.978573013933, 
+      "lon": 5.528000568232, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -2091,11 +2146,11 @@
         "268A"
       ], 
       "housenumber": "268A", 
-      "lat": 50.978794283195, 
-      "lon": 5.528235610437, 
+      "lat": 50.978677748776, 
+      "lon": 5.528237710263, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -2130,11 +2185,11 @@
         "270"
       ], 
       "housenumber": "270", 
-      "lat": 50.978891331348, 
-      "lon": 5.528477263387, 
+      "lat": 50.978800530947, 
+      "lon": 5.528449808631, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
@@ -3023,6 +3078,23 @@
       "street": "Weg Naar As"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0021"
+      ], 
+      "hnrlbls": [
+        "341"
+      ], 
+      "housenumber": "341", 
+      "lat": 50.983114442416, 
+      "lon": 5.535134475999, 
+      "municipality": "Genk", 
+      "pcode": "3600", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Weg Naar As"
+    }, 
+    {
       "hnrlbls": [
         "342"
       ], 
@@ -3436,27 +3508,29 @@
       "street": "Weg Naar As"
     }, 
     {
-      "busnrs": [
-        "BU11"
-      ], 
       "hnrlbls": [
         "373"
       ], 
       "housenumber": "373", 
-      "lat": 50.984982241292, 
-      "lon": 5.538013921218, 
+      "lat": 50.984820836828, 
+      "lon": 5.537899366547, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0012"
+      ], 
       "hnrlbls": [
         "375"
       ], 
       "housenumber": "375", 
-      "lat": 50.984796609475, 
-      "lon": 5.537903746807, 
+      "lat": 50.984959924957, 
+      "lon": 5.537988866156, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3719,6 +3793,18 @@
     }, 
     {
       "hnrlbls": [
+        "50"
+      ], 
+      "housenumber": "50", 
+      "lat": 50.968258996453, 
+      "lon": 5.508240512986, 
+      "municipality": "Genk", 
+      "pcode": "3600", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Weg Naar As"
+    }, 
+    {
+      "hnrlbls": [
         "51"
       ], 
       "housenumber": "51", 
@@ -3876,8 +3962,8 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.968857046828, 
-      "lon": 5.50809018196, 
+      "lat": 50.968826609686, 
+      "lon": 5.508132440555, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3909,8 +3995,8 @@
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 50.9688980049, 
-      "lon": 5.508158950939, 
+      "lat": 50.968855121332, 
+      "lon": 5.50820532061, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3970,8 +4056,8 @@
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 50.96892209749, 
-      "lon": 5.508251799266, 
+      "lat": 50.968871201393, 
+      "lon": 5.508262236586, 
       "municipality": "Genk", 
       "pcode": "3600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -4102,11 +4188,11 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 50.969198867771, 
-      "lon": 5.508237315888, 
+      "lat": 50.969198903659, 
+      "lon": 5.508233614852, 
       "municipality": "Genk", 
       "pcode": "3600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weg Naar As"
     }, 
     {

@@ -172,7 +172,7 @@
       "t": 51.027506466751
     }, 
     {
-      "b": 50.989182480639, 
+      "b": 50.9891761177, 
       "l": 5.048160936312, 
       "name": "Berkenhof", 
       "numOfAddr": 6, 
@@ -320,6 +320,9 @@
       "l": 5.056576868689, 
       "name": "Bruidstraat", 
       "numOfAddr": 36, 
+      "otherPCs": [
+        "3294"
+      ], 
       "r": 5.057657482312, 
       "sanName": "bruidstraat", 
       "t": 50.987163657326
@@ -377,7 +380,7 @@
       "l": 5.048256353104, 
       "name": "Commissaris Neyskenslaan", 
       "numOfAddr": 86, 
-      "r": 5.055850700233, 
+      "r": 5.055841736411, 
       "sanName": "commissarisneyskenslaan", 
       "t": 50.980241161483
     }, 
@@ -433,7 +436,7 @@
       "b": 50.995738868236, 
       "l": 5.071158630217, 
       "name": "Diestsebaan", 
-      "numOfAddr": 111, 
+      "numOfAddr": 114, 
       "r": 5.083907927093, 
       "sanName": "diestsebaan", 
       "t": 50.999749096208
@@ -646,7 +649,7 @@
       "b": 51.044641169463, 
       "l": 5.094212905636, 
       "name": "Gorenstraat", 
-      "numOfAddr": 41, 
+      "numOfAddr": 42, 
       "r": 5.099447463448, 
       "sanName": "gorenstraat", 
       "t": 51.048720610774
@@ -655,7 +658,7 @@
       "b": 50.983261448728, 
       "l": 5.054267109527, 
       "name": "Graanmarkt", 
-      "numOfAddr": 23, 
+      "numOfAddr": 22, 
       "r": 5.055573939587, 
       "sanName": "graanmarkt", 
       "t": 50.983940443797
@@ -727,7 +730,7 @@
       "b": 51.019848210566, 
       "l": 5.089793061958, 
       "name": "Hasseltsebaan", 
-      "numOfAddr": 163, 
+      "numOfAddr": 162, 
       "r": 5.115214166671, 
       "sanName": "hasseltsebaan", 
       "t": 51.049150252115
@@ -736,7 +739,7 @@
       "b": 50.979657842886, 
       "l": 5.052366407762, 
       "name": "Hasseltsestraat", 
-      "numOfAddr": 93, 
+      "numOfAddr": 94, 
       "r": 5.055873689305, 
       "sanName": "hasseltsestraat", 
       "t": 50.982618575913
@@ -779,7 +782,7 @@
     }, 
     {
       "b": 50.989856919492, 
-      "l": 5.084908505571, 
+      "l": 5.0849248857, 
       "name": "Hezerheiweg", 
       "numOfAddr": 27, 
       "r": 5.092897143981, 
@@ -809,7 +812,7 @@
       "l": 5.099387652431, 
       "name": "Hollestraat", 
       "numOfAddr": 12, 
-      "r": 5.102674004771, 
+      "r": 5.102664501496, 
       "sanName": "hollestraat", 
       "t": 51.034184491973
     }, 
@@ -850,11 +853,11 @@
       "t": 50.97383151592
     }, 
     {
-      "b": 51.001627624566, 
+      "b": 51.001446272927, 
       "l": 5.083934982438, 
       "name": "IJsvogelstraat", 
-      "numOfAddr": 1, 
-      "r": 5.083934982438, 
+      "numOfAddr": 2, 
+      "r": 5.084398369747, 
       "sanName": "ijsvogelstraat", 
       "t": 51.001627624566
     }, 
@@ -1015,8 +1018,8 @@
       "b": 51.015420420203, 
       "l": 5.092580078682, 
       "name": "Kelbergenstraat", 
-      "numOfAddr": 66, 
-      "r": 5.109319855959, 
+      "numOfAddr": 72, 
+      "r": 5.109612947305, 
       "sanName": "kelbergenstraat", 
       "t": 51.017127276866
     }, 
@@ -1024,7 +1027,7 @@
       "b": 51.000777259511, 
       "l": 5.078899112465, 
       "name": "Kerkstraat", 
-      "numOfAddr": 116, 
+      "numOfAddr": 118, 
       "r": 5.082398928333, 
       "sanName": "kerkstraat", 
       "t": 51.013198390208
@@ -1060,7 +1063,7 @@
       "b": 51.000160969588, 
       "l": 5.084086717018, 
       "name": "Kleinbergstraat", 
-      "numOfAddr": 37, 
+      "numOfAddr": 40, 
       "r": 5.091976478494, 
       "sanName": "kleinbergstraat", 
       "t": 51.002702747767
@@ -1093,13 +1096,13 @@
       "t": 50.976895417046
     }, 
     {
-      "b": 50.987168186643, 
-      "l": 5.039928205148, 
+      "b": 50.987153624045, 
+      "l": 5.039959614658, 
       "name": "Kluisbergstraat", 
       "numOfAddr": 1, 
-      "r": 5.039928205148, 
+      "r": 5.039959614658, 
       "sanName": "kluisbergstraat", 
-      "t": 50.987168186643
+      "t": 50.987153624045
     }, 
     {
       "b": 50.98495063571, 
@@ -1255,7 +1258,7 @@
       "b": 50.964025570442, 
       "l": 5.028656211155, 
       "name": "Leuvensesteenweg", 
-      "numOfAddr": 113, 
+      "numOfAddr": 114, 
       "otherPCs": [
         "3293"
       ], 
@@ -1375,6 +1378,15 @@
       "t": 50.988647430476
     }, 
     {
+      "b": 51.004306367922, 
+      "l": 5.080817383899, 
+      "name": "Molenaarshof", 
+      "numOfAddr": 3, 
+      "r": 5.08111339886, 
+      "sanName": "molenaarshof", 
+      "t": 51.004356704464
+    }, 
+    {
       "b": 51.031050430961, 
       "l": 5.101641922597, 
       "name": "Molenberg", 
@@ -1444,7 +1456,7 @@
       "b": 50.99528205296, 
       "l": 5.068026274261, 
       "name": "Nieuwe Dijkstraat", 
-      "numOfAddr": 45, 
+      "numOfAddr": 44, 
       "r": 5.075124098059, 
       "sanName": "nieuwedijkstraat", 
       "t": 51.016287449476
@@ -1615,8 +1627,8 @@
       "b": 51.000276534396, 
       "l": 5.080037968793, 
       "name": "Pastorijstraat", 
-      "numOfAddr": 7, 
-      "r": 5.080855142006, 
+      "numOfAddr": 9, 
+      "r": 5.081546392391, 
       "sanName": "pastorijstraat", 
       "t": 51.000884899347
     }, 
@@ -1624,7 +1636,7 @@
       "b": 51.000800358781, 
       "l": 5.06993675625, 
       "name": "Pater Daemsstraat", 
-      "numOfAddr": 73, 
+      "numOfAddr": 77, 
       "r": 5.081372048263, 
       "sanName": "paterdaemsstraat", 
       "t": 51.003743160895
@@ -1669,7 +1681,7 @@
       "b": 50.995419818789, 
       "l": 5.071984792964, 
       "name": "Postbaan", 
-      "numOfAddr": 143, 
+      "numOfAddr": 144, 
       "r": 5.11186821485, 
       "sanName": "postbaan", 
       "t": 51.00670120197
@@ -1744,7 +1756,7 @@
       "b": 50.971790856565, 
       "l": 5.045127477509, 
       "name": "Romblokstraat", 
-      "numOfAddr": 11, 
+      "numOfAddr": 12, 
       "r": 5.046700292594, 
       "sanName": "romblokstraat", 
       "t": 50.972958320538
@@ -1753,7 +1765,7 @@
       "b": 51.02193207425, 
       "l": 5.120388784492, 
       "name": "Rothstraat", 
-      "numOfAddr": 105, 
+      "numOfAddr": 104, 
       "r": 5.141426073567, 
       "sanName": "rothstraat", 
       "t": 51.034861800217
@@ -1816,7 +1828,7 @@
       "b": 51.017326412246, 
       "l": 5.107090876939, 
       "name": "Schellekensberg", 
-      "numOfAddr": 56, 
+      "numOfAddr": 57, 
       "r": 5.112525667047, 
       "sanName": "schellekensberg", 
       "t": 51.020331313821
@@ -1868,16 +1880,16 @@
     }, 
     {
       "b": 50.984383197159, 
-      "l": 5.051831915991, 
+      "l": 5.051788511774, 
       "name": "Schotelstraat", 
-      "numOfAddr": 8, 
+      "numOfAddr": 9, 
       "r": 5.052160020198, 
       "sanName": "schotelstraat", 
-      "t": 50.984629053368
+      "t": 50.984660634219
     }, 
     {
       "b": 50.981250013341, 
-      "l": 5.05018083686, 
+      "l": 5.050289962358, 
       "name": "Schotlandstraat", 
       "numOfAddr": 47, 
       "r": 5.05118568693, 
@@ -2014,10 +2026,10 @@
       "b": 50.973255666424, 
       "l": 5.056438021213, 
       "name": "Steenweg op Papenbroek", 
-      "numOfAddr": 69, 
+      "numOfAddr": 70, 
       "r": 5.060961500755, 
       "sanName": "steenwegoppapenbroek", 
-      "t": 50.977877375859
+      "t": 50.977890068208
     }, 
     {
       "b": 50.985004796961, 
@@ -2165,7 +2177,7 @@
       "l": 5.059558148268, 
       "name": "Vervoortstraat", 
       "numOfAddr": 6, 
-      "r": 5.060449507303, 
+      "r": 5.06044033398, 
       "sanName": "vervoortstraat", 
       "t": 50.981263943055
     }, 
@@ -2209,10 +2221,10 @@
       "b": 51.017042276142, 
       "l": 5.109495356836, 
       "name": "Vleugtstraat", 
-      "numOfAddr": 70, 
+      "numOfAddr": 75, 
       "r": 5.120236945544, 
       "sanName": "vleugtstraat", 
-      "t": 51.022344877672
+      "t": 51.022361874661
     }, 
     {
       "b": 50.989095534315, 
@@ -2236,7 +2248,7 @@
       "b": 50.998888750301, 
       "l": 5.07573937974, 
       "name": "Vroentestraat", 
-      "numOfAddr": 48, 
+      "numOfAddr": 50, 
       "r": 5.080341863172, 
       "sanName": "vroentestraat", 
       "t": 51.00739658192
@@ -2263,7 +2275,7 @@
       "b": 50.968263233449, 
       "l": 5.061001508926, 
       "name": "Webbekomstraat", 
-      "numOfAddr": 80, 
+      "numOfAddr": 81, 
       "r": 5.079329431615, 
       "sanName": "webbekomstraat", 
       "t": 50.978377503428
@@ -2290,7 +2302,7 @@
       "b": 50.999435181804, 
       "l": 5.084594072825, 
       "name": "Wezelbaan", 
-      "numOfAddr": 62, 
+      "numOfAddr": 64, 
       "r": 5.111070613265, 
       "sanName": "wezelbaan", 
       "t": 51.006898055694

@@ -195,6 +195,10 @@
       "street": "Willem Van Doornyckstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "111"
       ], 
@@ -454,7 +458,6 @@
     {
       "apptnrs": [
         "001", 
-        "002", 
         "201", 
         "301"
       ], 
@@ -466,7 +469,7 @@
       "lon": 4.23819579352, 
       "municipality": "Beveren", 
       "pcode": "9120", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Willem Van Doornyckstraat"
     }, 
     {
@@ -937,11 +940,11 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.180624231019, 
-      "lon": 4.235723906331, 
+      "lat": 51.18063041611, 
+      "lon": 4.235708729783, 
       "municipality": "Beveren", 
       "pcode": "9120", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Willem Van Doornyckstraat"
     }, 
     {
@@ -1117,11 +1120,11 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.180484835818, 
-      "lon": 4.235178578967, 
+      "lat": 51.180483565522, 
+      "lon": 4.235167999912, 
       "municipality": "Beveren", 
       "pcode": "9120", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Willem Van Doornyckstraat"
     }, 
     {

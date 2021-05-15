@@ -1,8 +1,13 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
-        "1-1B"
+        "1"
       ], 
       "housenumber": "1", 
       "lat": 50.778171506539, 
@@ -65,8 +70,8 @@
         "103"
       ], 
       "housenumber": "103", 
-      "lat": 50.776219401059, 
-      "lon": 5.456208834979, 
+      "lat": 50.776259209209, 
+      "lon": 5.456211031292, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -89,8 +94,8 @@
         "105"
       ], 
       "housenumber": "105", 
-      "lat": 50.776259209209, 
-      "lon": 5.456211031292, 
+      "lat": 50.776219401059, 
+      "lon": 5.456208834979, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -170,8 +175,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "112"
@@ -393,26 +399,14 @@
       "street": "Koninksemsteenweg"
     }, 
     {
-      "hnrlbls": [
-        "130-130B"
-      ], 
-      "housenumber": "130", 
-      "lat": 50.775465794911, 
-      "lon": 5.455755116766, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koninksemsteenweg"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "130-130B"
+        "130"
       ], 
-      "housenumber": "130B", 
+      "housenumber": "130", 
       "lat": 50.775465794911, 
       "lon": 5.455755116766, 
       "municipality": "Tongeren", 
@@ -653,8 +647,8 @@
         "155"
       ], 
       "housenumber": "155", 
-      "lat": 50.774834618369, 
-      "lon": 5.453433298255, 
+      "lat": 50.774832474216, 
+      "lon": 5.453431830904, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -734,6 +728,18 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Koninksemsteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "161"
+      ], 
+      "housenumber": "161", 
+      "lat": 50.774563708293, 
+      "lon": 5.453784791002, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Koninksemsteenweg"
     }, 
     {
@@ -1045,23 +1051,6 @@
       "housenumber": "194", 
       "lat": 50.773257221399, 
       "lon": 5.45216069221, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koninksemsteenweg"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "1-1B"
-      ], 
-      "housenumber": "1B", 
-      "lat": 50.778171506539, 
-      "lon": 5.459709246126, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -1465,21 +1454,6 @@
     }, 
     {
       "busnrs": [
-        "4"
-      ], 
-      "hnrlbls": [
-        "61-61B"
-      ], 
-      "housenumber": "61", 
-      "lat": 50.777059382904, 
-      "lon": 5.457419075192, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koninksemsteenweg"
-    }, 
-    {
-      "busnrs": [
         "1", 
         "2", 
         "3", 
@@ -1488,9 +1462,9 @@
         "6"
       ], 
       "hnrlbls": [
-        "61-61B"
+        "61"
       ], 
-      "housenumber": "61B", 
+      "housenumber": "61", 
       "lat": 50.777059382904, 
       "lon": 5.457419075192, 
       "municipality": "Tongeren", 
@@ -1608,8 +1582,8 @@
         "69"
       ], 
       "housenumber": "69", 
-      "lat": 50.776973984509, 
-      "lon": 5.457002055435, 
+      "lat": 50.776907651268, 
+      "lon": 5.457087159661, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -1812,11 +1786,11 @@
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 50.776316764496, 
-      "lon": 5.457050803129, 
+      "lat": 50.776376450859, 
+      "lon": 5.456945694666, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Koninksemsteenweg"
     }, 
     {

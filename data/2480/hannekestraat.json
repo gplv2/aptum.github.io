@@ -64,7 +64,6 @@
     }, 
     {
       "busnrs": [
-        "+", 
         "A", 
         "B", 
         "C", 
@@ -78,7 +77,7 @@
       "lon": 5.110394530197, 
       "municipality": "Dessel", 
       "pcode": "2480", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hannekestraat"
     }, 
     {
@@ -98,11 +97,11 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.238649886911, 
-      "lon": 5.110917262276, 
+      "lat": 51.238746199475, 
+      "lon": 5.110795936234, 
       "municipality": "Dessel", 
       "pcode": "2480", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hannekestraat"
     }, 
     {
@@ -389,6 +388,11 @@
       "street": "Hannekestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102"
+      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -487,18 +491,6 @@
       "municipality": "Dessel", 
       "pcode": "2480", 
       "source": "afgeleidVanGebouw", 
-      "street": "Hannekestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "8"
-      ], 
-      "housenumber": "8", 
-      "lat": 51.238295964207, 
-      "lon": 5.111738133603, 
-      "municipality": "Dessel", 
-      "pcode": "2480", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Hannekestraat"
     }, 
     {

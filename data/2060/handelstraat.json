@@ -351,21 +351,27 @@
       "street": "Handelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.223301390659, 
-      "lon": 4.42865586115, 
+      "lat": 51.223440735614, 
+      "lon": 4.428606945009, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Handelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "26A"
+      ], 
+      "housenumber": "26A", 
+      "lat": 51.223434457089, 
+      "lon": 4.428580885262, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Handelstraat"
     }, 
     {
@@ -391,19 +397,25 @@
       "street": "Handelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "005", 
+        "006", 
+        "007", 
+        "008"
       ], 
       "hnrlbls": [
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.223381118495, 
-      "lon": 4.428654103943, 
+      "lat": 51.223350159659, 
+      "lon": 4.428729784962, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Handelstraat"
     }, 
     {
@@ -447,8 +459,8 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.223437122815, 
-      "lon": 4.428641007789, 
+      "lat": 51.223443775752, 
+      "lon": 4.428638010479, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -459,8 +471,8 @@
         "30A"
       ], 
       "housenumber": "30A", 
-      "lat": 51.22344465559, 
-      "lon": 4.428675085053, 
+      "lat": 51.223451309556, 
+      "lon": 4.428670083779, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1245,12 +1257,18 @@
       "street": "Handelstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.223078352728, 
-      "lon": 4.427666047699, 
+      "lat": 51.223125781897, 
+      "lon": 4.427724509321, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 

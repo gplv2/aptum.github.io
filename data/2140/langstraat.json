@@ -238,6 +238,11 @@
       "street": "Langstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "122"
       ], 
@@ -322,10 +327,6 @@
       "street": "Langstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "131"
       ], 
@@ -1842,13 +1843,22 @@
       "street": "Langstraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
-        "80"
+        "80-80A"
       ], 
       "housenumber": "80", 
+      "lat": 51.212331991463, 
+      "lon": 4.432482015586, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Langstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "80-80A"
+      ], 
+      "housenumber": "80A", 
       "lat": 51.212331991463, 
       "lon": 4.432482015586, 
       "municipality": "Antwerpen", 

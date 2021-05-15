@@ -424,6 +424,9 @@
       "street": "Sint-Jacobsmarkt"
     }, 
     {
+      "apptnrs": [
+        "201"
+      ], 
       "hnrlbls": [
         "43"
       ], 
@@ -449,7 +452,7 @@
     }, 
     {
       "hnrlbls": [
-        "45"
+        "45-47"
       ], 
       "housenumber": "45", 
       "lat": 51.220351041497, 
@@ -489,14 +492,14 @@
         "406"
       ], 
       "hnrlbls": [
-        "47"
+        "45-47"
       ], 
       "housenumber": "47", 
-      "lat": 51.220289101295, 
-      "lon": 4.41296779916, 
+      "lat": 51.220351041497, 
+      "lon": 4.413177116541, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
@@ -929,18 +932,6 @@
       "street": "Sint-Jacobsmarkt"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
       "hnrlbls": [
         "77-79"
       ], 
@@ -1248,8 +1239,12 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
         "301", 
-        "401"
+        "401", 
+        "501"
       ], 
       "hnrlbls": [
         "97"

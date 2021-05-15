@@ -321,8 +321,8 @@
         "143"
       ], 
       "housenumber": "143", 
-      "lat": 50.766255889639, 
-      "lon": 4.451202289024, 
+      "lat": 50.766273238246, 
+      "lon": 4.451204445917, 
       "municipality": "Hoeilaart", 
       "pcode": "1560", 
       "source": "afgeleidVanGebouw", 
@@ -432,8 +432,8 @@
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 50.767935684427, 
-      "lon": 4.46738315152, 
+      "lat": 50.767944768946, 
+      "lon": 4.467377358686, 
       "municipality": "Hoeilaart", 
       "pcode": "1560", 
       "source": "afgeleidVanGebouw", 
@@ -521,7 +521,8 @@
     {
       "busnrs": [
         "01", 
-        "10"
+        "10", 
+        "20"
       ], 
       "hnrlbls": [
         "22A"
@@ -611,8 +612,8 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 50.768281501061, 
-      "lon": 4.467615370111, 
+      "lat": 50.768269456441, 
+      "lon": 4.467613501806, 
       "municipality": "Hoeilaart", 
       "pcode": "1560", 
       "source": "afgeleidVanGebouw", 
@@ -668,6 +669,18 @@
     }, 
     {
       "hnrlbls": [
+        "30A"
+      ], 
+      "housenumber": "30A", 
+      "lat": 50.76818471558, 
+      "lon": 4.466191077602, 
+      "municipality": "Hoeilaart", 
+      "pcode": "1560", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Groenendaalsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "31"
       ], 
       "housenumber": "31", 
@@ -703,11 +716,11 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.768600635682, 
-      "lon": 4.466445407582, 
+      "lat": 50.76870480481, 
+      "lon": 4.46700443634, 
       "municipality": "Hoeilaart", 
       "pcode": "1560", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Groenendaalsesteenweg"
     }, 
     {
@@ -763,11 +776,11 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 50.767678855878, 
-      "lon": 4.465123173944, 
+      "lat": 50.767719607971, 
+      "lon": 4.465088527894, 
       "municipality": "Hoeilaart", 
       "pcode": "1560", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenendaalsesteenweg"
     }, 
     {
@@ -1630,8 +1643,13 @@
       "street": "Groenendaalsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "103", 
+        "104", 
+        "205", 
+        "206"
       ], 
       "hnrlbls": [
         "99"

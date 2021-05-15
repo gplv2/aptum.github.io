@@ -261,9 +261,10 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "11-13"
@@ -534,22 +535,6 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "33", 
-        "47"
-      ], 
-      "hnrlbls": [
-        "121-129"
-      ], 
-      "housenumber": "121", 
-      "lat": 51.222070978369, 
-      "lon": 4.421957051445, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
       "apptnrs": [
         "001", 
         "002", 
@@ -571,18 +556,6 @@
     }, 
     {
       "hnrlbls": [
-        "121-129"
-      ], 
-      "housenumber": "123", 
-      "lat": 51.222070978369, 
-      "lon": 4.421957051445, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
-      "hnrlbls": [
         "124"
       ], 
       "housenumber": "124", 
@@ -595,35 +568,11 @@
     }, 
     {
       "hnrlbls": [
-        "121-129"
-      ], 
-      "housenumber": "125", 
-      "lat": 51.222070978369, 
-      "lon": 4.421957051445, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
-      "hnrlbls": [
         "126"
       ], 
       "housenumber": "126", 
       "lat": 51.222306900327, 
       "lon": 4.422400333653, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "121-129"
-      ], 
-      "housenumber": "127", 
-      "lat": 51.222070978369, 
-      "lon": 4.421957051445, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -648,79 +597,64 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "20", 
-        "21", 
-        "22", 
-        "23", 
-        "24", 
-        "25", 
-        "26", 
-        "27", 
-        "28", 
-        "29", 
-        "3", 
-        "30", 
-        "31", 
-        "32", 
-        "33", 
-        "34", 
-        "35", 
-        "36", 
-        "37", 
-        "38", 
-        "39", 
-        "4", 
-        "40", 
-        "41", 
-        "42", 
-        "43", 
-        "44", 
-        "45", 
-        "46", 
-        "47", 
-        "48", 
-        "49", 
-        "5", 
-        "50", 
-        "51", 
-        "52", 
-        "53", 
-        "54", 
-        "55", 
-        "56", 
-        "57", 
-        "58", 
-        "59", 
-        "6", 
-        "60", 
-        "61", 
-        "62", 
-        "63", 
-        "64", 
-        "65", 
-        "66", 
-        "67", 
-        "68", 
-        "69", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "205", 
+        "206", 
+        "207", 
+        "208", 
+        "209", 
+        "210", 
+        "211", 
+        "212", 
+        "213", 
+        "214", 
+        "215", 
+        "216", 
+        "217", 
+        "218", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "305", 
+        "306", 
+        "307", 
+        "308", 
+        "309", 
+        "310", 
+        "311", 
+        "312", 
+        "313", 
+        "314", 
+        "315", 
+        "316", 
+        "317", 
+        "318", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "405", 
+        "406", 
+        "407", 
+        "408", 
+        "409", 
+        "410", 
+        "411", 
+        "412", 
+        "413", 
+        "414", 
+        "415", 
+        "416", 
+        "417", 
+        "418"
       ], 
       "hnrlbls": [
-        "121-129"
+        "129"
       ], 
       "housenumber": "129", 
       "lat": 51.222070978369, 
@@ -821,18 +755,15 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.219075992786, 
-      "lon": 4.423818251276, 
+      "lat": 51.219086964209, 
+      "lon": 4.42361545305, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -871,26 +802,26 @@
     }, 
     {
       "hnrlbls": [
-        "145-147"
+        "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.222706301478, 
-      "lon": 4.42150775879, 
+      "lat": 51.22269829095, 
+      "lon": 4.421730186611, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
       "hnrlbls": [
-        "145-147"
+        "147"
       ], 
       "housenumber": "147", 
-      "lat": 51.222706301478, 
-      "lon": 4.42150775879, 
+      "lat": 51.222764364163, 
+      "lon": 4.42171122524, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -909,6 +840,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dambruggestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "14A"
+      ], 
+      "housenumber": "14A", 
+      "lat": 51.219064310641, 
+      "lon": 4.423621437402, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -946,9 +889,15 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "151"
@@ -1671,11 +1620,11 @@
     }, 
     {
       "hnrlbls": [
-        "183-185"
+        "59-185"
       ], 
       "housenumber": "185", 
-      "lat": 51.224917905766, 
-      "lon": 4.421675769952, 
+      "lat": 51.224909611595, 
+      "lon": 4.421730585004, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -2545,12 +2494,29 @@
       "street": "Dambruggestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "240"
       ], 
       "housenumber": "240", 
       "lat": 51.225281198474, 
       "lon": 4.422108775811, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Dambruggestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "240A"
+      ], 
+      "housenumber": "240A", 
+      "lat": 51.225284683842, 
+      "lon": 4.422152725765, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -3155,15 +3121,22 @@
       "street": "Dambruggestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
-        "283-285"
+        "283"
       ], 
       "housenumber": "283", 
-      "lat": 51.227799073632, 
-      "lon": 4.421596340446, 
+      "lat": 51.227870295197, 
+      "lon": 4.421720250646, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -3173,18 +3146,6 @@
       "housenumber": "284", 
       "lat": 51.226971560061, 
       "lon": 4.42228609605, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "283-285"
-      ], 
-      "housenumber": "285", 
-      "lat": 51.227799073632, 
-      "lon": 4.421596340446, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -3219,6 +3180,10 @@
       "street": "Dambruggestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "288"
       ], 
@@ -3330,10 +3295,7 @@
       "apptnrs": [
         "001", 
         "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "296"
@@ -3377,8 +3339,10 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "299"
@@ -3389,18 +3353,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "299A"
-      ], 
-      "housenumber": "299A", 
-      "lat": 51.228169902124, 
-      "lon": 4.421665623922, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -3877,20 +3829,20 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "33-35"
+        "33"
       ], 
       "housenumber": "33", 
       "lat": 51.219832316562, 
@@ -4034,10 +3986,21 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "hnrlbls": [
+        "33A"
+      ], 
+      "housenumber": "33A", 
+      "lat": 51.21981042698, 
+      "lon": 4.423259493198, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Dambruggestraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "301"
       ], 
       "hnrlbls": [
         "34"
@@ -4197,8 +4160,8 @@
         "347"
       ], 
       "housenumber": "347", 
-      "lat": 51.229691703839, 
-      "lon": 4.420905763548, 
+      "lat": 51.229690623638, 
+      "lon": 4.420909341319, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -4218,14 +4181,26 @@
     }, 
     {
       "hnrlbls": [
-        "33-35"
+        "34A"
       ], 
-      "housenumber": "35", 
-      "lat": 51.219832316562, 
-      "lon": 4.423157038347, 
+      "housenumber": "34A", 
+      "lat": 51.219807461401, 
+      "lon": 4.423450424419, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Dambruggestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "35"
+      ], 
+      "housenumber": "35", 
+      "lat": 51.219862024066, 
+      "lon": 4.42325153902, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -4299,11 +4274,11 @@
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.219862652937, 
-      "lon": 4.423635986012, 
+      "lat": 51.219884961153, 
+      "lon": 4.423599800782, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -4549,14 +4524,14 @@
     }, 
     {
       "hnrlbls": [
-        "5-5A"
+        "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.218981399582, 
-      "lon": 4.423319054494, 
+      "lat": 51.218951604224, 
+      "lon": 4.423412624148, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dambruggestraat"
     }, 
     {
@@ -4669,9 +4644,6 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "56"
       ], 
@@ -4726,8 +4698,10 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "59"
@@ -4741,14 +4715,8 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
-        "5-5A"
+        "5A"
       ], 
       "housenumber": "5A", 
       "lat": 51.218981399582, 
@@ -4777,22 +4745,6 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "15", 
-        "16", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "9"
-      ], 
       "hnrlbls": [
         "60"
       ], 
@@ -4940,7 +4892,7 @@
         "401"
       ], 
       "hnrlbls": [
-        "7-7A"
+        "7"
       ], 
       "housenumber": "7", 
       "lat": 51.21903550153, 
@@ -4951,6 +4903,13 @@
       "street": "Dambruggestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "71"
       ], 
@@ -5053,18 +5012,6 @@
       "housenumber": "79", 
       "lat": 51.220762076869, 
       "lon": 4.42276738551, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dambruggestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "7-7A"
-      ], 
-      "housenumber": "7A", 
-      "lat": 51.21903550153, 
-      "lon": 4.423336580117, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -5335,11 +5282,11 @@
       "street": "Dambruggestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "96"

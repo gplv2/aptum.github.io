@@ -64,15 +64,19 @@
       "street": "Schietbaanstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.227475455962, 
-      "lon": 2.944048650076, 
+      "lat": 51.22745729794, 
+      "lon": 2.944093590341, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schietbaanstraat"
     }, 
     {
@@ -146,8 +150,8 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.227732612673, 
-      "lon": 2.944298518672, 
+      "lat": 51.227768845633, 
+      "lon": 2.944216658371, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -263,34 +267,34 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "1"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 51.228337961271, 
-      "lon": 2.944847889164, 
+      "lat": 51.228306231864, 
+      "lon": 2.944923026104, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schietbaanstraat"
     }, 
     {
       "busnrs": [
-        "0101", 
-        "1"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.228377855089, 
-      "lon": 2.944898359884, 
+      "lat": 51.228358728009, 
+      "lon": 2.944967384842, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schietbaanstraat"
     }, 
     {
@@ -300,17 +304,19 @@
         "0101", 
         "0102", 
         "0201", 
-        "0202"
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.228615518977, 
-      "lon": 2.945194508277, 
+      "lat": 51.228601954703, 
+      "lon": 2.945225277056, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schietbaanstraat"
     }, 
     {
@@ -719,8 +725,8 @@
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 51.232023754565, 
-      "lon": 2.951382374682, 
+      "lat": 51.232025033979, 
+      "lon": 2.951376608075, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanPerceel", 

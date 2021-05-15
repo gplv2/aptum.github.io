@@ -422,18 +422,35 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
-      "busnrs": [
-        "13"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.243739015051, 
-      "lon": 4.447863761181, 
+      "lat": 51.243490212576, 
+      "lon": 4.448005821385, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Bartholomeusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "134A"
+      ], 
+      "housenumber": "134A", 
+      "lat": 51.243508415453, 
+      "lon": 4.448070007248, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
@@ -449,15 +466,22 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "136"
       ], 
       "housenumber": "136", 
-      "lat": 51.243599773171, 
-      "lon": 4.448148925518, 
+      "lat": 51.243554231646, 
+      "lon": 4.448238491993, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
@@ -730,10 +754,6 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "170-172"
       ], 
@@ -1111,10 +1131,11 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "5"
@@ -1378,9 +1399,11 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "7"

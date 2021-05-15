@@ -296,24 +296,23 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0101", 
         "0201", 
         "0301", 
         "0401", 
         "0501", 
-        "0601", 
-        "3", 
-        "4", 
-        "6"
+        "0601"
       ], 
       "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.231550783979, 
-      "lon": 2.915318173171, 
+      "lat": 51.231472064698, 
+      "lon": 2.915386781637, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Adolf Buylstraat"
     }, 
     {
@@ -493,9 +492,7 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "0301", 
-        "3"
+        "0101"
       ], 
       "hnrlbls": [
         "40"
@@ -545,6 +542,9 @@
       "street": "Adolf Buylstraat"
     }, 
     {
+      "busnrs": [
+        "0301"
+      ], 
       "hnrlbls": [
         "43"
       ], 
@@ -628,7 +628,7 @@
     }, 
     {
       "busnrs": [
-        "0101"
+        "0201"
       ], 
       "hnrlbls": [
         "45"
@@ -758,6 +758,11 @@
       "street": "Adolf Buylstraat"
     }, 
     {
+      "apptnrs": [
+        "0201", 
+        "0301", 
+        "0401"
+      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -771,7 +776,6 @@
     }, 
     {
       "busnrs": [
-        "0101", 
         "0102", 
         "0201", 
         "0202", 

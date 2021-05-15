@@ -29,8 +29,7 @@
         "101", 
         "201", 
         "301", 
-        "401", 
-        "501"
+        "401"
       ], 
       "hnrlbls": [
         "11"
@@ -91,6 +90,11 @@
       "street": "Gemeentestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -210,15 +214,31 @@
       "street": "Gemeentestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.219348486053, 
-      "lon": 4.419740572079, 
+      "lat": 51.21939956499, 
+      "lon": 4.419683663658, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Gemeentestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "21A"
+      ], 
+      "housenumber": "21A", 
+      "lat": 51.219317775021, 
+      "lon": 4.419673554148, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gemeentestraat"
     }, 
     {

@@ -802,6 +802,10 @@
       "street": "Blankenbergse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "162"
       ], 
@@ -1217,13 +1221,8 @@
       "street": "Blankenbergse Steenweg"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "201", 
-        "301"
-      ], 
       "hnrlbls": [
-        "195"
+        "195-199"
       ], 
       "housenumber": "195", 
       "lat": 51.22792734663, 
@@ -1262,20 +1261,19 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "301"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
-        "199"
+        "195-199"
       ], 
       "housenumber": "199", 
-      "lat": 51.227980968846, 
-      "lon": 3.205993078402, 
+      "lat": 51.22792734663, 
+      "lon": 3.205961056029, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "afgeleidVanGebouw", 
       "street": "Blankenbergse Steenweg"
     }, 
     {
@@ -1284,7 +1282,7 @@
         "201"
       ], 
       "hnrlbls": [
-        "2-4"
+        "2-2"
       ], 
       "housenumber": "2", 
       "lat": 51.2197667299, 
@@ -2011,8 +2009,20 @@
         "255"
       ], 
       "housenumber": "255", 
-      "lat": 51.230359538338, 
-      "lon": 3.205202422298, 
+      "lat": 51.230325629654, 
+      "lon": 3.20520054778, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Blankenbergse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "255A"
+      ], 
+      "housenumber": "255A", 
+      "lat": 51.230376120251, 
+      "lon": 3.205160916136, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -2713,18 +2723,6 @@
     }, 
     {
       "hnrlbls": [
-        "326"
-      ], 
-      "housenumber": "326", 
-      "lat": 51.237033020607, 
-      "lon": 3.205420698946, 
-      "municipality": "Brugge", 
-      "pcode": "8000", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Blankenbergse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
         "327"
       ], 
       "housenumber": "327", 
@@ -3355,12 +3353,24 @@
       "street": "Blankenbergse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "2-4"
+        "4-8"
       ], 
       "housenumber": "4", 
-      "lat": 51.2197667299, 
-      "lon": 3.209582368565, 
+      "lat": 51.219990821414, 
+      "lon": 3.209057891148, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -3677,8 +3687,8 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.221712157816, 
-      "lon": 3.208135140948, 
+      "lat": 51.221661016015, 
+      "lon": 3.208062689679, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -3802,16 +3812,21 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "2", 
-        "201"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "6"
+        "4-8"
       ], 
       "housenumber": "6", 
-      "lat": 51.220064246075, 
-      "lon": 3.209340214125, 
+      "lat": 51.219990821414, 
+      "lon": 3.209057891148, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -4083,12 +4098,20 @@
       "street": "Blankenbergse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "8"
+        "4-8"
       ], 
       "housenumber": "8", 
-      "lat": 51.220154352565, 
-      "lon": 3.209169203373, 
+      "lat": 51.219990821414, 
+      "lon": 3.209057891148, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 

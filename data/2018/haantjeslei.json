@@ -406,8 +406,10 @@
       "street": "Haantjeslei"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "122"
@@ -1082,8 +1084,9 @@
       "street": "Haantjeslei"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "16"
@@ -1257,6 +1260,11 @@
       "street": "Haantjeslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -1717,9 +1725,11 @@
       "street": "Haantjeslei"
     }, 
     {
-      "busnrs": [
-        "4", 
-        "5"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "211"
@@ -1870,6 +1880,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Haantjeslei"
+    }, 
+    {
+      "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.203727852078, 
+      "lon": 4.397533969664, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Haantjeslei"
     }, 
     {
@@ -2860,11 +2882,10 @@
     }, 
     {
       "apptnrs": [
-        "3.0"
-      ], 
-      "busnrs": [
-        "1", 
-        "3"
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "91"

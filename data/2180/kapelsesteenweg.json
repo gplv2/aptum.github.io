@@ -502,13 +502,14 @@
       "street": "Kapelsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
         "101", 
         "102", 
         "201", 
-        "3", 
-        "5"
+        "202"
       ], 
       "hnrlbls": [
         "195"
@@ -519,18 +520,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kapelsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "197"
-      ], 
-      "housenumber": "197", 
-      "lat": 51.275201799703, 
-      "lon": 4.455817647503, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Kapelsesteenweg"
     }, 
     {
@@ -1366,6 +1355,10 @@
       "street": "Kapelsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "341"
       ], 
@@ -3331,6 +3324,18 @@
       "housenumber": "77", 
       "lat": 51.271373700754, 
       "lon": 4.458592944426, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kapelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "77A"
+      ], 
+      "housenumber": "77A", 
+      "lat": 51.27144603389, 
+      "lon": 4.458504103033, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

@@ -102,19 +102,20 @@
       "street": "Verbondstraat"
     }, 
     {
-      "busnrs": [
-        "21", 
-        "31"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.207939544461, 
-      "lon": 4.39832764955, 
+      "lat": 51.20794035353, 
+      "lon": 4.398327220796, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Verbondstraat"
     }, 
     {
@@ -176,10 +177,11 @@
       "street": "Verbondstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "114"
@@ -193,11 +195,10 @@
       "street": "Verbondstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "116"
@@ -208,6 +209,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Verbondstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "116A"
+      ], 
+      "housenumber": "116A", 
+      "lat": 51.208029771177, 
+      "lon": 4.398042236944, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Verbondstraat"
     }, 
     {
@@ -806,6 +819,11 @@
       "street": "Verbondstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "55"
       ], 
@@ -1147,6 +1165,12 @@
       "street": "Verbondstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "8"
       ], 

@@ -956,11 +956,11 @@
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 51.075964135068, 
-      "lon": 4.285516267914, 
+      "lat": 51.075900840883, 
+      "lon": 4.285498400772, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2870", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "G. Gezellelaan"
     }, 
     {
@@ -1079,11 +1079,11 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 51.075826071215, 
-      "lon": 4.285909762306, 
+      "lat": 51.07589214423, 
+      "lon": 4.285916638032, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2870", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "G. Gezellelaan"
     }, 
     {
@@ -1214,8 +1214,8 @@
         "69"
       ], 
       "housenumber": "69", 
-      "lat": 51.07572793498, 
-      "lon": 4.286459428658, 
+      "lat": 51.075751489852, 
+      "lon": 4.286465237804, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2870", 
       "source": "afgeleidVanGebouw", 
@@ -1282,12 +1282,19 @@
       "street": "G. Gezellelaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "101", 
+        "102", 
+        "2", 
+        "201"
+      ], 
       "hnrlbls": [
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.075357058154, 
-      "lon": 4.286855890833, 
+      "lat": 51.075356427852, 
+      "lon": 4.286854322364, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2870", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1305,8 +1312,8 @@
         "74A"
       ], 
       "housenumber": "74A", 
-      "lat": 51.075293740896, 
-      "lon": 4.287065465747, 
+      "lat": 51.075314139049, 
+      "lon": 4.287055870372, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2870", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1426,41 +1433,27 @@
         "101", 
         "102", 
         "103", 
+        "104", 
+        "105", 
         "2", 
         "201", 
         "202", 
         "203", 
+        "204", 
+        "205", 
         "3", 
         "301", 
         "302", 
-        "303"
+        "303", 
+        "4", 
+        "5"
       ], 
       "hnrlbls": [
-        "82A"
+        "82"
       ], 
-      "housenumber": "82A", 
-      "lat": 51.075001045635, 
-      "lon": 4.288093029494, 
-      "municipality": "Puurs-Sint-Amands", 
-      "pcode": "2870", 
-      "source": "afgeleidVanGebouw", 
-      "street": "G. Gezellelaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "2", 
-        "201", 
-        "202"
-      ], 
-      "hnrlbls": [
-        "82B"
-      ], 
-      "housenumber": "82B", 
-      "lat": 51.074948067904, 
-      "lon": 4.28830928976, 
+      "housenumber": "82", 
+      "lat": 51.074972084349, 
+      "lon": 4.288200379134, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2870", 
       "source": "afgeleidVanGebouw", 

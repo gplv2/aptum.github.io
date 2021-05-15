@@ -131,6 +131,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -338,6 +339,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -365,23 +368,24 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301", 
         "0401", 
-        "1", 
-        "2", 
-        "3", 
-        "5", 
-        "7", 
-        "8"
+        "0501", 
+        "0601", 
+        "0701"
       ], 
       "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.227415677917, 
-      "lon": 2.91272776109, 
+      "lat": 51.227449733427, 
+      "lon": 2.912814037942, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leon Spilliaertstraat"
     }, 
     {
@@ -530,10 +534,6 @@
       "street": "Leon Spilliaertstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "6"
       ], 
@@ -546,11 +546,6 @@
       "street": "Leon Spilliaertstraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "61"
       ], 
@@ -626,7 +621,7 @@
       "lon": 2.91347682384, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Leon Spilliaertstraat"
     }, 
     {
@@ -655,7 +650,7 @@
       "lon": 2.91351622939, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Leon Spilliaertstraat"
     }, 
     {

@@ -116,7 +116,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "201", 
         "301"
@@ -273,15 +272,19 @@
       "street": "Lange Van Bloerstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "118"
       ], 
       "housenumber": "118", 
-      "lat": 51.220407714866, 
-      "lon": 4.434909659625, 
+      "lat": 51.220460449804, 
+      "lon": 4.434957254891, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Van Bloerstraat"
     }, 
     {
@@ -612,11 +615,11 @@
       "street": "Lange Van Bloerstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "139-141"

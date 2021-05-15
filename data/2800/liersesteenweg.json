@@ -797,15 +797,19 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 51.038768588499, 
-      "lon": 4.480449820063, 
+      "lat": 51.038768318285, 
+      "lon": 4.480450389718, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2001,8 +2005,8 @@
         "259"
       ], 
       "housenumber": "259", 
-      "lat": 51.040344008213, 
-      "lon": 4.478252011269, 
+      "lat": 51.040340427299, 
+      "lon": 4.478236318946, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2017,8 +2021,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.036135810422, 
-      "lon": 4.48230871757, 
+      "lat": 51.036148181738, 
+      "lon": 4.48234324924, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2074,8 +2078,8 @@
         "263"
       ], 
       "housenumber": "263", 
-      "lat": 51.040418245069, 
-      "lon": 4.478168918661, 
+      "lat": 51.040412863019, 
+      "lon": 4.47815678661, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -2654,26 +2658,26 @@
     }, 
     {
       "hnrlbls": [
-        "311-311A"
+        "311"
       ], 
       "housenumber": "311", 
-      "lat": 51.04186586852, 
-      "lon": 4.476968617021, 
+      "lat": 51.041861891487, 
+      "lon": 4.476992276959, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
       "hnrlbls": [
-        "311-311A"
+        "311A"
       ], 
       "housenumber": "311A", 
-      "lat": 51.04186586852, 
-      "lon": 4.476968617021, 
+      "lat": 51.04188768335, 
+      "lon": 4.476999323671, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2690,14 +2694,14 @@
     }, 
     {
       "hnrlbls": [
-        "313-315"
+        "313"
       ], 
       "housenumber": "313", 
-      "lat": 51.04190551077, 
-      "lon": 4.476967711153, 
+      "lat": 51.041939284613, 
+      "lon": 4.476994453259, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2705,11 +2709,11 @@
         "313A"
       ], 
       "housenumber": "313A", 
-      "lat": 51.041943448808, 
-      "lon": 4.476962808917, 
+      "lat": 51.041965710317, 
+      "lon": 4.476996510957, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2726,14 +2730,14 @@
     }, 
     {
       "hnrlbls": [
-        "313-315"
+        "315"
       ], 
       "housenumber": "315", 
-      "lat": 51.04190551077, 
-      "lon": 4.476967711153, 
+      "lat": 51.042003556356, 
+      "lon": 4.476993889899, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2741,11 +2745,11 @@
         "315A"
       ], 
       "housenumber": "315A", 
-      "lat": 51.041943713994, 
-      "lon": 4.476967657449, 
+      "lat": 51.042034927177, 
+      "lon": 4.476994675833, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2762,26 +2766,26 @@
     }, 
     {
       "hnrlbls": [
-        "317-317A"
+        "317"
       ], 
       "housenumber": "317", 
-      "lat": 51.042022729614, 
-      "lon": 4.476964989565, 
+      "lat": 51.042091642651, 
+      "lon": 4.477000083507, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
       "hnrlbls": [
-        "317-317A"
+        "317A"
       ], 
       "housenumber": "317A", 
-      "lat": 51.042022729614, 
-      "lon": 4.476964989565, 
+      "lat": 51.042121847411, 
+      "lon": 4.476998157594, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2805,11 +2809,11 @@
         "319"
       ], 
       "housenumber": "319", 
-      "lat": 51.042251780873, 
-      "lon": 4.476854732614, 
+      "lat": 51.042286717899, 
+      "lon": 4.476984567781, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2817,11 +2821,11 @@
         "319A"
       ], 
       "housenumber": "319A", 
-      "lat": 51.042164308937, 
-      "lon": 4.476961896878, 
+      "lat": 51.042323211238, 
+      "lon": 4.476986648916, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3069,11 +3073,11 @@
         "321"
       ], 
       "housenumber": "321", 
-      "lat": 51.042314710981, 
-      "lon": 4.47684689401, 
+      "lat": 51.042363474402, 
+      "lon": 4.47699472748, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3081,11 +3085,11 @@
         "321A"
       ], 
       "housenumber": "321A", 
-      "lat": 51.042305798495, 
-      "lon": 4.476958661376, 
+      "lat": 51.042399969586, 
+      "lon": 4.47699481241, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3093,11 +3097,11 @@
         "323"
       ], 
       "housenumber": "323", 
-      "lat": 51.042468235069, 
-      "lon": 4.476855235692, 
+      "lat": 51.042442755196, 
+      "lon": 4.476996908201, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3105,11 +3109,11 @@
         "323A"
       ], 
       "housenumber": "323A", 
-      "lat": 51.042462659697, 
-      "lon": 4.476954891266, 
+      "lat": 51.04248051068, 
+      "lon": 4.476994999843, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3117,11 +3121,11 @@
         "325"
       ], 
       "housenumber": "325", 
-      "lat": 51.042543764468, 
-      "lon": 4.476831456527, 
+      "lat": 51.042525833505, 
+      "lon": 4.476975143067, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3129,11 +3133,11 @@
         "325A"
       ], 
       "housenumber": "325A", 
-      "lat": 51.042540865637, 
-      "lon": 4.476952934385, 
+      "lat": 51.042558547786, 
+      "lon": 4.476981207864, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3156,11 +3160,11 @@
         "327"
       ], 
       "housenumber": "327", 
-      "lat": 51.04261927174, 
-      "lon": 4.476831631982, 
+      "lat": 51.042616255333, 
+      "lon": 4.476983053196, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3168,8 +3172,8 @@
         "327A"
       ], 
       "housenumber": "327A", 
-      "lat": 51.042618528546, 
-      "lon": 4.476954968692, 
+      "lat": 51.04263764629, 
+      "lon": 4.476986097316, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3192,11 +3196,11 @@
         "329"
       ], 
       "housenumber": "329", 
-      "lat": 51.042694786385, 
-      "lon": 4.476823822526, 
+      "lat": 51.042697421956, 
+      "lon": 4.47698723453, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3204,18 +3208,14 @@
         "329A"
       ], 
       "housenumber": "329A", 
-      "lat": 51.042694583409, 
-      "lon": 4.477043407605, 
+      "lat": 51.042717556305, 
+      "lon": 4.4769882795, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "33"
       ], 
@@ -3244,11 +3244,11 @@
         "331"
       ], 
       "housenumber": "331", 
-      "lat": 51.042933896415, 
-      "lon": 4.476820385623, 
+      "lat": 51.04289626145, 
+      "lon": 4.476983704754, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3256,11 +3256,11 @@
         "331A"
       ], 
       "housenumber": "331A", 
-      "lat": 51.042938749425, 
-      "lon": 4.477016028682, 
+      "lat": 51.04291576657, 
+      "lon": 4.476984748262, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3268,11 +3268,11 @@
         "333"
       ], 
       "housenumber": "333", 
-      "lat": 51.043009396304, 
-      "lon": 4.476828546027, 
+      "lat": 51.042974286545, 
+      "lon": 4.476982888193, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3280,8 +3280,8 @@
         "333A"
       ], 
       "housenumber": "333A", 
-      "lat": 51.042975849738, 
-      "lon": 4.476944963189, 
+      "lat": 51.042993791665, 
+      "lon": 4.476983931703, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3309,11 +3309,11 @@
         "335"
       ], 
       "housenumber": "335", 
-      "lat": 51.043079873434, 
-      "lon": 4.476824717294, 
+      "lat": 51.04305294548, 
+      "lon": 4.476977082485, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3321,11 +3321,11 @@
         "335A"
       ], 
       "housenumber": "335A", 
-      "lat": 51.043054863088, 
-      "lon": 4.476944719217, 
+      "lat": 51.04307244783, 
+      "lon": 4.47698112036, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3351,11 +3351,11 @@
         "337"
       ], 
       "housenumber": "337", 
-      "lat": 51.043157904974, 
-      "lon": 4.476816913597, 
+      "lat": 51.043130338575, 
+      "lon": 4.476979258816, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3363,11 +3363,11 @@
         "337A"
       ], 
       "housenumber": "337A", 
-      "lat": 51.043134152037, 
-      "lon": 4.476938059365, 
+      "lat": 51.043154248284, 
+      "lon": 4.476980312577, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3387,11 +3387,11 @@
         "339"
       ], 
       "housenumber": "339", 
-      "lat": 51.043235932826, 
-      "lon": 4.476813102377, 
+      "lat": 51.043212141795, 
+      "lon": 4.476975456653, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3399,8 +3399,8 @@
         "339A"
       ], 
       "housenumber": "339A", 
-      "lat": 51.043211188604, 
-      "lon": 4.476936955245, 
+      "lat": 51.043231643222, 
+      "lon": 4.476980492667, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3411,11 +3411,11 @@
         "341"
       ], 
       "housenumber": "341", 
-      "lat": 51.04331394593, 
-      "lon": 4.47682526118, 
+      "lat": 51.043289533963, 
+      "lon": 4.476978631116, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3423,8 +3423,8 @@
         "341A"
       ], 
       "housenumber": "341A", 
-      "lat": 51.043291012009, 
-      "lon": 4.476935572424, 
+      "lat": 51.043314071974, 
+      "lon": 4.476980684471, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3450,11 +3450,11 @@
         "343"
       ], 
       "housenumber": "343", 
-      "lat": 51.043555594936, 
-      "lon": 4.47679787491, 
+      "lat": 51.043575213213, 
+      "lon": 4.476968316373, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3462,11 +3462,11 @@
         "343A"
       ], 
       "housenumber": "343A", 
-      "lat": 51.043571922758, 
-      "lon": 4.476929951821, 
+      "lat": 51.043595974937, 
+      "lon": 4.476971359084, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3486,11 +3486,11 @@
         "345"
       ], 
       "housenumber": "345", 
-      "lat": 51.043638663964, 
-      "lon": 4.476786090246, 
+      "lat": 51.043648202628, 
+      "lon": 4.476969484331, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3498,11 +3498,11 @@
         "345A"
       ], 
       "housenumber": "345A", 
-      "lat": 51.043649138697, 
-      "lon": 4.476929275867, 
+      "lat": 51.043667078516, 
+      "lon": 4.476970526386, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3522,11 +3522,11 @@
         "347"
       ], 
       "housenumber": "347", 
-      "lat": 51.043711657986, 
-      "lon": 4.476782267243, 
+      "lat": 51.043728742765, 
+      "lon": 4.476970669861, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3534,11 +3534,11 @@
         "347A"
       ], 
       "housenumber": "347A", 
-      "lat": 51.043728964726, 
-      "lon": 4.476925041203, 
+      "lat": 51.043748249726, 
+      "lon": 4.47696971711, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3558,11 +3558,11 @@
         "349"
       ], 
       "housenumber": "349", 
-      "lat": 51.043784648321, 
-      "lon": 4.476782436777, 
+      "lat": 51.043809911204, 
+      "lon": 4.476972854998, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3570,11 +3570,11 @@
         "349A"
       ], 
       "housenumber": "349A", 
-      "lat": 51.043786966023, 
-      "lon": 4.476998040278, 
+      "lat": 51.043828786168, 
+      "lon": 4.476974895196, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -3850,8 +3850,8 @@
         "378"
       ], 
       "housenumber": "378", 
-      "lat": 51.04623367343, 
-      "lon": 4.478830568094, 
+      "lat": 51.046228087407, 
+      "lon": 4.478844244358, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5322,8 +5322,8 @@
         "485"
       ], 
       "housenumber": "485", 
-      "lat": 51.05231631636, 
-      "lon": 4.480168026141, 
+      "lat": 51.052314413483, 
+      "lon": 4.480183994724, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5334,8 +5334,8 @@
         "487"
       ], 
       "housenumber": "487", 
-      "lat": 51.05237361737, 
-      "lon": 4.480124522443, 
+      "lat": 51.052373382291, 
+      "lon": 4.480088154413, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5382,8 +5382,8 @@
         "493"
       ], 
       "housenumber": "493", 
-      "lat": 51.052777891131, 
-      "lon": 4.48017626278, 
+      "lat": 51.052778321574, 
+      "lon": 4.480196230436, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5609,8 +5609,8 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.036586195356, 
-      "lon": 4.481900214706, 
+      "lat": 51.036596856678, 
+      "lon": 4.481937023552, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5835,8 +5835,8 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.036986924039, 
-      "lon": 4.481714991879, 
+      "lat": 51.03698101594, 
+      "lon": 4.481689457393, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5907,8 +5907,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.03705153353, 
-      "lon": 4.481644005881, 
+      "lat": 51.037056640745, 
+      "lon": 4.481661126775, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 

@@ -140,8 +140,8 @@
         "107D"
       ], 
       "housenumber": "107D", 
-      "lat": 51.025057177339, 
-      "lon": 3.012393518861, 
+      "lat": 51.025045997957, 
+      "lon": 3.012383008142, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "afgeleidVanGebouw", 
@@ -152,8 +152,8 @@
         "107E"
       ], 
       "housenumber": "107E", 
-      "lat": 51.025077995907, 
-      "lon": 3.012265184113, 
+      "lat": 51.025057198219, 
+      "lon": 3.012254809376, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "afgeleidVanGebouw", 
@@ -656,11 +656,11 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.029266582586, 
-      "lon": 3.038954659709, 
+      "lat": 51.029073651775, 
+      "lon": 3.039671984949, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -713,26 +713,14 @@
     }, 
     {
       "hnrlbls": [
-        "144-144A"
+        "144"
       ], 
       "housenumber": "144", 
-      "lat": 51.025516667217, 
-      "lon": 3.009078111479, 
+      "lat": 51.025474272887, 
+      "lon": 3.009066083943, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Handzamestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "144-144A"
-      ], 
-      "housenumber": "144A", 
-      "lat": 51.025516667217, 
-      "lon": 3.009078111479, 
-      "municipality": "Kortemark", 
-      "pcode": "8610", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -856,21 +844,6 @@
       "street": "Handzamestraat"
     }, 
     {
-      "busnrs": [
-        "101"
-      ], 
-      "hnrlbls": [
-        "151"
-      ], 
-      "housenumber": "151", 
-      "lat": 51.025075157833, 
-      "lon": 3.006814985115, 
-      "municipality": "Kortemark", 
-      "pcode": "8610", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Handzamestraat"
-    }, 
-    {
       "hnrlbls": [
         "152"
       ], 
@@ -883,15 +856,25 @@
       "street": "Handzamestraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
       ], 
       "hnrlbls": [
         "153"
       ], 
       "housenumber": "153", 
-      "lat": 51.025072872933, 
-      "lon": 3.006726237792, 
+      "lat": 51.025102303179, 
+      "lon": 3.006744484927, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "manueleAanduidingVanGebouw", 
@@ -966,7 +949,7 @@
     }, 
     {
       "hnrlbls": [
-        "16-18"
+        "16"
       ], 
       "housenumber": "16", 
       "lat": 51.029263780349, 
@@ -1053,8 +1036,8 @@
         "166"
       ], 
       "housenumber": "166", 
-      "lat": 51.025351825517, 
-      "lon": 3.006079035073, 
+      "lat": 51.025338754055, 
+      "lon": 3.006075993887, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "afgeleidVanGebouw", 
@@ -1112,18 +1095,6 @@
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "afgeleidVanGebouw", 
-      "street": "Handzamestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "17-19"
-      ], 
-      "housenumber": "17", 
-      "lat": 51.029199965251, 
-      "lon": 3.039647870982, 
-      "municipality": "Kortemark", 
-      "pcode": "8610", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1203,11 +1174,11 @@
         "176"
       ], 
       "housenumber": "176", 
-      "lat": 51.025208542552, 
-      "lon": 3.006578736718, 
+      "lat": 51.025578358352, 
+      "lon": 3.004950214988, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1227,11 +1198,11 @@
         "178"
       ], 
       "housenumber": "178", 
-      "lat": 51.025740887153, 
-      "lon": 3.004948477051, 
+      "lat": 51.025605878207, 
+      "lon": 3.004834510544, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1248,14 +1219,14 @@
     }, 
     {
       "hnrlbls": [
-        "16-18"
+        "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.029263780349, 
-      "lon": 3.038953313562, 
+      "lat": 51.029384185948, 
+      "lon": 3.038262706991, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1419,11 +1390,11 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.029256499347, 
-      "lon": 3.036749247916, 
+      "lat": 51.029192587425, 
+      "lon": 3.036702449041, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1441,23 +1412,23 @@
     {
       "apptnrs": [
         "0.0", 
-        "2.0", 
-        "3.0"
+        "2.0"
       ], 
       "busnrs": [
         "2", 
+        "3.0", 
         "3B", 
         "D"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.029369607856, 
-      "lon": 3.036161778743, 
+      "lat": 51.029314660751, 
+      "lon": 3.036144522653, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1467,14 +1438,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28A"
       ], 
       "housenumber": "28A", 
-      "lat": 51.029369607856, 
-      "lon": 3.036161778743, 
+      "lat": 51.029331445313, 
+      "lon": 3.035967258187, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1483,7 +1454,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28B-28_2"
       ], 
       "housenumber": "28B", 
       "lat": 51.029369607856, 
@@ -1500,7 +1471,7 @@
         "3"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28B-28_2"
       ], 
       "housenumber": "28C", 
       "lat": 51.029369607856, 
@@ -1512,7 +1483,7 @@
     }, 
     {
       "hnrlbls": [
-        "28-28_2"
+        "28B-28_2"
       ], 
       "housenumber": "28D", 
       "lat": 51.029369607856, 
@@ -1527,7 +1498,7 @@
         "01"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28B-28_2"
       ], 
       "housenumber": "28E", 
       "lat": 51.029369607856, 
@@ -1542,7 +1513,7 @@
         "D"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28B-28_2"
       ], 
       "housenumber": "28_1", 
       "lat": 51.029369607856, 
@@ -1557,7 +1528,7 @@
         "D"
       ], 
       "hnrlbls": [
-        "28-28_2"
+        "28B-28_2"
       ], 
       "housenumber": "28_2", 
       "lat": 51.029369607856, 
@@ -1580,18 +1551,15 @@
       "street": "Handzamestraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "2A"
       ], 
       "housenumber": "2A", 
-      "lat": 51.028678977621, 
-      "lon": 3.041330983938, 
+      "lat": 51.028716907094, 
+      "lon": 3.041178501801, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1599,21 +1567,6 @@
         "2B-2_1"
       ], 
       "housenumber": "2B", 
-      "lat": 51.028742722231, 
-      "lon": 3.041355124969, 
-      "municipality": "Kortemark", 
-      "pcode": "8610", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelKadaster", 
-      "street": "Handzamestraat"
-    }, 
-    {
-      "busnrs": [
-        "A"
-      ], 
-      "hnrlbls": [
-        "2B-2_1"
-      ], 
-      "housenumber": "2_1", 
       "lat": 51.028742722231, 
       "lon": 3.041355124969, 
       "municipality": "Kortemark", 
@@ -1638,11 +1591,11 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.029434259958, 
-      "lon": 3.035177629019, 
+      "lat": 51.029388538791, 
+      "lon": 3.034966786012, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -1661,23 +1614,23 @@
         "9"
       ], 
       "hnrlbls": [
-        "30A-30D"
+        "30A"
       ], 
       "housenumber": "30A", 
       "lat": 51.029455139578, 
       "lon": 3.035386042991, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
       "hnrlbls": [
-        "30A-30D"
+        "30B-30D"
       ], 
       "housenumber": "30B", 
-      "lat": 51.029455139578, 
-      "lon": 3.035386042991, 
+      "lat": 51.029413290093, 
+      "lon": 3.034969217791, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1685,11 +1638,11 @@
     }, 
     {
       "hnrlbls": [
-        "30A-30D"
+        "30B-30D"
       ], 
       "housenumber": "30C", 
-      "lat": 51.029455139578, 
-      "lon": 3.035386042991, 
+      "lat": 51.029413290093, 
+      "lon": 3.034969217791, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1697,11 +1650,11 @@
     }, 
     {
       "hnrlbls": [
-        "30A-30D"
+        "30B-30D"
       ], 
       "housenumber": "30D", 
-      "lat": 51.029455139578, 
-      "lon": 3.035386042991, 
+      "lat": 51.029413290093, 
+      "lon": 3.034969217791, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1724,11 +1677,11 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.029469637736, 
-      "lon": 3.034871948478, 
+      "lat": 51.029400831845, 
+      "lon": 3.034853520234, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Handzamestraat"
     }, 
     {
@@ -2333,18 +2286,6 @@
       "municipality": "Kortemark", 
       "pcode": "8610", 
       "source": "afgeleidVanGebouw", 
-      "street": "Handzamestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "79A"
-      ], 
-      "housenumber": "79A", 
-      "lat": 51.028990295549, 
-      "lon": 3.036232876244, 
-      "municipality": "Kortemark", 
-      "pcode": "8610", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Handzamestraat"
     }, 
     {

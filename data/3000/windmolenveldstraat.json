@@ -136,9 +136,6 @@
         "0005", 
         "0006", 
         "0007", 
-        "0008", 
-        "0009", 
-        "0010", 
         "0101", 
         "0102", 
         "0103", 
@@ -157,8 +154,6 @@
         "0206", 
         "0207", 
         "0208", 
-        "0209", 
-        "0210", 
         "0301", 
         "0302", 
         "0303", 
@@ -218,15 +213,19 @@
       "street": "Windmolenveldstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "2"
+        "2-274"
       ], 
       "housenumber": "2", 
-      "lat": 50.873522262559, 
-      "lon": 4.713320726188, 
+      "lat": 50.873508291051, 
+      "lon": 4.713364098739, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Windmolenveldstraat"
     }, 
     {
@@ -478,21 +477,7 @@
     {
       "busnrs": [
         "0101", 
-        "0102", 
-        "0103", 
-        "0104", 
-        "0105", 
-        "0106", 
-        "0107", 
-        "0201", 
-        "0202", 
-        "0203", 
-        "0204", 
-        "0205", 
-        "0206", 
-        "0301", 
-        "0302", 
-        "0303"
+        "0102"
       ], 
       "hnrlbls": [
         "4"
@@ -575,8 +560,8 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 50.8740453789, 
-      "lon": 4.711753761495, 
+      "lat": 50.874026265296, 
+      "lon": 4.711742113393, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -867,11 +852,11 @@
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 50.874487972343, 
-      "lon": 4.710325697083, 
+      "lat": 50.87447479654, 
+      "lon": 4.710312387765, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Windmolenveldstraat"
     }, 
     {

@@ -162,8 +162,8 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.190117968032, 
-      "lon": 4.379161104244, 
+      "lat": 51.190138645952, 
+      "lon": 4.379114335596, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
@@ -396,8 +396,8 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.190138645952, 
-      "lon": 4.379114335596, 
+      "lat": 51.190117968032, 
+      "lon": 4.379161104244, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
@@ -549,18 +549,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
-      "street": "Abdijstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "140A"
-      ], 
-      "housenumber": "140A", 
-      "lat": 51.18765392762, 
-      "lon": 4.384067190258, 
-      "municipality": "Antwerpen", 
-      "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -901,6 +889,10 @@
       "street": "Abdijstraat"
     }, 
     {
+      "apptnrs": [
+        "11", 
+        "21"
+      ], 
       "hnrlbls": [
         "164A"
       ], 
@@ -1023,10 +1015,6 @@
       "street": "Abdijstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "171-173"
       ], 
@@ -1073,11 +1061,11 @@
         "175"
       ], 
       "housenumber": "175", 
-      "lat": 51.187675520564, 
-      "lon": 4.384571095479, 
+      "lat": 51.187661050296, 
+      "lon": 4.384562365478, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -1228,11 +1216,11 @@
         "188"
       ], 
       "housenumber": "188", 
-      "lat": 51.18679371334, 
-      "lon": 4.386042543463, 
+      "lat": 51.186750931583, 
+      "lon": 4.38601935643, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -1400,6 +1388,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
+      "street": "Abdijstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "199A"
+      ], 
+      "housenumber": "199A", 
+      "lat": 51.187280822919, 
+      "lon": 4.385288106613, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -1772,17 +1772,30 @@
     }, 
     {
       "apptnrs": [
-        "0.1"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "221"
       ], 
       "housenumber": "221", 
-      "lat": 51.186927262676, 
-      "lon": 4.386172464895, 
+      "lat": 51.186887535175, 
+      "lon": 4.386161436281, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Abdijstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "221A"
+      ], 
+      "housenumber": "221A", 
+      "lat": 51.18690012521, 
+      "lon": 4.386121393182, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -1871,6 +1884,12 @@
       "street": "Abdijstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "227"
       ], 
@@ -2035,18 +2054,31 @@
       "street": "Abdijstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
-        "238-240"
+        "238"
       ], 
       "housenumber": "238", 
-      "lat": 51.185827850548, 
-      "lon": 4.388019208917, 
+      "lat": 51.185898499324, 
+      "lon": 4.388024531078, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Abdijstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "238A"
+      ], 
+      "housenumber": "238A", 
+      "lat": 51.185878357275, 
+      "lon": 4.388070576632, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -2074,15 +2106,19 @@
       "street": "Abdijstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
-        "238-240"
+        "240"
       ], 
       "housenumber": "240", 
-      "lat": 51.185827850548, 
-      "lon": 4.388019208917, 
+      "lat": 51.185851292528, 
+      "lon": 4.388125629765, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -2310,9 +2346,10 @@
       "street": "Abdijstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "261"
@@ -2367,40 +2404,25 @@
       "street": "Abdijstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "271"
       ], 
       "housenumber": "271", 
-      "lat": 51.186117015149, 
-      "lon": 4.387993730931, 
+      "lat": 51.186072349333, 
+      "lon": 4.38795180524, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Abdijstraat"
-    }, 
-    {
-      "busnrs": [
-        "3", 
-        "4", 
-        "7"
-      ], 
-      "hnrlbls": [
-        "273"
-      ], 
-      "housenumber": "273", 
-      "lat": 51.186114857932, 
-      "lon": 4.387993586984, 
-      "municipality": "Antwerpen", 
-      "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -2847,18 +2869,20 @@
       "street": "Abdijstraat"
     }, 
     {
-      "busnrs": [
-        "6"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
-        "59-61"
+        "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.189539851673, 
-      "lon": 4.380714487205, 
+      "lat": 51.189424276006, 
+      "lon": 4.380560548857, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -2887,14 +2911,14 @@
     }, 
     {
       "hnrlbls": [
-        "59-61"
+        "61"
       ], 
       "housenumber": "61", 
-      "lat": 51.189539851673, 
-      "lon": 4.380714487205, 
+      "lat": 51.189394067863, 
+      "lon": 4.38062462096, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }, 
     {
@@ -3383,6 +3407,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
+      "street": "Abdijstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "99A"
+      ], 
+      "housenumber": "99A", 
+      "lat": 51.18882504578, 
+      "lon": 4.381879451633, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Abdijstraat"
     }
   ]

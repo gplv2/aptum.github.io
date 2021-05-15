@@ -25,11 +25,15 @@
       "street": "Tabakvest"
     }, 
     {
-      "busnrs": [
-        "102"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
-        "100-102"
+        "100"
       ], 
       "housenumber": "100", 
       "lat": 51.213509515001, 
@@ -41,14 +45,14 @@
     }, 
     {
       "hnrlbls": [
-        "100-102"
+        "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.213509515001, 
-      "lon": 4.409506734925, 
+      "lat": 51.213457497969, 
+      "lon": 4.409432843946, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tabakvest"
     }, 
     {
@@ -424,18 +428,6 @@
     }, 
     {
       "hnrlbls": [
-        "23-25"
-      ], 
-      "housenumber": "23", 
-      "lat": 51.215206483177, 
-      "lon": 4.412113371828, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Tabakvest"
-    }, 
-    {
-      "hnrlbls": [
         "24"
       ], 
       "housenumber": "24", 
@@ -448,7 +440,7 @@
     }, 
     {
       "hnrlbls": [
-        "23-25"
+        "25"
       ], 
       "housenumber": "25", 
       "lat": 51.215206483177, 
@@ -859,35 +851,23 @@
     }, 
     {
       "hnrlbls": [
+        "54"
+      ], 
+      "housenumber": "54", 
+      "lat": 51.214941564663, 
+      "lon": 4.411465814525, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "street": "Tabakvest"
+    }, 
+    {
+      "hnrlbls": [
         "54A"
       ], 
       "housenumber": "54A", 
       "lat": 51.214961626873, 
       "lon": 4.411416601778, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanLigplaats", 
-      "street": "Tabakvest"
-    }, 
-    {
-      "hnrlbls": [
-        "54C"
-      ], 
-      "housenumber": "54C", 
-      "lat": 51.215013266545, 
-      "lon": 4.411290422576, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanLigplaats", 
-      "street": "Tabakvest"
-    }, 
-    {
-      "hnrlbls": [
-        "54D"
-      ], 
-      "housenumber": "54D", 
-      "lat": 51.215029696352, 
-      "lon": 4.411096087903, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanLigplaats", 
@@ -1377,15 +1357,19 @@
       "street": "Tabakvest"
     }, 
     {
+      "busnrs": [
+        "41", 
+        "42"
+      ], 
       "hnrlbls": [
         "9_2"
       ], 
       "housenumber": "9_2", 
-      "lat": 51.215959649007, 
-      "lon": 4.413232118506, 
+      "lat": 51.216044432684, 
+      "lon": 4.412935660304, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tabakvest"
     }, 
     {

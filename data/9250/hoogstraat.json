@@ -65,11 +65,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.111559066534, 
-      "lon": 4.089732468544, 
+      "lat": 51.111555197353, 
+      "lon": 4.089730777997, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -233,11 +233,11 @@
         "122"
       ], 
       "housenumber": "122", 
-      "lat": 51.111711047577, 
-      "lon": 4.090296049616, 
+      "lat": 51.111635834754, 
+      "lon": 4.09030606414, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Hoogstraat"
     }, 
     {
@@ -257,11 +257,11 @@
         "124"
       ], 
       "housenumber": "124", 
-      "lat": 51.11172993166, 
-      "lon": 4.090375619497, 
+      "lat": 51.111644893117, 
+      "lon": 4.090411967328, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Hoogstraat"
     }, 
     {
@@ -560,11 +560,11 @@
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 51.112828751916, 
-      "lon": 4.092880564323, 
+      "lat": 51.112728823086, 
+      "lon": 4.09296911902, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Hoogstraat"
     }, 
     {
@@ -596,11 +596,11 @@
         "160"
       ], 
       "housenumber": "160", 
-      "lat": 51.112858450614, 
-      "lon": 4.092934368964, 
+      "lat": 51.112744077921, 
+      "lon": 4.093035004013, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Hoogstraat"
     }, 
     {
@@ -736,36 +736,19 @@
       "street": "Hoogstraat"
     }, 
     {
+      "busnrs": [
+        "175/0001", 
+        "175/0002", 
+        "175/0101", 
+        "175/0102", 
+        "175/0201"
+      ], 
       "hnrlbls": [
         "175"
       ], 
       "housenumber": "175", 
       "lat": 51.111999943558, 
       "lon": 4.091978805011, 
-      "municipality": "Waasmunster", 
-      "pcode": "9250", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "177"
-      ], 
-      "housenumber": "177", 
-      "lat": 51.112057518958, 
-      "lon": 4.09196047206, 
-      "municipality": "Waasmunster", 
-      "pcode": "9250", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "179"
-      ], 
-      "housenumber": "179", 
-      "lat": 51.112045400954, 
-      "lon": 4.092044510296, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
       "source": "afgeleidVanGebouw", 
@@ -1199,15 +1182,18 @@
       "street": "Hoogstraat"
     }, 
     {
-      "hnrlbls": [
-        "35"
+      "busnrs": [
+        "35_0101"
       ], 
-      "housenumber": "35", 
-      "lat": 51.110217563926, 
-      "lon": 4.0860569203, 
+      "hnrlbls": [
+        "35_0001"
+      ], 
+      "housenumber": "35_0001", 
+      "lat": 51.110156460831, 
+      "lon": 4.08610326885, 
       "municipality": "Waasmunster", 
       "pcode": "9250", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1328,6 +1314,18 @@
       "municipality": "Waasmunster", 
       "pcode": "9250", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Hoogstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "46A"
+      ], 
+      "housenumber": "46A", 
+      "lat": 51.110569116622, 
+      "lon": 4.08643306573, 
+      "municipality": "Waasmunster", 
+      "pcode": "9250", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Hoogstraat"
     }, 
     {

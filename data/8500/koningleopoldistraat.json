@@ -1,16 +1,18 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "0021"
+      ], 
       "busnrs": [
-        "1", 
-        "11", 
-        "31", 
-        "4", 
-        "41", 
-        "51"
+        "0001", 
+        "0011", 
+        "0031", 
+        "0041", 
+        "0051"
       ], 
       "hnrlbls": [
-        "1-1C"
+        "1"
       ], 
       "housenumber": "1", 
       "lat": 50.827144002973, 
@@ -34,13 +36,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "13", 
-        "15", 
-        "21", 
-        "A001"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021"
       ], 
       "hnrlbls": [
         "11"
@@ -56,19 +55,19 @@
     {
       "busnrs": [
         "0001", 
-        "11", 
-        "21", 
-        "31"
+        "0011", 
+        "0021", 
+        "0031"
       ], 
       "hnrlbls": [
         "11A"
       ], 
       "housenumber": "11A", 
-      "lat": 50.827288349958, 
-      "lon": 3.259821918343, 
+      "lat": 50.827124366389, 
+      "lon": 3.259337474723, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Leopold I-straat"
     }, 
     {
@@ -85,13 +84,13 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
-        "12", 
-        "21", 
-        "31", 
-        "41", 
-        "42"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0031", 
+        "0041", 
+        "0042"
       ], 
       "hnrlbls": [
         "13"
@@ -174,11 +173,6 @@
       "street": "Koning Leopold I-straat"
     }, 
     {
-      "busnrs": [
-        "11", 
-        "13", 
-        "21"
-      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -191,12 +185,24 @@
       "street": "Koning Leopold I-straat"
     }, 
     {
-      "hnrlbls": [
-        "1-1C"
+      "apptnrs": [
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032", 
+        "0041", 
+        "0042"
       ], 
-      "housenumber": "1C", 
-      "lat": 50.827144002973, 
-      "lon": 3.2600926123, 
+      "busnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "2"
+      ], 
+      "housenumber": "2", 
+      "lat": 50.827247117955, 
+      "lon": 3.260481965929, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -219,9 +225,6 @@
       "street": "Koning Leopold I-straat"
     }, 
     {
-      "apptnrs": [
-        "2.0"
-      ], 
       "hnrlbls": [
         "22"
       ], 
@@ -300,18 +303,6 @@
       "housenumber": "28", 
       "lat": 50.827904396297, 
       "lon": 3.259347899531, 
-      "municipality": "Kortrijk", 
-      "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koning Leopold I-straat"
-    }, 
-    {
-      "hnrlbls": [
-        "19-29"
-      ], 
-      "housenumber": "29", 
-      "lat": 50.827729686495, 
-      "lon": 3.259060307596, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 

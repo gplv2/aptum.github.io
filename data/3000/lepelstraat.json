@@ -2,7 +2,7 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
+        "1-1A"
       ], 
       "housenumber": "1", 
       "lat": 50.881418702047, 
@@ -96,14 +96,14 @@
     }, 
     {
       "hnrlbls": [
-        "1A"
+        "1-1A"
       ], 
       "housenumber": "1A", 
-      "lat": 50.881427349092, 
-      "lon": 4.710756803576, 
+      "lat": 50.881418702047, 
+      "lon": 4.710731873025, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lepelstraat"
     }, 
     {
@@ -203,6 +203,7 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -348,8 +349,8 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 50.881099925747, 
-      "lon": 4.710149073784, 
+      "lat": 50.881124796345, 
+      "lon": 4.710128650564, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -833,7 +834,7 @@
         "0306"
       ], 
       "hnrlbls": [
-        "58"
+        "58-60A"
       ], 
       "housenumber": "58", 
       "lat": 50.880566609836, 
@@ -875,14 +876,14 @@
         "0202"
       ], 
       "hnrlbls": [
-        "60A"
+        "58-60A"
       ], 
       "housenumber": "60A", 
-      "lat": 50.880687214875, 
-      "lon": 4.707983911424, 
+      "lat": 50.880566609836, 
+      "lon": 4.708065170859, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lepelstraat"
     }, 
     {
@@ -1125,6 +1126,10 @@
       "street": "Lepelstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "74"
       ], 

@@ -121,9 +121,7 @@
       ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "8"
+        "2"
       ], 
       "hnrlbls": [
         "106"
@@ -396,15 +394,18 @@
       "street": "Grote Baan"
     }, 
     {
+      "busnrs": [
+        "1-1"
+      ], 
       "hnrlbls": [
         "12A"
       ], 
       "housenumber": "12A", 
-      "lat": 51.021004055305, 
-      "lon": 5.374258250681, 
+      "lat": 51.020886444456, 
+      "lon": 5.374260997382, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Grote Baan"
     }, 
     {
@@ -1140,8 +1141,7 @@
     }, 
     {
       "apptnrs": [
-        "01-1", 
-        "01-2"
+        "01-1"
       ], 
       "busnrs": [
         "1"
@@ -1838,8 +1838,8 @@
         "322"
       ], 
       "housenumber": "322", 
-      "lat": 51.050218558439, 
-      "lon": 5.381835440608, 
+      "lat": 51.050218718912, 
+      "lon": 5.381806348774, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
       "source": "afgeleidVanPerceelGrb", 
@@ -4081,6 +4081,9 @@
       "street": "Grote Baan"
     }, 
     {
+      "apptnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "533"
       ], 

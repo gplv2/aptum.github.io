@@ -1,8 +1,14 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
-        "1"
+        "1-3"
       ], 
       "housenumber": "1", 
       "lat": 51.166002664119, 
@@ -237,9 +243,21 @@
     }, 
     {
       "hnrlbls": [
-        "3"
+        "1-3"
       ], 
       "housenumber": "3", 
+      "lat": 51.166002664119, 
+      "lon": 4.144627086757, 
+      "municipality": "Sint-Niklaas", 
+      "pcode": "9100", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zwijgershoek"
+    }, 
+    {
+      "hnrlbls": [
+        "5"
+      ], 
+      "housenumber": "5", 
       "lat": 51.166010692212, 
       "lon": 4.144689524107, 
       "municipality": "Sint-Niklaas", 

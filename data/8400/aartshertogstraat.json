@@ -77,7 +77,9 @@
     }, 
     {
       "busnrs": [
-        "0101"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "14"
@@ -217,7 +219,8 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "22A"
@@ -328,6 +331,18 @@
     }, 
     {
       "hnrlbls": [
+        "3"
+      ], 
+      "housenumber": "3", 
+      "lat": 51.215333403024, 
+      "lon": 2.886664507162, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Aartshertogstraat"
+    }, 
+    {
+      "hnrlbls": [
         "30"
       ], 
       "housenumber": "30", 
@@ -366,8 +381,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.215628272759, 
-      "lon": 2.885408917184, 
+      "lat": 51.215608544401, 
+      "lon": 2.88536273605, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -440,37 +455,32 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
-        "0301", 
-        "1", 
-        "2", 
-        "4"
+        "0301"
       ], 
       "hnrlbls": [
         "39"
       ], 
       "housenumber": "39", 
-      "lat": 51.215986862703, 
-      "lon": 2.88554996548, 
+      "lat": 51.215953064901, 
+      "lon": 2.885507380502, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Aartshertogstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.21504060274, 
-      "lon": 2.88673707893, 
+      "lat": 51.215073930626, 
+      "lon": 2.886792418645, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Aartshertogstraat"
     }, 
     {
@@ -872,20 +882,19 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "1", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.216508490205, 
-      "lon": 2.884490690845, 
+      "lat": 51.216473629798, 
+      "lon": 2.884449428288, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Aartshertogstraat"
     }, 
     {
@@ -954,17 +963,20 @@
     }, 
     {
       "busnrs": [
-        "0201"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "69"
       ], 
       "housenumber": "69", 
-      "lat": 51.216670946514, 
-      "lon": 2.884304725314, 
+      "lat": 51.216606035099, 
+      "lon": 2.884232926458, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Aartshertogstraat"
     }, 
     {
@@ -1181,13 +1193,23 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
         "0201", 
         "0202", 
+        "0203", 
+        "0204", 
         "0301", 
         "0302", 
+        "0303", 
+        "0304", 
         "0401", 
-        "0402"
+        "0402", 
+        "0403", 
+        "0404"
       ], 
       "hnrlbls": [
         "94"

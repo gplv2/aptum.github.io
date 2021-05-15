@@ -95,8 +95,8 @@
         "101"
       ], 
       "housenumber": "101", 
-      "lat": 51.20351940673, 
-      "lon": 4.405200465712, 
+      "lat": 51.203578113683, 
+      "lon": 4.405161022471, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -168,8 +168,8 @@
         "103"
       ], 
       "housenumber": "103", 
-      "lat": 51.203382219728, 
-      "lon": 4.405274471433, 
+      "lat": 51.20337799624, 
+      "lon": 4.405271034166, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -276,8 +276,10 @@
       "street": "Lange Lozanastraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "110"
@@ -1462,6 +1464,9 @@
       "street": "Lange Lozanastraat"
     }, 
     {
+      "apptnrs": [
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "101", 
@@ -1556,9 +1561,6 @@
       "street": "Lange Lozanastraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "192"
       ], 
@@ -1619,46 +1621,31 @@
       "street": "Lange Lozanastraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
         "197"
       ], 
       "housenumber": "197", 
-      "lat": 51.200466352013, 
-      "lon": 4.406989988145, 
+      "lat": 51.200425672422, 
+      "lon": 4.4068740675, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Lange Lozanastraat"
-    }, 
-    {
-      "busnrs": [
-        "A"
-      ], 
-      "hnrlbls": [
-        "197_4"
-      ], 
-      "housenumber": "197_4", 
-      "lat": 51.200466351966, 
-      "lon": 4.406990131216, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Lozanastraat"
     }, 
     {
@@ -1671,24 +1658,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
-      "street": "Lange Lozanastraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "5", 
-        "6"
-      ], 
-      "hnrlbls": [
-        "199"
-      ], 
-      "housenumber": "199", 
-      "lat": 51.200462312061, 
-      "lon": 4.406975248553, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Lange Lozanastraat"
     }, 
     {
@@ -1963,12 +1932,12 @@
       "street": "Lange Lozanastraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "11", 
+        "21", 
+        "31", 
+        "41", 
+        "51"
       ], 
       "hnrlbls": [
         "217B"

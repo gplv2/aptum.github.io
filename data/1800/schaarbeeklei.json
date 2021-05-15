@@ -480,8 +480,8 @@
       "street": "Schaarbeeklei"
     }, 
     {
-      "apptnrs": [
-        "2"
+      "busnrs": [
+        "02/1"
       ], 
       "hnrlbls": [
         "144"
@@ -758,12 +758,17 @@
       "street": "Schaarbeeklei"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1"
+      ], 
       "hnrlbls": [
         "194"
       ], 
       "housenumber": "194", 
-      "lat": 50.920107677508, 
-      "lon": 4.425787427305, 
+      "lat": 50.920052871902, 
+      "lon": 4.425910660573, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -2450,10 +2455,10 @@
     {
       "apptnrs": [
         "0", 
-        "1", 
         "3"
       ], 
       "busnrs": [
+        "01/1", 
         "02/1"
       ], 
       "hnrlbls": [
@@ -2468,6 +2473,12 @@
       "street": "Schaarbeeklei"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1", 
+        "03/1"
+      ], 
       "hnrlbls": [
         "690"
       ], 
@@ -2707,14 +2718,12 @@
     }, 
     {
       "apptnrs": [
-        "0/1", 
-        "0/2", 
-        "2", 
-        "4"
+        "0/2"
       ], 
       "busnrs": [
+        "00/1", 
         "01/1", 
-        "O/02"
+        "03/1"
       ], 
       "hnrlbls": [
         "8"

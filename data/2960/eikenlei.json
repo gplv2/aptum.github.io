@@ -588,11 +588,11 @@
         "162"
       ], 
       "housenumber": "162", 
-      "lat": 51.298041183917, 
-      "lon": 4.553567813693, 
+      "lat": 51.297958980135, 
+      "lon": 4.55365852616, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Eikenlei"
     }, 
     {
@@ -600,11 +600,11 @@
         "164"
       ], 
       "housenumber": "164", 
-      "lat": 51.297777920223, 
-      "lon": 4.55362597619, 
+      "lat": 51.297755600815, 
+      "lon": 4.55370172971, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Eikenlei"
     }, 
     {
@@ -924,11 +924,11 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.303423830284, 
-      "lon": 4.565456839506, 
+      "lat": 51.303424711645, 
+      "lon": 4.565467310501, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -1007,11 +1007,11 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.303316891559, 
-      "lon": 4.56528303139, 
+      "lat": 51.30334450303, 
+      "lon": 4.565272250991, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -1195,8 +1195,10 @@
     }, 
     {
       "apptnrs": [
-        "0R", 
-        "1.0"
+        "1V1", 
+        "1V2", 
+        "GV1", 
+        "GV2"
       ], 
       "hnrlbls": [
         "45A"
@@ -1673,11 +1675,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.300936554483, 
-      "lon": 4.559983392696, 
+      "lat": 51.300930193633, 
+      "lon": 4.559970605705, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -1690,11 +1692,11 @@
         "64A"
       ], 
       "housenumber": "64A", 
-      "lat": 51.300906484658, 
-      "lon": 4.559902976305, 
+      "lat": 51.300898842713, 
+      "lon": 4.559904235221, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -1702,11 +1704,11 @@
         "64B"
       ], 
       "housenumber": "64B", 
-      "lat": 51.300856327006, 
-      "lon": 4.559794374947, 
+      "lat": 51.300856235036, 
+      "lon": 4.559795664981, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -1724,11 +1726,11 @@
         "64C"
       ], 
       "housenumber": "64C", 
-      "lat": 51.300835019881, 
-      "lon": 4.559742097196, 
+      "lat": 51.300834918166, 
+      "lon": 4.55974940911, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -1736,11 +1738,11 @@
         "64D"
       ], 
       "housenumber": "64D", 
-      "lat": 51.30080994424, 
-      "lon": 4.559685789366, 
+      "lat": 51.300814843368, 
+      "lon": 4.559713194926, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {
@@ -2215,18 +2217,6 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.300181435438, 
-      "lon": 4.557599789926, 
-      "municipality": "Brecht", 
-      "pcode": "2960", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Eikenlei"
-    }, 
-    {
-      "hnrlbls": [
-        "96A"
-      ], 
-      "housenumber": "96A", 
       "lat": 51.299966977412, 
       "lon": 4.557881224759, 
       "municipality": "Brecht", 
@@ -2247,11 +2237,11 @@
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.299412118315, 
-      "lon": 4.557894876627, 
+      "lat": 51.299395481421, 
+      "lon": 4.557900400388, 
       "municipality": "Brecht", 
       "pcode": "2960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eikenlei"
     }, 
     {

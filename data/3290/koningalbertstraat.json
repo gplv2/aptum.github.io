@@ -259,6 +259,9 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "15"
       ], 
@@ -307,6 +310,9 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "0017"
+      ], 
       "busnrs": [
         "0001"
       ], 
@@ -377,9 +383,6 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "apptnrs": [
-        "0001"
-      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -1088,8 +1091,8 @@
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 50.98656860412, 
-      "lon": 5.054483933412, 
+      "lat": 50.986602627703, 
+      "lon": 5.054430310899, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -1115,8 +1118,8 @@
         "67A"
       ], 
       "housenumber": "67A", 
-      "lat": 50.986661427846, 
-      "lon": 5.054567471323, 
+      "lat": 50.986644936173, 
+      "lon": 5.054589875066, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -1249,16 +1252,16 @@
     }, 
     {
       "apptnrs": [
-        "A000", 
         "A001", 
         "A002", 
-        "B000", 
         "B001", 
-        "C000", 
         "C001"
       ], 
       "busnrs": [
-        "0076"
+        "0076", 
+        "A", 
+        "B000", 
+        "C000"
       ], 
       "hnrlbls": [
         "76"
@@ -1334,7 +1337,8 @@
     {
       "busnrs": [
         "0001", 
-        "0002"
+        "0002", 
+        "0081"
       ], 
       "hnrlbls": [
         "81"

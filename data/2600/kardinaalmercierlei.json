@@ -119,6 +119,10 @@
       "street": "Kardinaal Mercierlei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -350,15 +354,14 @@
       "street": "Kardinaal Mercierlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "33"
@@ -1077,11 +1080,11 @@
       "street": "Kardinaal Mercierlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "92"
@@ -1105,8 +1108,20 @@
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 51.196095832796, 
-      "lon": 4.411291489996, 
+      "lat": 51.196061431999, 
+      "lon": 4.411222933999, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kardinaal Mercierlei"
+    }, 
+    {
+      "hnrlbls": [
+        "94A"
+      ], 
+      "housenumber": "94A", 
+      "lat": 51.196056789783, 
+      "lon": 4.411135808233, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

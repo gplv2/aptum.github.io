@@ -26,6 +26,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -33,6 +35,7 @@
         "0301", 
         "0302", 
         "0401", 
+        "0402", 
         "0501"
       ], 
       "hnrlbls": [
@@ -176,9 +179,6 @@
       "street": "Tolpoortstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "117"
       ], 
@@ -317,15 +317,24 @@
       "street": "Tolpoortstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 50.978705765328, 
-      "lon": 3.531735912015, 
+      "lat": 50.97873785468, 
+      "lon": 3.531798566105, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tolpoortstraat"
     }, 
     {
@@ -386,11 +395,11 @@
         "130"
       ], 
       "housenumber": "130", 
-      "lat": 50.978645564808, 
-      "lon": 3.531967819916, 
+      "lat": 50.978612473228, 
+      "lon": 3.531877984937, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tolpoortstraat"
     }, 
     {
@@ -522,8 +531,8 @@
         "141"
       ], 
       "housenumber": "141", 
-      "lat": 50.978246163399, 
-      "lon": 3.531792528726, 
+      "lat": 50.97824454386, 
+      "lon": 3.531817620172, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -534,8 +543,8 @@
         "143"
       ], 
       "housenumber": "143", 
-      "lat": 50.978256350259, 
-      "lon": 3.532074727952, 
+      "lat": 50.978254016816, 
+      "lon": 3.532113217807, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -660,21 +669,6 @@
       "housenumber": "19", 
       "lat": 50.981634987865, 
       "lon": 3.527902626279, 
-      "municipality": "Deinze", 
-      "pcode": "9800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Tolpoortstraat"
-    }, 
-    {
-      "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "2"
-      ], 
-      "housenumber": "2", 
-      "lat": 50.982586145674, 
-      "lon": 3.528110305422, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -948,6 +942,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [
@@ -992,11 +987,11 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 50.98156290315, 
-      "lon": 3.529844838024, 
+      "lat": 50.981489032877, 
+      "lon": 3.529520465707, 
       "municipality": "Deinze", 
       "pcode": "9800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tolpoortstraat"
     }, 
     {
@@ -1040,8 +1035,8 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 50.981364029262, 
-      "lon": 3.529728342731, 
+      "lat": 50.981381187299, 
+      "lon": 3.529726611729, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1052,8 +1047,8 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 50.981085509818, 
-      "lon": 3.529271917518, 
+      "lat": 50.981086349364, 
+      "lon": 3.529175348819, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1567,8 +1562,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 50.980070627266, 
-      "lon": 3.530225974768, 
+      "lat": 50.980039650435, 
+      "lon": 3.530142935963, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
@@ -1828,8 +1823,8 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 50.979559711212, 
-      "lon": 3.530663603772, 
+      "lat": 50.979601865963, 
+      "lon": 3.530750999341, 
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 

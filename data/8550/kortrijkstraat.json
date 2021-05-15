@@ -175,15 +175,18 @@
       "street": "Kortrijkstraat"
     }, 
     {
+      "busnrs": [
+        "2"
+      ], 
       "hnrlbls": [
         "111"
       ], 
       "housenumber": "111", 
-      "lat": 50.81370346127, 
-      "lon": 3.321063111162, 
+      "lat": 50.8137029086, 
+      "lon": 3.321001251631, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijkstraat"
     }, 
     {
@@ -280,6 +283,18 @@
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
+      "street": "Kortrijkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "121A"
+      ], 
+      "housenumber": "121A", 
+      "lat": 50.814431056661, 
+      "lon": 3.318720441647, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijkstraat"
     }, 
     {
@@ -484,6 +499,18 @@
     }, 
     {
       "hnrlbls": [
+        "133A"
+      ], 
+      "housenumber": "133A", 
+      "lat": 50.815004075714, 
+      "lon": 3.317733007534, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kortrijkstraat"
+    }, 
+    {
+      "hnrlbls": [
         "134"
       ], 
       "housenumber": "134", 
@@ -537,42 +564,6 @@
     }, 
     {
       "hnrlbls": [
-        "139"
-      ], 
-      "housenumber": "139", 
-      "lat": 50.814992605737, 
-      "lon": 3.31724579642, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "139A"
-      ], 
-      "housenumber": "139A", 
-      "lat": 50.81497991626, 
-      "lon": 3.31715412104, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "139B"
-      ], 
-      "housenumber": "139B", 
-      "lat": 50.814961405325, 
-      "lon": 3.317084997843, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
@@ -581,54 +572,6 @@
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "141"
-      ], 
-      "housenumber": "141", 
-      "lat": 50.814965526891, 
-      "lon": 3.316933060137, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "141A"
-      ], 
-      "housenumber": "141A", 
-      "lat": 50.814946904774, 
-      "lon": 3.316871602764, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "141B"
-      ], 
-      "housenumber": "141B", 
-      "lat": 50.814953520801, 
-      "lon": 3.316787301236, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Kortrijkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "141C"
-      ], 
-      "housenumber": "141C", 
-      "lat": 50.814937347982, 
-      "lon": 3.316718267869, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "manueleAanduidingVanLot", 
       "street": "Kortrijkstraat"
     }, 
     {
@@ -1711,7 +1654,7 @@
     }, 
     {
       "hnrlbls": [
-        "40"
+        "40-42"
       ], 
       "housenumber": "40", 
       "lat": 50.812981563107, 
@@ -1735,11 +1678,11 @@
     }, 
     {
       "hnrlbls": [
-        "42"
+        "40-42"
       ], 
       "housenumber": "42", 
-      "lat": 50.81302064136, 
-      "lon": 3.328486639074, 
+      "lat": 50.812981563107, 
+      "lon": 3.328490057009, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -2032,11 +1975,11 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 50.812680882047, 
-      "lon": 3.326096527288, 
+      "lat": 50.812806758646, 
+      "lon": 3.326310002273, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijkstraat"
     }, 
     {

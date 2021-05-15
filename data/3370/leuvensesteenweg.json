@@ -1947,8 +1947,8 @@
         "301"
       ], 
       "housenumber": "301", 
-      "lat": 50.840052138926, 
-      "lon": 4.838145341069, 
+      "lat": 50.840029406733, 
+      "lon": 4.838097551803, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1971,8 +1971,8 @@
         "303"
       ], 
       "housenumber": "303", 
-      "lat": 50.840113887471, 
-      "lon": 4.837699301053, 
+      "lat": 50.84006179446, 
+      "lon": 4.837597693678, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
       "source": "afgeleidVanGebouw", 
@@ -2154,8 +2154,8 @@
         "310A"
       ], 
       "housenumber": "310A", 
-      "lat": 50.840679914426, 
-      "lon": 4.835237377896, 
+      "lat": 50.840608199093, 
+      "lon": 4.835299419431, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
       "source": "afgeleidVanGebouw", 
@@ -2166,14 +2166,14 @@
         "1"
       ], 
       "hnrlbls": [
-        "310B-310D"
+        "310B"
       ], 
       "housenumber": "310B", 
-      "lat": 50.840645585294, 
-      "lon": 4.835234481166, 
+      "lat": 50.840651349186, 
+      "lon": 4.835254415346, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2181,14 +2181,14 @@
         "1"
       ], 
       "hnrlbls": [
-        "310B-310D"
+        "310C"
       ], 
       "housenumber": "310C", 
-      "lat": 50.840645585294, 
-      "lon": 4.835234481166, 
+      "lat": 50.840679076605, 
+      "lon": 4.835199461453, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2196,14 +2196,14 @@
         "1"
       ], 
       "hnrlbls": [
-        "310B-310D"
+        "310D"
       ], 
       "housenumber": "310D", 
-      "lat": 50.840645585294, 
-      "lon": 4.835234481166, 
+      "lat": 50.840704278499, 
+      "lon": 4.835146612075, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2726,11 +2726,11 @@
         "347"
       ], 
       "housenumber": "347", 
-      "lat": 50.841603414886, 
-      "lon": 4.833929683401, 
+      "lat": 50.841611837857, 
+      "lon": 4.83414018237, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -3089,23 +3089,8 @@
         "376"
       ], 
       "housenumber": "376", 
-      "lat": 50.843574293197, 
-      "lon": 4.82867838537, 
-      "municipality": "Boutersem", 
-      "pcode": "3370", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Leuvensesteenweg"
-    }, 
-    {
-      "busnrs": [
-        "0002"
-      ], 
-      "hnrlbls": [
-        "377-381B"
-      ], 
-      "housenumber": "377", 
-      "lat": 50.8430212975, 
-      "lon": 4.830971561942, 
+      "lat": 50.843545557168, 
+      "lon": 4.828624716871, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
       "source": "afgeleidVanPerceelGrb", 
@@ -3113,10 +3098,25 @@
     }, 
     {
       "busnrs": [
+        "0002"
+      ], 
+      "hnrlbls": [
+        "377"
+      ], 
+      "housenumber": "377", 
+      "lat": 50.842962995873, 
+      "lon": 4.830961048925, 
+      "municipality": "Boutersem", 
+      "pcode": "3370", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "busnrs": [
         "1"
       ], 
       "hnrlbls": [
-        "377-381B"
+        "379-381B"
       ], 
       "housenumber": "379", 
       "lat": 50.8430212975, 
@@ -3143,7 +3143,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "377-381B"
+        "379-381B"
       ], 
       "housenumber": "381", 
       "lat": 50.8430212975, 
@@ -3158,7 +3158,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "377-381B"
+        "379-381B"
       ], 
       "housenumber": "381A", 
       "lat": 50.8430212975, 
@@ -3173,7 +3173,7 @@
         "2"
       ], 
       "hnrlbls": [
-        "377-381B"
+        "379-381B"
       ], 
       "housenumber": "381B", 
       "lat": 50.8430212975, 
@@ -3637,6 +3637,18 @@
       "housenumber": "423", 
       "lat": 50.844682390944, 
       "lon": 4.827135020616, 
+      "municipality": "Boutersem", 
+      "pcode": "3370", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "423A"
+      ], 
+      "housenumber": "423A", 
+      "lat": 50.844837105682, 
+      "lon": 4.827249271885, 
       "municipality": "Boutersem", 
       "pcode": "3370", 
       "source": "afgeleidVanGebouw", 

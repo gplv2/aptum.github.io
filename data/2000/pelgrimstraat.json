@@ -100,15 +100,21 @@
       "street": "Pelgrimstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.219643540777, 
-      "lon": 4.399342874846, 
+      "lat": 51.219583575102, 
+      "lon": 4.399392357169, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pelgrimstraat"
     }, 
     {
@@ -221,9 +227,21 @@
     }, 
     {
       "hnrlbls": [
-        "27"
+        "27-27A"
       ], 
       "housenumber": "27", 
+      "lat": 51.219318878449, 
+      "lon": 4.399348954659, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Pelgrimstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "27-27A"
+      ], 
+      "housenumber": "27A", 
       "lat": 51.219318878449, 
       "lon": 4.399348954659, 
       "municipality": "Antwerpen", 

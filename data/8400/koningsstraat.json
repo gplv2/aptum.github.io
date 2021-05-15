@@ -16,7 +16,8 @@
         "0602", 
         "0701", 
         "0702", 
-        "0801"
+        "0801", 
+        "0901"
       ], 
       "hnrlbls": [
         "1"
@@ -54,7 +55,6 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0103", 
@@ -70,7 +70,8 @@
         "0501", 
         "0502", 
         "0503", 
-        "0601"
+        "0601", 
+        "0602"
       ], 
       "hnrlbls": [
         "100"
@@ -85,8 +86,6 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
         "0003", 
         "0004", 
         "0005", 
@@ -114,17 +113,18 @@
         "0501", 
         "0502", 
         "0503", 
-        "0504", 
+        "0505", 
         "0601", 
         "0602", 
-        "0603"
+        "0603", 
+        "0604"
       ], 
       "hnrlbls": [
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.22776751176, 
-      "lon": 2.908079271419, 
+      "lat": 51.227786742613, 
+      "lon": 2.908064064584, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -217,12 +217,14 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
         "0401", 
         "0501", 
-        "0601"
+        "0601", 
+        "0701"
       ], 
       "hnrlbls": [
         "14"
@@ -292,6 +294,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -404,7 +408,7 @@
       "lon": 2.912155558017, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koningsstraat"
     }, 
     {
@@ -460,6 +464,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0201", 
         "0301", 
@@ -473,8 +479,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.229942807724, 
-      "lon": 2.912195956194, 
+      "lat": 51.229980044126, 
+      "lon": 2.912241186173, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -538,11 +544,11 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.229842724417, 
-      "lon": 2.911974993177, 
+      "lat": 51.229838389708, 
+      "lon": 2.911980712907, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koningsstraat"
     }, 
     {
@@ -920,6 +926,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -979,9 +987,10 @@
         "0001", 
         "0101", 
         "0201", 
-        "0202", 
         "0301", 
         "0302", 
+        "0401", 
+        "0402", 
         "0501"
       ], 
       "hnrlbls": [
@@ -1051,6 +1060,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
@@ -1110,6 +1120,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
@@ -1175,6 +1186,18 @@
       "street": "Koningsstraat"
     }, 
     {
+      "hnrlbls": [
+        "52"
+      ], 
+      "housenumber": "52", 
+      "lat": 51.229022646725, 
+      "lon": 2.910354981167, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Koningsstraat"
+    }, 
+    {
       "busnrs": [
         "0001", 
         "0002", 
@@ -1192,11 +1215,11 @@
         "0602"
       ], 
       "hnrlbls": [
-        "52"
+        "54"
       ], 
-      "housenumber": "52", 
-      "lat": 51.229022646725, 
-      "lon": 2.910354981167, 
+      "housenumber": "54", 
+      "lat": 51.229004625462, 
+      "lon": 2.910329771372, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1398,15 +1421,21 @@
     {
       "busnrs": [
         "0101", 
+        "0102", 
+        "0103", 
         "0201", 
-        "0301"
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.228497984398, 
-      "lon": 2.908838892295, 
+      "lat": 51.228503125988, 
+      "lon": 2.90883300399, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1520,26 +1549,6 @@
       "lon": 2.909471476798, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Koningsstraat"
-    }, 
-    {
-      "busnrs": [
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0301", 
-        "0302"
-      ], 
-      "hnrlbls": [
-        "69"
-      ], 
-      "housenumber": "69", 
-      "lat": 51.228684573885, 
-      "lon": 2.908514752401, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Koningsstraat"
     }, 
@@ -1630,7 +1639,6 @@
         "0503", 
         "0601", 
         "0602", 
-        "0603", 
         "0701", 
         "0702"
       ], 
@@ -1650,8 +1658,8 @@
         "71A"
       ], 
       "housenumber": "71A", 
-      "lat": 51.228339146776, 
-      "lon": 2.908505235999, 
+      "lat": 51.228580123731, 
+      "lon": 2.908435835194, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1774,8 +1782,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -1901,17 +1909,6 @@
       "street": "Koningsstraat"
     }, 
     {
-      "busnrs": [
-        "0", 
-        "0301", 
-        "0801", 
-        "1", 
-        "17", 
-        "3", 
-        "4", 
-        "5", 
-        "8"
-      ], 
       "hnrlbls": [
         "9"
       ], 
@@ -1927,10 +1924,10 @@
       "busnrs": [
         "0001", 
         "0101", 
+        "0102", 
         "0201", 
-        "0301", 
-        "0401", 
-        "0501"
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "90"
@@ -1946,20 +1943,20 @@
     {
       "busnrs": [
         "0101", 
-        "1", 
-        "2", 
-        "3", 
-        "4"
+        "0201", 
+        "0301", 
+        "0401", 
+        "0501"
       ], 
       "hnrlbls": [
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.228030225235, 
-      "lon": 2.908678279688, 
+      "lat": 51.228101819174, 
+      "lon": 2.908578960487, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koningsstraat"
     }, 
     {

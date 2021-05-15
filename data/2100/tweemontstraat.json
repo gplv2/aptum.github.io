@@ -1070,9 +1070,10 @@
       "street": "Tweemontstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "179"
@@ -1458,6 +1459,11 @@
       "street": "Tweemontstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -1970,8 +1976,11 @@
     {
       "apptnrs": [
         "101", 
+        "102", 
         "201", 
-        "301"
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "249"
@@ -2597,9 +2606,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "298"
@@ -3119,6 +3126,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -3134,6 +3142,11 @@
       "street": "Tweemontstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "349"
       ], 
@@ -3346,11 +3359,11 @@
         "383"
       ], 
       "housenumber": "383", 
-      "lat": 51.232158151539, 
-      "lon": 4.443243106394, 
+      "lat": 51.232137014727, 
+      "lon": 4.443547589307, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tweemontstraat"
     }, 
     {
@@ -3358,11 +3371,11 @@
         "385"
       ], 
       "housenumber": "385", 
-      "lat": 51.232144308219, 
-      "lon": 4.443245088411, 
+      "lat": 51.232146386719, 
+      "lon": 4.443368788399, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tweemontstraat"
     }, 
     {
@@ -3660,24 +3673,28 @@
       "street": "Tweemontstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "433"
       ], 
       "housenumber": "433", 
-      "lat": 51.230723213953, 
-      "lon": 4.443159618726, 
+      "lat": 51.230693850324, 
+      "lon": 4.443115047747, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tweemontstraat"
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "102", 
         "201", 

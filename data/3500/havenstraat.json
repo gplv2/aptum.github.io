@@ -1,6 +1,21 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "01.01", 
+        "01.02", 
+        "01.03", 
+        "01.04", 
+        "01.05", 
+        "02.01", 
+        "02.02", 
+        "02.03", 
+        "02.04", 
+        "02.05", 
+        "03.01", 
+        "03.02", 
+        "03.03"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -107,6 +122,25 @@
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Havenstraat"
+    }, 
+    {
+      "apptnrs": [
+        "01.01", 
+        "01.02", 
+        "02.01", 
+        "02.02", 
+        "03.01"
+      ], 
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 50.938428522679, 
+      "lon": 5.340141364391, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Havenstraat"
     }, 
     {
@@ -304,11 +338,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 50.938277755806, 
-      "lon": 5.338390582313, 
+      "lat": 50.938433977587, 
+      "lon": 5.338317407531, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Havenstraat"
     }, 
     {

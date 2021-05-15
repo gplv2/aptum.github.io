@@ -719,6 +719,10 @@
       "street": "Minderbroedersrui"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -783,8 +787,10 @@
       "street": "Minderbroedersrui"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "57"
@@ -974,40 +980,54 @@
     {
       "apptnrs": [
         "001", 
-        "002", 
-        "003", 
-        "004", 
-        "005", 
-        "006"
-      ], 
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "9"
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.223319726596, 
-      "lon": 4.403696947884, 
+      "lat": 51.223341325156, 
+      "lon": 4.403609076243, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Minderbroedersrui"
     }, 
     {
+      "apptnrs": [
+        "01", 
+        "02", 
+        "03", 
+        "04", 
+        "05"
+      ], 
       "hnrlbls": [
         "9A"
       ], 
       "housenumber": "9A", 
-      "lat": 51.223269377786, 
-      "lon": 4.403743000508, 
+      "lat": 51.223296010475, 
+      "lon": 4.403653128864, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "street": "Minderbroedersrui"
+    }, 
+    {
+      "hnrlbls": [
+        "9C"
+      ], 
+      "housenumber": "9C", 
+      "lat": 51.223241880521, 
+      "lon": 4.403719218223, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

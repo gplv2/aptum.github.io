@@ -2,7 +2,7 @@
   "addresses": [
     {
       "hnrlbls": [
-        "10"
+        "10-43"
       ], 
       "housenumber": "10", 
       "lat": 50.957549714356, 
@@ -86,12 +86,12 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0022", 
+        "21"
       ], 
       "hnrlbls": [
         "108"
@@ -277,7 +277,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "001"
       ], 
       "hnrlbls": [
         "124-124B"
@@ -375,18 +375,15 @@
       "street": "Oordegemkouter"
     }, 
     {
-      "busnrs": [
-        "A"
-      ], 
       "hnrlbls": [
-        "14"
+        "14-14A"
       ], 
       "housenumber": "14", 
       "lat": 50.957667586033, 
       "lon": 3.903463155483, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oordegemkouter"
     }, 
     {
@@ -427,6 +424,18 @@
     }, 
     {
       "hnrlbls": [
+        "14-14A"
+      ], 
+      "housenumber": "14A", 
+      "lat": 50.957667586033, 
+      "lon": 3.903463155483, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Oordegemkouter"
+    }, 
+    {
+      "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
@@ -451,9 +460,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "21"
+        "0001", 
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "17-17A"
@@ -495,11 +504,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "19-19A"
@@ -514,7 +523,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "001"
       ], 
       "hnrlbls": [
         "19-19A"
@@ -576,6 +585,9 @@
       "street": "Oordegemkouter"
     }, 
     {
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "24-24B"
       ], 
@@ -604,8 +616,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11"
+        "0011", 
+        "1"
       ], 
       "hnrlbls": [
         "25"
@@ -632,8 +644,8 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "11", 
+        "0001", 
+        "0011", 
         "21"
       ], 
       "hnrlbls": [
@@ -834,6 +846,18 @@
     }, 
     {
       "hnrlbls": [
+        "10-43"
+      ], 
+      "housenumber": "43", 
+      "lat": 50.957549714356, 
+      "lon": 3.90334419524, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Oordegemkouter"
+    }, 
+    {
+      "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
@@ -849,8 +873,8 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 50.958530650116, 
-      "lon": 3.905284602528, 
+      "lat": 50.958537455456, 
+      "lon": 3.905277845636, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 
@@ -906,7 +930,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "50"
@@ -1092,8 +1116,8 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.959839666899, 
-      "lon": 3.907225282612, 
+      "lat": 50.959860600826, 
+      "lon": 3.907199455912, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 
@@ -1113,20 +1137,50 @@
     }, 
     {
       "hnrlbls": [
-        "68-70"
+        "68-68B"
       ], 
       "housenumber": "68", 
-      "lat": 50.959992975727, 
-      "lon": 3.907396006339, 
+      "lat": 50.959913032843, 
+      "lon": 3.907434938507, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oordegemkouter"
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "001"
+      ], 
+      "hnrlbls": [
+        "68-68B"
+      ], 
+      "housenumber": "68A", 
+      "lat": 50.959913032843, 
+      "lon": 3.907434938507, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Oordegemkouter"
+    }, 
+    {
+      "busnrs": [
+        "001"
+      ], 
+      "hnrlbls": [
+        "68-68B"
+      ], 
+      "housenumber": "68B", 
+      "lat": 50.959913032843, 
+      "lon": 3.907434938507, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Oordegemkouter"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "69"
@@ -1153,11 +1207,27 @@
     }, 
     {
       "hnrlbls": [
-        "68-70"
+        "70"
       ], 
       "housenumber": "70", 
-      "lat": 50.959992975727, 
-      "lon": 3.907396006339, 
+      "lat": 50.959945987145, 
+      "lon": 3.907494397177, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Oordegemkouter"
+    }, 
+    {
+      "busnrs": [
+        "0002", 
+        "1"
+      ], 
+      "hnrlbls": [
+        "71-71A"
+      ], 
+      "housenumber": "71", 
+      "lat": 50.959474780286, 
+      "lon": 3.90710873557, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 
@@ -1165,15 +1235,12 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "1A", 
-        "2", 
-        "A"
+        "001"
       ], 
       "hnrlbls": [
-        "71"
+        "71-71A"
       ], 
-      "housenumber": "71", 
+      "housenumber": "71A", 
       "lat": 50.959474780286, 
       "lon": 3.90710873557, 
       "municipality": "Lede", 
@@ -1231,35 +1298,35 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "001", 
+        "002", 
+        "003"
       ], 
       "hnrlbls": [
         "76A-76B"
       ], 
       "housenumber": "76A", 
-      "lat": 50.96032872833, 
-      "lon": 3.90810754021, 
+      "lat": 50.960304685036, 
+      "lon": 3.90811987495, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oordegemkouter"
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "001", 
+        "002"
       ], 
       "hnrlbls": [
         "76A-76B"
       ], 
       "housenumber": "76B", 
-      "lat": 50.96032872833, 
-      "lon": 3.90810754021, 
+      "lat": 50.960304685036, 
+      "lon": 3.90811987495, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oordegemkouter"
     }, 
     {
@@ -1276,30 +1343,30 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "001", 
+        "002"
       ], 
       "hnrlbls": [
         "78A"
       ], 
       "housenumber": "78A", 
-      "lat": 50.960413948481, 
-      "lon": 3.908291604501, 
+      "lat": 50.960376100174, 
+      "lon": 3.908290836874, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oordegemkouter"
     }, 
     {
       "busnrs": [
-        "1"
+        "001"
       ], 
       "hnrlbls": [
         "78B"
       ], 
       "housenumber": "78B", 
-      "lat": 50.960426012712, 
-      "lon": 3.908342301752, 
+      "lat": 50.960410103203, 
+      "lon": 3.908388718354, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "manueleAanduidingVanGebouw", 

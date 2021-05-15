@@ -41,11 +41,11 @@
         "99-101"
       ], 
       "housenumber": "101", 
-      "lat": 51.225506332698, 
-      "lon": 4.450754755598, 
+      "lat": 51.225480118799, 
+      "lon": 4.450708758932, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Ten Eekhovelei"
     }, 
     {
@@ -414,9 +414,6 @@
       "street": "Ten Eekhovelei"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "129"
       ], 
@@ -441,6 +438,11 @@
       "street": "Ten Eekhovelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "130"
       ], 
@@ -743,34 +745,27 @@
       "street": "Ten Eekhovelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
-        "152-154"
+        "152"
       ], 
       "housenumber": "152", 
-      "lat": 51.227739982905, 
-      "lon": 4.448216590969, 
+      "lat": 51.227674770693, 
+      "lon": 4.448152632306, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ten Eekhovelei"
     }, 
     {
       "hnrlbls": [
-        "152-154"
+        "154"
       ], 
       "housenumber": "154", 
-      "lat": 51.227739982905, 
-      "lon": 4.448216590969, 
+      "lat": 51.227688629049, 
+      "lon": 4.448128606288, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ten Eekhovelei"
     }, 
     {
@@ -1030,6 +1025,11 @@
       "street": "Ten Eekhovelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "182"
       ], 
@@ -3182,12 +3182,28 @@
       "street": "Ten Eekhovelei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
-        "41-43"
+        "41-41A"
       ], 
       "housenumber": "41", 
-      "lat": 51.224743858962, 
-      "lon": 4.452646348576, 
+      "lat": 51.224741313747, 
+      "lon": 4.45268613818, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Ten Eekhovelei"
+    }, 
+    {
+      "hnrlbls": [
+        "41-41A"
+      ], 
+      "housenumber": "41A", 
+      "lat": 51.224741313747, 
+      "lon": 4.45268613818, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -3206,15 +3222,24 @@
       "street": "Ten Eekhovelei"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
-        "41-43"
+        "43-43A"
       ], 
       "housenumber": "43", 
-      "lat": 51.224743858962, 
-      "lon": 4.452646348576, 
+      "lat": 51.224745864657, 
+      "lon": 4.452606844279, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Ten Eekhovelei"
+    }, 
+    {
+      "hnrlbls": [
+        "43-43A"
+      ], 
+      "housenumber": "43A", 
+      "lat": 51.224745864657, 
+      "lon": 4.452606844279, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -3672,9 +3697,6 @@
       "street": "Ten Eekhovelei"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "9"
       ], 
@@ -3747,28 +3769,34 @@
       "street": "Ten Eekhovelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "95"
       ], 
       "housenumber": "95", 
-      "lat": 51.225424096793, 
-      "lon": 4.451000392748, 
+      "lat": 51.22542364848, 
+      "lon": 4.450998817336, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ten Eekhovelei"
     }, 
     {
-      "hnrlbls": [
-        "95A"
+      "apptnrs": [
+        "01", 
+        "11", 
+        "21"
       ], 
-      "housenumber": "95A", 
-      "lat": 51.225439215516, 
-      "lon": 4.450974366923, 
+      "hnrlbls": [
+        "95B"
+      ], 
+      "housenumber": "95B", 
+      "lat": 51.22541431953, 
+      "lon": 4.450843486523, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3787,15 +3815,19 @@
       "street": "Ten Eekhovelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.225502236657, 
-      "lon": 4.450828039604, 
+      "lat": 51.225505557743, 
+      "lon": 4.450834630263, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ten Eekhovelei"
     }, 
     {
@@ -3815,11 +3847,11 @@
         "99-101"
       ], 
       "housenumber": "99", 
-      "lat": 51.225506332698, 
-      "lon": 4.450754755598, 
+      "lat": 51.225480118799, 
+      "lon": 4.450708758932, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Ten Eekhovelei"
     }
   ]

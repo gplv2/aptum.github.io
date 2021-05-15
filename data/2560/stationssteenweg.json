@@ -110,8 +110,8 @@
         "110"
       ], 
       "housenumber": "110", 
-      "lat": 51.143325535678, 
-      "lon": 4.624901146102, 
+      "lat": 51.143327910334, 
+      "lon": 4.624883868753, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -749,7 +749,7 @@
       "lon": 4.623802247907, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {
@@ -830,11 +830,11 @@
         "168"
       ], 
       "housenumber": "168", 
-      "lat": 51.146467006599, 
-      "lon": 4.623653994113, 
+      "lat": 51.146418462936, 
+      "lon": 4.623573129818, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {
@@ -842,11 +842,11 @@
         "168A"
       ], 
       "housenumber": "168A", 
-      "lat": 51.146467278113, 
-      "lon": 4.623653138166, 
+      "lat": 51.146457698026, 
+      "lon": 4.623552623174, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {
@@ -1569,8 +1569,8 @@
         "228"
       ], 
       "housenumber": "228", 
-      "lat": 51.149345403876, 
-      "lon": 4.621341959107, 
+      "lat": 51.149338355327, 
+      "lon": 4.621317482535, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -1610,6 +1610,18 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
+      "street": "Stationssteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "230A"
+      ], 
+      "housenumber": "230A", 
+      "lat": 51.149486992998, 
+      "lon": 4.62032631734, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {
@@ -1915,18 +1927,6 @@
     }, 
     {
       "hnrlbls": [
-        "26"
-      ], 
-      "housenumber": "26", 
-      "lat": 51.139910570851, 
-      "lon": 4.625343174249, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Stationssteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "260"
       ], 
       "housenumber": "260", 
@@ -1942,8 +1942,8 @@
         "262"
       ], 
       "housenumber": "262", 
-      "lat": 51.15043015412, 
-      "lon": 4.618986557335, 
+      "lat": 51.150419781438, 
+      "lon": 4.61896106227, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -1995,6 +1995,18 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
+      "street": "Stationssteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "26_001"
+      ], 
+      "housenumber": "26_001", 
+      "lat": 51.139893926473, 
+      "lon": 4.625308932954, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {
@@ -2058,6 +2070,10 @@
       "street": "Stationssteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "278"
       ], 
@@ -2070,6 +2086,13 @@
       "street": "Stationssteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -2078,7 +2101,7 @@
       "lon": 4.625299689105, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {
@@ -2109,15 +2132,34 @@
       "street": "Stationssteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.140042384233, 
-      "lon": 4.62524287997, 
+      "lat": 51.140061158181, 
+      "lon": 4.625289849925, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationssteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "31"
+      ], 
+      "housenumber": "31", 
+      "lat": 51.140153089491, 
+      "lon": 4.62435016489, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationssteenweg"
     }, 
     {

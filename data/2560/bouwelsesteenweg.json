@@ -114,6 +114,18 @@
     }, 
     {
       "hnrlbls": [
+        "11"
+      ], 
+      "housenumber": "11", 
+      "lat": 51.162644092216, 
+      "lon": 4.676256301811, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "110"
       ], 
       "housenumber": "110", 
@@ -165,8 +177,8 @@
         "115A"
       ], 
       "housenumber": "115A", 
-      "lat": 51.16502172748, 
-      "lon": 4.683456876251, 
+      "lat": 51.165033317297, 
+      "lon": 4.683458956029, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -289,8 +301,8 @@
         "123"
       ], 
       "housenumber": "123", 
-      "lat": 51.165008753265, 
-      "lon": 4.684039933556, 
+      "lat": 51.16502196559, 
+      "lon": 4.684040308907, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -425,11 +437,11 @@
         "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.165495932996, 
-      "lon": 4.686818166739, 
+      "lat": 51.165652391076, 
+      "lon": 4.686130859912, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bouwelsesteenweg"
     }, 
     {
@@ -476,8 +488,8 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.16319226994, 
-      "lon": 4.675996307652, 
+      "lat": 51.163201639608, 
+      "lon": 4.675988077939, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -568,6 +580,12 @@
       "street": "Bouwelsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "150"
       ], 
@@ -737,8 +755,8 @@
         "167"
       ], 
       "housenumber": "167", 
-      "lat": 51.165097047788, 
-      "lon": 4.685672167945, 
+      "lat": 51.165079760269, 
+      "lon": 4.685683058479, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -1081,6 +1099,18 @@
     }, 
     {
       "hnrlbls": [
+        "188A"
+      ], 
+      "housenumber": "188A", 
+      "lat": 51.165265580177, 
+      "lon": 4.693954907764, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "188B"
       ], 
       "housenumber": "188B", 
@@ -1116,18 +1146,63 @@
       "street": "Bouwelsesteenweg"
     }, 
     {
-      "busnrs": [
-        "A"
-      ], 
       "hnrlbls": [
         "190"
       ], 
       "housenumber": "190", 
-      "lat": 51.165615908789, 
-      "lon": 4.694688617661, 
+      "lat": 51.165500854481, 
+      "lon": 4.694265639034, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "190A"
+      ], 
+      "housenumber": "190A", 
+      "lat": 51.1656964975, 
+      "lon": 4.694962816371, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "190B"
+      ], 
+      "housenumber": "190B", 
+      "lat": 51.165921247365, 
+      "lon": 4.694983261643, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "190C"
+      ], 
+      "housenumber": "190C", 
+      "lat": 51.165890459784, 
+      "lon": 4.694480093351, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "190D"
+      ], 
+      "housenumber": "190D", 
+      "lat": 51.165690631231, 
+      "lon": 4.694516438859, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bouwelsesteenweg"
     }, 
     {
@@ -1201,7 +1276,8 @@
         "A", 
         "B", 
         "C", 
-        "D"
+        "D", 
+        "E"
       ], 
       "hnrlbls": [
         "195"
@@ -1215,17 +1291,12 @@
       "street": "Bouwelsesteenweg"
     }, 
     {
-      "busnrs": [
-        "A", 
-        "B", 
-        "C"
-      ], 
       "hnrlbls": [
-        "197"
+        "197A"
       ], 
-      "housenumber": "197", 
-      "lat": 51.164528718941, 
-      "lon": 4.688458333841, 
+      "housenumber": "197A", 
+      "lat": 51.164468493217, 
+      "lon": 4.688591446192, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1413,8 +1484,8 @@
         "210"
       ], 
       "housenumber": "210", 
-      "lat": 51.16519200737, 
-      "lon": 4.697341339741, 
+      "lat": 51.165206682524, 
+      "lon": 4.697332865443, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -1705,6 +1776,18 @@
     }, 
     {
       "hnrlbls": [
+        "234"
+      ], 
+      "housenumber": "234", 
+      "lat": 51.164122309294, 
+      "lon": 4.702919962774, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "235"
       ], 
       "housenumber": "235", 
@@ -1753,6 +1836,30 @@
     }, 
     {
       "hnrlbls": [
+        "241"
+      ], 
+      "housenumber": "241", 
+      "lat": 51.164860222283, 
+      "lon": 4.692540038937, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "243"
+      ], 
+      "housenumber": "243", 
+      "lat": 51.164909332058, 
+      "lon": 4.692528514385, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "247"
       ], 
       "housenumber": "247", 
@@ -1768,8 +1875,8 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.16329663269, 
-      "lon": 4.677404697784, 
+      "lat": 51.163330187529, 
+      "lon": 4.677394341261, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -1864,11 +1971,11 @@
         "258B"
       ], 
       "housenumber": "258B", 
-      "lat": 51.164117178683, 
-      "lon": 4.703239298967, 
+      "lat": 51.164168644342, 
+      "lon": 4.704012368998, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelKadaster", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bouwelsesteenweg"
     }, 
     {
@@ -1888,8 +1995,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.163718607465, 
-      "lon": 4.67714645119, 
+      "lat": 51.163707460222, 
+      "lon": 4.677146949224, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -2008,11 +2115,11 @@
         "269"
       ], 
       "housenumber": "269", 
-      "lat": 51.164273605107, 
-      "lon": 4.698510569984, 
+      "lat": 51.164268334576, 
+      "lon": 4.698530976042, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bouwelsesteenweg"
     }, 
     {
@@ -2263,8 +2370,8 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.163352161995, 
-      "lon": 4.67765266829, 
+      "lat": 51.16340120894, 
+      "lon": 4.677630263254, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -2512,6 +2619,18 @@
     }, 
     {
       "hnrlbls": [
+        "36"
+      ], 
+      "housenumber": "36", 
+      "lat": 51.164121213733, 
+      "lon": 4.677967991321, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "4"
       ], 
       "housenumber": "4", 
@@ -2584,18 +2703,6 @@
       "housenumber": "4A", 
       "lat": 51.162830708821, 
       "lon": 4.674628693191, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bouwelsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "4B"
-      ], 
-      "housenumber": "4B", 
-      "lat": 51.162999618764, 
-      "lon": 4.674935157425, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -2733,18 +2840,6 @@
     }, 
     {
       "hnrlbls": [
-        "6"
-      ], 
-      "housenumber": "6", 
-      "lat": 51.163213795281, 
-      "lon": 4.675289812369, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bouwelsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
@@ -2852,6 +2947,67 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
+      "hnrlbls": [
+        "6A"
+      ], 
+      "housenumber": "6A", 
+      "lat": 51.162885767048, 
+      "lon": 4.67492182893, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "102"
+      ], 
+      "hnrlbls": [
+        "6B"
+      ], 
+      "housenumber": "6B", 
+      "lat": 51.163080904974, 
+      "lon": 4.674854921161, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202"
+      ], 
+      "hnrlbls": [
+        "6C"
+      ], 
+      "housenumber": "6C", 
+      "lat": 51.163058224038, 
+      "lon": 4.67535025998, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bouwelsesteenweg"
     }, 
     {
@@ -3097,6 +3253,18 @@
     }, 
     {
       "hnrlbls": [
+        "9"
+      ], 
+      "housenumber": "9", 
+      "lat": 51.162771021188, 
+      "lon": 4.676115041634, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bouwelsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "90"
       ], 
       "housenumber": "90", 
@@ -3137,13 +3305,14 @@
     }, 
     {
       "busnrs": [
+        "A", 
         "B", 
         "C"
       ], 
       "hnrlbls": [
-        "93A"
+        "93"
       ], 
-      "housenumber": "93A", 
+      "housenumber": "93", 
       "lat": 51.164625638531, 
       "lon": 4.681449307675, 
       "municipality": "Nijlen", 
@@ -3180,8 +3349,8 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.16523615343, 
-      "lon": 4.681752056568, 
+      "lat": 51.165203804712, 
+      "lon": 4.681748122157, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 

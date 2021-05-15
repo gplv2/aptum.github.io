@@ -52,6 +52,9 @@
       "street": "Prinsenweg"
     }, 
     {
+      "busnrs": [
+        "2"
+      ], 
       "hnrlbls": [
         "2-4"
       ], 
@@ -101,18 +104,6 @@
     }, 
     {
       "hnrlbls": [
-        "26"
-      ], 
-      "housenumber": "26", 
-      "lat": 50.768707832511, 
-      "lon": 5.480693937633, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanStraat", 
-      "street": "Prinsenweg"
-    }, 
-    {
-      "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
@@ -133,21 +124,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Prinsenweg"
-    }, 
-    {
-      "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "2-4"
-      ], 
-      "housenumber": "2b", 
-      "lat": 50.768828161834, 
-      "lon": 5.478436472053, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Prinsenweg"
     }, 
     {
@@ -192,6 +168,18 @@
     }, 
     {
       "hnrlbls": [
+        "3B"
+      ], 
+      "housenumber": "3B", 
+      "lat": 50.766542044692, 
+      "lon": 5.48000480661, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Prinsenweg"
+    }, 
+    {
+      "hnrlbls": [
         "2-4"
       ], 
       "housenumber": "4", 
@@ -212,6 +200,50 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Prinsenweg"
+    }, 
+    {
+      "busnrs": [
+        "10", 
+        "11", 
+        "12", 
+        "13", 
+        "14", 
+        "15", 
+        "16", 
+        "17", 
+        "18", 
+        "19", 
+        "2", 
+        "20", 
+        "21", 
+        "22", 
+        "23", 
+        "24", 
+        "25", 
+        "26", 
+        "27", 
+        "28", 
+        "29", 
+        "3", 
+        "30", 
+        "31", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
+      "hnrlbls": [
+        "9"
+      ], 
+      "housenumber": "9", 
+      "lat": 50.768728593873, 
+      "lon": 5.484802476879, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Prinsenweg"
     }
   ]

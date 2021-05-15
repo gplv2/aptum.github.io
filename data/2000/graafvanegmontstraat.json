@@ -274,9 +274,7 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "25"
@@ -296,7 +294,7 @@
         "31"
       ], 
       "hnrlbls": [
-        "25A-31"
+        "25A"
       ], 
       "housenumber": "25A", 
       "lat": 51.211259245548, 
@@ -389,15 +387,21 @@
       "street": "Graaf van Egmontstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
-        "25A-31"
+        "31"
       ], 
       "housenumber": "31", 
-      "lat": 51.211259245548, 
-      "lon": 4.394561466978, 
+      "lat": 51.211195882514, 
+      "lon": 4.394537675869, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Graaf van Egmontstraat"
     }, 
     {
@@ -561,15 +565,11 @@
       "street": "Graaf van Egmontstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "A1", 
-        "A2", 
-        "A3", 
-        "A4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "40"
@@ -583,9 +583,6 @@
       "street": "Graaf van Egmontstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "40A"
       ], 

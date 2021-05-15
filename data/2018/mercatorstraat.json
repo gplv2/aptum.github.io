@@ -457,6 +457,7 @@
     {
       "apptnrs": [
         "101", 
+        "102", 
         "201", 
         "301", 
         "401"
@@ -586,8 +587,14 @@
       "street": "Mercatorstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
-        "38-38A"
+        "38"
       ], 
       "housenumber": "38", 
       "lat": 51.208711687268, 
@@ -599,14 +606,14 @@
     }, 
     {
       "hnrlbls": [
-        "38-38A"
+        "38A"
       ], 
       "housenumber": "38A", 
-      "lat": 51.208711687268, 
-      "lon": 4.423127588227, 
+      "lat": 51.208730994113, 
+      "lon": 4.423166819188, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mercatorstraat"
     }, 
     {
@@ -785,8 +792,9 @@
       "street": "Mercatorstraat"
     }, 
     {
-      "busnrs": [
-        "4"
+      "apptnrs": [
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "6"
@@ -951,47 +959,26 @@
       "street": "Mercatorstraat"
     }, 
     {
-      "busnrs": [
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
-        "80-84"
+        "80"
       ], 
       "housenumber": "80", 
-      "lat": 51.207458435221, 
-      "lon": 4.42426225576, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Mercatorstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "80-84"
-      ], 
-      "housenumber": "82", 
-      "lat": 51.207458435221, 
-      "lon": 4.42426225576, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Mercatorstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "80-84"
-      ], 
-      "housenumber": "84", 
       "lat": 51.207458435221, 
       "lon": 4.42426225576, 
       "municipality": "Antwerpen", 

@@ -226,6 +226,11 @@
       "street": "Dokter Van de Perrelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "116"
       ], 
@@ -566,9 +571,10 @@
       "street": "Dokter Van de Perrelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "24"
@@ -845,10 +851,9 @@
       "street": "Dokter Van de Perrelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "40"
@@ -971,6 +976,12 @@
       "street": "Dokter Van de Perrelei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "48"
       ], 
@@ -980,6 +991,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dokter Van de Perrelei"
+    }, 
+    {
+      "hnrlbls": [
+        "48A"
+      ], 
+      "housenumber": "48A", 
+      "lat": 51.208828621313, 
+      "lon": 4.448666751395, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dokter Van de Perrelei"
     }, 
     {
@@ -1098,14 +1121,13 @@
       "street": "Dokter Van de Perrelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
       ], 
       "hnrlbls": [
         "53"
@@ -1315,6 +1337,10 @@
       "street": "Dokter Van de Perrelei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -1840,11 +1866,11 @@
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.206992737944, 
-      "lon": 4.449837347546, 
+      "lat": 51.206994173653, 
+      "lon": 4.449710858317, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dokter Van de Perrelei"
     }, 
     {

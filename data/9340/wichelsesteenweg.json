@@ -222,19 +222,13 @@
     }, 
     {
       "busnrs": [
-        "/01", 
-        "/02", 
-        "/11", 
-        "/12", 
         "/13", 
-        "/21", 
-        "/22", 
-        "1", 
-        "11", 
-        "12", 
-        "13", 
-        "2", 
-        "22"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "118"
@@ -400,7 +394,7 @@
       "lon": 3.975346736314, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wichelse steenweg"
     }, 
     {
@@ -442,13 +436,13 @@
       "lon": 3.974389037585, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Wichelse steenweg"
     }, 
     {
       "busnrs": [
-        "1", 
-        "11"
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "136A"
@@ -559,10 +553,10 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
-        "147-149"
+        "147-149B"
       ], 
       "housenumber": "147", 
       "lat": 50.977421932783, 
@@ -585,14 +579,40 @@
       "street": "Wichelse steenweg"
     }, 
     {
-      "busnrs": [
-        "1A", 
-        "1B"
-      ], 
       "hnrlbls": [
-        "147-149"
+        "147-149B"
       ], 
       "housenumber": "149", 
+      "lat": 50.977421932783, 
+      "lon": 3.975156662332, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wichelse steenweg"
+    }, 
+    {
+      "busnrs": [
+        "001"
+      ], 
+      "hnrlbls": [
+        "147-149B"
+      ], 
+      "housenumber": "149A", 
+      "lat": 50.977421932783, 
+      "lon": 3.975156662332, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wichelse steenweg"
+    }, 
+    {
+      "busnrs": [
+        "001"
+      ], 
+      "hnrlbls": [
+        "147-149B"
+      ], 
+      "housenumber": "149B", 
       "lat": 50.977421932783, 
       "lon": 3.975156662332, 
       "municipality": "Lede", 
@@ -621,7 +641,7 @@
       "lon": 3.97452626888, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wichelse steenweg"
     }, 
     {
@@ -770,12 +790,12 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0002"
       ], 
       "hnrlbls": [
-        "160B-160_1"
+        "160-160B"
       ], 
-      "housenumber": "160B", 
+      "housenumber": "160", 
       "lat": 50.978511439459, 
       "lon": 3.974512877081, 
       "municipality": "Lede", 
@@ -785,13 +805,12 @@
     }, 
     {
       "busnrs": [
-        "A", 
-        "B"
+        "001"
       ], 
       "hnrlbls": [
-        "160B-160_1"
+        "160-160B"
       ], 
-      "housenumber": "160_1", 
+      "housenumber": "160B", 
       "lat": 50.978511439459, 
       "lon": 3.974512877081, 
       "municipality": "Lede", 
@@ -849,7 +868,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "001"
       ], 
       "hnrlbls": [
         "164A"
@@ -967,7 +986,7 @@
       "lon": 3.975333899334, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wichelse steenweg"
     }, 
     {
@@ -1075,7 +1094,7 @@
       "lon": 3.973671689372, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wichelse steenweg"
     }, 
     {
@@ -1275,12 +1294,12 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "23"
@@ -1295,12 +1314,12 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "001", 
+        "002", 
+        "011", 
+        "012", 
+        "021", 
+        "022"
       ], 
       "hnrlbls": [
         "23A"
@@ -1363,9 +1382,9 @@
     }, 
     {
       "busnrs": [
-        "/11", 
-        "/21", 
-        "/31"
+        "011", 
+        "021", 
+        "031"
       ], 
       "hnrlbls": [
         "2-2A"
@@ -1392,8 +1411,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "3"
@@ -1504,7 +1523,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "001", 
+        "011", 
+        "021", 
         "2"
       ], 
       "hnrlbls": [
@@ -1520,9 +1541,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "21"
+        "0001", 
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "4"
@@ -1549,11 +1570,11 @@
     }, 
     {
       "busnrs": [
-        "/01", 
         "/11", 
-        "/12", 
-        "/21", 
-        "/22"
+        "0001", 
+        "0012", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "41-43"
@@ -1580,7 +1601,7 @@
     }, 
     {
       "busnrs": [
-        "/01"
+        "0001"
       ], 
       "hnrlbls": [
         "41-43"
@@ -1595,7 +1616,7 @@
     }, 
     {
       "busnrs": [
-        "/01"
+        "0001"
       ], 
       "hnrlbls": [
         "45"
@@ -1610,7 +1631,7 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0002"
       ], 
       "hnrlbls": [
         "46-46_1"
@@ -1625,9 +1646,35 @@
     }, 
     {
       "busnrs": [
-        "A", 
-        "B"
+        "001"
       ], 
+      "hnrlbls": [
+        "46-46_1"
+      ], 
+      "housenumber": "46A", 
+      "lat": 50.97107764334, 
+      "lon": 3.975102056847, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wichelse steenweg"
+    }, 
+    {
+      "busnrs": [
+        "001"
+      ], 
+      "hnrlbls": [
+        "46-46_1"
+      ], 
+      "housenumber": "46B", 
+      "lat": 50.97107764334, 
+      "lon": 3.975102056847, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wichelse steenweg"
+    }, 
+    {
       "hnrlbls": [
         "46-46_1"
       ], 
@@ -1713,6 +1760,24 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
+        "0011", 
+        "0021"
+      ], 
+      "hnrlbls": [
+        "52-52A"
+      ], 
+      "housenumber": "52", 
+      "lat": 50.971341602844, 
+      "lon": 3.975058271468, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wichelse steenweg"
+    }, 
+    {
+      "busnrs": [
         "01", 
         "02", 
         "11", 
@@ -1721,7 +1786,7 @@
         "22"
       ], 
       "hnrlbls": [
-        "52A"
+        "52-52A"
       ], 
       "housenumber": "52A", 
       "lat": 50.971341602844, 
@@ -1877,8 +1942,8 @@
     }, 
     {
       "busnrs": [
-        "11", 
-        "21"
+        "011", 
+        "021"
       ], 
       "hnrlbls": [
         "6A"
@@ -1900,7 +1965,7 @@
       "lon": 3.977445856996, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wichelse steenweg"
     }, 
     {
@@ -1977,8 +2042,8 @@
     }, 
     {
       "busnrs": [
-        "11", 
-        "12"
+        "0011", 
+        "0012"
       ], 
       "hnrlbls": [
         "81"
@@ -2029,13 +2094,13 @@
     }, 
     {
       "busnrs": [
-        "01", 
-        "02", 
-        "11", 
-        "12", 
-        "13", 
-        "21", 
-        "22"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0013", 
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "85"
@@ -2050,7 +2115,7 @@
     }, 
     {
       "busnrs": [
-        "01"
+        "001"
       ], 
       "hnrlbls": [
         "85A"
@@ -2113,9 +2178,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "9-9A"
@@ -2214,9 +2279,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "001", 
+        "002", 
+        "003"
       ], 
       "hnrlbls": [
         "9-9A"

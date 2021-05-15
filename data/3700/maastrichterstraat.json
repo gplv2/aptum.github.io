@@ -379,7 +379,7 @@
     }, 
     {
       "hnrlbls": [
-        "128-130"
+        "128"
       ], 
       "housenumber": "128", 
       "lat": 50.783095129027, 
@@ -403,11 +403,11 @@
     }, 
     {
       "hnrlbls": [
-        "128-130"
+        "130"
       ], 
       "housenumber": "130", 
-      "lat": 50.783095129027, 
-      "lon": 5.468950348288, 
+      "lat": 50.782979113214, 
+      "lon": 5.469097676916, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -740,35 +740,20 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "27"
-      ], 
-      "hnrlbls": [
-        "25-27"
-      ], 
-      "housenumber": "25", 
-      "lat": 50.781496206987, 
-      "lon": 5.465408490083, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Maastrichterstraat"
-    }, 
-    {
-      "busnrs": [
+        "1", 
         "2", 
         "3", 
         "4"
       ], 
       "hnrlbls": [
-        "25B"
+        "25"
       ], 
-      "housenumber": "25B", 
-      "lat": 50.781563167871, 
-      "lon": 5.465343399319, 
+      "housenumber": "25", 
+      "lat": 50.781649012031, 
+      "lon": 5.465239608263, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Maastrichterstraat"
     }, 
     {
@@ -785,14 +770,14 @@
     }, 
     {
       "hnrlbls": [
-        "25-27"
+        "27"
       ], 
       "housenumber": "27", 
-      "lat": 50.781496206987, 
-      "lon": 5.465408490083, 
+      "lat": 50.781661187065, 
+      "lon": 5.465283570343, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Maastrichterstraat"
     }, 
     {
@@ -1003,6 +988,18 @@
       "street": "Maastrichterstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303"
+      ], 
       "hnrlbls": [
         "45"
       ], 

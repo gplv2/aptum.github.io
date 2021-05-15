@@ -1,12 +1,19 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "1-2"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.075250234102, 
-      "lon": 3.678351132541, 
+      "lat": 51.075144355349, 
+      "lon": 3.678953002965, 
       "municipality": "Gent", 
       "pcode": "9030", 
       "source": "manueleAanduidingVanPerceel", 
@@ -158,7 +165,7 @@
     }, 
     {
       "hnrlbls": [
-        "1-2"
+        "2"
       ], 
       "housenumber": "2", 
       "lat": 51.075250234102, 
@@ -269,15 +276,19 @@
       "street": "Alphonse Claeys-Bou\u00fcaertlaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.075035914159, 
-      "lon": 3.678886250797, 
+      "lat": 51.075072065166, 
+      "lon": 3.67887330389, 
       "municipality": "Gent", 
       "pcode": "9030", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Alphonse Claeys-Bou\u00fcaertlaan"
     }, 
     {
@@ -745,8 +756,8 @@
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.073010656519, 
-      "lon": 3.67663410472, 
+      "lat": 51.073081967873, 
+      "lon": 3.676638615428, 
       "municipality": "Gent", 
       "pcode": "9030", 
       "source": "manueleAanduidingVanGebouw", 

@@ -734,8 +734,10 @@
       "street": "Onderwijsstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "71"
@@ -758,11 +760,11 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.226343279821, 
-      "lon": 4.436173878476, 
+      "lat": 51.226347411335, 
+      "lon": 4.436179324196, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Onderwijsstraat"
     }, 
     {
@@ -786,8 +788,7 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
-        "201"
+        "101"
       ], 
       "hnrlbls": [
         "77"

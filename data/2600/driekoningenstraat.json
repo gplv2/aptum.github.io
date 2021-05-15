@@ -34,8 +34,8 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.196602586845, 
-      "lon": 4.421643943028, 
+      "lat": 51.196627872449, 
+      "lon": 4.421582170856, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -240,17 +240,16 @@
       "street": "Driekoningenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "134"
@@ -637,11 +636,14 @@
       "street": "Driekoningenstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "102", 
         "104", 
-        "202", 
-        "204"
+        "202"
       ], 
       "hnrlbls": [
         "43"
@@ -739,12 +741,6 @@
       "street": "Driekoningenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "53"
       ], 
@@ -1194,6 +1190,11 @@
       "street": "Driekoningenstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "84"
       ], 
@@ -1203,6 +1204,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Driekoningenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "84A"
+      ], 
+      "housenumber": "84A", 
+      "lat": 51.196218010337, 
+      "lon": 4.420955968844, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Driekoningenstraat"
     }, 
     {

@@ -414,15 +414,16 @@
       "street": "Nationalestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "123"
@@ -480,12 +481,11 @@
       "street": "Nationalestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "126"
@@ -634,12 +634,30 @@
       "street": "Nationalestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "134"
       ], 
       "housenumber": "134", 
       "lat": 51.213240318212, 
       "lon": 4.397493041918, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nationalestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "134A"
+      ], 
+      "housenumber": "134A", 
+      "lat": 51.213240498016, 
+      "lon": 4.397492898922, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -759,20 +777,6 @@
       "street": "Nationalestraat"
     }, 
     {
-      "apptnrs": [
-        "111", 
-        "121", 
-        "131", 
-        "211", 
-        "212", 
-        "221", 
-        "222", 
-        "231", 
-        "232", 
-        "311", 
-        "321", 
-        "331"
-      ], 
       "hnrlbls": [
         "140"
       ], 
@@ -854,14 +858,38 @@
     }, 
     {
       "hnrlbls": [
+        "144A"
+      ], 
+      "housenumber": "144A", 
+      "lat": 51.213003557216, 
+      "lon": 4.397517793379, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Nationalestraat"
+    }, 
+    {
+      "hnrlbls": [
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.213092893239, 
-      "lon": 4.397911256034, 
+      "lat": 51.213086269012, 
+      "lon": 4.397803347738, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Nationalestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "145A"
+      ], 
+      "housenumber": "145A", 
+      "lat": 51.213130935372, 
+      "lon": 4.397827418532, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nationalestraat"
     }, 
     {
@@ -1332,11 +1360,11 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.217069989494, 
-      "lon": 4.39999191976, 
+      "lat": 51.217102462742, 
+      "lon": 4.399898770126, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nationalestraat"
     }, 
     {
@@ -1388,7 +1416,7 @@
       "lon": 4.399069516942, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nationalestraat"
     }, 
     {
@@ -1992,6 +2020,12 @@
       "street": "Nationalestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "67"
       ], 
@@ -2142,11 +2176,8 @@
       "apptnrs": [
         "001", 
         "101", 
-        "102", 
         "201", 
-        "202", 
         "301", 
-        "302", 
         "401"
       ], 
       "hnrlbls": [
@@ -2375,30 +2406,35 @@
       "apptnrs": [
         "001", 
         "101", 
+        "102", 
         "201", 
-        "301"
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
-        "90-92"
+        "90"
       ], 
       "housenumber": "90", 
-      "lat": 51.214902152499, 
-      "lon": 4.398335603495, 
+      "lat": 51.214887473565, 
+      "lon": 4.398444074646, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nationalestraat"
     }, 
     {
       "hnrlbls": [
-        "90-92"
+        "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.214902152499, 
-      "lon": 4.398335603495, 
+      "lat": 51.214839032745, 
+      "lon": 4.398417996298, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nationalestraat"
     }, 
     {
@@ -2437,9 +2473,21 @@
         "401"
       ], 
       "hnrlbls": [
-        "96-98"
+        "96-96A"
       ], 
       "housenumber": "96", 
+      "lat": 51.214734344549, 
+      "lon": 4.398313598123, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nationalestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "96-96A"
+      ], 
+      "housenumber": "96A", 
       "lat": 51.214734344549, 
       "lon": 4.398313598123, 
       "municipality": "Antwerpen", 
@@ -2454,18 +2502,6 @@
       "housenumber": "97", 
       "lat": 51.214273813611, 
       "lon": 4.398526680046, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nationalestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "96-98"
-      ], 
-      "housenumber": "98", 
-      "lat": 51.214734344549, 
-      "lon": 4.398313598123, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 

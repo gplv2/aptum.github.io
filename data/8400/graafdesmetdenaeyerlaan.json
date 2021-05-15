@@ -39,6 +39,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -56,8 +57,8 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.226104535897, 
-      "lon": 2.923465522804, 
+      "lat": 51.226118495271, 
+      "lon": 2.923445475119, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -427,7 +428,7 @@
     }, 
     {
       "hnrlbls": [
-        "36"
+        "36-38"
       ], 
       "housenumber": "36", 
       "lat": 51.225232812709, 
@@ -439,11 +440,11 @@
     }, 
     {
       "hnrlbls": [
-        "38"
+        "36-38"
       ], 
       "housenumber": "38", 
-      "lat": 51.225176815466, 
-      "lon": 2.924699358265, 
+      "lat": 51.225232812709, 
+      "lon": 2.924683736709, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -503,7 +504,7 @@
       "lon": 2.924781392106, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Graaf de Smet de Naeyerlaan"
     }, 
     {
@@ -526,17 +527,21 @@
     }, 
     {
       "busnrs": [
-        "0101"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
       ], 
       "hnrlbls": [
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.224834070753, 
-      "lon": 2.925041985791, 
+      "lat": 51.224799457948, 
+      "lon": 2.924960876561, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Graaf de Smet de Naeyerlaan"
     }, 
     {
@@ -839,14 +844,16 @@
     {
       "busnrs": [
         "0001", 
-        "0201"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "86"
       ], 
       "housenumber": "86", 
-      "lat": 51.224936654803, 
-      "lon": 2.926479695642, 
+      "lat": 51.224887050061, 
+      "lon": 2.926525612905, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 

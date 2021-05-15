@@ -89,11 +89,11 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.22010788118, 
-      "lon": 4.399342327598, 
+      "lat": 51.220099082627, 
+      "lon": 4.399304249021, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oude Koornmarkt"
     }, 
     {
@@ -221,8 +221,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.219980260092, 
-      "lon": 4.399627643171, 
+      "lat": 51.220072298285, 
+      "lon": 4.399638583384, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -281,6 +281,10 @@
       "street": "Oude Koornmarkt"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "30"
       ], 
@@ -290,6 +294,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Oude Koornmarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "30A"
+      ], 
+      "housenumber": "30A", 
+      "lat": 51.220051641582, 
+      "lon": 4.399911804958, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Koornmarkt"
     }, 
     {
@@ -329,12 +345,16 @@
       "street": "Oude Koornmarkt"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.219870604901, 
-      "lon": 4.399950755685, 
+      "lat": 51.21990142016, 
+      "lon": 4.400006024842, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -888,8 +908,7 @@
     {
       "apptnrs": [
         "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "69"

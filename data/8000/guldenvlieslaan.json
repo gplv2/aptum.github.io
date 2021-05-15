@@ -293,10 +293,6 @@
       "street": "Gulden-Vlieslaan"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -487,11 +483,23 @@
     }, 
     {
       "hnrlbls": [
-        "39A"
+        "39A-39B"
       ], 
       "housenumber": "39A", 
-      "lat": 51.212480865616, 
-      "lon": 3.215554319929, 
+      "lat": 51.212480956884, 
+      "lon": 3.215554460797, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gulden-Vlieslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "39A-39B"
+      ], 
+      "housenumber": "39B", 
+      "lat": 51.212480956884, 
+      "lon": 3.215554460797, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -803,6 +811,16 @@
       "street": "Gulden-Vlieslaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "6"
       ], 
@@ -903,6 +921,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "10", 
         "2", 
         "3", 

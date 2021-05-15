@@ -531,11 +531,11 @@
     {
       "apptnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "busnrs": [
-        "00/1"
+        "00/1", 
+        "02/1"
       ], 
       "hnrlbls": [
         "42"
@@ -607,15 +607,11 @@
       "street": "Now\u00e9lei (Jean Baptiste)"
     }, 
     {
-      "apptnrs": [
-        "1/1", 
-        "1/2", 
-        "2/1", 
-        "2/3", 
-        "3/2", 
-        "4", 
-        "5", 
-        "7"
+      "busnrs": [
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2"
       ], 
       "hnrlbls": [
         "47"
@@ -684,11 +680,11 @@
     }, 
     {
       "apptnrs": [
-        "1", 
         "2"
       ], 
       "busnrs": [
-        "00/1"
+        "00/1", 
+        "01/1"
       ], 
       "hnrlbls": [
         "50"
@@ -995,6 +991,18 @@
       "housenumber": "73", 
       "lat": 50.929794257264, 
       "lon": 4.42782946184, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Now\u00e9lei (Jean Baptiste)"
+    }, 
+    {
+      "hnrlbls": [
+        "75"
+      ], 
+      "housenumber": "75", 
+      "lat": 50.929863367768, 
+      "lon": 4.427863261942, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

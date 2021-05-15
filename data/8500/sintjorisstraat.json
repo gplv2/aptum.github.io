@@ -60,6 +60,16 @@
       "street": "Sint-Jorisstraat"
     }, 
     {
+      "apptnrs": [
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032", 
+        "0041", 
+        "0042"
+      ], 
       "hnrlbls": [
         "13"
       ], 
@@ -120,13 +130,14 @@
       "street": "Sint-Jorisstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0041"
+      ], 
       "busnrs": [
-        "0003", 
-        "0004", 
-        "0101", 
-        "0201", 
-        "21", 
-        "31"
+        "0021", 
+        "0031"
       ], 
       "hnrlbls": [
         "21"
@@ -140,6 +151,15 @@
       "street": "Sint-Jorisstraat"
     }, 
     {
+      "apptnrs": [
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032", 
+        "0041"
+      ], 
       "hnrlbls": [
         "23"
       ], 
@@ -179,6 +199,34 @@
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Jorisstraat"
+    }, 
+    {
+      "busnrs": [
+        "0021", 
+        "0031"
+      ], 
+      "hnrlbls": [
+        "35"
+      ], 
+      "housenumber": "35", 
+      "lat": 50.824793823154, 
+      "lon": 3.267407370364, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Sint-Jorisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "37"
+      ], 
+      "housenumber": "37", 
+      "lat": 50.824776000753, 
+      "lon": 3.267587061205, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Jorisstraat"
     }, 
     {
