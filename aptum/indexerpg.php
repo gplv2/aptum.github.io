@@ -17,7 +17,7 @@ if (isset($cmd_list['d']) && $cmd_list['d']==1 && $no_args!=1) {
 
 $Verbose=4;
 # Connect to PostgreSQL database
-$conn = pg_pconnect("dbname='grb' user='grb-data' password='snowball11..' host='localhost'");
+$conn = pg_pconnect("dbname='crab' user='grb-data' password='snowball11..' host='109.74.205.136'");
 if (!$conn) {
     echo json_encode(pg_last_error());
     //echo "Not connected : " . pg_error();
@@ -256,7 +256,7 @@ $known=getStreets($conn);
 logtrace(1, sprintf("[%s] Count %d",__FUNCTION__, count($known)));
 
 # this time we'll use a Prepared Statement
-$qry = sprintf("INSERT INTO addresses ( sname, app_nr, bus_nr, house_nr, coord) VALUES ( $1, $2, $3 , $4, GeomFromText($5, 4326))");
+$qry = sprintf("INSERT INTO addresses ( sname, app_nr, bus_nr, house_nr, coord) VALUES ( $1, $2, $3 , $4, ST_GeomFromText($5, 4326))");
 logtrace(3,sprintf("[%d] - Preparing %s",0, $qry));
 $rs = pg_prepare($conn, 'ins_addresses', $qry );
 if (!$rs) {
@@ -287,7 +287,7 @@ foreach ($known as $k => $file) {
 		//$stmt->clear();
 		try {
 			foreach($json_a as $key => $this_address) {
-				// $qry = sprintf("INSERT INTO addresses ( sname, bus_nr, house_nr, coord)  VALUES ( ?, ?, GeomFromText('POINT(? ?)', 4326))", $file['sname'], json_encode($file['busnrs']), json_encode($file['hnrlbls']),  $file['lat'], $file['lon']);
+				// $qry = sprintf("INSERT INTO addresses ( sname, bus_nr, house_nr, coord)  VALUES ( ?, ?, ST_GeomFromText('POINT(? ?)', 4326))", $file['sname'], json_encode($file['busnrs']), json_encode($file['hnrlbls']),  $file['lat'], $file['lon']);
 				//$stmt->bindValue(1, $file['sname'], SQLITE3_TEXT);
 				//$stmt->bindValue(2, (isset($this_address['apptnrs']) ? json_encode($this_address['apptnrs']) : NULL ) , SQLITE3_TEXT);
 				//$stmt->bindValue(3, (isset($this_address['busnrs']) ? json_encode($this_address['busnrs']) : NULL ) , SQLITE3_TEXT);
@@ -394,7 +394,7 @@ for ($i = 0; $i < 10000; $i++)
   $sql .= $i + 1;
   $sql .= ", 'test POINT #";
   $sql .= $i + 1;
-  $sql .= "', GeomFromText('POINT(";
+  $sql .= "', ST_GeomFromText('POINT(";
   $sql .= $i / 1000.0;
   $sql .= " ";
   $sql .= $i / 1000.0;
@@ -422,7 +422,7 @@ while ($row = $rs->fetchArray())
 # inserting some LINESTRINGs
 # this time we'll use a Prepared Statement
 $sql = "INSERT INTO test_ln (id, name, geom) ";
-$sql .= "VALUES (?, ?, GeomFromText(?, 4326))";
+$sql .= "VALUES (?, ?, ST_GeomFromText(?, 4326))";
 $stmt = $db->prepare($sql);
 $db->exec("BEGIN");
 for ($i = 0; $i < 10000; $i++)
@@ -489,7 +489,7 @@ while ($row = $rs->fetchArray())
 # insering some POLYGONs
 # this time too we'll use a Prepared Statement
 $sql = "INSERT INTO test_pg (id, name, geom) ";
-$sql .= "VALUES (?, ?, GeomFromText(?, 4326))";
+$sql .= "VALUES (?, ?, ST_GeomFromText(?, 4326))";
 $stmt = $db->prepare($sql);
 $db->exec("BEGIN");
 for ($i = 0; $i < 10000; $i++)
