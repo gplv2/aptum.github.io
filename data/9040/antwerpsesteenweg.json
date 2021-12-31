@@ -1155,7 +1155,7 @@
       "lon": 3.744344303058, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1167,7 +1167,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1179,7 +1179,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1191,7 +1191,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1203,7 +1203,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1227,7 +1227,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1251,7 +1251,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1299,7 +1299,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1363,7 +1363,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1579,7 +1579,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1607,6 +1607,12 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "215"
       ], 
@@ -1807,7 +1813,7 @@
       "lon": 3.744720296009, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1860,7 +1866,7 @@
     }, 
     {
       "hnrlbls": [
-        "235"
+        "235-235A"
       ], 
       "housenumber": "235", 
       "lat": 51.061481045035, 
@@ -1868,6 +1874,18 @@
       "municipality": "Gent", 
       "pcode": "9040", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "235-235A"
+      ], 
+      "housenumber": "235A", 
+      "lat": 51.061481045035, 
+      "lon": 3.748379326082, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -2582,7 +2600,7 @@
       "lon": 3.751167789668, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -4056,11 +4074,23 @@
         "371"
       ], 
       "housenumber": "371", 
-      "lat": 51.065692618944, 
-      "lon": 3.752949672349, 
+      "lat": 51.065669245625, 
+      "lon": 3.752949409001, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "371A"
+      ], 
+      "housenumber": "371A", 
+      "lat": 51.065719326446, 
+      "lon": 3.752968723369, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -4116,8 +4146,8 @@
         "376"
       ], 
       "housenumber": "376", 
-      "lat": 51.061506905761, 
-      "lon": 3.749109352438, 
+      "lat": 51.061509367151, 
+      "lon": 3.749115881785, 
       "municipality": "Gent", 
       "pcode": "9040", 
       "source": "manueleAanduidingVanGebouw", 
@@ -4149,7 +4179,7 @@
       "lon": 3.749284058147, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -4864,7 +4894,7 @@
       "lon": 3.750770906052, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -5964,12 +5994,43 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "528"
       ], 
       "housenumber": "528", 
       "lat": 51.06444822436, 
       "lon": 3.753204558695, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "528A"
+      ], 
+      "housenumber": "528A", 
+      "lat": 51.064329520935, 
+      "lon": 3.754282050537, 
       "municipality": "Gent", 
       "pcode": "9040", 
       "source": "manueleAanduidingVanPerceel", 
@@ -5988,15 +6049,51 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
+      ], 
       "hnrlbls": [
         "530"
       ], 
       "housenumber": "530", 
-      "lat": 51.064611391516, 
-      "lon": 3.753396574036, 
+      "lat": 51.06378002886, 
+      "lon": 3.753871559368, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "530A"
+      ], 
+      "housenumber": "530A", 
+      "lat": 51.064017238004, 
+      "lon": 3.754783166798, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -7591,14 +7688,14 @@
     }, 
     {
       "hnrlbls": [
-        "67-69A"
+        "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.058897471546, 
-      "lon": 3.744125144614, 
+      "lat": 51.058861869119, 
+      "lon": 3.744090244086, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -7811,14 +7908,14 @@
         "0301"
       ], 
       "hnrlbls": [
-        "67-69A"
+        "69-69A"
       ], 
       "housenumber": "69", 
       "lat": 51.058897471546, 
       "lon": 3.744125144614, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -7961,7 +8058,7 @@
         "0402"
       ], 
       "hnrlbls": [
-        "67-69A"
+        "69-69A"
       ], 
       "housenumber": "69A", 
       "lat": 51.058897471546, 
@@ -9203,8 +9300,8 @@
         "834"
       ], 
       "housenumber": "834", 
-      "lat": 51.06992684162, 
-      "lon": 3.769542104889, 
+      "lat": 51.069850728046, 
+      "lon": 3.76938770531, 
       "municipality": "Gent", 
       "pcode": "9040", 
       "source": "manueleAanduidingVanPerceel", 
@@ -9215,11 +9312,11 @@
         "834A"
       ], 
       "housenumber": "834A", 
-      "lat": 51.069466446413, 
-      "lon": 3.769778271195, 
+      "lat": 51.069879296496, 
+      "lon": 3.769437418763, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -9229,6 +9326,51 @@
       "housenumber": "835", 
       "lat": 51.077094443962, 
       "lon": 3.780836489766, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402"
+      ], 
+      "hnrlbls": [
+        "836"
+      ], 
+      "housenumber": "836", 
+      "lat": 51.06994876723, 
+      "lon": 3.769558232061, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "838"
+      ], 
+      "housenumber": "838", 
+      "lat": 51.070019599166, 
+      "lon": 3.769681596469, 
       "municipality": "Gent", 
       "pcode": "9040", 
       "source": "manueleAanduidingVanPerceel", 
@@ -9283,12 +9425,93 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
+      ], 
       "hnrlbls": [
         "840"
       ], 
       "housenumber": "840", 
-      "lat": 51.070096685328, 
-      "lon": 3.769797462113, 
+      "lat": 51.069734201695, 
+      "lon": 3.769453257585, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "840A"
+      ], 
+      "housenumber": "840A", 
+      "lat": 51.069769580247, 
+      "lon": 3.770153909981, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "840B"
+      ], 
+      "housenumber": "840B", 
+      "lat": 51.069719492557, 
+      "lon": 3.770079503168, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "840C"
+      ], 
+      "housenumber": "840C", 
+      "lat": 51.069674941439, 
+      "lon": 3.770015583664, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "840D"
+      ], 
+      "housenumber": "840D", 
+      "lat": 51.069621146613, 
+      "lon": 3.769936944309, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "840E"
+      ], 
+      "housenumber": "840E", 
+      "lat": 51.069574144597, 
+      "lon": 3.769868348158, 
+      "municipality": "Gent", 
+      "pcode": "9040", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Antwerpsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "840F"
+      ], 
+      "housenumber": "840F", 
+      "lat": 51.069525783387, 
+      "lon": 3.769797629411, 
       "municipality": "Gent", 
       "pcode": "9040", 
       "source": "manueleAanduidingVanPerceel", 
@@ -9327,7 +9550,7 @@
       "lon": 3.770065002144, 
       "municipality": "Gent", 
       "pcode": "9040", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {

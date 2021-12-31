@@ -101,15 +101,25 @@
       "street": "Vogelzangstraat"
     }, 
     {
+      "busnrs": [
+        "Bus 1", 
+        "Bus 2", 
+        "Bus 3", 
+        "Bus 4", 
+        "Bus 5", 
+        "Bus 6", 
+        "Bus 7", 
+        "Bus 8"
+      ], 
       "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.197693383841, 
-      "lon": 4.634983222591, 
+      "lat": 51.197825482473, 
+      "lon": 4.635037483949, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vogelzangstraat"
     }, 
     {
@@ -616,11 +626,11 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.19785068346, 
-      "lon": 4.636174263742, 
+      "lat": 51.197770658084, 
+      "lon": 4.636146764959, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Vogelzangstraat"
     }, 
     {

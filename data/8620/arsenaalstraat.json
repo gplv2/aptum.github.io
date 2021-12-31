@@ -2,13 +2,15 @@
   "addresses": [
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "203", 
-        "303"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
         "1"
@@ -18,26 +20,28 @@
       "lon": 2.754368720401, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Arsenaalstraat"
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "202", 
-        "301", 
-        "302"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "5-11"
+        "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.131384834357, 
-      "lon": 2.754331857192, 
+      "lat": 51.1312668583, 
+      "lon": 2.754324072797, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Arsenaalstraat"
     }, 
     {
@@ -66,33 +70,9 @@
     }, 
     {
       "hnrlbls": [
-        "20-20B"
+        "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.131294745588, 
-      "lon": 2.754496151647, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvWegverbinding", 
-      "street": "Arsenaalstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "20-20B"
-      ], 
-      "housenumber": "20A", 
-      "lat": 51.131294745588, 
-      "lon": 2.754496151647, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvWegverbinding", 
-      "street": "Arsenaalstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "20-20B"
-      ], 
-      "housenumber": "20B", 
       "lat": 51.131294745588, 
       "lon": 2.754496151647, 
       "municipality": "Nieuwpoort", 
@@ -364,66 +344,64 @@
       "street": "Arsenaalstraat"
     }, 
     {
-      "hnrlbls": [
-        "42"
-      ], 
-      "housenumber": "42", 
-      "lat": 51.130279509364, 
-      "lon": 2.754450630637, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "afgeleidVanStraat", 
-      "street": "Arsenaalstraat"
-    }, 
-    {
       "busnrs": [
-        "1", 
-        "102", 
-        "201", 
-        "301"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "5-11"
+        "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.131384834357, 
-      "lon": 2.754331857192, 
+      "lat": 51.131406060241, 
+      "lon": 2.754332409945, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Arsenaalstraat"
     }, 
     {
       "busnrs": [
-        "202"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "5-11"
+        "7"
       ], 
       "housenumber": "7", 
       "lat": 51.131384834357, 
       "lon": 2.754331857192, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Arsenaalstraat"
     }, 
     {
       "busnrs": [
-        "102", 
-        "201", 
-        "202", 
-        "302"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "5-11"
+        "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.131384834357, 
-      "lon": 2.754331857192, 
+      "lat": 51.131290608238, 
+      "lon": 2.754325109917, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Arsenaalstraat"
     }
   ]

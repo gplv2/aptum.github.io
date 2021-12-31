@@ -432,7 +432,9 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "142"
@@ -844,15 +846,14 @@
         "2.01"
       ], 
       "hnrlbls": [
-        "175A-175C", 
         "175A"
       ], 
       "housenumber": "175A", 
-      "lat": 50.947284892717, 
-      "lon": 5.345482657228, 
+      "lat": 50.947248789083, 
+      "lon": 5.345359375925, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -863,14 +864,14 @@
         "3.01"
       ], 
       "hnrlbls": [
-        "175A-175C"
+        "175B"
       ], 
       "housenumber": "175B", 
-      "lat": 50.947284892717, 
-      "lon": 5.345482657228, 
+      "lat": 50.947337720346, 
+      "lon": 5.345411037534, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -883,15 +884,14 @@
         "3.01"
       ], 
       "hnrlbls": [
-        "175A-175C", 
         "175C"
       ], 
       "housenumber": "175C", 
-      "lat": 50.947284892717, 
-      "lon": 5.345482657228, 
+      "lat": 50.947392170225, 
+      "lon": 5.345447038197, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -1276,15 +1276,14 @@
         "4.02"
       ], 
       "hnrlbls": [
-        "21-21A", 
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 50.934691465022, 
-      "lon": 5.339922231994, 
+      "lat": 50.934672549152, 
+      "lon": 5.339872329587, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -1413,14 +1412,14 @@
     }, 
     {
       "hnrlbls": [
-        "21-21A"
+        "21A"
       ], 
       "housenumber": "21A", 
-      "lat": 50.934691465022, 
-      "lon": 5.339922231994, 
+      "lat": 50.934713944305, 
+      "lon": 5.339889121483, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -1787,14 +1786,14 @@
     }, 
     {
       "hnrlbls": [
-        "26-26B"
+        "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.93540584753, 
-      "lon": 5.339787785067, 
+      "lat": 50.935400354909, 
+      "lon": 5.33981057741, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -1933,26 +1932,26 @@
     }, 
     {
       "hnrlbls": [
-        "26-26B"
+        "26A"
       ], 
       "housenumber": "26A", 
-      "lat": 50.93540584753, 
-      "lon": 5.339787785067, 
+      "lat": 50.935362729045, 
+      "lon": 5.339794574777, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
       "hnrlbls": [
-        "26-26B"
+        "26B"
       ], 
       "housenumber": "26B", 
-      "lat": 50.93540584753, 
-      "lon": 5.339787785067, 
+      "lat": 50.935439326217, 
+      "lon": 5.339816079655, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -2215,6 +2214,9 @@
       "street": "Kempische steenweg"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "292"
       ], 
@@ -2656,8 +2658,8 @@
         "319"
       ], 
       "housenumber": "319", 
-      "lat": 50.954334292476, 
-      "lon": 5.351726498783, 
+      "lat": 50.954309180863, 
+      "lon": 5.351697790399, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanPerceelGrb", 
@@ -3490,18 +3492,6 @@
       "housenumber": "398", 
       "lat": 50.950972038375, 
       "lon": 5.347029963793, 
-      "municipality": "Hasselt", 
-      "pcode": "3500", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kempische steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "4"
-      ], 
-      "housenumber": "4", 
-      "lat": 50.934447281251, 
-      "lon": 5.339467312711, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -4572,11 +4562,23 @@
         "540"
       ], 
       "housenumber": "540", 
-      "lat": 50.964329321087, 
-      "lon": 5.355604578659, 
+      "lat": 50.964304187778, 
+      "lon": 5.355696299903, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kempische steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "540A"
+      ], 
+      "housenumber": "540A", 
+      "lat": 50.964354626979, 
+      "lon": 5.355631448675, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kempische steenweg"
     }, 
     {
@@ -4977,8 +4979,8 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 50.934491387131, 
-      "lon": 5.33948245304, 
+      "lat": 50.934395804471, 
+      "lon": 5.339495554695, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 

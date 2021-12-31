@@ -2,6 +2,7 @@
   "addresses": [
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0103", 
@@ -35,19 +36,19 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.225071283708, 
-      "lon": 2.908610412587, 
+      "lat": 51.225134314103, 
+      "lon": 2.908684034911, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Edmond Laponstraat"
     }, 
     {
@@ -72,8 +73,8 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.225186962457, 
-      "lon": 2.908593905443, 
+      "lat": 51.225197225349, 
+      "lon": 2.908609619593, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -96,11 +97,11 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.22518536537, 
-      "lon": 2.908464526477, 
+      "lat": 51.225235481364, 
+      "lon": 2.908533398858, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Edmond Laponstraat"
     }, 
     {
@@ -226,14 +227,15 @@
     }, 
     {
       "busnrs": [
-        "0001"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.225366858481, 
-      "lon": 2.908302927239, 
+      "lat": 51.22535876496, 
+      "lon": 2.90829544927, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -346,8 +348,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0201"
       ], 
@@ -387,12 +389,18 @@
       "street": "Edmond Laponstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.225500879011, 
-      "lon": 2.907900705146, 
+      "lat": 51.225536135029, 
+      "lon": 2.907952861853, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -441,8 +449,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0201"
       ], 
@@ -458,18 +466,15 @@
       "street": "Edmond Laponstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "39"
       ], 
       "housenumber": "39", 
-      "lat": 51.225799701955, 
-      "lon": 2.90788547512, 
+      "lat": 51.225774277244, 
+      "lon": 2.907850477622, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Edmond Laponstraat"
     }, 
     {
@@ -510,9 +515,9 @@
     }, 
     {
       "busnrs": [
-        "0003", 
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "42"

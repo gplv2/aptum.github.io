@@ -215,6 +215,9 @@
       "street": "Marktplein"
     }, 
     {
+      "apptnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "2"
       ], 
@@ -260,9 +263,30 @@
     }, 
     {
       "hnrlbls": [
-        "22"
+        "22-22A"
       ], 
       "housenumber": "22", 
+      "lat": 50.920785972803, 
+      "lon": 3.857860156518, 
+      "municipality": "Sint-Lievens-Houtem", 
+      "pcode": "9520", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Marktplein"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
+      "hnrlbls": [
+        "22-22A"
+      ], 
+      "housenumber": "22A", 
       "lat": 50.920785972803, 
       "lon": 3.857860156518, 
       "municipality": "Sint-Lievens-Houtem", 
@@ -671,12 +695,18 @@
       "street": "Marktplein"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 50.920306836583, 
-      "lon": 3.855857795878, 
+      "lat": 50.920354416887, 
+      "lon": 3.855884298326, 
       "municipality": "Sint-Lievens-Houtem", 
       "pcode": "9520", 
       "source": "manueleAanduidingVanGebouw", 
@@ -689,18 +719,6 @@
       "housenumber": "44", 
       "lat": 50.920856473968, 
       "lon": 3.85666643971, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "45"
-      ], 
-      "housenumber": "45", 
-      "lat": 50.920383626258, 
-      "lon": 3.855717866998, 
       "municipality": "Sint-Lievens-Houtem", 
       "pcode": "9520", 
       "source": "manueleAanduidingVanGebouw", 
@@ -970,7 +988,7 @@
       "lon": 3.854512575652, 
       "municipality": "Sint-Lievens-Houtem", 
       "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Marktplein"
     }, 
     {

@@ -1,6 +1,22 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0-1", 
+        "0-2"
+      ], 
+      "hnrlbls": [
+        "1-4"
+      ], 
+      "housenumber": "1", 
+      "lat": 51.44453904548, 
+      "lon": 4.933862466569, 
+      "municipality": "Baarle-Hertog", 
+      "pcode": "2387", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Oosteinde"
+    }, 
+    {
       "hnrlbls": [
         "10"
       ], 
@@ -122,13 +138,16 @@
     }, 
     {
       "busnrs": [
+        "0-1", 
+        "0-2", 
+        "0-3", 
         "1", 
         "2", 
         "3", 
         "4"
       ], 
       "hnrlbls": [
-        "1A-4"
+        "1-4"
       ], 
       "housenumber": "1A", 
       "lat": 51.44453904548, 

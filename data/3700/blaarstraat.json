@@ -53,11 +53,11 @@
         "103"
       ], 
       "housenumber": "103", 
-      "lat": 50.782725735378, 
-      "lon": 5.483626062161, 
+      "lat": 50.78280619069, 
+      "lon": 5.483561173362, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Blaarstraat"
     }, 
     {
@@ -845,6 +845,18 @@
     }, 
     {
       "hnrlbls": [
+        "170A"
+      ], 
+      "housenumber": "170A", 
+      "lat": 50.783195411668, 
+      "lon": 5.483078148112, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Blaarstraat"
+    }, 
+    {
+      "hnrlbls": [
         "170B"
       ], 
       "housenumber": "170B", 
@@ -1084,18 +1096,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Blaarstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "21"
-      ], 
-      "housenumber": "21", 
-      "lat": 50.782213606255, 
-      "lon": 5.47705853903, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Blaarstraat"
     }, 
     {
@@ -1842,8 +1842,12 @@
       "street": "Blaarstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
-        "8-8B"
+        "8"
       ], 
       "housenumber": "8", 
       "lat": 50.783899921343, 
@@ -1924,16 +1928,12 @@
       "street": "Blaarstraat"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
-        "8-8B"
+        "9"
       ], 
-      "housenumber": "8B", 
-      "lat": 50.783899921343, 
-      "lon": 5.475088686008, 
+      "housenumber": "9", 
+      "lat": 50.783498338308, 
+      "lon": 5.475180641238, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -1995,11 +1995,11 @@
         "99"
       ], 
       "housenumber": "99", 
-      "lat": 50.781074580421, 
-      "lon": 5.481379211459, 
+      "lat": 50.783045185696, 
+      "lon": 5.478582670053, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Blaarstraat"
     }
   ]

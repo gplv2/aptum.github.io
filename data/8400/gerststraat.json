@@ -90,9 +90,6 @@
       "street": "Gerststraat"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "104"
       ], 
@@ -134,9 +131,6 @@
       "street": "Gerststraat"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "106"
       ], 
@@ -150,17 +144,19 @@
     }, 
     {
       "busnrs": [
-        "0102"
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "106A"
       ], 
       "housenumber": "106A", 
-      "lat": 51.216618332068, 
-      "lon": 2.909973796016, 
+      "lat": 51.216622509745, 
+      "lon": 2.909875180038, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gerststraat"
     }, 
     {
@@ -398,7 +394,7 @@
     }, 
     {
       "busnrs": [
-        "-101", 
+        "0001", 
         "0101"
       ], 
       "hnrlbls": [
@@ -787,8 +783,8 @@
         "156"
       ], 
       "housenumber": "156", 
-      "lat": 51.215127561453, 
-      "lon": 2.909468884401, 
+      "lat": 51.215130560778, 
+      "lon": 2.909478810569, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -825,6 +821,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0101", 
         "0201"
       ], 
       "hnrlbls": [
@@ -1284,7 +1282,8 @@
     {
       "busnrs": [
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "54"
@@ -1546,9 +1545,8 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "0201", 
-        "0301"
+        "0001", 
+        "0201"
       ], 
       "hnrlbls": [
         "71"
@@ -1723,17 +1721,12 @@
       "street": "Gerststraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 51.216920731297, 
-      "lon": 2.909694505078, 
+      "lat": 51.21691358433, 
+      "lon": 2.909698164175, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1753,15 +1746,17 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.216871904954, 
-      "lon": 2.909671840232, 
+      "lat": 51.216863503712, 
+      "lon": 2.909690425957, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1781,20 +1776,20 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
-        "1", 
-        "2"
+        "0301"
       ], 
       "hnrlbls": [
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 51.216823413783, 
-      "lon": 2.909588899676, 
+      "lat": 51.216818339116, 
+      "lon": 2.909673086231, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gerststraat"
     }, 
     {
@@ -1827,12 +1822,6 @@
       "street": "Gerststraat"
     }, 
     {
-      "busnrs": [
-        "-101", 
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "9"
       ], 

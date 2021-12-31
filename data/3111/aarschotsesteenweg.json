@@ -250,14 +250,14 @@
         "0203"
       ], 
       "hnrlbls": [
-        "120"
+        "120-120B"
       ], 
       "housenumber": "120", 
-      "lat": 50.945391572331, 
-      "lon": 4.748345986358, 
+      "lat": 50.9453105335, 
+      "lon": 4.748581963805, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -270,14 +270,14 @@
         "0202"
       ], 
       "hnrlbls": [
-        "120A"
+        "120-120B"
       ], 
       "housenumber": "120A", 
-      "lat": 50.945449114252, 
-      "lon": 4.748454027213, 
+      "lat": 50.9453105335, 
+      "lon": 4.748581963805, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -290,14 +290,14 @@
         "0202"
       ], 
       "hnrlbls": [
-        "120B"
+        "120-120B"
       ], 
       "housenumber": "120B", 
-      "lat": 50.945499105201, 
-      "lon": 4.748562007082, 
+      "lat": 50.9453105335, 
+      "lon": 4.748581963805, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -514,8 +514,8 @@
         "139"
       ], 
       "housenumber": "139", 
-      "lat": 50.946269442833, 
-      "lon": 4.748827662649, 
+      "lat": 50.946254562361, 
+      "lon": 4.748814735166, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
       "source": "afgeleidVanPerceelGrb", 
@@ -1037,11 +1037,11 @@
         "178"
       ], 
       "housenumber": "178", 
-      "lat": 50.947452245289, 
-      "lon": 4.753329824772, 
+      "lat": 50.946644576469, 
+      "lon": 4.753321910281, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -1233,11 +1233,11 @@
         "194B"
       ], 
       "housenumber": "194B", 
-      "lat": 50.948382595055, 
-      "lon": 4.753564297612, 
+      "lat": 50.948293212127, 
+      "lon": 4.753463381816, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -1647,11 +1647,11 @@
         "229"
       ], 
       "housenumber": "229", 
-      "lat": 50.94972409132, 
-      "lon": 4.754818945664, 
+      "lat": 50.949737616145, 
+      "lon": 4.754669919244, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -2302,8 +2302,8 @@
         "302"
       ], 
       "housenumber": "302", 
-      "lat": 50.957387843432, 
-      "lon": 4.770258967051, 
+      "lat": 50.957353935879, 
+      "lon": 4.770290415939, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
       "source": "afgeleidVanPerceelGrb", 
@@ -3107,9 +3107,6 @@
       "street": "Aarschotsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "88-88B"
       ], 
@@ -3134,9 +3131,11 @@
       "street": "Aarschotsesteenweg"
     }, 
     {
-      "busnrs": [
-        "102", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102"
       ], 
       "hnrlbls": [
         "88-88B"
@@ -3146,7 +3145,7 @@
       "lon": 4.745628223779, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -3214,11 +3213,11 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 50.944086517832, 
-      "lon": 4.746445084096, 
+      "lat": 50.944363899912, 
+      "lon": 4.746203008231, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -3226,11 +3225,11 @@
         "96A"
       ], 
       "housenumber": "96A", 
-      "lat": 50.94433528921, 
-      "lon": 4.74637822206, 
+      "lat": 50.944391148453, 
+      "lon": 4.746283479952, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {

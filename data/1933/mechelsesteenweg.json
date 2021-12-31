@@ -587,7 +587,7 @@
     }, 
     {
       "hnrlbls": [
-        "166-168"
+        "166"
       ], 
       "housenumber": "166", 
       "lat": 50.860551901739, 
@@ -605,14 +605,14 @@
         "1"
       ], 
       "hnrlbls": [
-        "166-168"
+        "168"
       ], 
       "housenumber": "168", 
-      "lat": 50.860551901739, 
-      "lon": 4.513579181844, 
+      "lat": 50.860616617236, 
+      "lon": 4.513658780173, 
       "municipality": "Zaventem", 
       "pcode": "1933", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
@@ -921,11 +921,9 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "002", 
         "011"
-      ], 
-      "busnrs": [
-        "001"
       ], 
       "hnrlbls": [
         "192"
@@ -1316,6 +1314,10 @@
       "street": "Mechelsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "232"
       ], 
@@ -1626,7 +1628,8 @@
       "apptnrs": [
         "001", 
         "002", 
-        "011"
+        "011", 
+        "X021"
       ], 
       "hnrlbls": [
         "266"
@@ -1919,8 +1922,8 @@
         "308"
       ], 
       "housenumber": "308", 
-      "lat": 50.865457357029, 
-      "lon": 4.5136665346, 
+      "lat": 50.865528065727, 
+      "lon": 4.513625132901, 
       "municipality": "Zaventem", 
       "pcode": "1933", 
       "source": "afgeleidVanGebouw", 
@@ -2035,8 +2038,9 @@
       "street": "Mechelsesteenweg"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "333"

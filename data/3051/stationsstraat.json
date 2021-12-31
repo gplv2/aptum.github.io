@@ -178,15 +178,22 @@
       "street": "Stationsstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201"
+      ], 
       "hnrlbls": [
         "22A"
       ], 
       "housenumber": "22A", 
-      "lat": 50.800905996037, 
-      "lon": 4.651163770357, 
+      "lat": 50.800593603353, 
+      "lon": 4.650754624474, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3051", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -420,8 +427,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0101", 
+        "1"
       ], 
       "hnrlbls": [
         "48"

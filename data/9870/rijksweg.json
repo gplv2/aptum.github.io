@@ -452,27 +452,19 @@
       "street": "Rijksweg"
     }, 
     {
+      "busnrs": [
+        "0000", 
+        "0101"
+      ], 
       "hnrlbls": [
         "128A"
       ], 
       "housenumber": "128A", 
-      "lat": 50.954750327283, 
-      "lon": 3.492335071406, 
+      "lat": 50.954619259523, 
+      "lon": 3.492383918486, 
       "municipality": "Zulte", 
       "pcode": "9870", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Rijksweg"
-    }, 
-    {
-      "hnrlbls": [
-        "128B"
-      ], 
-      "housenumber": "128B", 
-      "lat": 50.954719880661, 
-      "lon": 3.492194163631, 
-      "municipality": "Zulte", 
-      "pcode": "9870", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -1250,9 +1242,21 @@
     }, 
     {
       "hnrlbls": [
-        "29"
+        "29-29A"
       ], 
       "housenumber": "29", 
+      "lat": 50.959237880007, 
+      "lon": 3.500995024498, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "29-29A"
+      ], 
+      "housenumber": "29A", 
       "lat": 50.959237880007, 
       "lon": 3.500995024498, 
       "municipality": "Zulte", 
@@ -1625,11 +1629,27 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.958362160969, 
-      "lon": 3.499397067877, 
+      "lat": 50.958523051984, 
+      "lon": 3.499308255411, 
       "municipality": "Zulte", 
       "pcode": "9870", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
+      "hnrlbls": [
+        "53A"
+      ], 
+      "housenumber": "53A", 
+      "lat": 50.958487994092, 
+      "lon": 3.499235598992, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -1645,12 +1665,88 @@
       "street": "Rijksweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 50.958052352749, 
-      "lon": 3.49876213333, 
+      "lat": 50.958418459569, 
+      "lon": 3.49909596936, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "55A"
+      ], 
+      "housenumber": "55A", 
+      "lat": 50.958378035859, 
+      "lon": 3.499160914353, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "55B"
+      ], 
+      "housenumber": "55B", 
+      "lat": 50.958340707635, 
+      "lon": 3.499218969504, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "55C"
+      ], 
+      "housenumber": "55C", 
+      "lat": 50.958306956943, 
+      "lon": 3.499274538484, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "55D"
+      ], 
+      "housenumber": "55D", 
+      "lat": 50.958267922931, 
+      "lon": 3.499332909739, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "55E"
+      ], 
+      "housenumber": "55E", 
+      "lat": 50.958225338669, 
+      "lon": 3.499397467316, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "55F"
+      ], 
+      "housenumber": "55F", 
+      "lat": 50.958188017412, 
+      "lon": 3.49933481707, 
       "municipality": "Zulte", 
       "pcode": "9870", 
       "source": "afgeleidVanGebouw", 
@@ -1669,12 +1765,101 @@
       "street": "Rijksweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 50.957805354375, 
-      "lon": 3.498767850845, 
+      "lat": 50.958299663435, 
+      "lon": 3.498920244481, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57A"
+      ], 
+      "housenumber": "57A", 
+      "lat": 50.958259686094, 
+      "lon": 3.498984754166, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57B"
+      ], 
+      "housenumber": "57B", 
+      "lat": 50.958222397934, 
+      "lon": 3.49904821752, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57C"
+      ], 
+      "housenumber": "57C", 
+      "lat": 50.95818806651, 
+      "lon": 3.499110344917, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57D"
+      ], 
+      "housenumber": "57D", 
+      "lat": 50.958155582687, 
+      "lon": 3.499167029046, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57E"
+      ], 
+      "housenumber": "57E", 
+      "lat": 50.958113095763, 
+      "lon": 3.4992325812, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57F"
+      ], 
+      "housenumber": "57F", 
+      "lat": 50.958183640625, 
+      "lon": 3.498779200198, 
+      "municipality": "Zulte", 
+      "pcode": "9870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "57G"
+      ], 
+      "housenumber": "57G", 
+      "lat": 50.958132907505, 
+      "lon": 3.498702138061, 
       "municipality": "Zulte", 
       "pcode": "9870", 
       "source": "afgeleidVanGebouw", 

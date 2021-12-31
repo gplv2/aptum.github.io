@@ -824,8 +824,8 @@
         "197A"
       ], 
       "housenumber": "197A", 
-      "lat": 50.82580616258, 
-      "lon": 3.239281009972, 
+      "lat": 50.825793263584, 
+      "lon": 3.239267266875, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "manueleAanduidingVanPerceel", 
@@ -836,8 +836,8 @@
         "197B"
       ], 
       "housenumber": "197B", 
-      "lat": 50.825774634359, 
-      "lon": 3.239031940756, 
+      "lat": 50.825739803659, 
+      "lon": 3.239028092763, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "manueleAanduidingVanPerceel", 
@@ -848,8 +848,8 @@
         "197C"
       ], 
       "housenumber": "197C", 
-      "lat": 50.825759868693, 
-      "lon": 3.238917744393, 
+      "lat": 50.82570745467, 
+      "lon": 3.238880535441, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "manueleAanduidingVanPerceel", 
@@ -860,8 +860,8 @@
         "197D"
       ], 
       "housenumber": "197D", 
-      "lat": 50.825726237855, 
-      "lon": 3.238693140935, 
+      "lat": 50.82567391185, 
+      "lon": 3.238609087864, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "manueleAanduidingVanPerceel", 
@@ -872,8 +872,8 @@
         "197E"
       ], 
       "housenumber": "197E", 
-      "lat": 50.825693925365, 
-      "lon": 3.23854941555, 
+      "lat": 50.825651307607, 
+      "lon": 3.238483866399, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "manueleAanduidingVanPerceel", 
@@ -1069,11 +1069,11 @@
         "210A"
       ], 
       "housenumber": "210A", 
-      "lat": 50.825714931471, 
-      "lon": 3.23407631888, 
+      "lat": 50.825388547642, 
+      "lon": 3.234519962186, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Meensesteenweg"
     }, 
     {
@@ -1565,11 +1565,11 @@
         "251"
       ], 
       "housenumber": "251", 
-      "lat": 50.825084454536, 
-      "lon": 3.234898051558, 
+      "lat": 50.825028951673, 
+      "lon": 3.234820467848, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Meensesteenweg"
     }, 
     {
@@ -1721,11 +1721,11 @@
         "265"
       ], 
       "housenumber": "265", 
-      "lat": 50.824965841301, 
-      "lon": 3.234263012078, 
+      "lat": 50.825043693516, 
+      "lon": 3.234253044237, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Meensesteenweg"
     }, 
     {
@@ -2482,7 +2482,7 @@
       "lon": 3.230667060491, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Meensesteenweg"
     }, 
     {
@@ -2898,24 +2898,24 @@
       "street": "Meensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0011", 
+        "0012", 
+        "0013", 
+        "0014", 
+        "0021", 
+        "0022"
+      ], 
       "hnrlbls": [
         "369"
       ], 
       "housenumber": "369", 
-      "lat": 50.824027367154, 
-      "lon": 3.228862761469, 
-      "municipality": "Kortrijk", 
-      "pcode": "8501", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Meensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "371"
-      ], 
-      "housenumber": "371", 
-      "lat": 50.823912367574, 
-      "lon": 3.228834036265, 
+      "lat": 50.824032633654, 
+      "lon": 3.228729350694, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2928,18 +2928,6 @@
       "housenumber": "372", 
       "lat": 50.822338776576, 
       "lon": 3.224618457186, 
-      "municipality": "Kortrijk", 
-      "pcode": "8501", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Meensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "373"
-      ], 
-      "housenumber": "373", 
-      "lat": 50.823998551297, 
-      "lon": 3.228645295367, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
       "source": "afgeleidVanGebouw", 
@@ -4124,11 +4112,11 @@
         "485"
       ], 
       "housenumber": "485", 
-      "lat": 50.820263890052, 
-      "lon": 3.222093433275, 
+      "lat": 50.820071502535, 
+      "lon": 3.222407386197, 
       "municipality": "Kortrijk", 
       "pcode": "8501", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Meensesteenweg"
     }, 
     {

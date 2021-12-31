@@ -149,15 +149,19 @@
       "street": "Hector Henneaulaan"
     }, 
     {
+      "apptnrs": [
+        "X001", 
+        "X011"
+      ], 
       "hnrlbls": [
         "110"
       ], 
       "housenumber": "110", 
-      "lat": 50.880169857316, 
-      "lon": 4.471174378178, 
+      "lat": 50.880135972203, 
+      "lon": 4.471168620016, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hector Henneaulaan"
     }, 
     {
@@ -773,11 +777,12 @@
     }, 
     {
       "apptnrs": [
-        "001", 
+        "002", 
         "011", 
         "012", 
         "021", 
-        "022"
+        "022", 
+        "X001"
       ], 
       "hnrlbls": [
         "41"
@@ -972,12 +977,8 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
-      "busnrs": [
-        "1", 
-        "2"
+        "011", 
+        "021"
       ], 
       "hnrlbls": [
         "65"

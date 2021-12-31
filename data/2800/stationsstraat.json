@@ -302,9 +302,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "AGLV"
-      ], 
       "hnrlbls": [
         "24"
       ], 
@@ -322,17 +319,18 @@
         "102", 
         "201", 
         "202", 
-        "3"
+        "3", 
+        "GLV"
       ], 
       "hnrlbls": [
         "24A"
       ], 
       "housenumber": "24A", 
-      "lat": 51.019936587747, 
-      "lon": 4.48479363414, 
+      "lat": 51.019950033674, 
+      "lon": 4.484740935702, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -925,6 +923,18 @@
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "90"
+      ], 
+      "housenumber": "90", 
+      "lat": 51.018040380102, 
+      "lon": 4.482932533863, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }
   ]

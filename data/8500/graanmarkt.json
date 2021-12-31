@@ -1,12 +1,16 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "0011", 
+        "0021", 
+        "0031"
+      ], 
       "busnrs": [
-        "41", 
-        "42", 
-        "51", 
-        "52", 
-        "61"
+        "0001", 
+        "0041", 
+        "0051", 
+        "0061"
       ], 
       "hnrlbls": [
         "1"
@@ -222,14 +226,14 @@
     }, 
     {
       "hnrlbls": [
-        "4-6"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.827039682173, 
-      "lon": 3.265113703181, 
+      "lat": 50.827095605555, 
+      "lon": 3.265238159065, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Graanmarkt"
     }, 
     {
@@ -246,7 +250,7 @@
     }, 
     {
       "hnrlbls": [
-        "4-6"
+        "6"
       ], 
       "housenumber": "6", 
       "lat": 50.827039682173, 

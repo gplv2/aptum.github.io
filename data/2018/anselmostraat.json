@@ -38,7 +38,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "201", 
         "301"
@@ -49,6 +48,18 @@
       "housenumber": "102", 
       "lat": 51.205319424893, 
       "lon": 4.404357697499, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Anselmostraat"
+    }, 
+    {
+      "hnrlbls": [
+        "102A"
+      ], 
+      "housenumber": "102A", 
+      "lat": 51.205342877907, 
+      "lon": 4.404379893937, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -187,6 +198,7 @@
     {
       "apptnrs": [
         "101", 
+        "102", 
         "201", 
         "301"
       ], 
@@ -504,9 +516,9 @@
       "street": "Anselmostraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "38"
@@ -545,19 +557,29 @@
     }, 
     {
       "apptnrs": [
-        "101", 
-        "201", 
-        "301"
+        "101"
       ], 
       "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.207112751698, 
-      "lon": 4.403323547153, 
+      "lat": 51.207167268455, 
+      "lon": 4.403467537587, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Anselmostraat"
+    }, 
+    {
+      "hnrlbls": [
+        "40A"
+      ], 
+      "housenumber": "40A", 
+      "lat": 51.207135801135, 
+      "lon": 4.403493556183, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Anselmostraat"
     }, 
     {
@@ -1280,12 +1302,10 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
         "201", 
         "202", 
         "301", 
-        "302", 
-        "401"
+        "302"
       ], 
       "hnrlbls": [
         "9"

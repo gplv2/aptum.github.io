@@ -157,14 +157,15 @@
     {
       "busnrs": [
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 51.224902228436, 
-      "lon": 2.91033420738, 
+      "lat": 51.224901340359, 
+      "lon": 2.910335094186, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -429,22 +430,23 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
+        "0201", 
         "0301", 
-        "1", 
-        "3", 
-        "4", 
-        "6"
+        "0401", 
+        "0501", 
+        "0601"
       ], 
       "hnrlbls": [
         "128"
       ], 
       "housenumber": "128", 
-      "lat": 51.224592200227, 
-      "lon": 2.909572062791, 
+      "lat": 51.224663528405, 
+      "lon": 2.909524016202, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Alfons Pieterslaan"
     }, 
     {
@@ -549,9 +551,6 @@
       "street": "Alfons Pieterslaan"
     }, 
     {
-      "busnrs": [
-        "A000"
-      ], 
       "hnrlbls": [
         "1A"
       ], 
@@ -1049,31 +1048,30 @@
       "street": "Alfons Pieterslaan"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.225759044148, 
-      "lon": 2.91254281043, 
+      "lat": 51.225759305037, 
+      "lon": 2.912476368971, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Alfons Pieterslaan"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.22584705309, 
-      "lon": 2.913945329962, 
+      "lat": 51.22589968355, 
+      "lon": 2.913911903287, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Alfons Pieterslaan"
     }, 
     {
@@ -1160,11 +1158,6 @@
       "street": "Alfons Pieterslaan"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "53"
       ], 
@@ -1297,23 +1290,23 @@
       "lon": 2.91616440821, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Alfons Pieterslaan"
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
-        "0401", 
-        "0501"
+        "0401"
       ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.225739069275, 
-      "lon": 2.913454600852, 
+      "lat": 51.225774159725, 
+      "lon": 2.913427734374, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1610,15 +1603,14 @@
     {
       "busnrs": [
         "0001", 
-        "0101", 
         "0201"
       ], 
       "hnrlbls": [
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.22529134232, 
-      "lon": 2.910882995148, 
+      "lat": 51.225289070966, 
+      "lon": 2.910881061712, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1825,7 +1817,8 @@
         "0301", 
         "0401", 
         "0501", 
-        "0601"
+        "0601", 
+        "0701"
       ], 
       "hnrlbls": [
         "90"

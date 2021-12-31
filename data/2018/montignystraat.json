@@ -1071,9 +1071,11 @@
       "street": "Montignystraat"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "34"
@@ -1583,15 +1585,20 @@
       "street": "Montignystraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 51.202442513306, 
-      "lon": 4.391914270084, 
+      "lat": 51.20244189375, 
+      "lon": 4.391866482327, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Montignystraat"
     }, 
     {
@@ -1741,25 +1748,17 @@
       "street": "Montignystraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "202", 
         "301"
       ], 
       "hnrlbls": [
-        "91-93"
+        "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.202075602051, 
-      "lon": 4.391927388425, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Montignystraat"
-    }, 
-    {
-      "hnrlbls": [
-        "91-93"
-      ], 
-      "housenumber": "93", 
       "lat": 51.202075602051, 
       "lon": 4.391927388425, 
       "municipality": "Antwerpen", 

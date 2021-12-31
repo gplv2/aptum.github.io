@@ -113,11 +113,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.215123715801, 
-      "lon": 3.248930894018, 
+      "lat": 51.21514746721, 
+      "lon": 3.249008903132, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Boogschutterslaan"
     }, 
     {
@@ -165,10 +165,26 @@
       "street": "Boogschutterslaan"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "31"
+        "31-31A"
       ], 
       "housenumber": "31", 
+      "lat": 51.215383226632, 
+      "lon": 3.248521176229, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Boogschutterslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "31-31A"
+      ], 
+      "housenumber": "31A", 
       "lat": 51.215383226632, 
       "lon": 3.248521176229, 
       "municipality": "Brugge", 
@@ -451,10 +467,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "2", 
-        "201"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "57"
@@ -472,8 +489,8 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.215499502549, 
-      "lon": 3.246562478459, 
+      "lat": 51.215489108959, 
+      "lon": 3.246547126988, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 

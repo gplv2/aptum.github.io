@@ -493,26 +493,6 @@
       "street": "Steenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
-      ], 
-      "hnrlbls": [
-        "130"
-      ], 
-      "housenumber": "130", 
-      "lat": 50.751687965453, 
-      "lon": 5.292504711898, 
-      "municipality": "Heers", 
-      "pcode": "3870", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Steenweg"
-    }, 
-    {
       "hnrlbls": [
         "131-131A"
       ], 
@@ -531,24 +511,6 @@
       "housenumber": "131A", 
       "lat": 50.752297534711, 
       "lon": 5.293196505317, 
-      "municipality": "Heers", 
-      "pcode": "3870", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Steenweg"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
-      "hnrlbls": [
-        "132"
-      ], 
-      "housenumber": "132", 
-      "lat": 50.751533329391, 
-      "lon": 5.292925837287, 
       "municipality": "Heers", 
       "pcode": "3870", 
       "source": "afgeleidVanGebouw", 
@@ -1009,15 +971,19 @@
       "street": "Steenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "166"
       ], 
       "housenumber": "166", 
-      "lat": 50.749408399324, 
-      "lon": 5.298635745214, 
+      "lat": 50.749497588126, 
+      "lon": 5.298759662476, 
       "municipality": "Heers", 
       "pcode": "3870", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -2309,6 +2275,18 @@
     }, 
     {
       "hnrlbls": [
+        "48A"
+      ], 
+      "housenumber": "48A", 
+      "lat": 50.759965019243, 
+      "lon": 5.276818094969, 
+      "municipality": "Heers", 
+      "pcode": "3870", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
         "49"
       ], 
       "housenumber": "49", 
@@ -2522,11 +2500,11 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 50.754605209685, 
-      "lon": 5.28782206491, 
+      "lat": 50.754327911532, 
+      "lon": 5.288158067138, 
       "municipality": "Heers", 
       "pcode": "3870", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Steenweg"
     }, 
     {

@@ -37,6 +37,18 @@
       "street": "Kernenergiestraat"
     }, 
     {
+      "hnrlbls": [
+        "12"
+      ], 
+      "housenumber": "12", 
+      "lat": 51.161476491902, 
+      "lon": 4.386538980058, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Kernenergiestraat"
+    }, 
+    {
       "busnrs": [
         "1", 
         "3", 
@@ -56,18 +68,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kernenergiestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "14-16"
-      ], 
-      "housenumber": "14", 
-      "lat": 51.161197863091, 
-      "lon": 4.386426654204, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Kernenergiestraat"
     }, 
     {
@@ -91,21 +91,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kernenergiestraat"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "14-16"
-      ], 
-      "housenumber": "16", 
-      "lat": 51.161197863091, 
-      "lon": 4.386426654204, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Kernenergiestraat"
     }, 
     {
@@ -215,11 +200,11 @@
         "43A"
       ], 
       "housenumber": "43A", 
-      "lat": 51.16077778983, 
-      "lon": 4.387767059867, 
+      "lat": 51.160790527597, 
+      "lon": 4.387922450292, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kernenergiestraat"
     }, 
     {
@@ -227,11 +212,11 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.160459254371, 
-      "lon": 4.387644991186, 
+      "lat": 51.160469901276, 
+      "lon": 4.387941325913, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Kernenergiestraat"
     }, 
     {
@@ -469,13 +454,13 @@
       "street": "Kernenergiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "7"

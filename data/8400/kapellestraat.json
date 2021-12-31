@@ -180,9 +180,6 @@
       "street": "Kapellestraat"
     }, 
     {
-      "busnrs": [
-        "A"
-      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -223,6 +220,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0201", 
         "0301"
       ], 
@@ -707,18 +706,18 @@
     {
       "busnrs": [
         "0001", 
-        "0201", 
-        "0301"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.229534097166, 
-      "lon": 2.919896129166, 
+      "lat": 51.229482605373, 
+      "lon": 2.919787761726, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Kapellestraat"
     }, 
     {
@@ -907,40 +906,6 @@
       "street": "Kapellestraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0103", 
-        "0301", 
-        "0302", 
-        "0305", 
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "23", 
-        "3", 
-        "32", 
-        "34", 
-        "36", 
-        "4", 
-        "41", 
-        "5", 
-        "6", 
-        "7", 
-        "76", 
-        "8", 
-        "9", 
-        "A", 
-        "W"
-      ], 
       "hnrlbls": [
         "76"
       ], 
@@ -1243,6 +1208,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
@@ -1252,11 +1218,11 @@
         "93"
       ], 
       "housenumber": "93", 
-      "lat": 51.228683279361, 
-      "lon": 2.920175281098, 
+      "lat": 51.228740317022, 
+      "lon": 2.920296075052, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kapellestraat"
     }, 
     {

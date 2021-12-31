@@ -118,15 +118,28 @@
       "street": "Kapelstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "15-17"
+        "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.098477533553, 
-      "lon": 4.236219819165, 
+      "lat": 51.098677970481, 
+      "lon": 4.236449095662, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kapelstraat"
     }, 
     {
@@ -152,14 +165,14 @@
     }, 
     {
       "hnrlbls": [
-        "15-17"
+        "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.098477533553, 
-      "lon": 4.236219819165, 
+      "lat": 51.098610826668, 
+      "lon": 4.236370910189, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Kapelstraat"
     }, 
     {
@@ -313,14 +326,14 @@
     }, 
     {
       "hnrlbls": [
-        "30"
+        "30-32"
       ], 
       "housenumber": "30", 
-      "lat": 51.098052454142, 
-      "lon": 4.235739641507, 
+      "lat": 51.097897107603, 
+      "lon": 4.235721951098, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Kapelstraat"
     }, 
     {
@@ -343,14 +356,14 @@
     }, 
     {
       "hnrlbls": [
-        "32"
+        "30-32"
       ], 
       "housenumber": "32", 
-      "lat": 51.097971506346, 
-      "lon": 4.235616386078, 
+      "lat": 51.097897107603, 
+      "lon": 4.235721951098, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Kapelstraat"
     }, 
     {
@@ -905,18 +918,6 @@
     }, 
     {
       "hnrlbls": [
-        "74"
-      ], 
-      "housenumber": "74", 
-      "lat": 51.096679985471, 
-      "lon": 4.235050318465, 
-      "municipality": "Bornem", 
-      "pcode": "2880", 
-      "source": "afgeleidVanPerceelKadaster", 
-      "street": "Kapelstraat"
-    }, 
-    {
-      "hnrlbls": [
         "75"
       ], 
       "housenumber": "75", 
@@ -928,15 +929,24 @@
       "street": "Kapelstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.096636278864, 
-      "lon": 4.235031742213, 
+      "lat": 51.096629663809, 
+      "lon": 4.235303561953, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kapelstraat"
     }, 
     {

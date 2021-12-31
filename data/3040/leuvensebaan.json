@@ -2,18 +2,6 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-3"
-      ], 
-      "housenumber": "1", 
-      "lat": 50.743849788294, 
-      "lon": 4.616078940319, 
-      "municipality": "Huldenberg", 
-      "pcode": "3040", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Leuvensebaan"
-    }, 
-    {
-      "hnrlbls": [
         "8A-10"
       ], 
       "housenumber": "10", 
@@ -245,11 +233,11 @@
         "115"
       ], 
       "housenumber": "115", 
-      "lat": 50.756914130355, 
-      "lon": 4.617465621018, 
+      "lat": 50.756931681874, 
+      "lon": 4.617244483558, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -1649,11 +1637,11 @@
         "220"
       ], 
       "housenumber": "220", 
-      "lat": 50.764847401614, 
-      "lon": 4.629908264159, 
+      "lat": 50.764912897855, 
+      "lon": 4.629805152587, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -2223,11 +2211,11 @@
         "253"
       ], 
       "housenumber": "253", 
-      "lat": 50.778785206203, 
-      "lon": 4.632503824708, 
+      "lat": 50.77874268995, 
+      "lon": 4.632780074967, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -2262,8 +2250,8 @@
         "256"
       ], 
       "housenumber": "256", 
-      "lat": 50.77409443242, 
-      "lon": 4.632273180187, 
+      "lat": 50.774060832299, 
+      "lon": 4.632223795649, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
       "source": "afgeleidVanGebouw", 
@@ -2754,11 +2742,11 @@
         "295B"
       ], 
       "housenumber": "295B", 
-      "lat": 50.782528969227, 
-      "lon": 4.633342620359, 
+      "lat": 50.782493267674, 
+      "lon": 4.633268682866, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -2766,11 +2754,11 @@
         "295C"
       ], 
       "housenumber": "295C", 
-      "lat": 50.7825711215, 
-      "lon": 4.63334682833, 
+      "lat": 50.782555662945, 
+      "lon": 4.633265772977, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -2823,7 +2811,7 @@
     }, 
     {
       "hnrlbls": [
-        "1-3"
+        "3"
       ], 
       "housenumber": "3", 
       "lat": 50.743849788294, 
@@ -3092,15 +3080,20 @@
       "street": "Leuvensebaan"
     }, 
     {
+      "apptnrs": [
+        "A", 
+        "B", 
+        "C"
+      ], 
       "hnrlbls": [
         "319"
       ], 
       "housenumber": "319", 
-      "lat": 50.785098581024, 
-      "lon": 4.634020907358, 
+      "lat": 50.784602493062, 
+      "lon": 4.633600624792, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -3225,6 +3218,18 @@
     }, 
     {
       "hnrlbls": [
+        "33"
+      ], 
+      "housenumber": "33", 
+      "lat": 50.748169519936, 
+      "lon": 4.615591431539, 
+      "municipality": "Huldenberg", 
+      "pcode": "3040", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Leuvensebaan"
+    }, 
+    {
+      "hnrlbls": [
         "330"
       ], 
       "housenumber": "330", 
@@ -3252,11 +3257,11 @@
         "336"
       ], 
       "housenumber": "336", 
-      "lat": 50.783803837431, 
-      "lon": 4.63431733731, 
+      "lat": 50.783778881743, 
+      "lon": 4.634341161105, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -3264,11 +3269,11 @@
         "336A"
       ], 
       "housenumber": "336A", 
-      "lat": 50.783911963958, 
-      "lon": 4.634365595342, 
+      "lat": 50.783849870934, 
+      "lon": 4.634354183295, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -3276,11 +3281,11 @@
         "338"
       ], 
       "housenumber": "338", 
-      "lat": 50.784028918334, 
-      "lon": 4.634405962455, 
+      "lat": 50.784016284194, 
+      "lon": 4.634427303549, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensebaan"
     }, 
     {
@@ -3423,8 +3428,8 @@
         "360"
       ], 
       "housenumber": "360", 
-      "lat": 50.786356420233, 
-      "lon": 4.634061340453, 
+      "lat": 50.786366925776, 
+      "lon": 4.63402722307, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
       "source": "afgeleidVanGebouw", 
@@ -3723,11 +3728,11 @@
         "48A"
       ], 
       "housenumber": "48A", 
-      "lat": 50.749306873326, 
-      "lon": 4.616287206215, 
+      "lat": 50.749238638152, 
+      "lon": 4.616203668548, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Leuvensebaan"
     }, 
     {

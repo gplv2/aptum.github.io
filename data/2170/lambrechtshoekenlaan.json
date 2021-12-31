@@ -290,17 +290,18 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
       ], 
       "hnrlbls": [
         "118"
@@ -776,17 +777,15 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "167"
@@ -801,6 +800,18 @@
     }, 
     {
       "hnrlbls": [
+        "167A"
+      ], 
+      "housenumber": "167A", 
+      "lat": 51.249174615917, 
+      "lon": 4.432338171199, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lambrechtshoekenlaan"
+    }, 
+    {
+      "hnrlbls": [
         "168"
       ], 
       "housenumber": "168", 
@@ -809,6 +820,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lambrechtshoekenlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "169"
+      ], 
+      "housenumber": "169", 
+      "lat": 51.249261677959, 
+      "lon": 4.432401594518, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lambrechtshoekenlaan"
     }, 
     {
@@ -829,6 +852,11 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "170"
       ], 
@@ -960,8 +988,10 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "18"
@@ -1336,18 +1366,18 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601"
       ], 
       "hnrlbls": [
         "204"
@@ -2078,9 +2108,10 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "265"
@@ -2095,9 +2126,8 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "002", 
         "101", 
+        "102", 
         "201", 
         "202", 
         "301", 
@@ -2118,19 +2148,33 @@
     }, 
     {
       "hnrlbls": [
-        "266R"
+        "266A"
       ], 
-      "housenumber": "266R", 
-      "lat": 51.25245650319, 
-      "lon": 4.435258140929, 
+      "housenumber": "266A", 
+      "lat": 51.252459484959, 
+      "lon": 4.43507208972, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "3"
+      "hnrlbls": [
+        "266C"
+      ], 
+      "housenumber": "266C", 
+      "lat": 51.252523638485, 
+      "lon": 4.435112286384, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lambrechtshoekenlaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "267"
@@ -2156,10 +2200,10 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "269"
@@ -2355,8 +2399,11 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "282"
@@ -2852,11 +2899,15 @@
       "street": "Lambrechtshoekenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "314"

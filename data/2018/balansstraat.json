@@ -13,9 +13,13 @@
       "street": "Balansstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "10"
@@ -267,11 +271,11 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.204337494284, 
-      "lon": 4.395476263621, 
+      "lat": 51.204393385054, 
+      "lon": 4.395550985359, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Balansstraat"
     }, 
     {
@@ -525,6 +529,14 @@
       "street": "Balansstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -1472,14 +1484,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "24-101"
+        "24-26"
       ], 
       "housenumber": "24", 
-      "lat": 51.204013745929, 
-      "lon": 4.395018357236, 
+      "lat": 51.203980944857, 
+      "lon": 4.394988720534, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Balansstraat"
     }, 
     {
@@ -1576,14 +1588,14 @@
         "402"
       ], 
       "hnrlbls": [
-        "24-101"
+        "24-26"
       ], 
       "housenumber": "26", 
-      "lat": 51.204013745929, 
-      "lon": 4.395018357236, 
+      "lat": 51.203980944857, 
+      "lon": 4.394988720534, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Balansstraat"
     }, 
     {
@@ -2308,15 +2320,22 @@
       "street": "Balansstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
-        "89-91"
+        "89"
       ], 
       "housenumber": "89", 
-      "lat": 51.201526827369, 
-      "lon": 4.393365853357, 
+      "lat": 51.201579266476, 
+      "lon": 4.393195195093, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Balansstraat"
     }, 
     {
@@ -2329,25 +2348,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
-      "street": "Balansstraat"
-    }, 
-    {
-      "apptnrs": [
-        "001", 
-        "101", 
-        "102", 
-        "201", 
-        "301"
-      ], 
-      "hnrlbls": [
-        "89-91"
-      ], 
-      "housenumber": "91", 
-      "lat": 51.201526827369, 
-      "lon": 4.393365853357, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Balansstraat"
     }, 
     {

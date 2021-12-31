@@ -48,14 +48,14 @@
         "402"
       ], 
       "hnrlbls": [
-        "24-101"
+        "101-107"
       ], 
       "housenumber": "101", 
-      "lat": 51.204013745929, 
-      "lon": 4.395018357236, 
+      "lat": 51.204052538088, 
+      "lon": 4.394789592962, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Brederodestraat"
     }, 
     {
@@ -103,14 +103,14 @@
     }, 
     {
       "hnrlbls": [
-        "107"
+        "101-107"
       ], 
       "housenumber": "107", 
-      "lat": 51.204032965049, 
-      "lon": 4.394693145118, 
+      "lat": 51.204052538088, 
+      "lon": 4.394789592962, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Brederodestraat"
     }, 
     {
@@ -1195,9 +1195,11 @@
       "street": "Brederodestraat"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "170"
@@ -2442,28 +2444,28 @@
       "street": "Brederodestraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.205308153037, 
-      "lon": 4.395490141075, 
+      "lat": 51.205330350332, 
+      "lon": 4.395508039758, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brederodestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "54A"
       ], 
       "housenumber": "54A", 
-      "lat": 51.205330169367, 
-      "lon": 4.395513190713, 
+      "lat": 51.205308153037, 
+      "lon": 4.395490141075, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2819,10 +2821,6 @@
       "street": "Brederodestraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "78"
       ], 
@@ -2832,6 +2830,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Brederodestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "78A"
+      ], 
+      "housenumber": "78A", 
+      "lat": 51.203926565123, 
+      "lon": 4.394186149361, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brederodestraat"
     }, 
     {

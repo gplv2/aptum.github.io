@@ -647,11 +647,11 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.137524580762, 
-      "lon": 3.416325214231, 
+      "lat": 51.137196135158, 
+      "lon": 3.41633976517, 
       "municipality": "Aalter", 
       "pcode": "9910", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Veldstraat"
     }, 
     {
@@ -679,15 +679,24 @@
       "street": "Veldstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "54"
+        "54-58"
       ], 
       "housenumber": "54", 
-      "lat": 51.137180382232, 
-      "lon": 3.416682731601, 
+      "lat": 51.137353592528, 
+      "lon": 3.4170488564, 
       "municipality": "Aalter", 
       "pcode": "9910", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Veldstraat"
     }, 
     {
@@ -704,46 +713,40 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "0101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "56"
+        "54-58"
       ], 
       "housenumber": "56", 
-      "lat": 51.137013613841, 
-      "lon": 3.417606895231, 
+      "lat": 51.137353592528, 
+      "lon": 3.4170488564, 
       "municipality": "Aalter", 
       "pcode": "9910", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Veldstraat"
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
-        "58"
+        "54-58"
       ], 
       "housenumber": "58", 
-      "lat": 51.137004500817, 
-      "lon": 3.417658520141, 
+      "lat": 51.137353592528, 
+      "lon": 3.4170488564, 
       "municipality": "Aalter", 
       "pcode": "9910", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Veldstraat"
     }, 
     {
@@ -760,24 +763,109 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
-        "60"
+        "60-62"
       ], 
       "housenumber": "60", 
-      "lat": 51.137003957401, 
-      "lon": 3.417524074105, 
+      "lat": 51.137051207082, 
+      "lon": 3.41670536682, 
       "municipality": "Aalter", 
       "pcode": "9910", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veldstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
+      ], 
+      "hnrlbls": [
+        "60-62"
+      ], 
+      "housenumber": "62", 
+      "lat": 51.137051207082, 
+      "lon": 3.41670536682, 
+      "municipality": "Aalter", 
+      "pcode": "9910", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veldstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "64-68"
+      ], 
+      "housenumber": "64", 
+      "lat": 51.137038230966, 
+      "lon": 3.417560527427, 
+      "municipality": "Aalter", 
+      "pcode": "9910", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veldstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "64-68"
+      ], 
+      "housenumber": "66", 
+      "lat": 51.137038230966, 
+      "lon": 3.417560527427, 
+      "municipality": "Aalter", 
+      "pcode": "9910", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veldstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "64-68"
+      ], 
+      "housenumber": "68", 
+      "lat": 51.137038230966, 
+      "lon": 3.417560527427, 
+      "municipality": "Aalter", 
+      "pcode": "9910", 
+      "source": "afgeleidVanGebouw", 
       "street": "Veldstraat"
     }, 
     {

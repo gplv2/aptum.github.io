@@ -531,9 +531,6 @@
       "street": "Van Duyststraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "141"
       ], 
@@ -734,11 +731,8 @@
         "201", 
         "202"
       ], 
-      "busnrs": [
-        "157"
-      ], 
       "hnrlbls": [
-        "155-157"
+        "155"
       ], 
       "housenumber": "155", 
       "lat": 51.232487384176, 
@@ -762,18 +756,6 @@
     }, 
     {
       "hnrlbls": [
-        "155-157"
-      ], 
-      "housenumber": "157", 
-      "lat": 51.232487384176, 
-      "lon": 4.450282657696, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Van Duyststraat"
-    }, 
-    {
-      "hnrlbls": [
         "158"
       ], 
       "housenumber": "158", 
@@ -785,17 +767,16 @@
       "street": "Van Duyststraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "161", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "159-161"
+        "159"
       ], 
       "housenumber": "159", 
       "lat": 51.232527619462, 
@@ -831,18 +812,6 @@
     }, 
     {
       "hnrlbls": [
-        "159-161"
-      ], 
-      "housenumber": "161", 
-      "lat": 51.232527619462, 
-      "lon": 4.45045853969, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Van Duyststraat"
-    }, 
-    {
-      "hnrlbls": [
         "162"
       ], 
       "housenumber": "162", 
@@ -866,6 +835,10 @@
       "street": "Van Duyststraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "163"
       ], 
@@ -2146,7 +2119,9 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201"
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "64"
@@ -2272,8 +2247,8 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.231424544124, 
-      "lon": 4.446530141271, 
+      "lat": 51.231470043854, 
+      "lon": 4.446502014291, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

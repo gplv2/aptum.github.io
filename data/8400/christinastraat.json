@@ -34,9 +34,9 @@
         "0505", 
         "0506", 
         "0601", 
+        "0602", 
         "0603", 
         "0604", 
-        "0605", 
         "0606", 
         "0701", 
         "0702", 
@@ -56,7 +56,9 @@
         "0904", 
         "0905", 
         "0906", 
-        "1001"
+        "1001", 
+        "1002", 
+        "1004"
       ], 
       "hnrlbls": [
         "1"
@@ -203,6 +205,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101"
       ], 
       "hnrlbls": [
@@ -239,6 +242,7 @@
         "0002", 
         "0003", 
         "0004", 
+        "0005", 
         "0101", 
         "0102", 
         "0201", 
@@ -250,8 +254,8 @@
         "113"
       ], 
       "housenumber": "113", 
-      "lat": 51.229360459572, 
-      "lon": 2.918667546248, 
+      "lat": 51.229346472182, 
+      "lon": 2.918633902893, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -415,9 +419,6 @@
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "0001"
-      ], 
       "hnrlbls": [
         "122"
       ], 
@@ -450,27 +451,24 @@
     {
       "busnrs": [
         "0001", 
+        "0101", 
+        "0201", 
         "0301", 
         "0401", 
-        "0501", 
-        "2", 
-        "6"
+        "0501"
       ], 
       "hnrlbls": [
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 51.228695183649, 
-      "lon": 2.919855324698, 
+      "lat": 51.228666878111, 
+      "lon": 2.919790339494, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "127"
       ], 
@@ -495,12 +493,17 @@
       "street": "Christinastraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "129"
       ], 
       "housenumber": "129", 
-      "lat": 51.22866321471, 
-      "lon": 2.919505946914, 
+      "lat": 51.228661864532, 
+      "lon": 2.919483795367, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -628,25 +631,6 @@
       "housenumber": "134", 
       "lat": 51.228527044393, 
       "lon": 2.920117562711, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Christinastraat"
-    }, 
-    {
-      "busnrs": [
-        "0101", 
-        "0201", 
-        "0301", 
-        "0401", 
-        "0501"
-      ], 
-      "hnrlbls": [
-        "135"
-      ], 
-      "housenumber": "135", 
-      "lat": 51.228439162263, 
-      "lon": 2.919731836492, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -925,8 +909,8 @@
         "18D"
       ], 
       "housenumber": "18D", 
-      "lat": 51.232718832623, 
-      "lon": 2.915198570401, 
+      "lat": 51.232717965438, 
+      "lon": 2.915208477991, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -937,8 +921,8 @@
         "18E"
       ], 
       "housenumber": "18E", 
-      "lat": 51.232656805529, 
-      "lon": 2.915272101975, 
+      "lat": 51.232657006546, 
+      "lon": 2.915266511052, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -949,8 +933,8 @@
         "18F"
       ], 
       "housenumber": "18F", 
-      "lat": 51.232585615918, 
-      "lon": 2.91533159931, 
+      "lat": 51.232591088968, 
+      "lon": 2.915330712749, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -961,8 +945,8 @@
         "18G"
       ], 
       "housenumber": "18G", 
-      "lat": 51.232541386154, 
-      "lon": 2.915390256228, 
+      "lat": 51.232546461055, 
+      "lon": 2.915386231771, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1151,9 +1135,6 @@
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -1167,8 +1148,6 @@
     }, 
     {
       "busnrs": [
-        "-101", 
-        "-102", 
         "0101", 
         "0102", 
         "0103", 
@@ -1204,6 +1183,7 @@
         "0501", 
         "0502", 
         "0601", 
+        "0602", 
         "0701", 
         "0702", 
         "0801"
@@ -1513,9 +1493,6 @@
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "48"
       ], 
@@ -1692,6 +1669,30 @@
       "street": "Christinastraat"
     }, 
     {
+      "hnrlbls": [
+        "57"
+      ], 
+      "housenumber": "57", 
+      "lat": 51.23096006132, 
+      "lon": 2.916827632795, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Christinastraat"
+    }, 
+    {
+      "hnrlbls": [
+        "58"
+      ], 
+      "housenumber": "58", 
+      "lat": 51.230916515318, 
+      "lon": 2.91704463409, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Christinastraat"
+    }, 
+    {
       "busnrs": [
         "0101", 
         "0102", 
@@ -1706,38 +1707,11 @@
         "0402"
       ], 
       "hnrlbls": [
-        "57"
-      ], 
-      "housenumber": "57", 
-      "lat": 51.230939962119, 
-      "lon": 2.916757522218, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Christinastraat"
-    }, 
-    {
-      "busnrs": [
-        "5"
-      ], 
-      "hnrlbls": [
-        "58"
-      ], 
-      "housenumber": "58", 
-      "lat": 51.230916515318, 
-      "lon": 2.91704463409, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Christinastraat"
-    }, 
-    {
-      "hnrlbls": [
         "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.230904542588, 
-      "lon": 2.916801582298, 
+      "lat": 51.230932702189, 
+      "lon": 2.916854545359, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1766,31 +1740,38 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
-        "3"
+        "0301"
       ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.230901731531, 
-      "lon": 2.917173250129, 
+      "lat": 51.230867010956, 
+      "lon": 2.917098439768, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Christinastraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "61"
       ], 
       "housenumber": "61", 
-      "lat": 51.230850402453, 
-      "lon": 2.91685123683, 
+      "lat": 51.230871110151, 
+      "lon": 2.916905004619, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Christinastraat"
     }, 
     {
@@ -1890,9 +1871,6 @@
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "0201"
-      ], 
       "hnrlbls": [
         "70"
       ], 
@@ -2157,11 +2135,6 @@
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "87"
       ], 
@@ -2204,9 +2177,6 @@
       "street": "Christinastraat"
     }, 
     {
-      "busnrs": [
-        "0002"
-      ], 
       "hnrlbls": [
         "90"
       ], 

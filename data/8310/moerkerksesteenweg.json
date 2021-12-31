@@ -148,7 +148,7 @@
     }, 
     {
       "hnrlbls": [
-        "108-112"
+        "108-110"
       ], 
       "housenumber": "108", 
       "lat": 51.213543252456, 
@@ -193,14 +193,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "110"
+        "108-110"
       ], 
       "housenumber": "110", 
-      "lat": 51.213552618348, 
-      "lon": 3.246378008236, 
+      "lat": 51.213543252456, 
+      "lon": 3.24637622975, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -210,18 +210,6 @@
       "housenumber": "111", 
       "lat": 51.213218575645, 
       "lon": 3.24659643777, 
-      "municipality": "Brugge", 
-      "pcode": "8310", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Moerkerkse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "108-112"
-      ], 
-      "housenumber": "112", 
-      "lat": 51.213543252456, 
-      "lon": 3.24637622975, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -649,12 +637,20 @@
       "street": "Moerkerkse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "138"
       ], 
       "housenumber": "138", 
-      "lat": 51.213809534593, 
-      "lon": 3.247771327741, 
+      "lat": 51.213802571379, 
+      "lon": 3.247823879625, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -685,18 +681,6 @@
       "street": "Moerkerkse Steenweg"
     }, 
     {
-      "hnrlbls": [
-        "140"
-      ], 
-      "housenumber": "140", 
-      "lat": 51.213839743762, 
-      "lon": 3.247857194091, 
-      "municipality": "Brugge", 
-      "pcode": "8310", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Moerkerkse Steenweg"
-    }, 
-    {
       "busnrs": [
         "1"
       ], 
@@ -706,18 +690,6 @@
       "housenumber": "141", 
       "lat": 51.213476052355, 
       "lon": 3.24829588215, 
-      "municipality": "Brugge", 
-      "pcode": "8310", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Moerkerkse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "142"
-      ], 
-      "housenumber": "142", 
-      "lat": 51.213876250048, 
-      "lon": 3.247962517764, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -1106,11 +1078,56 @@
     }, 
     {
       "hnrlbls": [
-        "169"
+        "167A-169A"
+      ], 
+      "housenumber": "167A", 
+      "lat": 51.213527091172, 
+      "lon": 3.249594530919, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Moerkerkse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "167A-169A"
+      ], 
+      "housenumber": "167B", 
+      "lat": 51.213527091172, 
+      "lon": 3.249594530919, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Moerkerkse Steenweg"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "167A-169A"
       ], 
       "housenumber": "169", 
-      "lat": 51.213563107797, 
-      "lon": 3.249562751734, 
+      "lat": 51.213527091172, 
+      "lon": 3.249594530919, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Moerkerkse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "167A-169A"
+      ], 
+      "housenumber": "169A", 
+      "lat": 51.213527091172, 
+      "lon": 3.249594530919, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -1826,8 +1843,8 @@
         "215"
       ], 
       "housenumber": "215", 
-      "lat": 51.214046080809, 
-      "lon": 3.252099274681, 
+      "lat": 51.214051006772, 
+      "lon": 3.252144957742, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -1870,15 +1887,19 @@
       "street": "Moerkerkse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "219"
       ], 
       "housenumber": "219", 
-      "lat": 51.213836825585, 
-      "lon": 3.252282189658, 
+      "lat": 51.214054919763, 
+      "lon": 3.25231189444, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -2176,8 +2197,8 @@
         "241-241A"
       ], 
       "housenumber": "241", 
-      "lat": 51.213681241083, 
-      "lon": 3.253065810343, 
+      "lat": 51.213962317392, 
+      "lon": 3.253177742464, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -2188,8 +2209,8 @@
         "241-241A"
       ], 
       "housenumber": "241A", 
-      "lat": 51.213681241083, 
-      "lon": 3.253065810343, 
+      "lat": 51.213962317392, 
+      "lon": 3.253177742464, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -4846,11 +4867,11 @@
         "454A"
       ], 
       "housenumber": "454A", 
-      "lat": 51.218057490213, 
-      "lon": 3.271288660508, 
+      "lat": 51.218016189007, 
+      "lon": 3.271352183984, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -4858,11 +4879,11 @@
         "454B"
       ], 
       "housenumber": "454B", 
-      "lat": 51.218104432429, 
-      "lon": 3.271387467951, 
+      "lat": 51.218051806633, 
+      "lon": 3.27144152424, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -4870,11 +4891,11 @@
         "456A"
       ], 
       "housenumber": "456A", 
-      "lat": 51.218155564684, 
-      "lon": 3.271463131511, 
+      "lat": 51.218103566647, 
+      "lon": 3.27151702987, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -4882,11 +4903,11 @@
         "456B"
       ], 
       "housenumber": "456B", 
-      "lat": 51.218198767109, 
-      "lon": 3.271546425005, 
+      "lat": 51.21815442256, 
+      "lon": 3.271591984367, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -4894,11 +4915,11 @@
         "456C"
       ], 
       "housenumber": "456C", 
-      "lat": 51.218250718171, 
-      "lon": 3.271642538697, 
+      "lat": 51.218188942934, 
+      "lon": 3.271679346906, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Moerkerkse Steenweg"
     }, 
     {
@@ -5138,8 +5159,8 @@
         "480"
       ], 
       "housenumber": "480", 
-      "lat": 51.21926766981, 
-      "lon": 3.273590854695, 
+      "lat": 51.21926778575, 
+      "lon": 3.273574247344, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 

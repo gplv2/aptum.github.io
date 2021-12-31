@@ -2,42 +2,6 @@
   "addresses": [
     {
       "hnrlbls": [
-        "501"
-      ], 
-      "housenumber": "501", 
-      "lat": 50.842999772884, 
-      "lon": 4.251142222636, 
-      "municipality": "Dilbeek", 
-      "pcode": "1701", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "503"
-      ], 
-      "housenumber": "503", 
-      "lat": 50.843073296857, 
-      "lon": 4.250861624194, 
-      "municipality": "Dilbeek", 
-      "pcode": "1701", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "505"
-      ], 
-      "housenumber": "505", 
-      "lat": 50.842965828706, 
-      "lon": 4.25090832031, 
-      "municipality": "Dilbeek", 
-      "pcode": "1701", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "507"
       ], 
       "housenumber": "507", 
@@ -219,71 +183,38 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "hnrlbls": [
-        "537-543"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "201", 
+        "202"
       ], 
-      "housenumber": "537", 
-      "lat": 50.842562073327, 
-      "lon": 4.246111787209, 
-      "municipality": "Dilbeek", 
-      "pcode": "1701", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
       "hnrlbls": [
-        "537-543"
-      ], 
-      "housenumber": "539", 
-      "lat": 50.842562073327, 
-      "lon": 4.246111787209, 
-      "municipality": "Dilbeek", 
-      "pcode": "1701", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "537-543"
-      ], 
-      "housenumber": "541", 
-      "lat": 50.842562073327, 
-      "lon": 4.246111787209, 
-      "municipality": "Dilbeek", 
-      "pcode": "1701", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "537-543"
+        "543"
       ], 
       "housenumber": "543", 
       "lat": 50.842562073327, 
       "lon": 4.246111787209, 
       "municipality": "Dilbeek", 
       "pcode": "1701", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
+      "apptnrs": [
+        "001", 
         "101", 
-        "2", 
-        "201", 
-        "3", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "545"
       ], 
       "housenumber": "545", 
-      "lat": 50.842549095732, 
-      "lon": 4.245907652186, 
+      "lat": 50.842537484917, 
+      "lon": 4.245893910201, 
       "municipality": "Dilbeek", 
       "pcode": "1701", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -1621,6 +1552,60 @@
       "municipality": "Dilbeek", 
       "pcode": "1701", 
       "source": "manueleAanduidingVanLigplaats", 
+      "street": "Ninoofsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204"
+      ], 
+      "busnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "005"
+      ], 
+      "hnrlbls": [
+        "772"
+      ], 
+      "housenumber": "772", 
+      "lat": 50.839742228269, 
+      "lon": 4.218536243511, 
+      "municipality": "Dilbeek", 
+      "pcode": "1701", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Ninoofsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204"
+      ], 
+      "hnrlbls": [
+        "774"
+      ], 
+      "housenumber": "774", 
+      "lat": 50.839527694049, 
+      "lon": 4.218431582604, 
+      "municipality": "Dilbeek", 
+      "pcode": "1701", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }
   ]

@@ -654,6 +654,10 @@
       "street": "Lange Schipstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -1170,11 +1174,11 @@
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 51.023626407697, 
-      "lon": 4.481299160046, 
+      "lat": 51.023620805852, 
+      "lon": 4.481328935261, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lange Schipstraat"
     }, 
     {
@@ -1304,6 +1308,8 @@
     }, 
     {
       "busnrs": [
+        "201", 
+        "202", 
         "301", 
         "302"
       ], 

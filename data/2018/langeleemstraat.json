@@ -2,10 +2,10 @@
   "addresses": [
     {
       "apptnrs": [
-        "11", 
-        "21", 
-        "31", 
-        "41"
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "1"
@@ -806,31 +806,34 @@
       "street": "Lange Leemstraat"
     }, 
     {
-      "busnrs": [
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "105", 
+        "106", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "205", 
+        "206", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.207332998392, 
-      "lon": 4.414657966491, 
+      "lat": 51.20725334132, 
+      "lon": 4.414479166314, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Leemstraat"
     }, 
     {
@@ -863,21 +866,22 @@
       "street": "Lange Leemstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
       ], 
       "hnrlbls": [
         "149"
       ], 
       "housenumber": "149", 
-      "lat": 51.207328276951, 
-      "lon": 4.414550214117, 
+      "lat": 51.207149104542, 
+      "lon": 4.414633743541, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Leemstraat"
     }, 
     {
@@ -898,19 +902,21 @@
       "street": "Lange Leemstraat"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "5"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.21029679621, 
-      "lon": 4.409982836425, 
+      "lat": 51.210234546079, 
+      "lon": 4.409870876199, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Leemstraat"
     }, 
     {
@@ -1065,6 +1071,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lange Leemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "15A"
+      ], 
+      "housenumber": "15A", 
+      "lat": 51.210268533648, 
+      "lon": 4.409838852226, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Leemstraat"
     }, 
     {
@@ -2976,6 +2994,12 @@
       "street": "Lange Leemstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "284"
       ], 
@@ -4183,6 +4207,8 @@
     }, 
     {
       "apptnrs": [
+        "01", 
+        "11", 
         "21", 
         "22"
       ], 
@@ -4436,8 +4462,11 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "101", 
         "201", 
-        "301"
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "385"
@@ -5066,28 +5095,6 @@
       "street": "Lange Leemstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "20", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
       "hnrlbls": [
         "51"
       ], 
@@ -5260,7 +5267,8 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "61"
@@ -5293,7 +5301,8 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "63"
@@ -5790,10 +5799,6 @@
       "street": "Lange Leemstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "92"
       ], 

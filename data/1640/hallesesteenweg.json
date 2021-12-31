@@ -442,8 +442,8 @@
         "138-146"
       ], 
       "housenumber": "138", 
-      "lat": 50.737908599075, 
-      "lon": 4.331986495129, 
+      "lat": 50.73765639453, 
+      "lon": 4.331275672826, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -466,8 +466,8 @@
         "138-146"
       ], 
       "housenumber": "140", 
-      "lat": 50.737908599075, 
-      "lon": 4.331986495129, 
+      "lat": 50.73765639453, 
+      "lon": 4.331275672826, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -490,8 +490,8 @@
         "138-146"
       ], 
       "housenumber": "142", 
-      "lat": 50.737908599075, 
-      "lon": 4.331986495129, 
+      "lat": 50.73765639453, 
+      "lon": 4.331275672826, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -514,8 +514,8 @@
         "138-146"
       ], 
       "housenumber": "144", 
-      "lat": 50.737908599075, 
-      "lon": 4.331986495129, 
+      "lat": 50.73765639453, 
+      "lon": 4.331275672826, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -538,8 +538,8 @@
         "138-146"
       ], 
       "housenumber": "146", 
-      "lat": 50.737908599075, 
-      "lon": 4.331986495129, 
+      "lat": 50.73765639453, 
+      "lon": 4.331275672826, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1141,26 +1141,10 @@
       "street": "Hallesesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "101"
-      ], 
       "hnrlbls": [
         "206"
       ], 
       "housenumber": "206", 
-      "lat": 50.735901179877, 
-      "lon": 4.327840384177, 
-      "municipality": "Sint-Genesius-Rode", 
-      "pcode": "1640", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Hallesesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "206A"
-      ], 
-      "housenumber": "206A", 
       "lat": 50.735841843252, 
       "lon": 4.327828393789, 
       "municipality": "Sint-Genesius-Rode", 
@@ -1327,11 +1311,11 @@
         "228"
       ], 
       "housenumber": "228", 
-      "lat": 50.735317950775, 
-      "lon": 4.326630841709, 
+      "lat": 50.735326297962, 
+      "lon": 4.326340435968, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Hallesesteenweg"
     }, 
     {
@@ -1339,11 +1323,11 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 50.739547906197, 
-      "lon": 4.336415557923, 
+      "lat": 50.739337691971, 
+      "lon": 4.336624662093, 
       "municipality": "Sint-Genesius-Rode", 
       "pcode": "1640", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Hallesesteenweg"
     }, 
     {
@@ -2475,7 +2459,9 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "92"

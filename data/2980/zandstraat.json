@@ -372,11 +372,11 @@
         "131"
       ], 
       "housenumber": "131", 
-      "lat": 51.259031616359, 
-      "lon": 4.711234266137, 
+      "lat": 51.258922988885, 
+      "lon": 4.711188914882, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zandstraat"
     }, 
     {
@@ -617,12 +617,10 @@
     }, 
     {
       "apptnrs": [
-        "b2", 
-        "b4"
-      ], 
-      "busnrs": [
         "b1", 
+        "b2", 
         "b3", 
+        "b4", 
         "b5", 
         "b6"
       ], 
@@ -652,16 +650,14 @@
     {
       "apptnrs": [
         "b1", 
-        "b5", 
-        "b7", 
-        "b8", 
-        "b9"
-      ], 
-      "busnrs": [
         "b2", 
         "b3", 
         "b4", 
-        "b6"
+        "b5", 
+        "b6", 
+        "b7", 
+        "b8", 
+        "b9"
       ], 
       "hnrlbls": [
         "22"
@@ -672,18 +668,6 @@
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "manueleAanduidingVanLot", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "23"
-      ], 
-      "housenumber": "23", 
-      "lat": 51.266235437326, 
-      "lon": 4.712985703649, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Zandstraat"
     }, 
     {
@@ -724,21 +708,9 @@
     }, 
     {
       "hnrlbls": [
-        "27-27A"
+        "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.265806325678, 
-      "lon": 4.71286547271, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "27-27A"
-      ], 
-      "housenumber": "27A", 
       "lat": 51.265806325678, 
       "lon": 4.71286547271, 
       "municipality": "Zoersel", 
@@ -811,41 +783,21 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "b1", 
         "b2", 
         "b3", 
         "b4", 
         "b5", 
         "b6", 
+        "b7", 
         "b8", 
         "b9"
       ], 
       "hnrlbls": [
-        "40-40B"
+        "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.265204974679, 
-      "lon": 4.712073463728, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
-      "hnrlbls": [
-        "40-40B"
-      ], 
-      "housenumber": "40B", 
       "lat": 51.265204974679, 
       "lon": 4.712073463728, 
       "municipality": "Zoersel", 
@@ -962,32 +914,16 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
+        "b2", 
+        "b3", 
         "b4"
       ], 
       "hnrlbls": [
-        "51-51B"
+        "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.264451137159, 
-      "lon": 4.712408874882, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
-      "hnrlbls": [
-        "51-51B"
-      ], 
-      "housenumber": "51B", 
       "lat": 51.264451137159, 
       "lon": 4.712408874882, 
       "municipality": "Zoersel", 
@@ -1008,32 +944,16 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
-        "b3"
+        "b2", 
+        "b3", 
+        "b4"
       ], 
       "hnrlbls": [
-        "55-55B"
+        "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.264274351562, 
-      "lon": 4.712372897306, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
-      "hnrlbls": [
-        "55-55B"
-      ], 
-      "housenumber": "55B", 
       "lat": 51.264274351562, 
       "lon": 4.712372897306, 
       "municipality": "Zoersel", 
@@ -1066,33 +986,17 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "b1", 
         "b2", 
-        "b4"
+        "b3", 
+        "b4", 
+        "b5"
       ], 
       "hnrlbls": [
-        "59-59B"
+        "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.264114383469, 
-      "lon": 4.712302803455, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
-      "hnrlbls": [
-        "59-59B"
-      ], 
-      "housenumber": "59B", 
       "lat": 51.264114383469, 
       "lon": 4.712302803455, 
       "municipality": "Zoersel", 
@@ -1113,14 +1017,15 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
         "b2", 
         "b3", 
+        "b4", 
         "b5"
       ], 
       "hnrlbls": [
-        "61-61B"
+        "61"
       ], 
       "housenumber": "61", 
       "lat": 51.264000993333, 
@@ -1131,27 +1036,13 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "b1", 
+        "b2", 
+        "b3"
       ], 
       "hnrlbls": [
-        "61-61B"
-      ], 
-      "housenumber": "61B", 
-      "lat": 51.264000993333, 
-      "lon": 4.712257266298, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "62-62B"
+        "62"
       ], 
       "housenumber": "62", 
       "lat": 51.264157400063, 
@@ -1162,48 +1053,14 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "62-62B"
-      ], 
-      "housenumber": "62B", 
-      "lat": 51.264157400063, 
-      "lon": 4.711635209466, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
         "b2"
       ], 
       "hnrlbls": [
-        "64-66B"
+        "64-66"
       ], 
       "housenumber": "64", 
-      "lat": 51.26399382261, 
-      "lon": 4.711600765128, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "64-66B"
-      ], 
-      "housenumber": "64B", 
       "lat": 51.26399382261, 
       "lon": 4.711600765128, 
       "municipality": "Zoersel", 
@@ -1224,31 +1081,15 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
-        "b2"
+        "b2", 
+        "b3"
       ], 
       "hnrlbls": [
-        "64-66B"
+        "64-66"
       ], 
       "housenumber": "66", 
-      "lat": 51.26399382261, 
-      "lon": 4.711600765128, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "64-66B"
-      ], 
-      "housenumber": "66B", 
       "lat": 51.26399382261, 
       "lon": 4.711600765128, 
       "municipality": "Zoersel", 
@@ -1297,13 +1138,17 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
+        "b2", 
         "b3", 
-        "b5"
+        "b4", 
+        "b5", 
+        "b6", 
+        "b7"
       ], 
       "hnrlbls": [
-        "73-73B"
+        "73"
       ], 
       "housenumber": "73", 
       "lat": 51.263401767405, 
@@ -1314,29 +1159,18 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "b1", 
+        "b2", 
+        "b3", 
+        "b4", 
+        "b5", 
+        "b6", 
+        "b7", 
+        "b8"
       ], 
       "hnrlbls": [
-        "73-73B"
-      ], 
-      "housenumber": "73B", 
-      "lat": 51.263401767405, 
-      "lon": 4.712031924294, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "74-74B"
+        "74"
       ], 
       "housenumber": "74", 
       "lat": 51.26372067329, 
@@ -1347,34 +1181,13 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
-      "hnrlbls": [
-        "74-74B"
-      ], 
-      "housenumber": "74B", 
-      "lat": 51.26372067329, 
-      "lon": 4.711474825748, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
-        "b2"
+        "b2", 
+        "b3"
       ], 
       "hnrlbls": [
-        "76-76B"
+        "76"
       ], 
       "housenumber": "76", 
       "lat": 51.263533083718, 
@@ -1385,43 +1198,15 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "3"
+      "apptnrs": [
+        "b1", 
+        "b2", 
+        "b3"
       ], 
       "hnrlbls": [
-        "76-76B"
-      ], 
-      "housenumber": "76B", 
-      "lat": 51.263533083718, 
-      "lon": 4.711444933054, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "78-78B"
+        "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.263422899547, 
-      "lon": 4.711440539233, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "78-78B"
-      ], 
-      "housenumber": "78B", 
       "lat": 51.263422899547, 
       "lon": 4.711440539233, 
       "municipality": "Zoersel", 
@@ -1478,15 +1263,12 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "Ab1", 
-        "Ab2", 
-        "Ab3", 
-        "Ab4"
+      "apptnrs": [
+        "b1", 
+        "b2"
       ], 
       "hnrlbls": [
-        "83-83B"
+        "83"
       ], 
       "housenumber": "83", 
       "lat": 51.262964951164, 
@@ -1497,35 +1279,21 @@
       "street": "Zandstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "b1", 
+        "b2", 
+        "b3", 
+        "b4"
       ], 
       "hnrlbls": [
-        "83-83B"
+        "83A"
       ], 
       "housenumber": "83A", 
-      "lat": 51.262964951164, 
-      "lon": 4.711778704001, 
+      "lat": 51.262891782303, 
+      "lon": 4.71178002656, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zandstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "83-83B"
-      ], 
-      "housenumber": "83B", 
-      "lat": 51.262964951164, 
-      "lon": 4.711778704001, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zandstraat"
     }, 
     {
@@ -1545,11 +1313,11 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.262854382074, 
-      "lon": 4.711783045661, 
+      "lat": 51.262844491344, 
+      "lon": 4.71172237235, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zandstraat"
     }, 
     {

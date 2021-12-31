@@ -182,11 +182,11 @@
       "street": "Kloosterstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "118"
@@ -1686,6 +1686,18 @@
     }, 
     {
       "hnrlbls": [
+        "50A"
+      ], 
+      "housenumber": "50A", 
+      "lat": 51.2159245274, 
+      "lon": 4.394844342489, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kloosterstraat"
+    }, 
+    {
+      "hnrlbls": [
         "51"
       ], 
       "housenumber": "51", 
@@ -1711,30 +1723,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Kloosterstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "52A"
-      ], 
-      "housenumber": "52A", 
-      "lat": 51.215923715785, 
-      "lon": 4.39485607766, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Kloosterstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "52B"
-      ], 
-      "housenumber": "52B", 
-      "lat": 51.215864578446, 
-      "lon": 4.394827992677, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -1803,12 +1791,6 @@
       "street": "Kloosterstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201", 
-        "301", 
-        "401"
-      ], 
       "hnrlbls": [
         "58"
       ], 
@@ -1950,12 +1932,18 @@
       "street": "Kloosterstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.215491581133, 
-      "lon": 4.3951283226, 
+      "lat": 51.215560622883, 
+      "lon": 4.395081134258, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 

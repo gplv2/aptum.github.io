@@ -153,10 +153,13 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
-        "11", 
-        "21", 
-        "31"
+        "0011", 
+        "0021", 
+        "0031"
       ], 
       "hnrlbls": [
         "19"
@@ -253,9 +256,6 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "apptnrs": [
-        "12"
-      ], 
       "busnrs": [
         "11", 
         "21"
@@ -337,6 +337,10 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "0011", 
+        "0031"
+      ], 
       "hnrlbls": [
         "31"
       ], 
@@ -362,6 +366,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "11", 
         "12", 
         "2", 
@@ -392,6 +397,9 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
         "11", 
         "12", 
@@ -517,11 +525,9 @@
     }, 
     {
       "busnrs": [
-        "11", 
-        "21", 
-        "3", 
-        "31", 
-        "41"
+        "0011", 
+        "0031", 
+        "0041"
       ], 
       "hnrlbls": [
         "6"
@@ -585,11 +591,11 @@
         "7"
       ], 
       "housenumber": "7", 
-      "lat": 50.825257127338, 
-      "lon": 3.263013855068, 
+      "lat": 50.825299130532, 
+      "lon": 3.263072910567, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {

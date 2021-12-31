@@ -70,15 +70,33 @@
       "street": "Steenhouwersvest"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.217921822996, 
-      "lon": 4.397558828235, 
+      "lat": 51.21804216321, 
+      "lon": 4.397616583353, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Steenhouwersvest"
+    }, 
+    {
+      "hnrlbls": [
+        "14A"
+      ], 
+      "housenumber": "14A", 
+      "lat": 51.218030827305, 
+      "lon": 4.397658654624, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Steenhouwersvest"
     }, 
     {
@@ -689,11 +707,9 @@
       "street": "Steenhouwersvest"
     }, 
     {
-      "busnrs": [
-        "11", 
-        "21", 
-        "31", 
-        "32"
+      "apptnrs": [
+        "101", 
+        "102"
       ], 
       "hnrlbls": [
         "51"

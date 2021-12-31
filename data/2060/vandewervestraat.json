@@ -392,6 +392,16 @@
       "street": "Van de Wervestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "40"
       ], 
@@ -771,18 +781,32 @@
       "street": "Van de Wervestraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.226820060587, 
-      "lon": 4.416158770457, 
+      "lat": 51.226847286534, 
+      "lon": 4.41618041436, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Van de Wervestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "64A"
+      ], 
+      "housenumber": "64A", 
+      "lat": 51.226801983552, 
+      "lon": 4.416184375827, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van de Wervestraat"
     }, 
     {
@@ -870,20 +894,23 @@
       "street": "Van de Wervestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "71"
       ], 
       "housenumber": "71", 
-      "lat": 51.226664970454, 
-      "lon": 4.416698001635, 
+      "lat": 51.226664521213, 
+      "lon": 4.416697571715, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van de Wervestraat"
     }, 
     {
@@ -899,6 +926,12 @@
       "street": "Van de Wervestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "73"
       ], 

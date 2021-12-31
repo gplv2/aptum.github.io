@@ -473,8 +473,10 @@
     {
       "apptnrs": [
         "0", 
-        "1", 
         "2"
+      ], 
+      "busnrs": [
+        "01/1"
       ], 
       "hnrlbls": [
         "146"
@@ -560,10 +562,6 @@
       "street": "Perksestraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "152"
       ], 
@@ -1127,11 +1125,6 @@
       "street": "Perksestraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "241"
       ], 
@@ -1668,15 +1661,20 @@
       "street": "Perksestraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1"
+      ], 
       "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 50.928429787527, 
-      "lon": 4.437601652054, 
+      "lat": 50.928430319475, 
+      "lon": 4.437614170025, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Perksestraat"
     }, 
     {

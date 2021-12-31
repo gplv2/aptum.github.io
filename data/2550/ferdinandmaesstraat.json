@@ -58,11 +58,11 @@
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 51.103557808553, 
-      "lon": 4.453586386276, 
+      "lat": 51.103560599318, 
+      "lon": 4.453580537664, 
       "municipality": "Kontich", 
       "pcode": "2550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Ferdinand Maesstraat"
     }, 
     {
@@ -690,11 +690,11 @@
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 51.106555254426, 
-      "lon": 4.452523712757, 
+      "lat": 51.106507387135, 
+      "lon": 4.452463800352, 
       "municipality": "Kontich", 
       "pcode": "2550", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Ferdinand Maesstraat"
     }, 
     {
@@ -770,6 +770,13 @@
       "street": "Ferdinand Maesstraat"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0102"
+      ], 
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "30"
       ], 

@@ -365,12 +365,6 @@
       "street": "Van Iseghemlaan"
     }, 
     {
-      "busnrs": [
-        "004B", 
-        "2B", 
-        "4B", 
-        "5A"
-      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -684,34 +678,31 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
+        "0102", 
         "0201", 
+        "0202", 
         "0301", 
+        "0302", 
         "0401", 
-        "0501"
+        "0402", 
+        "0501", 
+        "0502", 
+        "0601", 
+        "0602"
       ], 
       "hnrlbls": [
         "137"
       ], 
       "housenumber": "137", 
-      "lat": 51.228916703885, 
-      "lon": 2.910628913875, 
+      "lat": 51.228883338952, 
+      "lon": 2.910766555463, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Van Iseghemlaan"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0201", 
-        "0301", 
-        "0401", 
-        "0501", 
-        "0601", 
-        "0701"
-      ], 
       "hnrlbls": [
         "139"
       ], 
@@ -1319,6 +1310,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0103", 
@@ -1414,6 +1406,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -1917,6 +1911,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -2532,12 +2527,29 @@
       "street": "Van Iseghemlaan"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "87"
+      ], 
+      "housenumber": "87", 
+      "lat": 51.232000125268, 
+      "lon": 2.913374338196, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Van Iseghemlaan"
+    }, 
+    {
       "hnrlbls": [
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 51.230331870351, 
-      "lon": 2.912076842093, 
+      "lat": 51.230330235135, 
+      "lon": 2.912075461278, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2574,8 +2586,8 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.234942143231, 
-      "lon": 2.917621002991, 
+      "lat": 51.234930337397, 
+      "lon": 2.917618649527, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2592,8 +2604,8 @@
         "90"
       ], 
       "housenumber": "90", 
-      "lat": 51.230236657949, 
-      "lon": 2.912090841678, 
+      "lat": 51.230235387499, 
+      "lon": 2.912097181677, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -2627,6 +2639,7 @@
       "busnrs": [
         "0001", 
         "0101", 
+        "0102", 
         "0201", 
         "0202", 
         "0301", 

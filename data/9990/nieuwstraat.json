@@ -647,7 +647,10 @@
     }, 
     {
       "busnrs": [
-        "B"
+        "0-01", 
+        "1-01", 
+        "2-01", 
+        "3-01"
       ], 
       "hnrlbls": [
         "56"
@@ -665,8 +668,20 @@
         "56A"
       ], 
       "housenumber": "56A", 
-      "lat": 51.206591764895, 
-      "lon": 3.44661586464, 
+      "lat": 51.206623422647, 
+      "lon": 3.446502619481, 
+      "municipality": "Maldegem", 
+      "pcode": "9990", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "56B"
+      ], 
+      "housenumber": "56B", 
+      "lat": 51.206626062884, 
+      "lon": 3.446541490521, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
       "source": "afgeleidVanGebouw", 

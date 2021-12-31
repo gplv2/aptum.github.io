@@ -85,11 +85,11 @@
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 50.784370757612, 
-      "lon": 5.455454176018, 
+      "lat": 50.784423775531, 
+      "lon": 5.455573253854, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -1773,7 +1773,7 @@
       "lon": 5.452624073566, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -1793,11 +1793,11 @@
         "259"
       ], 
       "housenumber": "259", 
-      "lat": 50.788863771349, 
-      "lon": 5.452511391325, 
+      "lat": 50.788885837888, 
+      "lon": 5.452584802486, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -1834,6 +1834,18 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Hasseltsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "264"
+      ], 
+      "housenumber": "264", 
+      "lat": 50.78841217147, 
+      "lon": 5.452521267616, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -2278,11 +2290,23 @@
     }, 
     {
       "hnrlbls": [
-        "319"
+        "315"
       ], 
-      "housenumber": "319", 
+      "housenumber": "315", 
       "lat": 50.791786956547, 
       "lon": 5.450812809879, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hasseltsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "317"
+      ], 
+      "housenumber": "317", 
+      "lat": 50.791848112206, 
+      "lon": 5.450791238372, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -2305,11 +2329,11 @@
         "321"
       ], 
       "housenumber": "321", 
-      "lat": 50.791333527322, 
-      "lon": 5.451147052209, 
+      "lat": 50.790792095725, 
+      "lon": 5.450798856918, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -2752,11 +2776,11 @@
         "444"
       ], 
       "housenumber": "444", 
-      "lat": 50.80340408027, 
-      "lon": 5.43817610803, 
+      "lat": 50.803395973118, 
+      "lon": 5.438167978502, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -2929,18 +2953,6 @@
     }, 
     {
       "hnrlbls": [
-        "468"
-      ], 
-      "housenumber": "468", 
-      "lat": 50.805176418224, 
-      "lon": 5.434079547079, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Hasseltsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
@@ -3061,66 +3073,36 @@
     }, 
     {
       "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "492-494B"
-      ], 
-      "housenumber": "492", 
-      "lat": 50.806797743387, 
-      "lon": 5.431371471593, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Hasseltsesteenweg"
-    }, 
-    {
-      "apptnrs": [
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "492-494B"
+        "492"
       ], 
-      "housenumber": "492B", 
-      "lat": 50.806797743387, 
-      "lon": 5.431371471593, 
+      "housenumber": "492", 
+      "lat": 50.806780721455, 
+      "lon": 5.431424294645, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
       "busnrs": [
-        "3"
-      ], 
-      "hnrlbls": [
-        "492-494B"
-      ], 
-      "housenumber": "494", 
-      "lat": 50.806797743387, 
-      "lon": 5.431371471593, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Hasseltsesteenweg"
-    }, 
-    {
-      "apptnrs": [
         "1", 
         "2", 
         "3", 
         "4"
       ], 
       "hnrlbls": [
-        "492-494B"
+        "494"
       ], 
-      "housenumber": "494B", 
-      "lat": 50.806797743387, 
-      "lon": 5.431371471593, 
+      "housenumber": "494", 
+      "lat": 50.806880026581, 
+      "lon": 5.431339562065, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -3187,11 +3169,11 @@
         "500"
       ], 
       "housenumber": "500", 
-      "lat": 50.807108520369, 
-      "lon": 5.430829245793, 
+      "lat": 50.807160871305, 
+      "lon": 5.43092549374, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -3199,11 +3181,11 @@
         "502"
       ], 
       "housenumber": "502", 
-      "lat": 50.807290668485, 
-      "lon": 5.430601230318, 
+      "lat": 50.807360098609, 
+      "lon": 5.430588751416, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -3358,11 +3340,11 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 50.783063432319, 
-      "lon": 5.457427559362, 
+      "lat": 50.783120290376, 
+      "lon": 5.457520205302, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -3724,11 +3706,11 @@
         "569"
       ], 
       "housenumber": "569", 
-      "lat": 50.806088946857, 
-      "lon": 5.433784245254, 
+      "lat": 50.806081976535, 
+      "lon": 5.433759824961, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -3808,11 +3790,11 @@
         "581"
       ], 
       "housenumber": "581", 
-      "lat": 50.806732953168, 
-      "lon": 5.433219082332, 
+      "lat": 50.806510058265, 
+      "lon": 5.432677136787, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -3925,6 +3907,18 @@
     }, 
     {
       "hnrlbls": [
+        "593"
+      ], 
+      "housenumber": "593", 
+      "lat": 50.807111281747, 
+      "lon": 5.43184267513, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hasseltsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "594"
       ], 
       "housenumber": "594", 
@@ -3937,6 +3931,18 @@
     }, 
     {
       "hnrlbls": [
+        "595"
+      ], 
+      "housenumber": "595", 
+      "lat": 50.807166507804, 
+      "lon": 5.431859815418, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hasseltsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "596"
       ], 
       "housenumber": "596", 
@@ -3945,6 +3951,18 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Hasseltsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "597"
+      ], 
+      "housenumber": "597", 
+      "lat": 50.807186894881, 
+      "lon": 5.431832466243, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -4000,11 +4018,11 @@
         "601"
       ], 
       "housenumber": "601", 
-      "lat": 50.807429695857, 
-      "lon": 5.431370572839, 
+      "lat": 50.807462697872, 
+      "lon": 5.43134010307, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -4029,6 +4047,18 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hasseltsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "617"
+      ], 
+      "housenumber": "617", 
+      "lat": 50.808930245728, 
+      "lon": 5.429691404743, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -4060,11 +4090,11 @@
         "623"
       ], 
       "housenumber": "623", 
-      "lat": 50.809435748949, 
-      "lon": 5.428771837164, 
+      "lat": 50.809501571808, 
+      "lon": 5.428760550724, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -4209,11 +4239,11 @@
         "651"
       ], 
       "housenumber": "651", 
-      "lat": 50.811224507621, 
-      "lon": 5.42732008513, 
+      "lat": 50.810932771362, 
+      "lon": 5.426513484826, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {
@@ -4586,11 +4616,11 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 50.784058645574, 
-      "lon": 5.456717385433, 
+      "lat": 50.78399308529, 
+      "lon": 5.456680697861, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsesteenweg"
     }, 
     {

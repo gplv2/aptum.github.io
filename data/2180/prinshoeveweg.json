@@ -318,13 +318,16 @@
       "street": "Prinshoeveweg"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "127-129"
+        "127"
       ], 
       "housenumber": "127", 
       "lat": 51.279613830347, 
@@ -335,27 +338,13 @@
       "street": "Prinshoeveweg"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
-      "hnrlbls": [
-        "127-129"
-      ], 
-      "housenumber": "129", 
-      "lat": 51.279613830347, 
-      "lon": 4.444963240403, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Prinshoeveweg"
-    }, 
-    {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
-        "201"
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "131-133"
@@ -545,13 +534,16 @@
       "street": "Prinshoeveweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "149-151"
+        "149"
       ], 
       "housenumber": "149", 
       "lat": 51.279380391016, 
@@ -568,23 +560,6 @@
       "housenumber": "150", 
       "lat": 51.27905720782, 
       "lon": 4.444662083332, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Prinshoeveweg"
-    }, 
-    {
-      "apptnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
-      "hnrlbls": [
-        "149-151"
-      ], 
-      "housenumber": "151", 
-      "lat": 51.279380391016, 
-      "lon": 4.443873679012, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -1577,11 +1552,11 @@
         "320"
       ], 
       "housenumber": "320", 
-      "lat": 51.276734955331, 
-      "lon": 4.432883365586, 
+      "lat": 51.277024306268, 
+      "lon": 4.433660769934, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Prinshoeveweg"
     }, 
     {
@@ -2078,11 +2053,11 @@
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 51.280695790428, 
-      "lon": 4.448666610165, 
+      "lat": 51.279866464584, 
+      "lon": 4.448249993609, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Prinshoeveweg"
     }, 
     {

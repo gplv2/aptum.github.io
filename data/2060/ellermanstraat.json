@@ -262,6 +262,10 @@
       "street": "Ellermanstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "46"
       ], 
@@ -438,8 +442,10 @@
       "street": "Ellermanstraat"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "60"
@@ -450,6 +456,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Ellermanstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "60A"
+      ], 
+      "housenumber": "60A", 
+      "lat": 51.229674627547, 
+      "lon": 4.418850828813, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ellermanstraat"
     }, 
     {

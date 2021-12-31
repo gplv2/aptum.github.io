@@ -138,6 +138,7 @@
     }, 
     {
       "busnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -145,11 +146,11 @@
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 50.81735160906, 
-      "lon": 5.185641910658, 
+      "lat": 50.817340370964, 
+      "lon": 5.185629085034, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -229,48 +230,33 @@
       "street": "Diesterstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
+      "apptnrs": [
         "101", 
         "102", 
         "103", 
         "104", 
         "105", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "17", 
-        "2", 
+        "201", 
+        "202", 
         "203", 
         "204", 
         "205", 
-        "3", 
         "301", 
         "302", 
         "303", 
         "304", 
         "305", 
-        "306", 
-        "4", 
-        "5", 
-        "6", 
-        "617", 
-        "7", 
-        "8", 
-        "9"
+        "306"
       ], 
       "hnrlbls": [
-        "4-23"
+        "23"
       ], 
       "housenumber": "23", 
-      "lat": 50.817584396702, 
-      "lon": 5.185559815154, 
+      "lat": 50.817513771035, 
+      "lon": 5.185361185522, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -316,20 +302,13 @@
       "street": "Diesterstraat"
     }, 
     {
-      "apptnrs": [
-        "008"
-      ], 
       "busnrs": [
-        "1", 
         "101", 
         "102", 
         "103", 
         "104", 
         "105", 
         "106", 
-        "11", 
-        "12", 
-        "2", 
         "201", 
         "202", 
         "203", 
@@ -341,20 +320,16 @@
         "303", 
         "304", 
         "305", 
-        "4", 
         "401", 
         "402", 
-        "403", 
-        "5", 
-        "7", 
-        "9"
+        "403"
       ], 
       "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 50.8176778014, 
-      "lon": 5.18543130312, 
+      "lat": 50.817705870652, 
+      "lon": 5.185093183122, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -386,11 +361,11 @@
         "201"
       ], 
       "hnrlbls": [
-        "29-29A"
+        "29"
       ], 
       "housenumber": "29", 
-      "lat": 50.817857495192, 
-      "lon": 5.184685966806, 
+      "lat": 50.817774656851, 
+      "lon": 5.18482062469, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -398,7 +373,7 @@
     }, 
     {
       "hnrlbls": [
-        "29-29A"
+        "29A"
       ], 
       "housenumber": "29A", 
       "lat": 50.817857495192, 
@@ -1140,18 +1115,6 @@
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Diesterstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "9"
-      ], 
-      "housenumber": "9", 
-      "lat": 50.81715652108, 
-      "lon": 5.186080294091, 
-      "municipality": "Sint-Truiden", 
-      "pcode": "3800", 
-      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }
   ]

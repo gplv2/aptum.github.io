@@ -2,8 +2,10 @@
   "addresses": [
     {
       "busnrs": [
-        "1", 
-        "101"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "10"
@@ -137,9 +139,16 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "202"
+        "-0101", 
+        "-0102", 
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "18"
@@ -245,8 +254,8 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.149874597021, 
-      "lon": 2.722851049395, 
+      "lat": 51.149768686035, 
+      "lon": 2.7230317531, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "manueleAanduidingVanGebouw", 
@@ -280,8 +289,18 @@
     }, 
     {
       "busnrs": [
-        "203", 
-        "204"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204"
       ], 
       "hnrlbls": [
         "22"
@@ -308,11 +327,16 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "201", 
-        "301", 
-        "302", 
-        "401"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501"
       ], 
       "hnrlbls": [
         "27"
@@ -341,21 +365,6 @@
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "afgeleidVanGebouw", 
-      "street": "Elisalaan"
-    }, 
-    {
-      "busnrs": [
-        "56"
-      ], 
-      "hnrlbls": [
-        "2A-13"
-      ], 
-      "housenumber": "2A", 
-      "lat": 51.14999826627, 
-      "lon": 2.722686587255, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Elisalaan"
     }, 
     {
@@ -629,25 +638,29 @@
     }, 
     {
       "busnrs": [
-        "102", 
-        "103", 
-        "104", 
-        "105", 
-        "2", 
-        "201", 
-        "202", 
-        "3", 
-        "4"
+        "0001", 
+        "0002", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205"
       ], 
       "hnrlbls": [
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.146224623838, 
-      "lon": 2.716043806648, 
+      "lat": 51.146225995675, 
+      "lon": 2.716039041117, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Elisalaan"
     }, 
     {
@@ -801,56 +814,48 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "103", 
-        "2", 
-        "3", 
-        "6"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
       ], 
       "hnrlbls": [
-        "66-68"
+        "66"
       ], 
       "housenumber": "66", 
-      "lat": 51.145002816051, 
-      "lon": 2.713140268699, 
+      "lat": 51.145033609023, 
+      "lon": 2.713220364971, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Elisalaan"
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
       ], 
       "hnrlbls": [
-        "66-68"
-      ], 
-      "housenumber": "66A", 
-      "lat": 51.145002816051, 
-      "lon": 2.713140268699, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Elisalaan"
-    }, 
-    {
-      "busnrs": [
-        "102", 
-        "103", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "66-68"
+        "68"
       ], 
       "housenumber": "68", 
-      "lat": 51.145002816051, 
-      "lon": 2.713140268699, 
+      "lat": 51.144973872108, 
+      "lon": 2.713057391223, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Elisalaan"
     }, 
     {
@@ -867,11 +872,16 @@
     }, 
     {
       "busnrs": [
-        "102", 
-        "2", 
-        "202", 
-        "203", 
-        "4"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
       ], 
       "hnrlbls": [
         "8"

@@ -275,6 +275,9 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -287,6 +290,10 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "30"
       ], 
@@ -706,11 +713,11 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 50.850609925476, 
-      "lon": 5.483139199775, 
+      "lat": 50.850183438022, 
+      "lon": 5.483193558624, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -766,11 +773,11 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 50.850232493496, 
-      "lon": 5.482203706895, 
+      "lat": 50.85038047835, 
+      "lon": 5.482165744853, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -787,18 +794,6 @@
       "municipality": "Hoeselt", 
       "pcode": "3730", 
       "source": "afgeleidVanGebouw", 
-      "street": "Dorpsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "59"
-      ], 
-      "housenumber": "59", 
-      "lat": 50.850183010126, 
-      "lon": 5.482037080802, 
-      "municipality": "Hoeselt", 
-      "pcode": "3730", 
-      "source": "afgeleidVanPerceelKadaster", 
       "street": "Dorpsstraat"
     }, 
     {

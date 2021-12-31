@@ -734,6 +734,9 @@
       "street": "Zandstraat"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -1732,6 +1735,24 @@
       "street": "Zandstraat"
     }, 
     {
+      "busnrs": [
+        "B001", 
+        "B002", 
+        "B101", 
+        "B102"
+      ], 
+      "hnrlbls": [
+        "235"
+      ], 
+      "housenumber": "235", 
+      "lat": 51.203176183607, 
+      "lon": 4.078230222684, 
+      "municipality": "Sint-Gillis-Waas", 
+      "pcode": "9170", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zandstraat"
+    }, 
+    {
       "hnrlbls": [
         "236"
       ], 
@@ -2457,7 +2478,7 @@
       "lon": 4.090315078216, 
       "municipality": "Sint-Gillis-Waas", 
       "pcode": "9170", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zandstraat"
     }, 
     {

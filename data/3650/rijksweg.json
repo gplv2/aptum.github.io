@@ -1145,7 +1145,7 @@
       "street": "Rijksweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "2"
       ], 
@@ -2118,14 +2118,14 @@
     }, 
     {
       "hnrlbls": [
-        "36-36A"
+        "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.004740739961, 
-      "lon": 5.723958457428, 
+      "lat": 51.004678775314, 
+      "lon": 5.723975758269, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -2226,14 +2226,14 @@
     }, 
     {
       "hnrlbls": [
-        "36-36A"
+        "36A"
       ], 
       "housenumber": "36A", 
-      "lat": 51.004740739961, 
-      "lon": 5.723958457428, 
+      "lat": 51.004809344399, 
+      "lon": 5.723996922288, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -3118,8 +3118,8 @@
         "451"
       ], 
       "housenumber": "451", 
-      "lat": 51.035408840201, 
-      "lon": 5.729573169667, 
+      "lat": 51.035419365029, 
+      "lon": 5.729510451152, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3130,11 +3130,11 @@
         "453"
       ], 
       "housenumber": "453", 
-      "lat": 51.03550707926, 
-      "lon": 5.729746564509, 
+      "lat": 51.035535561817, 
+      "lon": 5.729545913337, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -3366,9 +3366,6 @@
       "street": "Rijksweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "471"
       ], 
@@ -3705,19 +3702,15 @@
       "street": "Rijksweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.004212573063, 
-      "lon": 5.72485285429, 
+      "lat": 51.004288945244, 
+      "lon": 5.724872593229, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -3742,6 +3735,30 @@
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
       "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "51A"
+      ], 
+      "housenumber": "51A", 
+      "lat": 51.004216633722, 
+      "lon": 5.724742396156, 
+      "municipality": "Dilsen-Stokkem", 
+      "pcode": "3650", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "51B"
+      ], 
+      "housenumber": "51B", 
+      "lat": 51.004183424007, 
+      "lon": 5.724737586983, 
+      "municipality": "Dilsen-Stokkem", 
+      "pcode": "3650", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -4939,11 +4956,11 @@
         "720A"
       ], 
       "housenumber": "720A", 
-      "lat": 51.053358418865, 
-      "lon": 5.741059663465, 
+      "lat": 51.053364153058, 
+      "lon": 5.74099193282, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -4963,11 +4980,11 @@
         "720C"
       ], 
       "housenumber": "720C", 
-      "lat": 51.053394653963, 
-      "lon": 5.741013083295, 
+      "lat": 51.053394675189, 
+      "lon": 5.740988121072, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -5027,14 +5044,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "725"
+        "725-727"
       ], 
       "housenumber": "725", 
-      "lat": 51.053667949011, 
-      "lon": 5.742194077539, 
+      "lat": 51.053692326806, 
+      "lon": 5.742246859135, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
@@ -5046,30 +5063,23 @@
         "5"
       ], 
       "hnrlbls": [
-        "727"
+        "725-727"
       ], 
       "housenumber": "727", 
-      "lat": 51.05371747978, 
-      "lon": 5.742233190581, 
+      "lat": 51.053692326806, 
+      "lon": 5.742246859135, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rijksweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "729"
       ], 
       "housenumber": "729", 
-      "lat": 51.053984727604, 
-      "lon": 5.742429189899, 
+      "lat": 51.053999343879, 
+      "lon": 5.742455580906, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5095,19 +5105,12 @@
       "street": "Rijksweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "731"
       ], 
       "housenumber": "731", 
-      "lat": 51.054044840123, 
-      "lon": 5.742470611325, 
+      "lat": 51.054044176125, 
+      "lon": 5.742488993267, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5563,6 +5566,18 @@
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
       "source": "afgeleidVanGebouw", 
+      "street": "Rijksweg"
+    }, 
+    {
+      "hnrlbls": [
+        "795"
+      ], 
+      "housenumber": "795", 
+      "lat": 51.059062692852, 
+      "lon": 5.745887689325, 
+      "municipality": "Dilsen-Stokkem", 
+      "pcode": "3650", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Rijksweg"
     }, 
     {
@@ -6984,11 +6999,11 @@
         "956"
       ], 
       "housenumber": "956", 
-      "lat": 51.074833501029, 
-      "lon": 5.756005077042, 
+      "lat": 51.07480260508, 
+      "lon": 5.755727586968, 
       "municipality": "Dilsen-Stokkem", 
       "pcode": "3650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Rijksweg"
     }, 
     {

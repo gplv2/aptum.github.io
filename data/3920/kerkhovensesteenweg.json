@@ -2155,6 +2155,11 @@
       "street": "Kerkhovensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "400"
       ], 
@@ -2167,6 +2172,10 @@
       "street": "Kerkhovensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "402"
       ], 
@@ -2196,6 +2205,14 @@
       "street": "Kerkhovensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
+      "busnrs": [
+        "201"
+      ], 
       "hnrlbls": [
         "406"
       ], 
@@ -2625,14 +2642,14 @@
     }, 
     {
       "hnrlbls": [
-        "435-437F"
+        "435"
       ], 
       "housenumber": "435", 
-      "lat": 51.161379762888, 
-      "lon": 5.265988046498, 
+      "lat": 51.161862364903, 
+      "lon": 5.266039359459, 
       "municipality": "Lommel", 
       "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Kerkhovensesteenweg"
     }, 
     {
@@ -2757,14 +2774,14 @@
     }, 
     {
       "hnrlbls": [
-        "435-437F"
+        "437F"
       ], 
       "housenumber": "437F", 
-      "lat": 51.161379762888, 
-      "lon": 5.265988046498, 
+      "lat": 51.161311569988, 
+      "lon": 5.265380296282, 
       "municipality": "Lommel", 
       "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Kerkhovensesteenweg"
     }, 
     {
@@ -3312,11 +3329,11 @@
         "476"
       ], 
       "housenumber": "476", 
-      "lat": 51.15979877905, 
-      "lon": 5.261573898353, 
+      "lat": 51.159300547372, 
+      "lon": 5.261497031851, 
       "municipality": "Lommel", 
       "pcode": "3920", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Kerkhovensesteenweg"
     }, 
     {

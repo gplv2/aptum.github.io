@@ -347,12 +347,8 @@
       "street": "Blankenbergse Steenweg"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "102"
-      ], 
       "hnrlbls": [
-        "31-31A"
+        "3-31"
       ], 
       "housenumber": "31", 
       "lat": 51.284263964974, 
@@ -363,15 +359,19 @@
       "street": "Blankenbergse Steenweg"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
-        "31-31A"
+        "31A"
       ], 
       "housenumber": "31A", 
-      "lat": 51.284263964974, 
-      "lon": 3.166386131199, 
+      "lat": 51.284251657452, 
+      "lon": 3.166076964126, 
       "municipality": "Zuienkerke", 
       "pcode": "8377", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Blankenbergse Steenweg"
     }, 
     {
@@ -1030,8 +1030,8 @@
         "6A"
       ], 
       "housenumber": "6A", 
-      "lat": 51.256174919758, 
-      "lon": 3.188785395217, 
+      "lat": 51.256160827156, 
+      "lon": 3.188796496378, 
       "municipality": "Zuienkerke", 
       "pcode": "8377", 
       "source": "afgeleidVanGebouw", 
@@ -1080,6 +1080,18 @@
       "housenumber": "74", 
       "lat": 51.283217160446, 
       "lon": 3.16627138157, 
+      "municipality": "Zuienkerke", 
+      "pcode": "8377", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Blankenbergse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "74A"
+      ], 
+      "housenumber": "74A", 
+      "lat": 51.283801979318, 
+      "lon": 3.165409977864, 
       "municipality": "Zuienkerke", 
       "pcode": "8377", 
       "source": "afgeleidVanGebouw", 

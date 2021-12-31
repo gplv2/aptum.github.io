@@ -5,11 +5,11 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.223303416145, 
-      "lon": 4.384816601839, 
+      "lat": 51.223306297147, 
+      "lon": 4.384783251211, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Emile Verhaerenlaan"
     }, 
     {
@@ -83,35 +83,35 @@
         "1A"
       ], 
       "housenumber": "1A", 
-      "lat": 51.223226002477, 
-      "lon": 4.38559997892, 
+      "lat": 51.223307459042, 
+      "lon": 4.385452002606, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Emile Verhaerenlaan"
     }, 
     {
       "hnrlbls": [
-        "1B-1C"
+        "1B"
       ], 
       "housenumber": "1B", 
-      "lat": 51.223306202461, 
-      "lon": 4.384817175401, 
+      "lat": 51.223367862706, 
+      "lon": 4.385440001347, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Emile Verhaerenlaan"
     }, 
     {
       "hnrlbls": [
-        "1B-1C"
+        "1C"
       ], 
       "housenumber": "1C", 
-      "lat": 51.223306202461, 
-      "lon": 4.384817175401, 
+      "lat": 51.223335126684, 
+      "lon": 4.385564234904, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Emile Verhaerenlaan"
     }, 
     {
@@ -445,8 +445,10 @@
       "street": "Emile Verhaerenlaan"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "9"

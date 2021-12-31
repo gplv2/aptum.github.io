@@ -123,6 +123,22 @@
       "street": "Kerkstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "005", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "205", 
+        "206"
+      ], 
       "hnrlbls": [
         "107"
       ], 
@@ -241,8 +257,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "112"
@@ -519,8 +535,8 @@
         "128"
       ], 
       "housenumber": "128", 
-      "lat": 50.866835093347, 
-      "lon": 5.19435617892, 
+      "lat": 50.866825507202, 
+      "lon": 5.19444082192, 
       "municipality": "Nieuwerkerken", 
       "pcode": "3850", 
       "source": "afgeleidVanGebouw", 
@@ -1112,11 +1128,11 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.858957015243, 
-      "lon": 5.190881159456, 
+      "lat": 50.858970199552, 
+      "lon": 5.190911218518, 
       "municipality": "Nieuwerkerken", 
       "pcode": "3850", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -1217,14 +1233,26 @@
     }, 
     {
       "hnrlbls": [
-        "34"
+        "34A"
       ], 
-      "housenumber": "34", 
-      "lat": 50.860074024714, 
-      "lon": 5.191355537689, 
+      "housenumber": "34A", 
+      "lat": 50.860077999861, 
+      "lon": 5.19142961147, 
       "municipality": "Nieuwerkerken", 
       "pcode": "3850", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kerkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "34B"
+      ], 
+      "housenumber": "34B", 
+      "lat": 50.860151431578, 
+      "lon": 5.191444818265, 
+      "municipality": "Nieuwerkerken", 
+      "pcode": "3850", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -1572,8 +1600,8 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 50.862029711111, 
-      "lon": 5.19217561363, 
+      "lat": 50.862036291786, 
+      "lon": 5.192147461403, 
       "municipality": "Nieuwerkerken", 
       "pcode": "3850", 
       "source": "afgeleidVanGebouw", 
@@ -1692,8 +1720,8 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 50.861906057409, 
-      "lon": 5.191413203999, 
+      "lat": 50.86190357376, 
+      "lon": 5.191434041539, 
       "municipality": "Nieuwerkerken", 
       "pcode": "3850", 
       "source": "afgeleidVanGebouw", 
@@ -1716,8 +1744,8 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.861941167079, 
-      "lon": 5.191559986693, 
+      "lat": 50.861944237773, 
+      "lon": 5.191519556787, 
       "municipality": "Nieuwerkerken", 
       "pcode": "3850", 
       "source": "afgeleidVanGebouw", 
@@ -1893,12 +1921,12 @@
     }, 
     {
       "apptnrs": [
-        "91/0001", 
-        "91/0002", 
-        "91/0101", 
-        "91/0102", 
-        "91/0201", 
-        "91/0202"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "91"
@@ -1925,8 +1953,8 @@
     }, 
     {
       "apptnrs": [
-        "93/0001", 
-        "93/0101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "93"
@@ -1953,10 +1981,10 @@
     }, 
     {
       "apptnrs": [
-        "95/0001", 
-        "95/0002", 
-        "95/0101", 
-        "95/0102"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "95"

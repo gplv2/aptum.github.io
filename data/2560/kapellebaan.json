@@ -89,6 +89,11 @@
       "street": "Kapellebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -265,10 +270,6 @@
       "street": "Kapellebaan"
     }, 
     {
-      "busnrs": [
-        "A", 
-        "B"
-      ], 
       "hnrlbls": [
         "131"
       ], 
@@ -278,6 +279,30 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
+      "street": "Kapellebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "131A"
+      ], 
+      "housenumber": "131A", 
+      "lat": 51.160722611157, 
+      "lon": 4.663228209952, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kapellebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "131B"
+      ], 
+      "housenumber": "131B", 
+      "lat": 51.160722502053, 
+      "lon": 4.663128001706, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kapellebaan"
     }, 
     {

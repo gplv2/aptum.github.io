@@ -13,8 +13,14 @@
       "street": "Linderstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
       "hnrlbls": [
-        "8-10B"
+        "8-10"
       ], 
       "housenumber": "10", 
       "lat": 50.771768143888, 
@@ -103,24 +109,6 @@
       "housenumber": "109", 
       "lat": 50.773383416418, 
       "lon": 5.454046534236, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Linderstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
-      "hnrlbls": [
-        "8-10B"
-      ], 
-      "housenumber": "10B", 
-      "lat": 50.771768143888, 
-      "lon": 5.458603882142, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -598,11 +586,11 @@
         "162"
       ], 
       "housenumber": "162", 
-      "lat": 50.776155675067, 
-      "lon": 5.442400157063, 
+      "lat": 50.776253398967, 
+      "lon": 5.442449605207, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Linderstraat"
     }, 
     {
@@ -658,11 +646,11 @@
         "169"
       ], 
       "housenumber": "169", 
-      "lat": 50.77543565904, 
-      "lon": 5.446883961604, 
+      "lat": 50.775404606812, 
+      "lon": 5.446858436188, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Linderstraat"
     }, 
     {
@@ -682,11 +670,11 @@
         "171"
       ], 
       "housenumber": "171", 
-      "lat": 50.775475198933, 
-      "lon": 5.446661542969, 
+      "lat": 50.775442179581, 
+      "lon": 5.446634838264, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Linderstraat"
     }, 
     {
@@ -726,6 +714,18 @@
       "housenumber": "181", 
       "lat": 50.77584431186, 
       "lon": 5.445113095533, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Linderstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "183"
+      ], 
+      "housenumber": "183", 
+      "lat": 50.775917009191, 
+      "lon": 5.444862931251, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -1340,7 +1340,7 @@
     }, 
     {
       "hnrlbls": [
-        "8-10B"
+        "8-10"
       ], 
       "housenumber": "8", 
       "lat": 50.771768143888, 
@@ -1435,12 +1435,16 @@
       "street": "Linderstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 50.772885579751, 
-      "lon": 5.455008410864, 
+      "lat": 50.772849349211, 
+      "lon": 5.454959792581, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -1467,7 +1471,7 @@
       "lon": 5.458756479215, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Linderstraat"
     }, 
     {

@@ -463,15 +463,19 @@
       "street": "Lakenmakersstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.02950455739, 
-      "lon": 4.493917032264, 
+      "lat": 51.029552732444, 
+      "lon": 4.49434252514, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lakenmakersstraat"
     }, 
     {
@@ -1767,6 +1771,18 @@
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lakenmakersstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "279"
+      ], 
+      "housenumber": "279", 
+      "lat": 51.030688739003, 
+      "lon": 4.499861905196, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Lakenmakersstraat"
     }, 
     {

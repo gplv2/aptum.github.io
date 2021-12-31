@@ -1,6 +1,11 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0201", 
+        "0301", 
+        "3"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -264,17 +269,14 @@
       "busnrs": [
         "0101", 
         "0201", 
-        "0301", 
-        "1", 
-        "4", 
-        "A"
+        "0301"
       ], 
       "hnrlbls": [
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 51.224573451043, 
-      "lon": 2.91151520271, 
+      "lat": 51.224540429246, 
+      "lon": 2.911476432752, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -327,15 +329,20 @@
       "street": "Peter Benoitstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101"
+      ], 
       "hnrlbls": [
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.224518793722, 
-      "lon": 2.911654068688, 
+      "lat": 51.224476693559, 
+      "lon": 2.911593533915, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Peter Benoitstraat"
     }, 
     {
@@ -435,8 +442,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0201"
       ], 
@@ -444,8 +451,8 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.224388081003, 
-      "lon": 2.911793019405, 
+      "lat": 51.224380567408, 
+      "lon": 2.911781514088, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -495,16 +502,16 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "38"
       ], 
       "housenumber": "38", 
-      "lat": 51.224362214183, 
-      "lon": 2.911955610635, 
+      "lat": 51.224318343308, 
+      "lon": 2.911904580383, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -709,15 +716,15 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.224040508377, 
-      "lon": 2.912091075742, 
+      "lat": 51.224048686242, 
+      "lon": 2.912098122008, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -750,17 +757,20 @@
     {
       "busnrs": [
         "0101", 
-        "0301"
+        "0301", 
+        "1", 
+        "2", 
+        "4"
       ], 
       "hnrlbls": [
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.223886289609, 
-      "lon": 2.912832785562, 
+      "lat": 51.223906336791, 
+      "lon": 2.912854637404, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Peter Benoitstraat"
     }, 
     {
@@ -867,9 +877,9 @@
     {
       "busnrs": [
         "-101", 
-        "0001", 
         "0101", 
-        "0201"
+        "0201", 
+        "1"
       ], 
       "hnrlbls": [
         "60"

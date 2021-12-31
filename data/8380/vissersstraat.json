@@ -263,27 +263,25 @@
       "street": "Vissersstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "17"
+        "2-21"
       ], 
       "housenumber": "17", 
-      "lat": 51.331396396554, 
-      "lon": 3.204346217758, 
+      "lat": 51.331453974825, 
+      "lon": 3.20436027415, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Vissersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "17B"
-      ], 
-      "housenumber": "17B", 
-      "lat": 51.331429444026, 
-      "lon": 3.204379541667, 
-      "municipality": "Brugge", 
-      "pcode": "8380", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vissersstraat"
     }, 
     {
@@ -300,20 +298,20 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
-        "19"
+        "2-21"
       ], 
       "housenumber": "19", 
-      "lat": 51.332338976438, 
-      "lon": 3.205260506605, 
+      "lat": 51.331453974825, 
+      "lon": 3.20436027415, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 
@@ -345,11 +343,11 @@
         "303"
       ], 
       "hnrlbls": [
-        "21-39"
+        "2-21"
       ], 
       "housenumber": "21", 
-      "lat": 51.332444393938, 
-      "lon": 3.205322156252, 
+      "lat": 51.331453974825, 
+      "lon": 3.20436027415, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 
@@ -507,7 +505,7 @@
     }, 
     {
       "hnrlbls": [
-        "21-39"
+        "39"
       ], 
       "housenumber": "39", 
       "lat": 51.332444393938, 

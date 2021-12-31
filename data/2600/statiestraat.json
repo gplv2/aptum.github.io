@@ -554,12 +554,6 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "135"
       ], 
@@ -828,11 +822,23 @@
         "151"
       ], 
       "housenumber": "151", 
-      "lat": 51.199212694362, 
-      "lon": 4.429511581718, 
+      "lat": 51.199292178214, 
+      "lon": 4.429461899264, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Statiestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "151A"
+      ], 
+      "housenumber": "151A", 
+      "lat": 51.199275835865, 
+      "lon": 4.429429830858, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Statiestraat"
     }, 
     {
@@ -1206,11 +1212,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.19730529566, 
-      "lon": 4.423035440747, 
+      "lat": 51.197219503663, 
+      "lon": 4.423125610622, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Statiestraat"
     }, 
     {
@@ -1510,18 +1516,6 @@
       "street": "Statiestraat"
     }, 
     {
-      "hnrlbls": [
-        "4"
-      ], 
-      "housenumber": "4", 
-      "lat": 51.197212403975, 
-      "lon": 4.423123027159, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Statiestraat"
-    }, 
-    {
       "busnrs": [
         "101"
       ], 
@@ -1621,6 +1615,10 @@
       "street": "Statiestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "48"
       ], 
@@ -1955,13 +1953,6 @@
       "street": "Statiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "8"
-      ], 
       "hnrlbls": [
         "7"
       ], 
@@ -2003,6 +1994,11 @@
       "street": "Statiestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "72"
       ], 
@@ -2092,8 +2088,7 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "78"

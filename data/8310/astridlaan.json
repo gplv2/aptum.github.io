@@ -523,6 +523,10 @@
       "street": "Astridlaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -1217,15 +1221,25 @@
       "street": "Astridlaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "192"
       ], 
       "housenumber": "192", 
-      "lat": 51.195090239098, 
-      "lon": 3.256090699549, 
+      "lat": 51.195055791739, 
+      "lon": 3.256222572357, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Astridlaan"
     }, 
     {
@@ -1242,23 +1256,11 @@
     }, 
     {
       "hnrlbls": [
-        "194"
-      ], 
-      "housenumber": "194", 
-      "lat": 51.194764472999, 
-      "lon": 3.255901029654, 
-      "municipality": "Brugge", 
-      "pcode": "8310", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Astridlaan"
-    }, 
-    {
-      "hnrlbls": [
         "195"
       ], 
       "housenumber": "195", 
-      "lat": 51.194766422829, 
-      "lon": 3.25851813797, 
+      "lat": 51.194779946908, 
+      "lon": 3.258512808914, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -1281,11 +1283,11 @@
         "196A"
       ], 
       "housenumber": "196A", 
-      "lat": 51.194817000875, 
-      "lon": 3.256343576926, 
+      "lat": 51.194837629284, 
+      "lon": 3.256348092754, 
       "municipality": "Brugge", 
       "pcode": "8310", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Astridlaan"
     }, 
     {
@@ -2196,8 +2198,8 @@
         "258"
       ], 
       "housenumber": "258", 
-      "lat": 51.19459195059, 
-      "lon": 3.26087718753, 
+      "lat": 51.19458350496, 
+      "lon": 3.260887259661, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -2328,8 +2330,8 @@
         "269"
       ], 
       "housenumber": "269", 
-      "lat": 51.194049210596, 
-      "lon": 3.264995784497, 
+      "lat": 51.194058057058, 
+      "lon": 3.264999724249, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -3980,8 +3982,8 @@
         "400"
       ], 
       "housenumber": "400", 
-      "lat": 51.192574850108, 
-      "lon": 3.26827499613, 
+      "lat": 51.192567123545, 
+      "lon": 3.268256151081, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -4558,7 +4560,7 @@
         "0202"
       ], 
       "hnrlbls": [
-        "458"
+        "458-460B"
       ], 
       "housenumber": "458", 
       "lat": 51.191543519286, 
@@ -4575,6 +4577,42 @@
       "housenumber": "46", 
       "lat": 51.199701523484, 
       "lon": 3.248241078333, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Astridlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "458-460B"
+      ], 
+      "housenumber": "460", 
+      "lat": 51.191543519286, 
+      "lon": 3.275886120539, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Astridlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "458-460B"
+      ], 
+      "housenumber": "460A", 
+      "lat": 51.191543519286, 
+      "lon": 3.275886120539, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Astridlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "458-460B"
+      ], 
+      "housenumber": "460B", 
+      "lat": 51.191543519286, 
+      "lon": 3.275886120539, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -4937,8 +4975,8 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 51.199202342939, 
-      "lon": 3.249789052378, 
+      "lat": 51.199218445105, 
+      "lon": 3.249818713686, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -4997,8 +5035,8 @@
         "548"
       ], 
       "housenumber": "548", 
-      "lat": 51.187981143744, 
-      "lon": 3.286220268068, 
+      "lat": 51.188012594582, 
+      "lon": 3.286238564102, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -5106,11 +5144,11 @@
     }, 
     {
       "hnrlbls": [
-        "62"
+        "62-140"
       ], 
       "housenumber": "62", 
-      "lat": 51.199407431214, 
-      "lon": 3.248701139657, 
+      "lat": 51.199407522444, 
+      "lon": 3.248701280551, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 

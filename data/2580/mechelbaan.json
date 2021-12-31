@@ -2344,11 +2344,11 @@
         "268C"
       ], 
       "housenumber": "268C", 
-      "lat": 51.06013459708, 
-      "lon": 4.645800992814, 
+      "lat": 51.060066848803, 
+      "lon": 4.645826979414, 
       "municipality": "Putte", 
       "pcode": "2580", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelbaan"
     }, 
     {
@@ -2825,11 +2825,11 @@
         "296"
       ], 
       "housenumber": "296", 
-      "lat": 51.059017504253, 
-      "lon": 4.639293894319, 
+      "lat": 51.059071125141, 
+      "lon": 4.639273665157, 
       "municipality": "Putte", 
       "pcode": "2580", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelbaan"
     }, 
     {
@@ -4442,11 +4442,9 @@
     }, 
     {
       "busnrs": [
-        "01", 
+        "1", 
         "101", 
         "102", 
-        "11", 
-        "12", 
         "2", 
         "201", 
         "202", 
@@ -4826,8 +4824,8 @@
         "437"
       ], 
       "housenumber": "437", 
-      "lat": 51.056194278404, 
-      "lon": 4.632317190138, 
+      "lat": 51.056266524623, 
+      "lon": 4.632288358941, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
@@ -4917,8 +4915,8 @@
         "445"
       ], 
       "housenumber": "445", 
-      "lat": 51.056078117592, 
-      "lon": 4.632046821701, 
+      "lat": 51.056069202309, 
+      "lon": 4.632054045513, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
@@ -4953,8 +4951,8 @@
         "448"
       ], 
       "housenumber": "448", 
-      "lat": 51.054722717657, 
-      "lon": 4.627981768364, 
+      "lat": 51.054712613611, 
+      "lon": 4.627998256785, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
@@ -6012,7 +6010,6 @@
         "201", 
         "202", 
         "203", 
-        "23", 
         "301", 
         "302"
       ], 
@@ -6223,6 +6220,18 @@
     }, 
     {
       "hnrlbls": [
+        "52"
+      ], 
+      "housenumber": "52", 
+      "lat": 51.065406130774, 
+      "lon": 4.675747566386, 
+      "municipality": "Putte", 
+      "pcode": "2580", 
+      "source": "afgeleidVanPerceelKadaster", 
+      "street": "Mechelbaan"
+    }, 
+    {
+      "hnrlbls": [
         "520"
       ], 
       "housenumber": "520", 
@@ -6311,21 +6320,13 @@
         "101", 
         "102", 
         "103", 
-        "11", 
-        "12", 
-        "13", 
         "2", 
         "201", 
         "202", 
         "203", 
-        "21", 
-        "22", 
-        "23", 
         "3", 
         "301", 
-        "302", 
-        "31", 
-        "32"
+        "302"
       ], 
       "hnrlbls": [
         "526"
@@ -6355,33 +6356,14 @@
         "529"
       ], 
       "housenumber": "529", 
-      "lat": 51.053788164811, 
-      "lon": 4.627110003224, 
+      "lat": 51.053778337136, 
+      "lon": 4.627123497961, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
       "street": "Mechelbaan"
     }, 
     {
-      "busnrs": [
-        "AO10", 
-        "AOO3", 
-        "AOO4", 
-        "AOO5", 
-        "AOO7", 
-        "BO10", 
-        "BO12", 
-        "BO13", 
-        "BOO1", 
-        "BOO2", 
-        "BOO3", 
-        "BOO4", 
-        "BOO5", 
-        "BOO6", 
-        "BOO7", 
-        "BOO8", 
-        "BOO9"
-      ], 
       "hnrlbls": [
         "53"
       ], 
@@ -6841,8 +6823,8 @@
         "552"
       ], 
       "housenumber": "552", 
-      "lat": 51.051345028882, 
-      "lon": 4.621581127425, 
+      "lat": 51.051349806805, 
+      "lon": 4.621574735629, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
@@ -7004,7 +6986,7 @@
       "lon": 4.619420304555, 
       "municipality": "Putte", 
       "pcode": "2580", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelbaan"
     }, 
     {
@@ -7464,11 +7446,11 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.06715553186, 
-      "lon": 4.683746810654, 
+      "lat": 51.067215209747, 
+      "lon": 4.683850787324, 
       "municipality": "Putte", 
       "pcode": "2580", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Mechelbaan"
     }, 
     {
@@ -7550,6 +7532,18 @@
       "housenumber": "604", 
       "lat": 51.051385868048, 
       "lon": 4.6138045445, 
+      "municipality": "Putte", 
+      "pcode": "2580", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Mechelbaan"
+    }, 
+    {
+      "hnrlbls": [
+        "604B"
+      ], 
+      "housenumber": "604B", 
+      "lat": 51.051810770925, 
+      "lon": 4.613764703795, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
@@ -9084,11 +9078,11 @@
         "695"
       ], 
       "housenumber": "695", 
-      "lat": 51.041301434314, 
-      "lon": 4.59833723704, 
+      "lat": 51.041336870358, 
+      "lon": 4.598281375686, 
       "municipality": "Putte", 
       "pcode": "2580", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelbaan"
     }, 
     {
@@ -9360,8 +9354,8 @@
         "710"
       ], 
       "housenumber": "710", 
-      "lat": 51.038523914381, 
-      "lon": 4.581196086388, 
+      "lat": 51.038509325276, 
+      "lon": 4.581260606761, 
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
@@ -9605,8 +9599,10 @@
     {
       "busnrs": [
         "1", 
+        "101", 
+        "102", 
         "2", 
-        "3"
+        "201"
       ], 
       "hnrlbls": [
         "735"
@@ -9617,18 +9613,6 @@
       "municipality": "Putte", 
       "pcode": "2580", 
       "source": "afgeleidVanGebouw", 
-      "street": "Mechelbaan"
-    }, 
-    {
-      "hnrlbls": [
-        "735A"
-      ], 
-      "housenumber": "735A", 
-      "lat": 51.038275626836, 
-      "lon": 4.587660447574, 
-      "municipality": "Putte", 
-      "pcode": "2580", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Mechelbaan"
     }, 
     {
@@ -9956,11 +9940,11 @@
         "763"
       ], 
       "housenumber": "763", 
-      "lat": 51.038224693851, 
-      "lon": 4.584534254734, 
+      "lat": 51.03827373337, 
+      "lon": 4.584458489021, 
       "municipality": "Putte", 
       "pcode": "2580", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelbaan"
     }, 
     {

@@ -510,6 +510,11 @@
       "street": "Vaartstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0021"
+      ], 
       "hnrlbls": [
         "33"
       ], 
@@ -519,6 +524,18 @@
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Vaartstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "33A"
+      ], 
+      "housenumber": "33A", 
+      "lat": 50.830949490183, 
+      "lon": 3.275878625745, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vaartstraat"
     }, 
     {
@@ -619,15 +636,15 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "21", 
-        "22", 
-        "31", 
-        "32", 
-        "41", 
-        "42"
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032", 
+        "0041", 
+        "0042"
       ], 
       "hnrlbls": [
         "42"
@@ -653,15 +670,17 @@
       "street": "Vaartstraat"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
-        "1", 
-        "11", 
-        "21", 
-        "22", 
-        "31", 
-        "32", 
-        "41", 
-        "42"
+        "0011", 
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032", 
+        "0041", 
+        "0042"
       ], 
       "hnrlbls": [
         "44"

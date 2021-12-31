@@ -280,16 +280,16 @@
     }, 
     {
       "apptnrs": [
-        "bus 1", 
-        "bus 2", 
-        "bus 3", 
-        "bus 4", 
-        "bus 5", 
-        "bus 6", 
-        "bus 7"
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
       ], 
       "busnrs": [
-        "bus 8"
+        "8"
       ], 
       "hnrlbls": [
         "10-12"
@@ -751,18 +751,30 @@
     }, 
     {
       "apptnrs": [
-        "bus 1", 
-        "bus 2", 
-        "bus 3", 
-        "bus 4"
+        "1", 
+        "2", 
+        "3", 
+        "4"
       ], 
       "busnrs": [
-        "bus 5"
+        "5"
       ], 
       "hnrlbls": [
-        "141"
+        "141-141C"
       ], 
       "housenumber": "141", 
+      "lat": 50.881177545891, 
+      "lon": 4.708093323511, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Diestsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "141-141C"
+      ], 
+      "housenumber": "141C", 
       "lat": 50.881177545891, 
       "lon": 4.708093323511, 
       "municipality": "Leuven", 
@@ -2020,9 +2032,21 @@
         "0301"
       ], 
       "hnrlbls": [
-        "206"
+        "206-206C"
       ], 
       "housenumber": "206", 
+      "lat": 50.881802725651, 
+      "lon": 4.712270928175, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Diestsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "206-206C"
+      ], 
+      "housenumber": "206C", 
       "lat": 50.881802725651, 
       "lon": 4.712270928175, 
       "municipality": "Leuven", 
@@ -2092,18 +2116,6 @@
       "housenumber": "21", 
       "lat": 50.879938262837, 
       "lon": 4.702583418117, 
-      "municipality": "Leuven", 
-      "pcode": "3000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Diestsestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "210"
-      ], 
-      "housenumber": "210", 
-      "lat": 50.881805056501, 
-      "lon": 4.712395709925, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3030,19 +3042,18 @@
     }, 
     {
       "busnrs": [
+        "1", 
+        "10", 
+        "11", 
+        "12", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
         "6", 
-        "bus 1", 
-        "bus 10", 
-        "bus 11", 
-        "bus 12", 
-        "bus 2", 
-        "bus 3", 
-        "bus 4", 
-        "bus 5", 
-        "bus 6", 
-        "bus 7", 
-        "bus 8", 
-        "bus 9"
+        "7", 
+        "8", 
+        "9"
       ], 
       "hnrlbls": [
         "26"

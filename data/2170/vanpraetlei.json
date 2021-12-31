@@ -136,11 +136,11 @@
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 51.251608122613, 
-      "lon": 4.459840578328, 
+      "lat": 51.251647153143, 
+      "lon": 4.459813012327, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van Praetlei"
     }, 
     {
@@ -184,8 +184,8 @@
         "112"
       ], 
       "housenumber": "112", 
-      "lat": 51.251827132148, 
-      "lon": 4.459653667614, 
+      "lat": 51.251798255186, 
+      "lon": 4.459685407426, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -959,12 +959,12 @@
       "street": "Van Praetlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "176"
@@ -1228,11 +1228,11 @@
         "212"
       ], 
       "housenumber": "212", 
-      "lat": 51.253262103987, 
-      "lon": 4.462857874024, 
+      "lat": 51.253238210346, 
+      "lon": 4.462951069607, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Praetlei"
     }, 
     {
@@ -1426,6 +1426,11 @@
       "street": "Van Praetlei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "3"
       ], 

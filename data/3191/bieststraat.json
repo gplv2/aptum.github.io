@@ -5,11 +5,11 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.992025068381, 
-      "lon": 4.55570223946, 
+      "lat": 50.992033756904, 
+      "lon": 4.555721645298, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bieststraat"
     }, 
     {
@@ -29,8 +29,8 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 50.987312150708, 
-      "lon": 4.554567368149, 
+      "lat": 50.9873003594, 
+      "lon": 4.554577148189, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
       "source": "afgeleidVanGebouw", 
@@ -314,8 +314,7 @@
     }, 
     {
       "busnrs": [
-        "121/0002", 
-        "2"
+        "121/0101"
       ], 
       "hnrlbls": [
         "121"
@@ -417,11 +416,11 @@
         "129"
       ], 
       "housenumber": "129", 
-      "lat": 50.981705126514, 
-      "lon": 4.544805848087, 
+      "lat": 50.981530890739, 
+      "lon": 4.544882657871, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Bieststraat"
     }, 
     {
@@ -441,11 +440,11 @@
         "130"
       ], 
       "housenumber": "130", 
-      "lat": 50.986358320079, 
-      "lon": 4.551416301139, 
+      "lat": 50.986350279229, 
+      "lon": 4.551211474215, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Bieststraat"
     }, 
     {
@@ -561,8 +560,8 @@
         "144"
       ], 
       "housenumber": "144", 
-      "lat": 50.986062801858, 
-      "lon": 4.549881182282, 
+      "lat": 50.986077134904, 
+      "lon": 4.549913281496, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
       "source": "afgeleidVanGebouw", 
@@ -1709,11 +1708,11 @@
         "233"
       ], 
       "housenumber": "233", 
-      "lat": 50.979771302763, 
-      "lon": 4.528156782433, 
+      "lat": 50.979563915501, 
+      "lon": 4.528689347705, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Bieststraat"
     }, 
     {
@@ -2178,26 +2177,14 @@
     }, 
     {
       "hnrlbls": [
-        "298"
-      ], 
-      "housenumber": "298", 
-      "lat": 50.980516559955, 
-      "lon": 4.529955834322, 
-      "municipality": "Boortmeerbeek", 
-      "pcode": "3191", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bieststraat"
-    }, 
-    {
-      "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 50.991916821801, 
-      "lon": 4.555825723436, 
+      "lat": 50.991925957031, 
+      "lon": 4.555846840248, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bieststraat"
     }, 
     {
@@ -2487,11 +2474,11 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 50.990581417718, 
-      "lon": 4.556260623211, 
+      "lat": 50.990670400684, 
+      "lon": 4.556547407354, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Bieststraat"
     }, 
     {
@@ -2907,11 +2894,11 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 50.987853225422, 
-      "lon": 4.55568724505, 
+      "lat": 50.987863445661, 
+      "lon": 4.555760775459, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Bieststraat"
     }, 
     {
@@ -2955,11 +2942,11 @@
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 50.987896318014, 
-      "lon": 4.555609228118, 
+      "lat": 50.987927327207, 
+      "lon": 4.555667745105, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Bieststraat"
     }, 
     {
@@ -2981,18 +2968,6 @@
       "housenumber": "81A", 
       "lat": 50.986227034902, 
       "lon": 4.552421817694, 
-      "municipality": "Boortmeerbeek", 
-      "pcode": "3191", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bieststraat"
-    }, 
-    {
-      "hnrlbls": [
-        "82"
-      ], 
-      "housenumber": "82", 
-      "lat": 50.987931069533, 
-      "lon": 4.555575755669, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3191", 
       "source": "afgeleidVanGebouw", 

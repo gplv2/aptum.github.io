@@ -454,8 +454,8 @@
         "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.17524426474, 
-      "lon": 4.393825767144, 
+      "lat": 51.175245788486, 
+      "lon": 4.393845500991, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -580,8 +580,8 @@
         "146"
       ], 
       "housenumber": "146", 
-      "lat": 51.175531897966, 
-      "lon": 4.393826640899, 
+      "lat": 51.175528219771, 
+      "lon": 4.393794036313, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -628,8 +628,8 @@
         "152"
       ], 
       "housenumber": "152", 
-      "lat": 51.17565975027, 
-      "lon": 4.393664699201, 
+      "lat": 51.175662799737, 
+      "lon": 4.393695301607, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -1084,42 +1084,51 @@
       "street": "Heistraat"
     }, 
     {
-      "busnrs": [
-        "206"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
-        "202-206"
+        "202"
       ], 
       "housenumber": "202", 
-      "lat": 51.176882343883, 
-      "lon": 4.393376514345, 
+      "lat": 51.176787551091, 
+      "lon": 4.393206581866, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heistraat"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
-        "202-206"
+        "204"
       ], 
       "housenumber": "204", 
-      "lat": 51.176882343883, 
-      "lon": 4.393376514345, 
+      "lat": 51.176840411788, 
+      "lon": 4.393168572963, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heistraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
-        "202-206"
+        "206"
       ], 
       "housenumber": "206", 
-      "lat": 51.176882343883, 
-      "lon": 4.393376514345, 
+      "lat": 51.176899562324, 
+      "lon": 4.393140577203, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heistraat"
     }, 
     {
@@ -1863,6 +1872,10 @@
       "street": "Heistraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "275"
       ], 
@@ -2720,14 +2733,14 @@
     }, 
     {
       "hnrlbls": [
-        "40-42"
+        "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.172100841798, 
-      "lon": 4.394401397985, 
+      "lat": 51.172043162384, 
+      "lon": 4.394279543926, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heistraat"
     }, 
     {
@@ -2744,7 +2757,7 @@
     }, 
     {
       "hnrlbls": [
-        "40-42"
+        "42"
       ], 
       "housenumber": "42", 
       "lat": 51.172100841798, 
@@ -2887,15 +2900,16 @@
       "street": "Heistraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
       ], 
       "hnrlbls": [
         "51"
@@ -2968,17 +2982,17 @@
       "street": "Heistraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
       ], 
       "hnrlbls": [
         "55-57"
@@ -3539,15 +3553,15 @@
       "street": "Heistraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204"
       ], 
       "hnrlbls": [
         "91"

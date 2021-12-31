@@ -192,14 +192,14 @@
     }, 
     {
       "hnrlbls": [
-        "112"
+        "112-114"
       ], 
       "housenumber": "112", 
-      "lat": 51.253384505862, 
-      "lon": 4.502813330075, 
+      "lat": 51.25345760044, 
+      "lon": 4.502795923804, 
       "municipality": "Schoten", 
       "pcode": "2900", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Paalstraat"
     }, 
     {
@@ -221,7 +221,7 @@
     }, 
     {
       "hnrlbls": [
-        "114"
+        "112-114"
       ], 
       "housenumber": "114", 
       "lat": 51.25345760044, 
@@ -1300,11 +1300,11 @@
         "2"
       ], 
       "hnrlbls": [
-        "201"
+        "201-203"
       ], 
       "housenumber": "201", 
-      "lat": 51.256463182867, 
-      "lon": 4.504060277423, 
+      "lat": 51.25645945861, 
+      "lon": 4.504172425254, 
       "municipality": "Schoten", 
       "pcode": "2900", 
       "source": "afgeleidVanGebouw", 
@@ -1312,11 +1312,11 @@
     }, 
     {
       "hnrlbls": [
-        "203"
+        "201-203"
       ], 
       "housenumber": "203", 
-      "lat": 51.256505221999, 
-      "lon": 4.504082889195, 
+      "lat": 51.25645945861, 
+      "lon": 4.504172425254, 
       "municipality": "Schoten", 
       "pcode": "2900", 
       "source": "afgeleidVanGebouw", 
@@ -2192,6 +2192,18 @@
     }, 
     {
       "hnrlbls": [
+        "288"
+      ], 
+      "housenumber": "288", 
+      "lat": 51.259482957951, 
+      "lon": 4.506935413554, 
+      "municipality": "Schoten", 
+      "pcode": "2900", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Paalstraat"
+    }, 
+    {
+      "hnrlbls": [
         "289"
       ], 
       "housenumber": "289", 
@@ -2539,7 +2551,8 @@
         "2"
       ], 
       "hnrlbls": [
-        "343-345"
+        "343-345", 
+        "343"
       ], 
       "housenumber": "343", 
       "lat": 51.26156553494, 
@@ -2571,11 +2584,11 @@
         "347"
       ], 
       "housenumber": "347", 
-      "lat": 51.261842838785, 
-      "lon": 4.507535540112, 
+      "lat": 51.261695405562, 
+      "lon": 4.507022663455, 
       "municipality": "Schoten", 
       "pcode": "2900", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Paalstraat"
     }, 
     {
@@ -3532,6 +3545,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3"
       ], 

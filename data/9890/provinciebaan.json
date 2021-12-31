@@ -65,11 +65,11 @@
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 50.920184800541, 
-      "lon": 3.728862526578, 
+      "lat": 50.920126883738, 
+      "lon": 3.727867769916, 
       "municipality": "Gavere", 
       "pcode": "9890", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Provinciebaan"
     }, 
     {
@@ -489,7 +489,7 @@
       "lon": 3.727686944125, 
       "municipality": "Gavere", 
       "pcode": "9890", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Provinciebaan"
     }, 
     {
@@ -607,6 +607,18 @@
       "housenumber": "73", 
       "lat": 50.917142088884, 
       "lon": 3.728122937344, 
+      "municipality": "Gavere", 
+      "pcode": "9890", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Provinciebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "73A"
+      ], 
+      "housenumber": "73A", 
+      "lat": 50.917396441197, 
+      "lon": 3.728707091459, 
       "municipality": "Gavere", 
       "pcode": "9890", 
       "source": "afgeleidVanGebouw", 
@@ -860,7 +872,7 @@
     }, 
     {
       "hnrlbls": [
-        "97-99A"
+        "97"
       ], 
       "housenumber": "97", 
       "lat": 50.919210602108, 
@@ -884,26 +896,26 @@
     }, 
     {
       "hnrlbls": [
-        "99"
+        "99A"
       ], 
-      "housenumber": "99", 
-      "lat": 50.919337341615, 
-      "lon": 3.728993958456, 
+      "housenumber": "99A", 
+      "lat": 50.919309831714, 
+      "lon": 3.728960627308, 
       "municipality": "Gavere", 
       "pcode": "9890", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Provinciebaan"
     }, 
     {
       "hnrlbls": [
-        "97-99A"
+        "99B"
       ], 
-      "housenumber": "99A", 
-      "lat": 50.919210602108, 
-      "lon": 3.729013177011, 
+      "housenumber": "99B", 
+      "lat": 50.91937136797, 
+      "lon": 3.729002312682, 
       "municipality": "Gavere", 
       "pcode": "9890", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Provinciebaan"
     }
   ]

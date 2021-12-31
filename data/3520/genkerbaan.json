@@ -2,7 +2,7 @@
   "addresses": [
     {
       "hnrlbls": [
-        "10"
+        "10-10A"
       ], 
       "housenumber": "10", 
       "lat": 50.990898062481, 
@@ -21,7 +21,7 @@
       "lon": 5.378613205054, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Genkerbaan"
     }, 
     {
@@ -103,6 +103,18 @@
       "housenumber": "109", 
       "lat": 50.99166220869, 
       "lon": 5.382357830853, 
+      "municipality": "Zonhoven", 
+      "pcode": "3520", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Genkerbaan"
+    }, 
+    {
+      "hnrlbls": [
+        "10-10A"
+      ], 
+      "housenumber": "10A", 
+      "lat": 50.990898062481, 
+      "lon": 5.369999568796, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
       "source": "afgeleidVanGebouw", 
@@ -467,11 +479,11 @@
         "152"
       ], 
       "housenumber": "152", 
-      "lat": 50.991274319518, 
-      "lon": 5.383500957601, 
+      "lat": 50.991245041794, 
+      "lon": 5.383549608986, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Genkerbaan"
     }, 
     {
@@ -803,8 +815,8 @@
         "38-38A"
       ], 
       "housenumber": "38", 
-      "lat": 50.991216230129, 
-      "lon": 5.372306988385, 
+      "lat": 50.991206902883, 
+      "lon": 5.37231490781, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
       "source": "afgeleidVanGebouw", 
@@ -857,6 +869,28 @@
       "housenumber": "43", 
       "lat": 50.991428346355, 
       "lon": 5.371163855978, 
+      "municipality": "Zonhoven", 
+      "pcode": "3520", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Genkerbaan"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8"
+      ], 
+      "hnrlbls": [
+        "45"
+      ], 
+      "housenumber": "45", 
+      "lat": 50.991531345218, 
+      "lon": 5.371451521013, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
       "source": "afgeleidVanGebouw", 
@@ -959,10 +993,26 @@
       "street": "Genkerbaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
-        "54"
+        "54-54A"
       ], 
       "housenumber": "54", 
+      "lat": 50.991353684651, 
+      "lon": 5.373443936298, 
+      "municipality": "Zonhoven", 
+      "pcode": "3520", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Genkerbaan"
+    }, 
+    {
+      "hnrlbls": [
+        "54-54A"
+      ], 
+      "housenumber": "54A", 
       "lat": 50.991353684651, 
       "lon": 5.373443936298, 
       "municipality": "Zonhoven", 
@@ -1224,8 +1274,8 @@
         "71"
       ], 
       "housenumber": "71", 
-      "lat": 50.992588313176, 
-      "lon": 5.377795590593, 
+      "lat": 50.992586945297, 
+      "lon": 5.377776900356, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
       "source": "afgeleidVanGebouw", 

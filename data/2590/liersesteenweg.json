@@ -545,6 +545,14 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
+      ], 
       "hnrlbls": [
         "15"
       ], 
@@ -817,6 +825,26 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
+      ], 
+      "hnrlbls": [
+        "17"
+      ], 
+      "housenumber": "17", 
+      "lat": 51.117101024791, 
+      "lon": 4.648551847797, 
+      "municipality": "Berlaar", 
+      "pcode": "2590", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Liersesteenweg"
+    }, 
+    {
       "hnrlbls": [
         "172"
       ], 
@@ -1043,18 +1071,6 @@
     }, 
     {
       "hnrlbls": [
-        "19"
-      ], 
-      "housenumber": "19", 
-      "lat": 51.117101024791, 
-      "lon": 4.648551847797, 
-      "municipality": "Berlaar", 
-      "pcode": "2590", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Liersesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "190"
       ], 
       "housenumber": "190", 
@@ -1264,18 +1280,6 @@
       "housenumber": "209", 
       "lat": 51.119989744545, 
       "lon": 4.630346473699, 
-      "municipality": "Berlaar", 
-      "pcode": "2590", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Liersesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "21"
-      ], 
-      "housenumber": "21", 
-      "lat": 51.117075711525, 
-      "lon": 4.64846143627, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
       "source": "afgeleidVanGebouw", 
@@ -1631,8 +1635,8 @@
         "243"
       ], 
       "housenumber": "243", 
-      "lat": 51.122912773835, 
-      "lon": 4.62030226047, 
+      "lat": 51.122894565011, 
+      "lon": 4.620284308, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
       "source": "afgeleidVanGebouw", 
@@ -1767,11 +1771,11 @@
         "264"
       ], 
       "housenumber": "264", 
-      "lat": 51.122054854176, 
-      "lon": 4.627692554811, 
+      "lat": 51.121961712066, 
+      "lon": 4.627782591903, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -1831,11 +1835,11 @@
         "29-33"
       ], 
       "housenumber": "29", 
-      "lat": 51.117079944564, 
-      "lon": 4.6475108795, 
+      "lat": 51.116926322833, 
+      "lon": 4.647588080898, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -1979,11 +1983,11 @@
         "29-33"
       ], 
       "housenumber": "31", 
-      "lat": 51.117079944564, 
-      "lon": 4.6475108795, 
+      "lat": 51.116926322833, 
+      "lon": 4.647588080898, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2019,11 +2023,11 @@
         "29-33"
       ], 
       "housenumber": "33", 
-      "lat": 51.117079944564, 
-      "lon": 4.6475108795, 
+      "lat": 51.116926322833, 
+      "lon": 4.647588080898, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2136,17 +2140,18 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.117120281125, 
-      "lon": 4.647254908885, 
+      "lat": 51.116943548594, 
+      "lon": 4.64726027975, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -2625,11 +2630,11 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.117486554256, 
-      "lon": 4.646617133816, 
+      "lat": 51.117762741895, 
+      "lon": 4.646595215111, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Liersesteenweg"
     }, 
     {

@@ -13,11 +13,11 @@
         "9"
       ], 
       "hnrlbls": [
-        "1-122"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.785205571147, 
-      "lon": 5.469325763019, 
+      "lat": 50.785229968934, 
+      "lon": 5.468920576858, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -610,11 +610,11 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 50.786342896682, 
-      "lon": 5.467659813115, 
+      "lat": 50.786320512109, 
+      "lon": 5.467621280582, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Driekruisenstraat"
     }, 
     {
@@ -1258,9 +1258,24 @@
       "street": "Driekruisenstraat"
     }, 
     {
+      "hnrlbls": [
+        "94"
+      ], 
+      "housenumber": "94", 
+      "lat": 50.787847275966, 
+      "lon": 5.464516805258, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Driekruisenstraat"
+    }, 
+    {
       "busnrs": [
         "0001", 
-        "0102"
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "96"
@@ -1275,8 +1290,11 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0002", 
-        "0102"
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "98"

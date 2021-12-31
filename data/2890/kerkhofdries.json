@@ -1,15 +1,22 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "1", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.056376123485, 
-      "lon": 4.20574191057, 
+      "lat": 51.056405980918, 
+      "lon": 4.205621712551, 
       "municipality": "Puurs-Sint-Amands", 
       "pcode": "2890", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kerkhofdries"
     }, 
     {
@@ -265,22 +272,14 @@
       "street": "Kerkhofdries"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "101"
+      ], 
       "hnrlbls": [
-        "27-27A"
+        "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.05542481146, 
-      "lon": 4.206191062309, 
-      "municipality": "Puurs-Sint-Amands", 
-      "pcode": "2890", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kerkhofdries"
-    }, 
-    {
-      "hnrlbls": [
-        "27-27A"
-      ], 
-      "housenumber": "27A", 
       "lat": 51.05542481146, 
       "lon": 4.206191062309, 
       "municipality": "Puurs-Sint-Amands", 

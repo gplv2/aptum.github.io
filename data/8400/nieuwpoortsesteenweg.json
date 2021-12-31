@@ -14,6 +14,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301"
@@ -66,15 +67,18 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0201"
+      ], 
       "hnrlbls": [
         "103"
       ], 
       "housenumber": "103", 
-      "lat": 51.222427227628, 
-      "lon": 2.904467232733, 
+      "lat": 51.222396310707, 
+      "lon": 2.904504280965, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -559,7 +563,7 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "0101", 
         "0102", 
         "0201", 
@@ -1257,8 +1261,8 @@
         "176"
       ], 
       "housenumber": "176", 
-      "lat": 51.215717154532, 
-      "lon": 2.888635450847, 
+      "lat": 51.215721538278, 
+      "lon": 2.888633737158, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -1406,8 +1410,8 @@
         "184"
       ], 
       "housenumber": "184", 
-      "lat": 51.21529271374, 
-      "lon": 2.888045422443, 
+      "lat": 51.215301133122, 
+      "lon": 2.888071636856, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1802,8 +1806,8 @@
         "209"
       ], 
       "housenumber": "209", 
-      "lat": 51.220574264213, 
-      "lon": 2.900325954886, 
+      "lat": 51.220575301005, 
+      "lon": 2.900315328421, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2100,19 +2104,15 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "237A"
       ], 
       "housenumber": "237A", 
-      "lat": 51.21981309493, 
-      "lon": 2.898786494227, 
+      "lat": 51.219862906177, 
+      "lon": 2.898729092996, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -2718,6 +2718,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
@@ -2728,11 +2729,11 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.223613762709, 
-      "lon": 2.907376541362, 
+      "lat": 51.223690935091, 
+      "lon": 2.907292230667, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -3822,7 +3823,8 @@
     {
       "busnrs": [
         "0001", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "381"
@@ -4525,6 +4527,18 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
+      "hnrlbls": [
+        "447"
+      ], 
+      "housenumber": "447", 
+      "lat": 51.216208317838, 
+      "lon": 2.890621774618, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Nieuwpoortsesteenweg"
+    }, 
+    {
       "busnrs": [
         "0001", 
         "0101", 
@@ -4790,14 +4804,14 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201"
+        "2"
       ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.223343245833, 
-      "lon": 2.906503245223, 
+      "lat": 51.223289631725, 
+      "lon": 2.906558757183, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5280,7 +5294,8 @@
     }, 
     {
       "busnrs": [
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "507"
@@ -5442,15 +5457,22 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401", 
+        "0501"
+      ], 
       "hnrlbls": [
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.223667030501, 
-      "lon": 2.906521871277, 
+      "lat": 51.223608579883, 
+      "lon": 2.906586125354, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -6259,18 +6281,6 @@
     }, 
     {
       "hnrlbls": [
-        "583"
-      ], 
-      "housenumber": "583", 
-      "lat": 51.213452327585, 
-      "lon": 2.884602669218, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nieuwpoortsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "584"
       ], 
       "housenumber": "584", 
@@ -6496,17 +6506,12 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.223418061479, 
-      "lon": 2.906039325124, 
+      "lat": 51.223369846651, 
+      "lon": 2.906095241068, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -6570,31 +6575,19 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0101", 
-        "0102", 
-        "0103", 
         "0201", 
-        "0202", 
-        "0203", 
-        "0301", 
-        "0302", 
-        "0303", 
-        "0401", 
-        "0402", 
-        "0403", 
-        "0501", 
-        "0502"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "625"
       ], 
       "housenumber": "625", 
-      "lat": 51.2129239171, 
-      "lon": 2.883266406282, 
+      "lat": 51.212868117352, 
+      "lon": 2.883326010314, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -6611,6 +6604,18 @@
     }, 
     {
       "hnrlbls": [
+        "627"
+      ], 
+      "housenumber": "627", 
+      "lat": 51.212831531065, 
+      "lon": 2.883269061755, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nieuwpoortsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "628"
       ], 
       "housenumber": "628", 
@@ -6619,6 +6624,21 @@
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
+      "street": "Nieuwpoortsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "4"
+      ], 
+      "hnrlbls": [
+        "629"
+      ], 
+      "housenumber": "629", 
+      "lat": 51.212811940214, 
+      "lon": 2.883140862608, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -7512,8 +7532,7 @@
         "0001", 
         "0101", 
         "0102", 
-        "0201", 
-        "0202"
+        "0201"
       ], 
       "hnrlbls": [
         "74"
@@ -7925,11 +7944,11 @@
         "851"
       ], 
       "housenumber": "851", 
-      "lat": 51.209179265586, 
-      "lon": 2.874948807502, 
+      "lat": 51.209142173444, 
+      "lon": 2.875015832917, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -7951,11 +7970,11 @@
         "853"
       ], 
       "housenumber": "853", 
-      "lat": 51.209056840775, 
-      "lon": 2.874822483133, 
+      "lat": 51.209026819416, 
+      "lon": 2.87491547401, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -8320,17 +8339,17 @@
     {
       "busnrs": [
         "0101", 
-        "0102"
+        "0201"
       ], 
       "hnrlbls": [
         "919"
       ], 
       "housenumber": "919", 
-      "lat": 51.203995865473, 
-      "lon": 2.863445838196, 
+      "lat": 51.204009506787, 
+      "lon": 2.863486327682, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
@@ -8494,10 +8513,6 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0002"
-      ], 
       "hnrlbls": [
         "943"
       ], 
@@ -8605,12 +8620,23 @@
       "street": "Nieuwpoortsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402"
+      ], 
       "hnrlbls": [
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.22247937226, 
-      "lon": 2.904750638178, 
+      "lat": 51.222520106659, 
+      "lon": 2.904671477536, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -8645,23 +8671,6 @@
       "housenumber": "98B", 
       "lat": 51.222578674525, 
       "lon": 2.904319026122, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Nieuwpoortsesteenweg"
-    }, 
-    {
-      "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
-      ], 
-      "hnrlbls": [
-        "99"
-      ], 
-      "housenumber": "99", 
-      "lat": 51.222480102177, 
-      "lon": 2.904620764183, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 

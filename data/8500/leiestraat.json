@@ -109,9 +109,12 @@
       "street": "Leiestraat"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
-        "11", 
-        "21"
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "16"
@@ -196,18 +199,15 @@
       "street": "Leiestraat"
     }, 
     {
-      "busnrs": [
-        "0032"
-      ], 
       "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 50.828702670704, 
-      "lon": 3.265190815828, 
+      "lat": 50.828620221707, 
+      "lon": 3.26494177413, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leiestraat"
     }, 
     {
@@ -240,7 +240,6 @@
         "21", 
         "31", 
         "41", 
-        "5", 
         "51"
       ], 
       "hnrlbls": [
@@ -264,18 +263,6 @@
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
-      "street": "Leiestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "28"
-      ], 
-      "housenumber": "28", 
-      "lat": 50.828796641066, 
-      "lon": 3.26476288889, 
-      "municipality": "Kortrijk", 
-      "pcode": "8500", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Leiestraat"
     }, 
     {
@@ -577,10 +564,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "21", 
-        "31"
+        "0001", 
+        "0011", 
+        "0021", 
+        "0031"
       ], 
       "hnrlbls": [
         "7"
@@ -594,6 +581,11 @@
       "street": "Leiestraat"
     }, 
     {
+      "apptnrs": [
+        "0011", 
+        "0021", 
+        "0031"
+      ], 
       "hnrlbls": [
         "8"
       ], 

@@ -601,6 +601,11 @@
       "street": "Lakborslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "154"
       ], 
@@ -864,8 +869,8 @@
         "174"
       ], 
       "housenumber": "174", 
-      "lat": 51.227059787447, 
-      "lon": 4.45490061049, 
+      "lat": 51.227059799851, 
+      "lon": 4.4548837186, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -961,14 +966,20 @@
         "181"
       ], 
       "housenumber": "181", 
-      "lat": 51.22435954949, 
-      "lon": 4.454218225975, 
+      "lat": 51.224360101724, 
+      "lon": 4.4542004772, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
       "street": "Lakborslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "182"
       ], 
@@ -1032,9 +1043,9 @@
       "street": "Lakborslei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "201"
       ], 
       "hnrlbls": [
         "187"
@@ -1232,8 +1243,8 @@
         "211"
       ], 
       "housenumber": "211", 
-      "lat": 51.225773247839, 
-      "lon": 4.454209529806, 
+      "lat": 51.225773444811, 
+      "lon": 4.454185910774, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1340,11 +1351,11 @@
         "229"
       ], 
       "housenumber": "229", 
-      "lat": 51.226305068542, 
-      "lon": 4.454115461263, 
+      "lat": 51.226312332861, 
+      "lon": 4.454137805995, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lakborslei"
     }, 
     {
@@ -1613,7 +1624,7 @@
       "lon": 4.454297027598, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lakborslei"
     }, 
     {
@@ -1637,7 +1648,7 @@
       "lon": 4.454297027598, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lakborslei"
     }, 
     {
@@ -1882,6 +1893,18 @@
     }, 
     {
       "hnrlbls": [
+        "277-279"
+      ], 
+      "housenumber": "277", 
+      "lat": 51.227566645801, 
+      "lon": 4.45428069849, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lakborslei"
+    }, 
+    {
+      "hnrlbls": [
         "278"
       ], 
       "housenumber": "278", 
@@ -1893,12 +1916,8 @@
       "street": "Lakborslei"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
-        "279"
+        "277-279"
       ], 
       "housenumber": "279", 
       "lat": 51.227566645801, 
@@ -4068,11 +4087,11 @@
       "street": "Lakborslei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "489"

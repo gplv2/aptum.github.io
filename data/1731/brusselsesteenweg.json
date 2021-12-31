@@ -50,7 +50,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "359"
@@ -1067,11 +1067,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "1V", 
-        "2", 
-        "2VA", 
-        "5"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "497"
@@ -1216,9 +1214,6 @@
       "street": "Brusselsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2031,7 +2026,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "598"
@@ -2713,6 +2708,18 @@
     }, 
     {
       "hnrlbls": [
+        "652A"
+      ], 
+      "housenumber": "652A", 
+      "lat": 50.882681799198, 
+      "lon": 4.276469947615, 
+      "municipality": "Asse", 
+      "pcode": "1731", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "653"
       ], 
       "housenumber": "653", 
@@ -2763,6 +2770,18 @@
       "municipality": "Asse", 
       "pcode": "1731", 
       "source": "afgeleidVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "656A"
+      ], 
+      "housenumber": "656A", 
+      "lat": 50.882588774358, 
+      "lon": 4.276605410064, 
+      "municipality": "Asse", 
+      "pcode": "1731", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3502,15 +3521,68 @@
       "street": "Brusselsesteenweg"
     }, 
     {
-      "hnrlbls": [
-        "744"
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
-      "housenumber": "744", 
-      "lat": 50.878280645004, 
-      "lon": 4.280570689532, 
+      "hnrlbls": [
+        "744A"
+      ], 
+      "housenumber": "744A", 
+      "lat": 50.878511522149, 
+      "lon": 4.280608765809, 
       "municipality": "Asse", 
       "pcode": "1731", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "744B"
+      ], 
+      "housenumber": "744B", 
+      "lat": 50.878429814657, 
+      "lon": 4.280738219237, 
+      "municipality": "Asse", 
+      "pcode": "1731", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "744C"
+      ], 
+      "housenumber": "744C", 
+      "lat": 50.878305839624, 
+      "lon": 4.280965792068, 
+      "municipality": "Asse", 
+      "pcode": "1731", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3939,6 +4011,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [

@@ -14,7 +14,7 @@
     }, 
     {
       "hnrlbls": [
-        "10"
+        "10-10A"
       ], 
       "housenumber": "10", 
       "lat": 50.912368196764, 
@@ -230,14 +230,14 @@
     }, 
     {
       "hnrlbls": [
-        "10A"
+        "10-10A"
       ], 
       "housenumber": "10A", 
-      "lat": 50.912361134495, 
-      "lon": 3.256850571729, 
+      "lat": 50.912368196764, 
+      "lon": 3.256865336369, 
       "municipality": "Ingelmunster", 
       "pcode": "8770", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kortrijkstraat"
     }, 
     {
@@ -464,11 +464,11 @@
         "123"
       ], 
       "housenumber": "123", 
-      "lat": 50.906043209267, 
-      "lon": 3.262074267366, 
+      "lat": 50.906046855102, 
+      "lon": 3.262556911849, 
       "municipality": "Ingelmunster", 
       "pcode": "8770", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Kortrijkstraat"
     }, 
     {
@@ -1583,15 +1583,20 @@
       "street": "Kortrijkstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 50.911973021087, 
-      "lon": 3.257259218518, 
+      "lat": 50.911981694054, 
+      "lon": 3.257254178243, 
       "municipality": "Ingelmunster", 
       "pcode": "8770", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kortrijkstraat"
     }, 
     {

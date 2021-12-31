@@ -109,7 +109,7 @@
         "0701"
       ], 
       "hnrlbls": [
-        "104"
+        "104-106"
       ], 
       "housenumber": "104", 
       "lat": 51.222468921517, 
@@ -133,11 +133,11 @@
     }, 
     {
       "hnrlbls": [
-        "106"
+        "104-106"
       ], 
       "housenumber": "106", 
-      "lat": 51.222424681959, 
-      "lon": 2.908908870657, 
+      "lat": 51.222468921517, 
+      "lon": 2.908807556663, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -220,9 +220,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "110"
       ], 
@@ -500,6 +497,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -820,20 +818,20 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0301", 
         "0302", 
         "0401", 
-        "0402", 
-        "1"
+        "0402"
       ], 
       "hnrlbls": [
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 51.220487980792, 
-      "lon": 2.908278597407, 
+      "lat": 51.22049667412, 
+      "lon": 2.908254560779, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -894,7 +892,7 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
+        "0101", 
         "0201", 
         "0301"
       ], 
@@ -902,11 +900,11 @@
         "164"
       ], 
       "housenumber": "164", 
-      "lat": 51.220282475738, 
-      "lon": 2.908293907695, 
+      "lat": 51.220290783846, 
+      "lon": 2.908187710191, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -1473,14 +1471,15 @@
         "0301", 
         "0401", 
         "0501", 
-        "0601"
+        "0601", 
+        "0701"
       ], 
       "hnrlbls": [
         "196"
       ], 
       "housenumber": "196", 
-      "lat": 51.218908636152, 
-      "lon": 2.907932510381, 
+      "lat": 51.218923962647, 
+      "lon": 2.907834112769, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1815,15 +1814,18 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "211"
       ], 
       "housenumber": "211", 
-      "lat": 51.21906517514, 
-      "lon": 2.907526631243, 
+      "lat": 51.219079676527, 
+      "lon": 2.907383308358, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -1950,7 +1952,7 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "0101", 
         "0201"
       ], 
@@ -1962,7 +1964,7 @@
       "lon": 2.907314401776, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -1978,10 +1980,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "223"
       ], 
@@ -2035,11 +2033,11 @@
         "227"
       ], 
       "housenumber": "227", 
-      "lat": 51.218645164103, 
-      "lon": 2.907425408563, 
+      "lat": 51.21865370191, 
+      "lon": 2.907352419053, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -2111,19 +2109,19 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "232"
       ], 
       "housenumber": "232", 
-      "lat": 51.217602077064, 
-      "lon": 2.907668659492, 
+      "lat": 51.217603757742, 
+      "lon": 2.907484515446, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -2152,25 +2150,15 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0301", 
-        "0302", 
-        "0401", 
-        "0402", 
-        "0501", 
-        "0502", 
-        "0601", 
-        "0602"
+        "0001", 
+        "0302"
       ], 
       "hnrlbls": [
         "234"
       ], 
       "housenumber": "234", 
-      "lat": 51.217490167351, 
-      "lon": 2.907779240914, 
+      "lat": 51.217543080973, 
+      "lon": 2.907463225848, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2447,17 +2435,18 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101"
       ], 
       "hnrlbls": [
         "256"
       ], 
       "housenumber": "256", 
-      "lat": 51.216934865094, 
-      "lon": 2.907387800701, 
+      "lat": 51.216941002697, 
+      "lon": 2.907309735716, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -2709,6 +2698,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0201", 
         "0301"
       ], 
@@ -3212,6 +3202,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
@@ -3496,8 +3487,8 @@
         "316"
       ], 
       "housenumber": "316", 
-      "lat": 51.214859916532, 
-      "lon": 2.906934912555, 
+      "lat": 51.214866503993, 
+      "lon": 2.906798721217, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3741,11 +3732,11 @@
         "332"
       ], 
       "housenumber": "332", 
-      "lat": 51.214495212775, 
-      "lon": 2.906755247591, 
+      "lat": 51.214501780911, 
+      "lon": 2.906661141319, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -4673,7 +4664,9 @@
     }, 
     {
       "busnrs": [
+        "0002", 
         "0101", 
+        "0102", 
         "0201", 
         "0301"
       ], 
@@ -4681,8 +4674,8 @@
         "390"
       ], 
       "housenumber": "390", 
-      "lat": 51.212568690669, 
-      "lon": 2.90617909943, 
+      "lat": 51.212557467562, 
+      "lon": 2.906173010204, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -4971,10 +4964,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "416"
       ], 
@@ -5074,20 +5063,15 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0301", 
-        "1", 
-        "3"
-      ], 
       "hnrlbls": [
         "426"
       ], 
       "housenumber": "426", 
-      "lat": 51.2112748987, 
-      "lon": 2.905930534278, 
+      "lat": 51.211282674764, 
+      "lon": 2.905832388821, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -5372,36 +5356,37 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "446"
       ], 
       "housenumber": "446", 
-      "lat": 51.210700062129, 
-      "lon": 2.905770218791, 
+      "lat": 51.210710304768, 
+      "lon": 2.90566798954, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0101", 
         "0201", 
-        "1", 
-        "2"
+        "0301"
       ], 
       "hnrlbls": [
         "448"
       ], 
       "housenumber": "448", 
-      "lat": 51.210655873401, 
-      "lon": 2.905759152212, 
+      "lat": 51.210664712207, 
+      "lon": 2.905666986121, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -5842,8 +5827,8 @@
         "493"
       ], 
       "housenumber": "493", 
-      "lat": 51.20941517214, 
-      "lon": 2.904933579892, 
+      "lat": 51.209414451032, 
+      "lon": 2.904955214446, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5863,26 +5848,15 @@
     }, 
     {
       "busnrs": [
-        "000B"
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
-        "495-495A"
+        "495"
       ], 
       "housenumber": "495", 
-      "lat": 51.209388738895, 
-      "lon": 2.904933407352, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Torhoutsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "495-495A"
-      ], 
-      "housenumber": "495A", 
-      "lat": 51.209388738895, 
-      "lon": 2.904933407352, 
+      "lat": 51.209386658702, 
+      "lon": 2.904946926393, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5901,15 +5875,12 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
         "497"
       ], 
       "housenumber": "497", 
-      "lat": 51.209289708274, 
-      "lon": 2.904922201909, 
+      "lat": 51.209297119054, 
+      "lon": 2.904968914395, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -6572,9 +6543,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "000A"
-      ], 
       "hnrlbls": [
         "575"
       ], 
@@ -6751,8 +6719,6 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -6765,7 +6731,7 @@
         "0502", 
         "0601", 
         "0602", 
-        "0701"
+        "0707"
       ], 
       "hnrlbls": [
         "60"
@@ -6906,6 +6872,23 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502", 
+        "0601", 
+        "0602", 
+        "0701"
+      ], 
       "hnrlbls": [
         "61"
       ], 
@@ -7030,11 +7013,11 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.22547575162, 
-      "lon": 2.909659818427, 
+      "lat": 51.225468260172, 
+      "lon": 2.909548090362, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -7138,8 +7121,8 @@
         "629"
       ], 
       "housenumber": "629", 
-      "lat": 51.200656574595, 
-      "lon": 2.902452678435, 
+      "lat": 51.200656713212, 
+      "lon": 2.901753637442, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -7313,10 +7296,18 @@
       "lon": 2.902229499995, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Torhoutsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0004", 
+        "0005", 
+        "0007", 
+        "0008", 
+        "0009"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -7515,6 +7506,14 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006"
+      ], 
       "hnrlbls": [
         "66"
       ], 
@@ -7678,8 +7677,8 @@
         "671"
       ], 
       "housenumber": "671", 
-      "lat": 51.196903592854, 
-      "lon": 2.901408012386, 
+      "lat": 51.196902559931, 
+      "lon": 2.901404467685, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -7788,7 +7787,8 @@
         "0301", 
         "0401", 
         "0501", 
-        "0601"
+        "0601", 
+        "0701"
       ], 
       "hnrlbls": [
         "68"
@@ -7874,19 +7874,27 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "1"
-      ], 
       "hnrlbls": [
-        "690-692"
+        "690A"
       ], 
-      "housenumber": "690", 
-      "lat": 51.196119671373, 
-      "lon": 2.902315778567, 
+      "housenumber": "690A", 
+      "lat": 51.196190671042, 
+      "lon": 2.90203853846, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Torhoutsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "690B"
+      ], 
+      "housenumber": "690B", 
+      "lat": 51.19612377839, 
+      "lon": 2.902023613667, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -7896,18 +7904,6 @@
       "housenumber": "691", 
       "lat": 51.195307474816, 
       "lon": 2.900185049747, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Torhoutsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "690-692"
-      ], 
-      "housenumber": "692", 
-      "lat": 51.196119671373, 
-      "lon": 2.902315778567, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -7927,18 +7923,6 @@
     }, 
     {
       "hnrlbls": [
-        "694"
-      ], 
-      "housenumber": "694", 
-      "lat": 51.196009703492, 
-      "lon": 2.902191173467, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Torhoutsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "695"
       ], 
       "housenumber": "695", 
@@ -7954,11 +7938,11 @@
         "699"
       ], 
       "housenumber": "699", 
-      "lat": 51.194023386368, 
-      "lon": 2.899120603993, 
+      "lat": 51.193703605592, 
+      "lon": 2.899880255793, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -8089,15 +8073,18 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.223909971776, 
-      "lon": 2.908809552363, 
+      "lat": 51.223923326761, 
+      "lon": 2.908697032417, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -8641,6 +8628,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -8668,29 +8656,30 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "95A"
       ], 
       "housenumber": "95A", 
-      "lat": 51.222965273218, 
-      "lon": 2.908560519659, 
+      "lat": 51.222983554625, 
+      "lon": 2.90849752658, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0101", 
         "0201"
       ], 
       "hnrlbls": [
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.222789975261, 
-      "lon": 2.908845324954, 
+      "lat": 51.222788618217, 
+      "lon": 2.908837350119, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 

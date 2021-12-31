@@ -135,11 +135,11 @@
     }, 
     {
       "hnrlbls": [
-        "12"
+        "12-16"
       ], 
       "housenumber": "12", 
-      "lat": 51.315381984366, 
-      "lon": 4.429308735594, 
+      "lat": 51.315506619104, 
+      "lon": 4.429539094939, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanPerceelGrb", 
@@ -169,11 +169,11 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.315451191144, 
-      "lon": 4.429310978048, 
+      "lat": 51.315434125289, 
+      "lon": 4.429288868344, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -190,11 +190,11 @@
     }, 
     {
       "hnrlbls": [
-        "16"
+        "12-16"
       ], 
       "housenumber": "16", 
-      "lat": 51.315466054384, 
-      "lon": 4.429247174055, 
+      "lat": 51.315506619104, 
+      "lon": 4.429539094939, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanPerceelGrb", 
@@ -288,11 +288,11 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.315762896749, 
-      "lon": 4.429484071643, 
+      "lat": 51.315683648323, 
+      "lon": 4.429085677473, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -382,8 +382,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "3"
+        "0001", 
+        "0003"
       ], 
       "hnrlbls": [
         "27"
@@ -425,8 +425,8 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.31509192721, 
-      "lon": 4.428985222727, 
+      "lat": 51.314988776167, 
+      "lon": 4.42874829752, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -805,8 +805,8 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.316688945939, 
-      "lon": 4.428412599905, 
+      "lat": 51.316704835464, 
+      "lon": 4.428450485387, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanPerceelGrb", 
@@ -1027,8 +1027,10 @@
     }, 
     {
       "apptnrs": [
-        "0001", 
         "0002"
+      ], 
+      "busnrs": [
+        "0001"
       ], 
       "hnrlbls": [
         "70"

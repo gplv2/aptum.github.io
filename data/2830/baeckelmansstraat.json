@@ -97,15 +97,22 @@
       "street": "Baeckelmansstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 51.037771720961, 
-      "lon": 4.350567202936, 
+      "lat": 51.037697731088, 
+      "lon": 4.350496514549, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Baeckelmansstraat"
     }, 
     {
@@ -202,6 +209,30 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
+      "street": "Baeckelmansstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "114A"
+      ], 
+      "housenumber": "114A", 
+      "lat": 51.038070586143, 
+      "lon": 4.349851655982, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "street": "Baeckelmansstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "114B"
+      ], 
+      "housenumber": "114B", 
+      "lat": 51.038104464079, 
+      "lon": 4.349783635058, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Baeckelmansstraat"
     }, 
     {
@@ -516,8 +547,8 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.035019787453, 
-      "lon": 4.355933646066, 
+      "lat": 51.035010077842, 
+      "lon": 4.355919107005, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -894,26 +925,26 @@
         "5"
       ], 
       "hnrlbls": [
-        "52-52B"
+        "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.034999993054, 
-      "lon": 4.353399140651, 
+      "lat": 51.034849245605, 
+      "lon": 4.353382935568, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Baeckelmansstraat"
     }, 
     {
       "hnrlbls": [
-        "52-52B"
+        "52B"
       ], 
       "housenumber": "52B", 
-      "lat": 51.034999993054, 
-      "lon": 4.353399140651, 
+      "lat": 51.034688518849, 
+      "lon": 4.353354615824, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Baeckelmansstraat"
     }, 
     {

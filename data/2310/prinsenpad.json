@@ -65,11 +65,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.346502459785, 
-      "lon": 4.751867516508, 
+      "lat": 51.346412969306, 
+      "lon": 4.751941408794, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Prinsenpad"
     }, 
     {
@@ -413,11 +413,11 @@
         "142"
       ], 
       "housenumber": "142", 
-      "lat": 51.345100766525, 
-      "lon": 4.749753997523, 
+      "lat": 51.344951724843, 
+      "lon": 4.749899735052, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Prinsenpad"
     }, 
     {
@@ -441,8 +441,8 @@
         "146"
       ], 
       "housenumber": "146", 
-      "lat": 51.34476394315, 
-      "lon": 4.749459608416, 
+      "lat": 51.344804966342, 
+      "lon": 4.749447889537, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
       "source": "afgeleidVanGebouw", 
@@ -471,6 +471,18 @@
       "housenumber": "18", 
       "lat": 51.348508095655, 
       "lon": 4.758269755655, 
+      "municipality": "Rijkevorsel", 
+      "pcode": "2310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Prinsenpad"
+    }, 
+    {
+      "hnrlbls": [
+        "2"
+      ], 
+      "housenumber": "2", 
+      "lat": 51.34903723655, 
+      "lon": 4.759601123884, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
       "source": "afgeleidVanGebouw", 
@@ -513,6 +525,21 @@
       "street": "Prinsenpad"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
+      "hnrlbls": [
+        "23"
+      ], 
+      "housenumber": "23", 
+      "lat": 51.348215272358, 
+      "lon": 4.758076407802, 
+      "municipality": "Rijkevorsel", 
+      "pcode": "2310", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Prinsenpad"
+    }, 
+    {
       "hnrlbls": [
         "24"
       ], 
@@ -525,12 +552,40 @@
       "street": "Prinsenpad"
     }, 
     {
-      "hnrlbls": [
-        "25"
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
-      "housenumber": "25", 
-      "lat": 51.348145380632, 
-      "lon": 4.757847040398, 
+      "hnrlbls": [
+        "25A"
+      ], 
+      "housenumber": "25A", 
+      "lat": 51.348135917423, 
+      "lon": 4.757964222154, 
+      "municipality": "Rijkevorsel", 
+      "pcode": "2310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Prinsenpad"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103"
+      ], 
+      "hnrlbls": [
+        "25B"
+      ], 
+      "housenumber": "25B", 
+      "lat": 51.34782031672, 
+      "lon": 4.758164807754, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
       "source": "afgeleidVanGebouw", 
@@ -1064,6 +1119,11 @@
       "street": "Prinsenpad"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101"
+      ], 
       "hnrlbls": [
         "7"
       ], 

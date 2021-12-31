@@ -1,9 +1,10 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "301"
       ], 
       "hnrlbls": [
         "1"
@@ -442,7 +443,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "201", 
         "301"
@@ -502,11 +502,11 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.214616248673, 
-      "lon": 4.400961407935, 
+      "lat": 51.214615542973, 
+      "lon": 4.400913321294, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Schoytestraat"
     }, 
     {
@@ -526,11 +526,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.21450911215, 
-      "lon": 4.400942298291, 
+      "lat": 51.214604919694, 
+      "lon": 4.400974280157, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schoytestraat"
     }, 
     {
@@ -701,11 +701,11 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.214645967598, 
-      "lon": 4.401716210119, 
+      "lat": 51.21464209973, 
+      "lon": 4.40172622528, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schoytestraat"
     }, 
     {
@@ -747,6 +747,22 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Schoytestraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "77"
+      ], 
+      "housenumber": "77", 
+      "lat": 51.214561261206, 
+      "lon": 4.401840943832, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Schoytestraat"
     }, 
     {

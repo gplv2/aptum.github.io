@@ -1595,7 +1595,7 @@
         "0401"
       ], 
       "hnrlbls": [
-        "175"
+        "175-177"
       ], 
       "housenumber": "175", 
       "lat": 50.881128613873, 
@@ -1607,14 +1607,14 @@
     }, 
     {
       "hnrlbls": [
-        "177"
+        "175-177"
       ], 
       "housenumber": "177", 
-      "lat": 50.88114589472, 
-      "lon": 4.713666784919, 
+      "lat": 50.881128613873, 
+      "lon": 4.713673904822, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bondgenotenlaan"
     }, 
     {
@@ -1824,7 +1824,7 @@
     {
       "busnrs": [
         "0001", 
-        "0101", 
+        "0201", 
         "0301", 
         "0401"
       ], 
@@ -1900,7 +1900,8 @@
       ], 
       "busnrs": [
         "0001", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "3"
@@ -3179,19 +3180,28 @@
       "street": "Bondgenotenlaan"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "3", 
-        "4", 
-        "5"
-      ], 
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
-        "63-93"
+        "63-93C"
       ], 
       "housenumber": "93", 
+      "lat": 50.880423512756, 
+      "lon": 4.708679698337, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Bondgenotenlaan"
+    }, 
+    {
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "63-93C"
+      ], 
+      "housenumber": "93C", 
       "lat": 50.880423512756, 
       "lon": 4.708679698337, 
       "municipality": "Leuven", 

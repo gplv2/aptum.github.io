@@ -33,6 +33,14 @@
       "street": "Diepestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "98-100"
       ], 
@@ -121,10 +129,6 @@
       "street": "Diepestraat"
     }, 
     {
-      "busnrs": [
-        "201", 
-        "301"
-      ], 
       "hnrlbls": [
         "107"
       ], 
@@ -546,18 +550,6 @@
       "street": "Diepestraat"
     }, 
     {
-      "hnrlbls": [
-        "135"
-      ], 
-      "housenumber": "135", 
-      "lat": 51.222356740175, 
-      "lon": 4.426090471599, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Diepestraat"
-    }, 
-    {
       "busnrs": [
         "138"
       ], 
@@ -573,12 +565,18 @@
       "street": "Diepestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102"
+      ], 
       "hnrlbls": [
         "137"
       ], 
       "housenumber": "137", 
-      "lat": 51.222328807768, 
-      "lon": 4.426229709357, 
+      "lat": 51.222339424545, 
+      "lon": 4.42620839515, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -931,6 +929,13 @@
       "street": "Diepestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "160"
       ], 
@@ -1086,12 +1091,6 @@
       "street": "Diepestraat"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202"
-      ], 
       "hnrlbls": [
         "16-18"
       ], 
@@ -1521,15 +1520,31 @@
       "street": "Diepestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.224192822944, 
-      "lon": 4.423602642166, 
+      "lat": 51.224131810112, 
+      "lon": 4.423563777794, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Diepestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "43A"
+      ], 
+      "housenumber": "43A", 
+      "lat": 51.224143147687, 
+      "lon": 4.423537739302, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diepestraat"
     }, 
     {
@@ -2233,9 +2248,10 @@
       "street": "Diepestraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "88"
@@ -2390,12 +2406,6 @@
       "street": "Diepestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "97"
       ], 
@@ -2408,12 +2418,6 @@
       "street": "Diepestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "98-100"
       ], 

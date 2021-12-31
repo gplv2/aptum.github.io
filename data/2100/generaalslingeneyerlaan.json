@@ -166,6 +166,11 @@
       "street": "Generaal Slingeneyerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "111"
       ], 
@@ -198,6 +203,11 @@
       "street": "Generaal Slingeneyerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -435,11 +445,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.227314186205, 
-      "lon": 4.472533763713, 
+      "lat": 51.227043166523, 
+      "lon": 4.472759908833, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Generaal Slingeneyerlaan"
     }, 
     {
@@ -695,13 +705,16 @@
       "street": "Generaal Slingeneyerlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "36-38"
+        "36"
       ], 
       "housenumber": "36", 
       "lat": 51.227551057459, 
@@ -718,23 +731,6 @@
       "housenumber": "37", 
       "lat": 51.227807956116, 
       "lon": 4.472896334444, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Generaal Slingeneyerlaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "36-38"
-      ], 
-      "housenumber": "38", 
-      "lat": 51.227551057459, 
-      "lon": 4.473313478257, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -997,8 +993,8 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.227772599469, 
-      "lon": 4.473841071603, 
+      "lat": 51.227762887438, 
+      "lon": 4.473846203112, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1380,8 +1376,8 @@
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 51.228617733775, 
-      "lon": 4.474987240242, 
+      "lat": 51.228631051935, 
+      "lon": 4.474970235144, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

@@ -151,7 +151,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "201", 
         "301"
@@ -384,9 +383,6 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "apptnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "127"
       ], 
@@ -399,11 +395,10 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "128"
@@ -505,16 +500,17 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "135"
@@ -528,17 +524,17 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "137"
@@ -1112,11 +1108,10 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "179"
@@ -1179,25 +1174,25 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "185-189"
+        "185"
       ], 
       "housenumber": "185", 
-      "lat": 51.232041221133, 
-      "lon": 4.452425654824, 
+      "lat": 51.23195743554, 
+      "lon": 4.452319416561, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -1212,27 +1207,6 @@
       "housenumber": "186", 
       "lat": 51.231324816061, 
       "lon": 4.452093647382, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bisschoppenhoflaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
-      ], 
-      "hnrlbls": [
-        "185-189"
-      ], 
-      "housenumber": "187", 
-      "lat": 51.232041221133, 
-      "lon": 4.452425654824, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1256,17 +1230,17 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
-        "185-189"
+        "189"
       ], 
       "housenumber": "189", 
-      "lat": 51.232041221133, 
-      "lon": 4.452425654824, 
+      "lat": 51.232040949134, 
+      "lon": 4.452428947175, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1397,10 +1371,10 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "198"
@@ -1690,6 +1664,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -2727,6 +2702,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -3319,6 +3295,44 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "501", 
+        "502", 
+        "503", 
+        "504", 
+        "601", 
+        "602", 
+        "603", 
+        "604", 
+        "701", 
+        "702", 
+        "703", 
+        "704", 
+        "801", 
+        "802", 
+        "803", 
+        "804"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -3543,14 +3557,19 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "102", 
+        "103", 
         "201", 
         "202", 
+        "203", 
         "301", 
         "302", 
+        "303", 
         "401", 
         "402", 
+        "403", 
         "501"
       ], 
       "hnrlbls": [
@@ -3712,11 +3731,11 @@
         "350"
       ], 
       "housenumber": "350", 
-      "lat": 51.233433167271, 
-      "lon": 4.464522576903, 
+      "lat": 51.233342068861, 
+      "lon": 4.464248502034, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -3800,14 +3819,14 @@
     }, 
     {
       "hnrlbls": [
-        "355-357"
+        "355"
       ], 
       "housenumber": "355", 
-      "lat": 51.234118726609, 
-      "lon": 4.464169211646, 
+      "lat": 51.233969496791, 
+      "lon": 4.464197824918, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -3840,7 +3859,7 @@
         "502"
       ], 
       "hnrlbls": [
-        "355-357"
+        "357"
       ], 
       "housenumber": "357", 
       "lat": 51.234118726609, 
@@ -3931,8 +3950,8 @@
         "361"
       ], 
       "housenumber": "361", 
-      "lat": 51.234114992558, 
-      "lon": 4.464450110343, 
+      "lat": 51.234061584129, 
+      "lon": 4.464471762249, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -3970,20 +3989,46 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "hnrlbls": [
-        "365-371"
+        "365"
       ], 
       "housenumber": "365", 
-      "lat": 51.234230688539, 
-      "lon": 4.464760893665, 
+      "lat": 51.234199881094, 
+      "lon": 4.464623239775, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "hnrlbls": [
-        "365-371"
+        "367-371"
       ], 
       "housenumber": "367", 
       "lat": 51.234230688539, 
@@ -4028,7 +4073,7 @@
     }, 
     {
       "hnrlbls": [
-        "365-371"
+        "367-371"
       ], 
       "housenumber": "369", 
       "lat": 51.234230688539, 
@@ -4082,7 +4127,7 @@
     }, 
     {
       "hnrlbls": [
-        "365-371"
+        "367-371"
       ], 
       "housenumber": "371", 
       "lat": 51.234230688539, 
@@ -4190,18 +4235,6 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "hnrlbls": [
-        "385-387"
-      ], 
-      "housenumber": "385", 
-      "lat": 51.234266323186, 
-      "lon": 4.46580470577, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bisschoppenhoflaan"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2", 
@@ -4220,18 +4253,18 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
-        "385-387"
+        "387"
       ], 
       "housenumber": "387", 
       "lat": 51.234266323186, 
@@ -4930,8 +4963,8 @@
         "428"
       ], 
       "housenumber": "428", 
-      "lat": 51.234117205563, 
-      "lon": 4.468699504602, 
+      "lat": 51.23411235162, 
+      "lon": 4.46869978047, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -5264,18 +5297,18 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
       ], 
       "hnrlbls": [
         "449-451"
@@ -5429,18 +5462,6 @@
     }, 
     {
       "hnrlbls": [
-        "462"
-      ], 
-      "housenumber": "462", 
-      "lat": 51.234177039438, 
-      "lon": 4.470200666834, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bisschoppenhoflaan"
-    }, 
-    {
-      "hnrlbls": [
         "464"
       ], 
       "housenumber": "464", 
@@ -5514,11 +5535,11 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "482"
@@ -7031,11 +7052,11 @@
         "637"
       ], 
       "housenumber": "637", 
-      "lat": 51.236758284159, 
-      "lon": 4.480250801752, 
+      "lat": 51.23677423775, 
+      "lon": 4.480204162916, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -7562,11 +7583,11 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "83"
@@ -7804,9 +7825,10 @@
       "street": "Bisschoppenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "95"

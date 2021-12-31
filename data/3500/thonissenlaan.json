@@ -288,7 +288,7 @@
       "street": "Thonissenlaan"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "1"
       ], 
       "hnrlbls": [
@@ -925,15 +925,37 @@
       "street": "Thonissenlaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0401", 
+        "0402", 
+        "0403", 
+        "0501", 
+        "0502", 
+        "0601"
+      ], 
       "hnrlbls": [
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 50.933284970511, 
-      "lon": 5.33495342841, 
+      "lat": 50.933293788931, 
+      "lon": 5.334832256009, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Thonissenlaan"
     }, 
     {
@@ -1130,11 +1152,11 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 50.933690119822, 
-      "lon": 5.335634424097, 
+      "lat": 50.933671073681, 
+      "lon": 5.335709291405, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Thonissenlaan"
     }, 
     {
@@ -1144,6 +1166,37 @@
       "housenumber": "71", 
       "lat": 50.93384494346, 
       "lon": 5.336876354528, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Thonissenlaan"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0401", 
+        "0402", 
+        "0403", 
+        "0501", 
+        "0502"
+      ], 
+      "hnrlbls": [
+        "72"
+      ], 
+      "housenumber": "72", 
+      "lat": 50.933723789839, 
+      "lon": 5.335661438193, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 

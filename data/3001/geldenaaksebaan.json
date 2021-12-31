@@ -1007,10 +1007,16 @@
       "busnrs": [
         "0001", 
         "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
         "0101", 
         "0102", 
         "0103", 
-        "0104"
+        "0104", 
+        "0105", 
+        "0106"
       ], 
       "hnrlbls": [
         "184"
@@ -1222,12 +1228,20 @@
       "street": "Geldenaaksebaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204"
+      ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 50.868808793714, 
-      "lon": 4.708080240843, 
+      "lat": 50.868854741541, 
+      "lon": 4.708045342028, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -2074,11 +2088,11 @@
         "298"
       ], 
       "housenumber": "298", 
-      "lat": 50.860173516263, 
-      "lon": 4.713494369419, 
+      "lat": 50.860246964046, 
+      "lon": 4.713554422304, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Geldenaaksebaan"
     }, 
     {
@@ -2230,11 +2244,11 @@
         "319"
       ], 
       "housenumber": "319", 
-      "lat": 50.850369836632, 
-      "lon": 4.723274699635, 
+      "lat": 50.852504404715, 
+      "lon": 4.721881073281, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Geldenaaksebaan"
     }, 
     {
@@ -2523,9 +2537,7 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0101", 
-        "0201"
+        "02K1"
       ], 
       "hnrlbls": [
         "34"
@@ -3415,11 +3427,11 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 50.864895877702, 
-      "lon": 4.711486549761, 
+      "lat": 50.864886304383, 
+      "lon": 4.711348123271, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Geldenaaksebaan"
     }, 
     {

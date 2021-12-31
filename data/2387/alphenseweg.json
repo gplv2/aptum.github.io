@@ -86,6 +86,8 @@
     }, 
     {
       "busnrs": [
+        "0-1", 
+        "0-2", 
         "1", 
         "2", 
         "3", 
@@ -95,7 +97,7 @@
         "7"
       ], 
       "hnrlbls": [
-        "1A-4"
+        "1-4"
       ], 
       "housenumber": "2", 
       "lat": 51.44453904548, 
@@ -191,13 +193,14 @@
     }, 
     {
       "busnrs": [
+        "0-1", 
         "1", 
         "2", 
         "3", 
         "4"
       ], 
       "hnrlbls": [
-        "1A-4"
+        "1-4"
       ], 
       "housenumber": "4", 
       "lat": 51.44453904548, 
@@ -217,6 +220,18 @@
       "municipality": "Baarle-Hertog", 
       "pcode": "2387", 
       "source": "afgeleidVanGebouw", 
+      "street": "Alphenseweg"
+    }, 
+    {
+      "hnrlbls": [
+        "6"
+      ], 
+      "housenumber": "6", 
+      "lat": 51.444930607452, 
+      "lon": 4.934247378897, 
+      "municipality": "Baarle-Hertog", 
+      "pcode": "2387", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelKadaster", 
       "street": "Alphenseweg"
     }, 
     {

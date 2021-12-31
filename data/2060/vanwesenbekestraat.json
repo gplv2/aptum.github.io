@@ -28,27 +28,21 @@
       "street": "Van Wesenbekestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.219644534425, 
-      "lon": 4.42042004721, 
+      "lat": 51.219632041413, 
+      "lon": 4.420620699957, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Van Wesenbekestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "13A"
-      ], 
-      "housenumber": "13A", 
-      "lat": 51.219638279958, 
-      "lon": 4.420538407837, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Wesenbekestraat"
     }, 
     {
@@ -887,9 +881,6 @@
       "street": "Van Wesenbekestraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "63"
       ], 
@@ -949,10 +940,10 @@
       "street": "Van Wesenbekestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "67"
@@ -1032,8 +1023,7 @@
       "busnrs": [
         "101", 
         "201", 
-        "301", 
-        "401"
+        "301"
       ], 
       "hnrlbls": [
         "71-71A"

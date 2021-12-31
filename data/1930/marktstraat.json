@@ -99,6 +99,9 @@
       "street": "Marktstraat"
     }, 
     {
+      "apptnrs": [
+        "X001"
+      ], 
       "hnrlbls": [
         "18"
       ], 
@@ -171,7 +174,7 @@
       "lon": 4.474819559064, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Marktstraat"
     }, 
     {
@@ -397,8 +400,9 @@
       "street": "Marktstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "4"

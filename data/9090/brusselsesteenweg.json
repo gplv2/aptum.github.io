@@ -361,8 +361,8 @@
         "127"
       ], 
       "housenumber": "127", 
-      "lat": 51.01894695346, 
-      "lon": 3.780874232504, 
+      "lat": 51.01891891698, 
+      "lon": 3.780840236718, 
       "municipality": "Melle", 
       "pcode": "9090", 
       "source": "afgeleidVanGebouw", 
@@ -651,8 +651,8 @@
         "157C"
       ], 
       "housenumber": "157C", 
-      "lat": 51.016028974784, 
-      "lon": 3.785460768308, 
+      "lat": 51.015999380364, 
+      "lon": 3.785547640613, 
       "municipality": "Melle", 
       "pcode": "9090", 
       "source": "afgeleidVanGebouw", 
@@ -999,11 +999,11 @@
         "172A-172B"
       ], 
       "housenumber": "172A", 
-      "lat": 51.00862297286, 
-      "lon": 3.792356704879, 
+      "lat": 51.008411930785, 
+      "lon": 3.791976576332, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -1011,11 +1011,11 @@
         "172A-172B"
       ], 
       "housenumber": "172B", 
-      "lat": 51.00862297286, 
-      "lon": 3.792356704879, 
+      "lat": 51.008411930785, 
+      "lon": 3.791976576332, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2814,9 +2814,10 @@
     }, 
     {
       "busnrs": [
-        "A", 
-        "B", 
-        "C"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004"
       ], 
       "hnrlbls": [
         "311"
@@ -3453,9 +3454,6 @@
       "street": "Brusselsesteenweg"
     }, 
     {
-      "busnrs": [
-        "351"
-      ], 
       "hnrlbls": [
         "347"
       ], 
@@ -4414,11 +4412,11 @@
         "423"
       ], 
       "housenumber": "423", 
-      "lat": 51.000813953372, 
-      "lon": 3.805823677165, 
+      "lat": 51.000845998413, 
+      "lon": 3.805889111251, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -4426,11 +4424,11 @@
         "425"
       ], 
       "housenumber": "425", 
-      "lat": 51.000777773133, 
-      "lon": 3.805889929895, 
+      "lat": 51.000807708514, 
+      "lon": 3.80594655649, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -4837,24 +4835,15 @@
       "street": "Brusselsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0001", 
-        "0002", 
-        "0003", 
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202"
-      ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.024092199074, 
-      "lon": 3.77430253, 
+      "lat": 51.024114963798, 
+      "lon": 3.774164266635, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -5625,11 +5614,11 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.020366259307, 
-      "lon": 3.777796865939, 
+      "lat": 51.020398769736, 
+      "lon": 3.777844486928, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -5666,11 +5655,11 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.020278399312, 
-      "lon": 3.777807950023, 
+      "lat": 51.020279437746, 
+      "lon": 3.777961292901, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -5821,11 +5810,11 @@
         "71"
       ], 
       "housenumber": "71", 
-      "lat": 51.022955398745, 
-      "lon": 3.775620687138, 
+      "lat": 51.02313402228, 
+      "lon": 3.77617587329, 
       "municipality": "Melle", 
       "pcode": "9090", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {

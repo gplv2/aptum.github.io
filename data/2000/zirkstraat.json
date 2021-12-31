@@ -64,6 +64,10 @@
       "street": "Zirkstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "15-17"
       ], 
@@ -76,8 +80,21 @@
       "street": "Zirkstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "hnrlbls": [
+        "15A"
+      ], 
+      "housenumber": "15A", 
+      "lat": 51.223159545006, 
+      "lon": 4.400609730477, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Zirkstraat"
+    }, 
+    {
+      "apptnrs": [
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "15-17"
@@ -88,6 +105,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Zirkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "17A"
+      ], 
+      "housenumber": "17A", 
+      "lat": 51.223151984833, 
+      "lon": 4.400645796409, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Zirkstraat"
     }, 
     {
@@ -127,12 +156,6 @@
       "street": "Zirkstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
         "21"
       ], 

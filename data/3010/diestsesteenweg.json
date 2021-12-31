@@ -1520,8 +1520,8 @@
     }, 
     {
       "busnrs": [
-        "bus 1", 
-        "bus 2"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "207"
@@ -3859,11 +3859,23 @@
     }, 
     {
       "hnrlbls": [
-        "427"
+        "427-427C"
       ], 
       "housenumber": "427", 
-      "lat": 50.885327241268, 
-      "lon": 4.735089918739, 
+      "lat": 50.885327151375, 
+      "lon": 4.735089918037, 
+      "municipality": "Leuven", 
+      "pcode": "3010", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Diestsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "427-427C"
+      ], 
+      "housenumber": "427C", 
+      "lat": 50.885327151375, 
+      "lon": 4.735089918037, 
       "municipality": "Leuven", 
       "pcode": "3010", 
       "source": "afgeleidVanGebouw", 
@@ -3998,11 +4010,11 @@
         "436A"
       ], 
       "housenumber": "436A", 
-      "lat": 50.885205463588, 
-      "lon": 4.738798930053, 
+      "lat": 50.885488844516, 
+      "lon": 4.738618268229, 
       "municipality": "Leuven", 
       "pcode": "3010", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -4764,11 +4776,11 @@
     }, 
     {
       "hnrlbls": [
-        "498"
+        "498-500"
       ], 
       "housenumber": "498", 
-      "lat": 50.886312912375, 
-      "lon": 4.743625366571, 
+      "lat": 50.886319276152, 
+      "lon": 4.743715518328, 
       "municipality": "Leuven", 
       "pcode": "3010", 
       "source": "afgeleidVanGebouw", 
@@ -4819,12 +4831,21 @@
       "street": "Diestsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
-        "500"
+        "498-500"
       ], 
       "housenumber": "500", 
-      "lat": 50.886347726284, 
-      "lon": 4.743730099493, 
+      "lat": 50.886319276152, 
+      "lon": 4.743715518328, 
       "municipality": "Leuven", 
       "pcode": "3010", 
       "source": "afgeleidVanGebouw", 
@@ -5380,18 +5401,15 @@
       "street": "Diestsesteenweg"
     }, 
     {
-      "busnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "57-57A"
       ], 
       "housenumber": "57", 
-      "lat": 50.883812697193, 
-      "lon": 4.718014847067, 
+      "lat": 50.883809764262, 
+      "lon": 4.71803372546, 
       "municipality": "Leuven", 
       "pcode": "3010", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -5498,18 +5516,17 @@
         "0104", 
         "0201", 
         "0202", 
-        "0203", 
-        "0204"
+        "0203"
       ], 
       "hnrlbls": [
         "57-57A"
       ], 
       "housenumber": "57A", 
-      "lat": 50.883812697193, 
-      "lon": 4.718014847067, 
+      "lat": 50.883809764262, 
+      "lon": 4.71803372546, 
       "municipality": "Leuven", 
       "pcode": "3010", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {

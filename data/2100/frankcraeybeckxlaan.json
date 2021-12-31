@@ -62,11 +62,11 @@
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.224700764283, 
-      "lon": 4.458529511994, 
+      "lat": 51.224492995448, 
+      "lon": 4.45788424542, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Frank Craeybeckxlaan"
     }, 
     {
@@ -98,11 +98,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.221323213168, 
-      "lon": 4.459096211077, 
+      "lat": 51.221308346685, 
+      "lon": 4.458908819439, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Frank Craeybeckxlaan"
     }, 
     {
@@ -772,10 +772,11 @@
       "street": "Frank Craeybeckxlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "48"
@@ -933,10 +934,10 @@
       "street": "Frank Craeybeckxlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "64"
@@ -1157,9 +1158,11 @@
       "street": "Frank Craeybeckxlaan"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "78"
@@ -1324,6 +1327,11 @@
       "street": "Frank Craeybeckxlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "86"
       ], 

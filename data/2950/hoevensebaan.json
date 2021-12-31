@@ -395,8 +395,10 @@
     }, 
     {
       "apptnrs": [
-        "0001", 
         "0002"
+      ], 
+      "busnrs": [
+        "0001"
       ], 
       "hnrlbls": [
         "130"
@@ -594,9 +596,9 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "146"
@@ -622,10 +624,9 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "148"
@@ -1486,16 +1487,16 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
+        "0007", 
+        "0008", 
+        "0009"
       ], 
       "hnrlbls": [
         "200"
@@ -1590,15 +1591,16 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
+        "0007", 
+        "0008", 
+        "0009"
       ], 
       "hnrlbls": [
         "206"
@@ -1728,11 +1730,11 @@
     }, 
     {
       "apptnrs": [
-        "0001 - glv", 
-        "0002 - glv", 
-        "0003 - 2de", 
-        "0004 - 3de", 
-        "0005 - 3de"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
       ], 
       "hnrlbls": [
         "218"
@@ -2242,9 +2244,9 @@
     }, 
     {
       "apptnrs": [
-        "0001-inkom", 
-        "0002-inkom", 
-        "0003-inkom"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "255"
@@ -2271,9 +2273,9 @@
     }, 
     {
       "apptnrs": [
-        "0001- inkom", 
-        "0002- inkom", 
-        "0003- inkom"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "257"
@@ -2329,9 +2331,9 @@
     }, 
     {
       "apptnrs": [
-        "0001- inkom", 
-        "0002- inkom", 
-        "0003- inkom"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "261"
@@ -2346,12 +2348,9 @@
     }, 
     {
       "apptnrs": [
-        "0001- inkom", 
-        "0002- inkom", 
-        "0003- inkom"
-      ], 
-      "busnrs": [
-        "2"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "263"
@@ -2366,9 +2365,9 @@
     }, 
     {
       "apptnrs": [
-        "0001-inkom", 
-        "0002-inkom3", 
-        "0003-inkom3"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "265"
@@ -2748,12 +2747,12 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
       ], 
       "hnrlbls": [
         "323"
@@ -2767,22 +2766,21 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004"
       ], 
       "hnrlbls": [
         "325"
       ], 
       "housenumber": "325", 
-      "lat": 51.30938242174, 
-      "lon": 4.413640156365, 
+      "lat": 51.309426428013, 
+      "lon": 4.413497941616, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoevensebaan"
     }, 
     {
@@ -3042,11 +3040,14 @@
       "street": "Hoevensebaan"
     }, 
     {
+      "apptnrs": [
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
+      ], 
       "busnrs": [
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "0001"
       ], 
       "hnrlbls": [
         "46"
@@ -3211,9 +3212,9 @@
       "street": "Hoevensebaan"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "57"
@@ -3345,11 +3346,11 @@
         "69"
       ], 
       "housenumber": "69", 
-      "lat": 51.313413700017, 
-      "lon": 4.425894388285, 
+      "lat": 51.313499400232, 
+      "lon": 4.425803998257, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoevensebaan"
     }, 
     {
@@ -3357,11 +3358,11 @@
         "7"
       ], 
       "housenumber": "7", 
-      "lat": 51.314484969017, 
-      "lon": 4.428801279769, 
+      "lat": 51.314508901095, 
+      "lon": 4.428754699257, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Hoevensebaan"
     }, 
     {

@@ -289,11 +289,11 @@
         "115"
       ], 
       "housenumber": "115", 
-      "lat": 51.22044388259, 
-      "lon": 4.460825812978, 
+      "lat": 51.220427734941, 
+      "lon": 4.460785704044, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -301,11 +301,11 @@
         "115A"
       ], 
       "housenumber": "115A", 
-      "lat": 51.220415614769, 
-      "lon": 4.460767645382, 
+      "lat": 51.220491286721, 
+      "lon": 4.460780820817, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -313,8 +313,7 @@
         "101", 
         "102", 
         "201", 
-        "202", 
-        "301"
+        "202"
       ], 
       "hnrlbls": [
         "116"
@@ -1083,11 +1082,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.220248880418, 
-      "lon": 4.456783980786, 
+      "lat": 51.220221079461, 
+      "lon": 4.456819710591, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -1131,8 +1130,8 @@
         "186"
       ], 
       "housenumber": "186", 
-      "lat": 51.219964508738, 
-      "lon": 4.464229207308, 
+      "lat": 51.219930614155, 
+      "lon": 4.464239442757, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1293,11 +1292,11 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.220281130672, 
-      "lon": 4.456927745676, 
+      "lat": 51.220303313684, 
+      "lon": 4.456952120236, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -1430,15 +1429,26 @@
       "street": "Turnhoutsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "hnrlbls": [
         "209"
       ], 
       "housenumber": "209", 
-      "lat": 51.220325097503, 
-      "lon": 4.464591643435, 
+      "lat": 51.22018393843, 
+      "lon": 4.464642162607, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -1478,15 +1488,28 @@
       "street": "Turnhoutsebaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "hnrlbls": [
         "211"
       ], 
       "housenumber": "211", 
-      "lat": 51.220323694188, 
-      "lon": 4.464659055301, 
+      "lat": 51.220181279149, 
+      "lon": 4.464816490306, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -1503,35 +1526,11 @@
     }, 
     {
       "hnrlbls": [
-        "213"
-      ], 
-      "housenumber": "213", 
-      "lat": 51.220322013225, 
-      "lon": 4.464736199505, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
-      "hnrlbls": [
         "212-216"
       ], 
       "housenumber": "214", 
       "lat": 51.219869265231, 
       "lon": 4.465396520279, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
-      "hnrlbls": [
-        "215"
-      ], 
-      "housenumber": "215", 
-      "lat": 51.220242855766, 
-      "lon": 4.464809032144, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1547,18 +1546,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
-      "hnrlbls": [
-        "217"
-      ], 
-      "housenumber": "217", 
-      "lat": 51.220319364474, 
-      "lon": 4.464897502803, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -2000,8 +1987,8 @@
         "250"
       ], 
       "housenumber": "250", 
-      "lat": 51.218348272822, 
-      "lon": 4.475240781595, 
+      "lat": 51.218371076383, 
+      "lon": 4.474972760542, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -2686,8 +2673,10 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
-        "201"
+        "002", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "335"
@@ -3020,7 +3009,8 @@
         "201", 
         "202", 
         "301", 
-        "302"
+        "302", 
+        "401"
       ], 
       "hnrlbls": [
         "42-44"
@@ -3050,9 +3040,6 @@
       "street": "Turnhoutsebaan"
     }, 
     {
-      "busnrs": [
-        "7"
-      ], 
       "hnrlbls": [
         "42-44"
       ], 
@@ -3264,8 +3251,8 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.220151574847, 
-      "lon": 4.458512240805, 
+      "lat": 51.220163980018, 
+      "lon": 4.458510690432, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -3503,10 +3490,11 @@
       "street": "Turnhoutsebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "74"

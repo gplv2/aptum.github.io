@@ -61,16 +61,18 @@
       "street": "Frans Musinstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "0001", 
-        "0201"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.223429684835, 
-      "lon": 2.905009436952, 
+      "lat": 51.223408971668, 
+      "lon": 2.904955683028, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -90,10 +92,10 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
-        "0201", 
-        "1", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "16"
@@ -109,8 +111,8 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0201"
+        "0101", 
+        "0301"
       ], 
       "hnrlbls": [
         "17"
@@ -137,9 +139,10 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
-        "0201", 
-        "1"
+        "0201"
       ], 
       "hnrlbls": [
         "19"
@@ -154,8 +157,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101"
       ], 
       "hnrlbls": [
@@ -207,9 +210,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0002", 
-        "0101", 
-        "1"
+        "0101"
       ], 
       "hnrlbls": [
         "23"
@@ -239,18 +242,15 @@
       "street": "Frans Musinstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.22375831098, 
-      "lon": 2.905012438442, 
+      "lat": 51.223732538282, 
+      "lon": 2.904949393753, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Frans Musinstraat"
     }, 
     {
@@ -262,11 +262,11 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.223683286515, 
-      "lon": 2.904732606508, 
+      "lat": 51.223662030956, 
+      "lon": 2.904685884723, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Frans Musinstraat"
     }, 
     {
@@ -283,9 +283,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "28"
@@ -319,9 +319,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "3"
@@ -401,18 +401,15 @@
       "street": "Frans Musinstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.22401063724, 
-      "lon": 2.904262182312, 
+      "lat": 51.224036776854, 
+      "lon": 2.90432578817, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Frans Musinstraat"
     }, 
     {
@@ -454,10 +451,8 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
-        "0201", 
-        "0301"
+        "0201"
       ], 
       "hnrlbls": [
         "38"
@@ -587,8 +582,8 @@
     {
       "busnrs": [
         "0101", 
-        "0301", 
-        "3"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "44"
@@ -706,7 +701,7 @@
     {
       "busnrs": [
         "0001", 
-        "0004", 
+        "0101", 
         "0201"
       ], 
       "hnrlbls": [
@@ -751,8 +746,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101"
       ], 
       "hnrlbls": [

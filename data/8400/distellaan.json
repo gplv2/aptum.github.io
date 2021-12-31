@@ -86,11 +86,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "1", 
-        "2", 
-        "3"
+        "0201"
       ], 
       "hnrlbls": [
         "2"
@@ -107,7 +105,7 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201"
+        "0102"
       ], 
       "hnrlbls": [
         "20"
@@ -242,7 +240,9 @@
     }, 
     {
       "busnrs": [
-        "0301"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "30"
@@ -382,8 +382,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001"
       ], 
       "hnrlbls": [
         "46"
@@ -570,18 +569,15 @@
       "street": "Distellaan"
     }, 
     {
-      "busnrs": [
-        "6"
-      ], 
       "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.212194863372, 
-      "lon": 2.875881532485, 
+      "lat": 51.212249177535, 
+      "lon": 2.875982279219, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Distellaan"
     }, 
     {
@@ -944,9 +940,6 @@
       "street": "Distellaan"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "9"
       ], 

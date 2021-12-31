@@ -328,14 +328,14 @@
     }, 
     {
       "hnrlbls": [
-        "275-279"
+        "275"
       ], 
       "housenumber": "275", 
-      "lat": 51.188121281001, 
-      "lon": 4.38793894764, 
+      "lat": 51.188143620313, 
+      "lon": 4.387652606446, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -361,11 +361,11 @@
         "277"
       ], 
       "housenumber": "277", 
-      "lat": 51.188125773205, 
-      "lon": 4.387951107296, 
+      "lat": 51.188080696161, 
+      "lon": 4.387680614321, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -381,19 +381,19 @@
       "street": "Boomsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
-        "275-279"
+        "279"
       ], 
       "housenumber": "279", 
-      "lat": 51.188121281001, 
-      "lon": 4.38793894764, 
+      "lat": 51.188034133402, 
+      "lon": 4.387694611876, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1021,20 +1021,15 @@
       "street": "Boomsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "339"
       ], 
       "housenumber": "339", 
-      "lat": 51.186460475871, 
-      "lon": 4.388462434648, 
+      "lat": 51.186506536483, 
+      "lon": 4.388752371136, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1047,18 +1042,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Boomsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "341-343"
-      ], 
-      "housenumber": "341", 
-      "lat": 51.186461105017, 
-      "lon": 4.388462720978, 
-      "municipality": "Antwerpen", 
-      "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1077,15 +1060,20 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
-        "341-343"
+        "343"
       ], 
       "housenumber": "343", 
-      "lat": 51.186461105017, 
-      "lon": 4.388462720978, 
+      "lat": 51.186427319407, 
+      "lon": 4.388397914945, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1104,7 +1092,8 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "345"
@@ -1447,10 +1436,9 @@
       "street": "Boomsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "371"

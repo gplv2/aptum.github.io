@@ -1231,18 +1231,6 @@
     }, 
     {
       "hnrlbls": [
-        "1155"
-      ], 
-      "housenumber": "1155", 
-      "lat": 51.327205600656, 
-      "lon": 4.523318026464, 
-      "municipality": "Brasschaat", 
-      "pcode": "2930", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
         "1157"
       ], 
       "housenumber": "1157", 
@@ -1723,11 +1711,11 @@
         "1229"
       ], 
       "housenumber": "1229", 
-      "lat": 51.33375713136, 
-      "lon": 4.526647979507, 
+      "lat": 51.333778240683, 
+      "lon": 4.526858680812, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -3854,6 +3842,12 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "1001", 
+        "2001", 
+        "3001", 
+        "4001"
+      ], 
       "hnrlbls": [
         "243"
       ], 
@@ -6388,11 +6382,11 @@
         "398"
       ], 
       "housenumber": "398", 
-      "lat": 51.294301240638, 
-      "lon": 4.495696311663, 
+      "lat": 51.294298904194, 
+      "lon": 4.495695875181, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -6482,11 +6476,11 @@
         "400"
       ], 
       "housenumber": "400", 
-      "lat": 51.294343972875, 
-      "lon": 4.495743880593, 
+      "lat": 51.29434666467, 
+      "lon": 4.495748188741, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -6514,11 +6508,11 @@
         "402"
       ], 
       "housenumber": "402", 
-      "lat": 51.294417363811, 
-      "lon": 4.49578293219, 
+      "lat": 51.294415836297, 
+      "lon": 4.495782497922, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -6550,11 +6544,11 @@
         "404"
       ], 
       "housenumber": "404", 
-      "lat": 51.294475830301, 
-      "lon": 4.495825813649, 
+      "lat": 51.294481217751, 
+      "lon": 4.495830846009, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -12718,12 +12712,20 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "1001", 
+        "1002", 
+        "2001", 
+        "2002"
+      ], 
       "hnrlbls": [
         "870"
       ], 
       "housenumber": "870", 
-      "lat": 51.327789345996, 
-      "lon": 4.522029103832, 
+      "lat": 51.327810729919, 
+      "lon": 4.522034913092, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -12748,18 +12750,6 @@
       "housenumber": "871B", 
       "lat": 51.312512187477, 
       "lon": 4.514808242318, 
-      "municipality": "Brasschaat", 
-      "pcode": "2930", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
-        "872"
-      ], 
-      "housenumber": "872", 
-      "lat": 51.327836777337, 
-      "lon": 4.52204862821, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
       "source": "afgeleidVanGebouw", 
@@ -13152,7 +13142,7 @@
       "lon": 4.477160089776, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -14246,8 +14236,8 @@
         "991"
       ], 
       "housenumber": "991", 
-      "lat": 51.320877056935, 
-      "lon": 4.519344543698, 
+      "lat": 51.320875977825, 
+      "lon": 4.519344970511, 
       "municipality": "Brasschaat", 
       "pcode": "2930", 
       "source": "manueleAanduidingVanGebouw", 

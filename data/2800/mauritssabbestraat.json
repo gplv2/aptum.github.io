@@ -801,17 +801,18 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
-        "43-45"
+        "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.035566035932, 
-      "lon": 4.475486954657, 
+      "lat": 51.035530261977, 
+      "lon": 4.475582962186, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Maurits Sabbestraat"
     }, 
     {
@@ -828,14 +829,14 @@
     }, 
     {
       "hnrlbls": [
-        "43-45"
+        "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.035566035932, 
-      "lon": 4.475486954657, 
+      "lat": 51.035576813972, 
+      "lon": 4.475595044673, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Maurits Sabbestraat"
     }, 
     {
@@ -1217,23 +1218,35 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.036679094266, 
-      "lon": 4.475639634644, 
+      "lat": 51.036611839587, 
+      "lon": 4.475559783753, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Maurits Sabbestraat"
     }, 
     {
       "hnrlbls": [
-        "71-75"
+        "70A"
       ], 
-      "housenumber": "71", 
-      "lat": 51.036164809547, 
-      "lon": 4.475469081931, 
+      "housenumber": "70A", 
+      "lat": 51.03663074468, 
+      "lon": 4.475528889571, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Maurits Sabbestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "71-73"
+      ], 
+      "housenumber": "71", 
+      "lat": 51.036164269688, 
+      "lon": 4.475469650965, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maurits Sabbestraat"
     }, 
     {
@@ -1256,14 +1269,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "73"
+        "71-73"
       ], 
       "housenumber": "73", 
-      "lat": 51.036199960754, 
-      "lon": 4.475562972476, 
+      "lat": 51.036164269688, 
+      "lon": 4.475469650965, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maurits Sabbestraat"
     }, 
     {
@@ -1280,7 +1293,7 @@
     }, 
     {
       "hnrlbls": [
-        "71-75"
+        "75"
       ], 
       "housenumber": "75", 
       "lat": 51.036164809547, 

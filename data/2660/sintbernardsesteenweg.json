@@ -2,6 +2,18 @@
   "addresses": [
     {
       "hnrlbls": [
+        "1002"
+      ], 
+      "housenumber": "1002", 
+      "lat": 51.173439002096, 
+      "lon": 4.365551041577, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Bernardsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "1004"
       ], 
       "housenumber": "1004", 
@@ -616,11 +628,11 @@
         "1067"
       ], 
       "housenumber": "1067", 
-      "lat": 51.15849351259, 
-      "lon": 4.348867141805, 
+      "lat": 51.158555473, 
+      "lon": 4.349046079326, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -947,8 +959,8 @@
         "1100"
       ], 
       "housenumber": "1100", 
-      "lat": 51.170930874252, 
-      "lon": 4.363764646552, 
+      "lat": 51.170917303311, 
+      "lon": 4.36381397574, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -3651,8 +3663,8 @@
         "536"
       ], 
       "housenumber": "536", 
-      "lat": 51.184778651408, 
-      "lon": 4.373566243349, 
+      "lat": 51.184784854598, 
+      "lon": 4.373542216381, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -4999,23 +5011,23 @@
         "639"
       ], 
       "housenumber": "639", 
-      "lat": 51.175327789003, 
-      "lon": 4.367198076958, 
+      "lat": 51.175147481352, 
+      "lon": 4.367684969721, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
       "hnrlbls": [
-        "526-642"
+        "640"
       ], 
       "housenumber": "640", 
-      "lat": 51.182018716739, 
-      "lon": 4.371467336882, 
+      "lat": 51.182064646418, 
+      "lon": 4.371524545711, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -5034,19 +5046,35 @@
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
       ], 
       "hnrlbls": [
-        "526-642"
+        "642"
       ], 
       "housenumber": "642", 
-      "lat": 51.182018716739, 
-      "lon": 4.371467336882, 
+      "lat": 51.181981770403, 
+      "lon": 4.371587036428, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Bernardsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "642A"
+      ], 
+      "housenumber": "642A", 
+      "lat": 51.181953637059, 
+      "lon": 4.371562579019, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -5150,8 +5178,8 @@
         "651"
       ], 
       "housenumber": "651", 
-      "lat": 51.175025955116, 
-      "lon": 4.36742486803, 
+      "lat": 51.175014270066, 
+      "lon": 4.367435878579, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -5203,8 +5231,8 @@
         "655"
       ], 
       "housenumber": "655", 
-      "lat": 51.174910270633, 
-      "lon": 4.367135740252, 
+      "lat": 51.174919618531, 
+      "lon": 4.367111860437, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -5405,45 +5433,33 @@
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
-        "678-680"
+        "678"
       ], 
       "housenumber": "678", 
-      "lat": 51.181325988079, 
-      "lon": 4.370826166082, 
+      "lat": 51.181261355796, 
+      "lon": 4.371023946775, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
-        "678R"
-      ], 
-      "housenumber": "678R", 
-      "lat": 51.181273492822, 
-      "lon": 4.370921837505, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Sint-Bernardsesteenweg"
-    }, 
-    {
-      "busnrs": [
-        "3"
-      ], 
-      "hnrlbls": [
-        "678-680"
+        "680"
       ], 
       "housenumber": "680", 
-      "lat": 51.181325988079, 
-      "lon": 4.370826166082, 
+      "lat": 51.181226121632, 
+      "lon": 4.370989907891, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -5711,19 +5727,39 @@
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "730"
       ], 
       "housenumber": "730", 
-      "lat": 51.180249534879, 
-      "lon": 4.370222464967, 
+      "lat": 51.180247197191, 
+      "lon": 4.370258788921, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Bernardsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "730A"
+      ], 
+      "housenumber": "730A", 
+      "lat": 51.180211249798, 
+      "lon": 4.36986236903, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Sint-Bernardsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "730C"
+      ], 
+      "housenumber": "730C", 
+      "lat": 51.180366031818, 
+      "lon": 4.369889403613, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }, 
     {
@@ -6299,8 +6335,8 @@
         "779"
       ], 
       "housenumber": "779", 
-      "lat": 51.170917876612, 
-      "lon": 4.36489790355, 
+      "lat": 51.170907899495, 
+      "lon": 4.364904767242, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -7015,8 +7051,8 @@
         "856"
       ], 
       "housenumber": "856", 
-      "lat": 51.177181588324, 
-      "lon": 4.367724850052, 
+      "lat": 51.177188509463, 
+      "lon": 4.367712409112, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -8406,8 +8442,8 @@
         "980"
       ], 
       "housenumber": "980", 
-      "lat": 51.173979487192, 
-      "lon": 4.365727603842, 
+      "lat": 51.173973465269, 
+      "lon": 4.365748194543, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -8591,6 +8627,33 @@
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Bernardsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304"
+      ], 
+      "hnrlbls": [
+        "998"
+      ], 
+      "housenumber": "998", 
+      "lat": 51.17351639444, 
+      "lon": 4.365595077567, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bernardsesteenweg"
     }
   ]

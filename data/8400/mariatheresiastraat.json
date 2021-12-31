@@ -86,8 +86,8 @@
     {
       "busnrs": [
         "0001", 
-        "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "14"
@@ -194,15 +194,21 @@
       "street": "Maria Theresiastraat"
     }, 
     {
+      "busnrs": [
+        "-101", 
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.224134268616, 
-      "lon": 2.905767461042, 
+      "lat": 51.224115998529, 
+      "lon": 2.905722219573, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Maria Theresiastraat"
     }, 
     {
@@ -655,6 +661,10 @@
       "street": "Maria Theresiastraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "52"
       ], 

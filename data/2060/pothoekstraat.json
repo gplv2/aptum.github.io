@@ -236,10 +236,6 @@
       "street": "Pothoekstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "116A"
       ], 
@@ -484,6 +480,9 @@
       "street": "Pothoekstraat"
     }, 
     {
+      "apptnrs": [
+        "101"
+      ], 
       "hnrlbls": [
         "130"
       ], 
@@ -521,14 +520,14 @@
     }, 
     {
       "hnrlbls": [
-        "136-140"
+        "136"
       ], 
       "housenumber": "136", 
-      "lat": 51.225247441082, 
-      "lon": 4.436909051018, 
+      "lat": 51.225196703122, 
+      "lon": 4.436829386889, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pothoekstraat"
     }, 
     {
@@ -544,17 +543,19 @@
         "303", 
         "401", 
         "402", 
-        "403"
+        "403", 
+        "501", 
+        "502"
       ], 
       "hnrlbls": [
-        "136-140"
+        "138"
       ], 
       "housenumber": "138", 
-      "lat": 51.225247441082, 
-      "lon": 4.436909051018, 
+      "lat": 51.225243267525, 
+      "lon": 4.436821439385, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pothoekstraat"
     }, 
     {
@@ -571,38 +572,50 @@
     }, 
     {
       "hnrlbls": [
-        "136-140"
+        "140"
       ], 
       "housenumber": "140", 
-      "lat": 51.225247441082, 
-      "lon": 4.436909051018, 
+      "lat": 51.225292347504, 
+      "lon": 4.436815499624, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pothoekstraat"
     }, 
     {
       "hnrlbls": [
-        "142-144"
+        "142"
       ], 
       "housenumber": "142", 
-      "lat": 51.22536953961, 
-      "lon": 4.437000845136, 
+      "lat": 51.225331453058, 
+      "lon": 4.436804964456, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pothoekstraat"
     }, 
     {
       "hnrlbls": [
-        "142-144"
+        "144"
       ], 
       "housenumber": "144", 
-      "lat": 51.22536953961, 
-      "lon": 4.437000845136, 
+      "lat": 51.225369206528, 
+      "lon": 4.436801012019, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Pothoekstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "144A"
+      ], 
+      "housenumber": "144A", 
+      "lat": 51.225398153728, 
+      "lon": 4.436793038486, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pothoekstraat"
     }, 
     {
@@ -1080,6 +1093,11 @@
       "street": "Pothoekstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "28"
       ], 

@@ -780,11 +780,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 50.805658329489, 
-      "lon": 4.652377693585, 
+      "lat": 50.805678000072, 
+      "lon": 4.65238462224, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3051", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -1172,10 +1172,22 @@
       "street": "Leuvensestraat"
     }, 
     {
-      "busnrs": [
+      "hnrlbls": [
+        "6A"
+      ], 
+      "housenumber": "6A", 
+      "lat": 50.803110512349, 
+      "lon": 4.653249792284, 
+      "municipality": "Oud-Heverlee", 
+      "pcode": "3051", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Leuvensestraat"
+    }, 
+    {
+      "apptnrs": [
         "1", 
-        "11", 
-        "12"
+        "101", 
+        "102"
       ], 
       "hnrlbls": [
         "7"
@@ -1429,10 +1441,10 @@
       "street": "Leuvensestraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
-        "11", 
-        "12", 
+        "101", 
+        "102", 
         "2"
       ], 
       "hnrlbls": [
@@ -1443,7 +1455,7 @@
       "lon": 4.653005108136, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3051", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -1567,10 +1579,10 @@
       "street": "Leuvensestraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
-        "11", 
-        "12", 
+        "101", 
+        "102", 
         "2"
       ], 
       "hnrlbls": [
@@ -1581,14 +1593,14 @@
       "lon": 4.652964933114, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3051", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
-        "11", 
-        "12", 
+        "101", 
+        "102", 
         "2"
       ], 
       "hnrlbls": [
@@ -1599,7 +1611,7 @@
       "lon": 4.652925849698, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3051", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensestraat"
     }
   ]

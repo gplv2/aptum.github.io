@@ -65,18 +65,19 @@
       "street": "Diegemstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "110"
       ], 
       "housenumber": "110", 
-      "lat": 50.889672872272, 
-      "lon": 4.463157311209, 
+      "lat": 50.889625994732, 
+      "lon": 4.462987947505, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diegemstraat"
     }, 
     {
@@ -116,15 +117,19 @@
       "street": "Diegemstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "118"
       ], 
       "housenumber": "118", 
-      "lat": 50.889962430226, 
-      "lon": 4.462701110127, 
+      "lat": 50.889910658291, 
+      "lon": 4.462580768807, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diegemstraat"
     }, 
     {
@@ -132,8 +137,8 @@
         "120"
       ], 
       "housenumber": "120", 
-      "lat": 50.889920299711, 
-      "lon": 4.462552505508, 
+      "lat": 50.890008009794, 
+      "lon": 4.462808505898, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -476,8 +481,8 @@
         "150"
       ], 
       "housenumber": "150", 
-      "lat": 50.891076357696, 
-      "lon": 4.462527400854, 
+      "lat": 50.891107722093, 
+      "lon": 4.462538123522, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
@@ -564,8 +569,8 @@
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 50.89105334365, 
-      "lon": 4.462080931883, 
+      "lat": 50.891058275408, 
+      "lon": 4.462096433663, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
@@ -949,11 +954,9 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
-      "busnrs": [
-        "1"
+        "X001", 
+        "X011", 
+        "X991"
       ], 
       "hnrlbls": [
         "43"
@@ -1052,10 +1055,8 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
-      ], 
-      "busnrs": [
-        "2"
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "51"
@@ -1273,6 +1274,10 @@
       "street": "Diegemstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "70"
       ], 

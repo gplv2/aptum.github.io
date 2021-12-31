@@ -2,11 +2,12 @@
   "addresses": [
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "01", 
+        "02", 
+        "11", 
+        "12", 
+        "21", 
+        "31"
       ], 
       "hnrlbls": [
         "1"
@@ -202,7 +203,7 @@
     }, 
     {
       "hnrlbls": [
-        "11-15A"
+        "11-15B"
       ], 
       "housenumber": "11", 
       "lat": 50.824627285342, 
@@ -484,7 +485,7 @@
     }, 
     {
       "hnrlbls": [
-        "11-15A"
+        "11-15B"
       ], 
       "housenumber": "13", 
       "lat": 50.824627285342, 
@@ -759,7 +760,7 @@
     }, 
     {
       "hnrlbls": [
-        "11-15A"
+        "11-15B"
       ], 
       "housenumber": "15", 
       "lat": 50.824627285342, 
@@ -847,9 +848,21 @@
     }, 
     {
       "hnrlbls": [
-        "11-15A"
+        "11-15B"
       ], 
       "housenumber": "15A", 
+      "lat": 50.824627285342, 
+      "lon": 4.511822810489, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "11-15B"
+      ], 
+      "housenumber": "15B", 
       "lat": 50.824627285342, 
       "lon": 4.511822810489, 
       "municipality": "Tervuren", 
@@ -1008,7 +1021,7 @@
         "3"
       ], 
       "hnrlbls": [
-        "1-16A"
+        "16A"
       ], 
       "housenumber": "16A", 
       "lat": 50.82435143161, 
@@ -1933,6 +1946,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3", 
         "4"
@@ -2230,8 +2244,8 @@
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 50.824626522763, 
-      "lon": 4.510754665798, 
+      "lat": 50.824603061938, 
+      "lon": 4.510753033422, 
       "municipality": "Tervuren", 
       "pcode": "3080", 
       "source": "afgeleidVanGebouw", 
@@ -2388,7 +2402,7 @@
         "01F"
       ], 
       "hnrlbls": [
-        "4-4C"
+        "4-4F"
       ], 
       "housenumber": "4", 
       "lat": 50.824320087637, 
@@ -2524,6 +2538,18 @@
     }, 
     {
       "hnrlbls": [
+        "4A"
+      ], 
+      "housenumber": "4A", 
+      "lat": 50.824028500857, 
+      "lon": 4.512325524161, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "4B-4D"
       ], 
       "housenumber": "4B", 
@@ -2542,7 +2568,7 @@
         "bus 2"
       ], 
       "hnrlbls": [
-        "4-4C"
+        "4-4F"
       ], 
       "housenumber": "4C", 
       "lat": 50.824320087637, 
@@ -2562,6 +2588,40 @@
       "municipality": "Tervuren", 
       "pcode": "3080", 
       "source": "afgeleidVanPerceelGrb", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "11", 
+        "12", 
+        "21", 
+        "22"
+      ], 
+      "hnrlbls": [
+        "4-4F"
+      ], 
+      "housenumber": "4E", 
+      "lat": 50.824320087637, 
+      "lon": 4.512354236077, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "01", 
+        "02"
+      ], 
+      "hnrlbls": [
+        "4-4F"
+      ], 
+      "housenumber": "4F", 
+      "lat": 50.824320087637, 
+      "lon": 4.512354236077, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2801,7 +2861,9 @@
     }, 
     {
       "busnrs": [
-        "3"
+        "01", 
+        "11", 
+        "21"
       ], 
       "hnrlbls": [
         "63"

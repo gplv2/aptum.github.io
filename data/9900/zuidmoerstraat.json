@@ -416,7 +416,7 @@
       "lon": 3.567627509273, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zuidmoerstraat"
     }, 
     {
@@ -905,11 +905,23 @@
         "165A"
       ], 
       "housenumber": "165A", 
-      "lat": 51.182441741034, 
-      "lon": 3.562000936831, 
+      "lat": 51.182411125077, 
+      "lon": 3.562124894674, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Zuidmoerstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "165B"
+      ], 
+      "housenumber": "165B", 
+      "lat": 51.182431110811, 
+      "lon": 3.561997544867, 
+      "municipality": "Eeklo", 
+      "pcode": "9900", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zuidmoerstraat"
     }, 
     {
@@ -1347,11 +1359,11 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.179521034251, 
-      "lon": 3.57181153239, 
+      "lat": 51.179419838564, 
+      "lon": 3.571934677695, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zuidmoerstraat"
     }, 
     {
@@ -1562,18 +1574,6 @@
       "housenumber": "49", 
       "lat": 51.180070601548, 
       "lon": 3.571474792481, 
-      "municipality": "Eeklo", 
-      "pcode": "9900", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Zuidmoerstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "5"
-      ], 
-      "housenumber": "5", 
-      "lat": 51.179788298879, 
-      "lon": 3.573710501026, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1931,8 +1931,8 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.180305690866, 
-      "lon": 3.571491946121, 
+      "lat": 51.180256042536, 
+      "lon": 3.57147434445, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1968,14 +1968,15 @@
     {
       "busnrs": [
         "0001", 
-        "0101"
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 51.180320869433, 
-      "lon": 3.571330078297, 
+      "lat": 51.180262520477, 
+      "lon": 3.571355244225, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1996,14 +1997,14 @@
     {
       "busnrs": [
         "0001", 
-        "0101"
+        "0002"
       ], 
       "hnrlbls": [
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.18033659357, 
-      "lon": 3.571262449012, 
+      "lat": 51.180268509175, 
+      "lon": 3.571243589173, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
       "source": "manueleAanduidingVanGebouw", 

@@ -348,9 +348,9 @@
       "street": "Verschansingstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "31"
@@ -376,6 +376,10 @@
       "street": "Verschansingstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "33-33A"
       ], 
@@ -412,8 +416,10 @@
       "street": "Verschansingstraat"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "35-37"
@@ -827,21 +833,20 @@
       "street": "Verschansingstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "61"
       ], 
       "housenumber": "61", 
-      "lat": 51.208058904878, 
-      "lon": 4.389769740046, 
+      "lat": 51.208130539832, 
+      "lon": 4.389785227502, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Verschansingstraat"
     }, 
     {
@@ -849,8 +854,8 @@
         "61A"
       ], 
       "housenumber": "61A", 
-      "lat": 51.208107296786, 
-      "lon": 4.389583025495, 
+      "lat": 51.208127765472, 
+      "lon": 4.389719546243, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -868,11 +873,23 @@
         "61C"
       ], 
       "housenumber": "61C", 
-      "lat": 51.208067738299, 
-      "lon": 4.389634520872, 
+      "lat": 51.208121484071, 
+      "lon": 4.389662162797, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Verschansingstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "61D"
+      ], 
+      "housenumber": "61D", 
+      "lat": 51.208112422275, 
+      "lon": 4.389571580375, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Verschansingstraat"
     }, 
     {

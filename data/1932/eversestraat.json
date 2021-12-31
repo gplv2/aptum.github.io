@@ -660,15 +660,13 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0", 
-        "3.0"
-      ], 
-      "busnrs": [
-        "1", 
-        "2", 
-        "6"
+        "001", 
+        "002", 
+        "011", 
+        "012", 
+        "021", 
+        "022", 
+        "031"
       ], 
       "hnrlbls": [
         "16"
@@ -743,6 +741,18 @@
     }, 
     {
       "hnrlbls": [
+        "175"
+      ], 
+      "housenumber": "175", 
+      "lat": 50.868730042925, 
+      "lon": 4.429718180691, 
+      "municipality": "Zaventem", 
+      "pcode": "1932", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Eversestraat"
+    }, 
+    {
+      "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
@@ -754,6 +764,10 @@
       "street": "Eversestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "X021"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -1587,11 +1601,11 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 50.868337639942, 
-      "lon": 4.439416303828, 
+      "lat": 50.868157566645, 
+      "lon": 4.43929201351, 
       "municipality": "Zaventem", 
       "pcode": "1932", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Eversestraat"
     }
   ]

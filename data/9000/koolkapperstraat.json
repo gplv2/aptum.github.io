@@ -181,8 +181,13 @@
       "street": "Koolkapperstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003"
+      ], 
       "hnrlbls": [
-        "23-23B"
+        "23"
       ], 
       "housenumber": "23", 
       "lat": 51.051862486925, 
@@ -194,26 +199,14 @@
     }, 
     {
       "hnrlbls": [
-        "23A"
-      ], 
-      "housenumber": "23A", 
-      "lat": 51.051840243722, 
-      "lon": 3.702355798259, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Koolkapperstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "23-23B"
+        "23B"
       ], 
       "housenumber": "23B", 
-      "lat": 51.051862486925, 
-      "lon": 3.702410533769, 
+      "lat": 51.051840402108, 
+      "lon": 3.702367918831, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koolkapperstraat"
     }, 
     {
@@ -446,7 +439,7 @@
       "lon": 3.701802130978, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koolkapperstraat"
     }, 
     {

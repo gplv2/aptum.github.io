@@ -83,8 +83,8 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.266827622948, 
-      "lon": 4.64018238103, 
+      "lat": 51.266602538068, 
+      "lon": 4.640073037368, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
       "source": "manueleAanduidingVanGebouw", 
@@ -143,6 +143,7 @@
     }, 
     {
       "apptnrs": [
+        "b1", 
         "b2", 
         "b3", 
         "b4", 
@@ -185,7 +186,8 @@
       "street": "Zoerselsteenweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "b1", 
         "b10", 
         "b2", 
         "b3", 
@@ -208,11 +210,12 @@
       "street": "Zoerselsteenweg"
     }, 
     {
-      "busnrs": [
-        "4", 
-        "5", 
+      "apptnrs": [
         "b1", 
-        "b3"
+        "b2", 
+        "b3", 
+        "b4", 
+        "b5"
       ], 
       "hnrlbls": [
         "27"
@@ -279,7 +282,7 @@
       "street": "Zoerselsteenweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
         "b2"
       ], 
@@ -291,7 +294,7 @@
       "lon": 4.641045859165, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zoerselsteenweg"
     }, 
     {
@@ -389,25 +392,13 @@
       "street": "Zoerselsteenweg"
     }, 
     {
+      "apptnrs": [
+        "b1"
+      ], 
       "hnrlbls": [
-        "35-35B"
+        "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.266691326978, 
-      "lon": 4.641406151645, 
-      "municipality": "Zoersel", 
-      "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Zoerselsteenweg"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "35-35B"
-      ], 
-      "housenumber": "35B", 
       "lat": 51.266691326978, 
       "lon": 4.641406151645, 
       "municipality": "Zoersel", 
@@ -643,11 +634,11 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 51.266740461185, 
-      "lon": 4.642662385329, 
+      "lat": 51.266770843688, 
+      "lon": 4.642622734066, 
       "municipality": "Zoersel", 
       "pcode": "2980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zoerselsteenweg"
     }, 
     {
@@ -739,7 +730,7 @@
       "street": "Zoerselsteenweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "b1", 
         "b2", 
         "b3", 
@@ -908,11 +899,11 @@
       "street": "Zoerselsteenweg"
     }, 
     {
-      "busnrs": [
-        "4", 
+      "apptnrs": [
         "b1", 
         "b2", 
-        "b3"
+        "b3", 
+        "b4"
       ], 
       "hnrlbls": [
         "7"

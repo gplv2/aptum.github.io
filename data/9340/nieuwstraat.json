@@ -469,6 +469,12 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "01", 
+        "11", 
+        "21", 
+        "31"
+      ], 
       "hnrlbls": [
         "35"
       ], 
@@ -477,7 +483,7 @@
       "lon": 3.979776152475, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -507,7 +513,7 @@
       "lon": 3.979899074854, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -559,15 +565,19 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "01", 
+        "11"
+      ], 
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 50.965259834207, 
-      "lon": 3.980269308583, 
+      "lat": 50.96530333945, 
+      "lon": 3.980268379347, 
       "municipality": "Lede", 
       "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -611,8 +621,8 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 50.965333969214, 
-      "lon": 3.98056109169, 
+      "lat": 50.965320643335, 
+      "lon": 3.980554511159, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 
@@ -1115,6 +1125,25 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "11", 
+        "12", 
+        "21", 
+        "22", 
+        "31"
+      ], 
+      "hnrlbls": [
+        "79"
+      ], 
+      "housenumber": "79", 
+      "lat": 50.965380348916, 
+      "lon": 3.983681692359, 
+      "municipality": "Lede", 
+      "pcode": "9340", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
       "busnrs": [
         "001"
       ], 
@@ -1148,18 +1177,6 @@
       "housenumber": "80", 
       "lat": 50.965155823257, 
       "lon": 3.986090026848, 
-      "municipality": "Lede", 
-      "pcode": "9340", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "81"
-      ], 
-      "housenumber": "81", 
-      "lat": 50.965318478859, 
-      "lon": 3.983701986836, 
       "municipality": "Lede", 
       "pcode": "9340", 
       "source": "afgeleidVanGebouw", 

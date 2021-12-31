@@ -17,11 +17,11 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 51.225110436063, 
-      "lon": 4.506778919292, 
+      "lat": 51.225053522643, 
+      "lon": 4.506793350829, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -58,7 +58,7 @@
     }, 
     {
       "hnrlbls": [
-        "103-105"
+        "101-105"
       ], 
       "housenumber": "105", 
       "lat": 51.223623495804, 
@@ -120,7 +120,7 @@
         "2.0"
       ], 
       "hnrlbls": [
-        "101-109"
+        "109"
       ], 
       "housenumber": "109", 
       "lat": 51.223834379156, 
@@ -1802,30 +1802,6 @@
       "street": "Turnhoutsebaan"
     }, 
     {
-      "hnrlbls": [
-        "232"
-      ], 
-      "housenumber": "232", 
-      "lat": 51.226233275883, 
-      "lon": 4.513575845898, 
-      "municipality": "Wijnegem", 
-      "pcode": "2110", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
-      "hnrlbls": [
-        "234"
-      ], 
-      "housenumber": "234", 
-      "lat": 51.226227232914, 
-      "lon": 4.513665724876, 
-      "municipality": "Wijnegem", 
-      "pcode": "2110", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
       "apptnrs": [
         "0001", 
         "0002", 
@@ -1838,18 +1814,6 @@
       "housenumber": "235", 
       "lat": 51.226444699476, 
       "lon": 4.51616866777, 
-      "municipality": "Wijnegem", 
-      "pcode": "2110", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
-      "hnrlbls": [
-        "236"
-      ], 
-      "housenumber": "236", 
-      "lat": 51.226288107992, 
-      "lon": 4.513719452951, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -1965,8 +1929,8 @@
         "246"
       ], 
       "housenumber": "246", 
-      "lat": 51.226368671107, 
-      "lon": 4.514061832819, 
+      "lat": 51.226473717228, 
+      "lon": 4.514011772917, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -2770,6 +2734,18 @@
       "street": "Turnhoutsebaan"
     }, 
     {
+      "hnrlbls": [
+        "307A"
+      ], 
+      "housenumber": "307A", 
+      "lat": 51.226963465769, 
+      "lon": 4.519678105131, 
+      "municipality": "Wijnegem", 
+      "pcode": "2110", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Turnhoutsebaan"
+    }, 
+    {
       "apptnrs": [
         "1.0", 
         "2.0"
@@ -3142,8 +3118,8 @@
     }, 
     {
       "busnrs": [
-        "03eR", 
-        "9"
+        "2", 
+        "8"
       ], 
       "hnrlbls": [
         "339"
@@ -3176,7 +3152,8 @@
         "4", 
         "5", 
         "6", 
-        "8"
+        "7", 
+        "9"
       ], 
       "hnrlbls": [
         "341"
@@ -3499,8 +3476,8 @@
         "366-368"
       ], 
       "housenumber": "366", 
-      "lat": 51.227278456678, 
-      "lon": 4.519297484488, 
+      "lat": 51.227303881976, 
+      "lon": 4.519306728743, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -3513,7 +3490,10 @@
         "02eR"
       ], 
       "busnrs": [
+        "1", 
+        "2", 
         "3", 
+        "4", 
         "5"
       ], 
       "hnrlbls": [
@@ -3528,27 +3508,12 @@
       "street": "Turnhoutsebaan"
     }, 
     {
-      "busnrs": [
-        "eR"
-      ], 
-      "hnrlbls": [
-        "367_1"
-      ], 
-      "housenumber": "367_1", 
-      "lat": 51.22754455464, 
-      "lon": 4.525058701548, 
-      "municipality": "Wijnegem", 
-      "pcode": "2110", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Turnhoutsebaan"
-    }, 
-    {
       "hnrlbls": [
         "366-368"
       ], 
       "housenumber": "368", 
-      "lat": 51.227278456678, 
-      "lon": 4.519297484488, 
+      "lat": 51.227303881976, 
+      "lon": 4.519306728743, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -4807,11 +4772,11 @@
         "458"
       ], 
       "housenumber": "458", 
-      "lat": 51.228868431471, 
-      "lon": 4.527159845898, 
+      "lat": 51.228528826294, 
+      "lon": 4.526977307583, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -5278,11 +5243,11 @@
         "496"
       ], 
       "housenumber": "496", 
-      "lat": 51.228575312712, 
-      "lon": 4.529618563889, 
+      "lat": 51.22856130633, 
+      "lon": 4.529738766943, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -5517,8 +5482,8 @@
         "507-509"
       ], 
       "housenumber": "507", 
-      "lat": 51.228336092045, 
-      "lon": 4.538234293508, 
+      "lat": 51.22836462465, 
+      "lon": 4.537956818003, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -5529,8 +5494,8 @@
         "507-509"
       ], 
       "housenumber": "509", 
-      "lat": 51.228336092045, 
-      "lon": 4.538234293508, 
+      "lat": 51.22836462465, 
+      "lon": 4.537956818003, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -5582,11 +5547,11 @@
         "3"
       ], 
       "hnrlbls": [
-        "513-525"
+        "513"
       ], 
       "housenumber": "513", 
-      "lat": 51.22792022292, 
-      "lon": 4.539958219446, 
+      "lat": 51.227924552692, 
+      "lon": 4.539700127406, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -5611,11 +5576,11 @@
         "2.0"
       ], 
       "hnrlbls": [
-        "513-525"
+        "515"
       ], 
       "housenumber": "515", 
-      "lat": 51.22792022292, 
-      "lon": 4.539958219446, 
+      "lat": 51.227922899354, 
+      "lon": 4.539786443627, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -5641,11 +5606,11 @@
         "2"
       ], 
       "hnrlbls": [
-        "513-525"
+        "517-517B"
       ], 
       "housenumber": "517", 
-      "lat": 51.22792022292, 
-      "lon": 4.539958219446, 
+      "lat": 51.227921158565, 
+      "lon": 4.539871041663, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -5656,14 +5621,14 @@
         "2"
       ], 
       "hnrlbls": [
-        "517b-525b"
+        "517-517B"
       ], 
-      "housenumber": "517b", 
-      "lat": 51.22791950531, 
-      "lon": 4.539957214717, 
+      "housenumber": "517B", 
+      "lat": 51.227921158565, 
+      "lon": 4.539871041663, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -5687,7 +5652,7 @@
         "glvl"
       ], 
       "hnrlbls": [
-        "513-525"
+        "519"
       ], 
       "housenumber": "519", 
       "lat": 51.22792022292, 
@@ -5722,11 +5687,11 @@
         "2.0"
       ], 
       "hnrlbls": [
-        "513-525"
+        "521"
       ], 
       "housenumber": "521", 
-      "lat": 51.22792022292, 
-      "lon": 4.539958219446, 
+      "lat": 51.227917670977, 
+      "lon": 4.540044246026, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -5754,11 +5719,11 @@
         "glvl"
       ], 
       "hnrlbls": [
-        "513-525"
+        "523"
       ], 
       "housenumber": "523", 
-      "lat": 51.22792022292, 
-      "lon": 4.539958219446, 
+      "lat": 51.227922759057, 
+      "lon": 4.540130300796, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -5784,11 +5749,11 @@
         "glvl"
       ], 
       "hnrlbls": [
-        "513-525"
+        "525-525B"
       ], 
       "housenumber": "525", 
-      "lat": 51.22792022292, 
-      "lon": 4.539958219446, 
+      "lat": 51.227912923934, 
+      "lon": 4.540218018333, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 
@@ -5799,14 +5764,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "517b-525b"
+        "525-525B"
       ], 
-      "housenumber": "525b", 
-      "lat": 51.22791950531, 
-      "lon": 4.539957214717, 
+      "housenumber": "525B", 
+      "lat": 51.227912923934, 
+      "lon": 4.540218018333, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -6661,8 +6626,8 @@
         "594"
       ], 
       "housenumber": "594", 
-      "lat": 51.228893594575, 
-      "lon": 4.541790075826, 
+      "lat": 51.229248011369, 
+      "lon": 4.541725543531, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
       "source": "afgeleidVanGebouw", 

@@ -41,7 +41,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "12"
+        "12-12A"
       ], 
       "housenumber": "12", 
       "lat": 51.443357210607, 
@@ -53,14 +53,14 @@
     }, 
     {
       "hnrlbls": [
-        "12A-14"
+        "12-12A"
       ], 
       "housenumber": "12A", 
-      "lat": 51.44341033186, 
-      "lon": 4.738912608211, 
+      "lat": 51.443357210607, 
+      "lon": 4.738856381188, 
       "municipality": "Hoogstraten", 
       "pcode": "2321", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Meerdorp"
     }, 
     {
@@ -77,14 +77,14 @@
     }, 
     {
       "hnrlbls": [
-        "12A-14"
+        "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.44341033186, 
-      "lon": 4.738912608211, 
+      "lat": 51.443498006659, 
+      "lon": 4.738754098885, 
       "municipality": "Hoogstraten", 
       "pcode": "2321", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Meerdorp"
     }, 
     {
@@ -820,6 +820,10 @@
       "street": "Meerdorp"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "60"
       ], 
@@ -1109,11 +1113,11 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 51.446882965309, 
-      "lon": 4.738166406871, 
+      "lat": 51.446821547886, 
+      "lon": 4.738147794178, 
       "municipality": "Hoogstraten", 
       "pcode": "2321", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Meerdorp"
     }, 
     {
@@ -1235,11 +1239,11 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.443237187087, 
-      "lon": 4.738436473269, 
+      "lat": 51.443216424579, 
+      "lon": 4.738350302988, 
       "municipality": "Hoogstraten", 
       "pcode": "2321", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Meerdorp"
     }, 
     {
@@ -1288,6 +1292,23 @@
       "municipality": "Hoogstraten", 
       "pcode": "2321", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Meerdorp"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
+      "hnrlbls": [
+        "8A"
+      ], 
+      "housenumber": "8A", 
+      "lat": 51.443284871983, 
+      "lon": 4.738362642504, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2321", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Meerdorp"
     }, 
     {

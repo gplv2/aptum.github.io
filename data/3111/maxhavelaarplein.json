@@ -151,20 +151,50 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "2"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
-        "7"
+        "5"
       ], 
-      "housenumber": "7", 
-      "lat": 50.947936268394, 
-      "lon": 4.75073224063, 
+      "housenumber": "5", 
+      "lat": 50.948190946582, 
+      "lon": 4.751363864525, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Max Havelaarplein"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202"
+      ], 
+      "hnrlbls": [
+        "6"
+      ], 
+      "housenumber": "6", 
+      "lat": 50.947927277793, 
+      "lon": 4.751477401125, 
+      "municipality": "Rotselaar", 
+      "pcode": "3111", 
+      "source": "afgeleidVanGebouw", 
       "street": "Max Havelaarplein"
     }, 
     {
@@ -175,14 +205,32 @@
         "2"
       ], 
       "hnrlbls": [
-        "8"
+        "7-8"
       ], 
-      "housenumber": "8", 
-      "lat": 50.947909226758, 
-      "lon": 4.75061675571, 
+      "housenumber": "7", 
+      "lat": 50.947856564183, 
+      "lon": 4.751081367346, 
       "municipality": "Rotselaar", 
       "pcode": "3111", 
-      "source": "afgeleidVanStraat", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Max Havelaarplein"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "101", 
+        "102", 
+        "2"
+      ], 
+      "hnrlbls": [
+        "7-8"
+      ], 
+      "housenumber": "8", 
+      "lat": 50.947856564183, 
+      "lon": 4.751081367346, 
+      "municipality": "Rotselaar", 
+      "pcode": "3111", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Max Havelaarplein"
     }, 
     {

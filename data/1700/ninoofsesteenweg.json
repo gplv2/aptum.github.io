@@ -279,6 +279,13 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
+      "busnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "126"
       ], 
@@ -295,8 +302,8 @@
         "127"
       ], 
       "housenumber": "127", 
-      "lat": 50.844970261901, 
-      "lon": 4.27401191607, 
+      "lat": 50.844943840372, 
+      "lon": 4.274021482138, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
       "source": "afgeleidVanGebouw", 
@@ -859,21 +866,15 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "002", 
-        "101", 
-        "102"
-      ], 
       "hnrlbls": [
         "169"
       ], 
       "housenumber": "169", 
-      "lat": 50.844985356824, 
-      "lon": 4.272116058245, 
+      "lat": 50.844788571823, 
+      "lon": 4.272110780374, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -1213,10 +1214,6 @@
     }, 
     {
       "apptnrs": [
-        "2.0", 
-        "3.0"
-      ], 
-      "busnrs": [
         "101", 
         "201", 
         "301"
@@ -1258,7 +1255,7 @@
       "lon": 4.27003616702, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -2945,6 +2942,18 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
+      "hnrlbls": [
+        "398A"
+      ], 
+      "housenumber": "398A", 
+      "lat": 50.843126856409, 
+      "lon": 4.25808216415, 
+      "municipality": "Dilbeek", 
+      "pcode": "1700", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Ninoofsesteenweg"
+    }, 
+    {
       "apptnrs": [
         "101", 
         "201"
@@ -3254,11 +3263,11 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 50.845018189402, 
-      "lon": 4.279335674445, 
+      "lat": 50.845115892236, 
+      "lon": 4.280634686332, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -3339,15 +3348,11 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "6.0"
-      ], 
       "busnrs": [
         "101", 
         "102", 
-        "202", 
-        "3"
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "65"
@@ -3485,18 +3490,14 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "2.0"
-      ], 
       "busnrs": [
-        "1", 
         "101", 
-        "2", 
+        "102", 
         "201", 
         "202"
       ], 
       "hnrlbls": [
-        "75-79"
+        "75"
       ], 
       "housenumber": "75", 
       "lat": 50.84535928001, 
@@ -3507,18 +3508,15 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "busnrs": [
-        "7"
-      ], 
       "hnrlbls": [
-        "75-79"
+        "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.84535928001, 
-      "lon": 4.276910703546, 
+      "lat": 50.845172974901, 
+      "lon": 4.276625525226, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -3528,18 +3526,6 @@
       "housenumber": "78", 
       "lat": 50.844961481396, 
       "lon": 4.278176021838, 
-      "municipality": "Dilbeek", 
-      "pcode": "1700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "75-79"
-      ], 
-      "housenumber": "79", 
-      "lat": 50.84535928001, 
-      "lon": 4.276910703546, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
       "source": "afgeleidVanGebouw", 
@@ -3715,16 +3701,10 @@
     }, 
     {
       "apptnrs": [
-        "2.0"
-      ], 
-      "busnrs": [
-        "1", 
+        "001", 
         "101", 
-        "2", 
         "201", 
-        "300", 
-        "301", 
-        "4"
+        "301"
       ], 
       "hnrlbls": [
         "87"

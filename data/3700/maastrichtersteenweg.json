@@ -257,26 +257,14 @@
       "street": "Maastrichtersteenweg"
     }, 
     {
-      "hnrlbls": [
-        "120-120B"
-      ], 
-      "housenumber": "120", 
-      "lat": 50.784066848578, 
-      "lon": 5.4805285817, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Maastrichtersteenweg"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "120-120B"
+        "120"
       ], 
-      "housenumber": "120B", 
+      "housenumber": "120", 
       "lat": 50.784066848578, 
       "lon": 5.4805285817, 
       "municipality": "Tongeren", 
@@ -1384,11 +1372,11 @@
         "225"
       ], 
       "housenumber": "225", 
-      "lat": 50.784245930587, 
-      "lon": 5.485751824491, 
+      "lat": 50.784550890095, 
+      "lon": 5.485705173861, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -1408,11 +1396,11 @@
         "229"
       ], 
       "housenumber": "229", 
-      "lat": 50.784627404322, 
-      "lon": 5.485959150518, 
+      "lat": 50.78461136109, 
+      "lon": 5.486029255066, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -1505,11 +1493,11 @@
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 50.784406667102, 
-      "lon": 5.476074065243, 
+      "lat": 50.784390097103, 
+      "lon": 5.476067435042, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2209,6 +2197,25 @@
       "street": "Maastrichtersteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
+      "hnrlbls": [
+        "34"
+      ], 
+      "housenumber": "34", 
+      "lat": 50.78428049528, 
+      "lon": 5.476600086799, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Maastrichtersteenweg"
+    }, 
+    {
       "hnrlbls": [
         "347"
       ], 
@@ -2241,11 +2248,11 @@
         "357"
       ], 
       "housenumber": "357", 
-      "lat": 50.787826307462, 
-      "lon": 5.503287157288, 
+      "lat": 50.787877351457, 
+      "lon": 5.50330810322, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2261,15 +2268,25 @@
       "street": "Maastrichtersteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
+      ], 
       "hnrlbls": [
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 50.784650361153, 
-      "lon": 5.47661064157, 
+      "lat": 50.784255931608, 
+      "lon": 5.476725586946, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2310,18 +2327,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Maastrichtersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "38"
-      ], 
-      "housenumber": "38", 
-      "lat": 50.784334243084, 
-      "lon": 5.476696798198, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelKadaster", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2382,18 +2387,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Maastrichtersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "40"
-      ], 
-      "housenumber": "40", 
-      "lat": 50.7843680252, 
-      "lon": 5.476803676091, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelKadaster", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2478,18 +2471,6 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
-      "street": "Maastrichtersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "42"
-      ], 
-      "housenumber": "42", 
-      "lat": 50.784289337993, 
-      "lon": 5.476843659682, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelKadaster", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2689,11 +2670,11 @@
         "443"
       ], 
       "housenumber": "443", 
-      "lat": 50.78962621153, 
-      "lon": 5.513807854296, 
+      "lat": 50.789618734365, 
+      "lon": 5.513809374319, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2835,25 +2816,14 @@
       "street": "Maastrichtersteenweg"
     }, 
     {
-      "hnrlbls": [
-        "470-470B"
-      ], 
-      "housenumber": "470", 
-      "lat": 50.792715896442, 
-      "lon": 5.526666094523, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Maastrichtersteenweg"
-    }, 
-    {
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [
-        "470-470B"
+        "470"
       ], 
-      "housenumber": "470B", 
+      "housenumber": "470", 
       "lat": 50.792715896442, 
       "lon": 5.526666094523, 
       "municipality": "Tongeren", 
@@ -3551,11 +3521,11 @@
         "99"
       ], 
       "housenumber": "99", 
-      "lat": 50.78346553362, 
-      "lon": 5.477526112948, 
+      "lat": 50.783735874652, 
+      "lon": 5.477669340777, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }
   ]

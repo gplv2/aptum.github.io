@@ -25,12 +25,6 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "100"
       ], 
@@ -55,10 +49,12 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "101", 
-        "201", 
-        "301"
+        "102", 
+        "103", 
+        "203", 
+        "303"
       ], 
       "hnrlbls": [
         "102"
@@ -141,14 +137,28 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "405", 
+        "406", 
+        "407", 
+        "408", 
+        "409", 
+        "501", 
+        "502", 
+        "503", 
+        "504", 
+        "505", 
+        "506"
       ], 
       "hnrlbls": [
-        "108-114"
+        "108"
       ], 
       "housenumber": "108", 
       "lat": 51.205879256731, 
@@ -183,24 +193,6 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "3", 
-        "4", 
-        "5"
-      ], 
-      "hnrlbls": [
-        "108-114"
-      ], 
-      "housenumber": "110", 
-      "lat": 51.205879256731, 
-      "lon": 4.397450621849, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Paleisstraat"
-    }, 
-    {
       "hnrlbls": [
         "107-121"
       ], 
@@ -214,35 +206,11 @@
     }, 
     {
       "hnrlbls": [
-        "108-114"
-      ], 
-      "housenumber": "112", 
-      "lat": 51.205879256731, 
-      "lon": 4.397450621849, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Paleisstraat"
-    }, 
-    {
-      "hnrlbls": [
         "107-121"
       ], 
       "housenumber": "113", 
       "lat": 51.205263150117, 
       "lon": 4.397606625337, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Paleisstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "108-114"
-      ], 
-      "housenumber": "114", 
-      "lat": 51.205879256731, 
-      "lon": 4.397450621849, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
@@ -1742,11 +1710,10 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "8"
@@ -1906,6 +1873,11 @@
       "street": "Paleisstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "90"
       ], 
@@ -1986,11 +1958,14 @@
       "street": "Paleisstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "101", 
         "201", 
+        "202", 
         "301", 
-        "401"
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "98"

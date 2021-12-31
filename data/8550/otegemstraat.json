@@ -440,7 +440,8 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "101"
       ], 
       "hnrlbls": [
         "133"
@@ -697,8 +698,8 @@
         "147"
       ], 
       "housenumber": "147", 
-      "lat": 50.814897834282, 
-      "lon": 3.343882663269, 
+      "lat": 50.814897759274, 
+      "lon": 3.343884367833, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -1081,6 +1082,10 @@
       "street": "Otegemstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "101"
+      ], 
       "hnrlbls": [
         "171"
       ], 
@@ -1097,8 +1102,8 @@
         "171A"
       ], 
       "housenumber": "171A", 
-      "lat": 50.815174596147, 
-      "lon": 3.345122054055, 
+      "lat": 50.815472888323, 
+      "lon": 3.344904542905, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2086,15 +2091,16 @@
     }, 
     {
       "busnrs": [
+        "101", 
         "103", 
         "1B", 
-        "1C", 
         "201", 
         "202", 
         "203", 
         "301", 
         "302", 
         "303", 
+        "3B", 
         "401"
       ], 
       "hnrlbls": [
@@ -2305,8 +2311,8 @@
         "255"
       ], 
       "housenumber": "255", 
-      "lat": 50.816357647026, 
-      "lon": 3.349136650359, 
+      "lat": 50.816345689696, 
+      "lon": 3.349146985359, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -2389,8 +2395,8 @@
         "263"
       ], 
       "housenumber": "263", 
-      "lat": 50.816442411592, 
-      "lon": 3.349538279563, 
+      "lat": 50.81641857935, 
+      "lon": 3.349558096113, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -2719,18 +2725,6 @@
     }, 
     {
       "hnrlbls": [
-        "289"
-      ], 
-      "housenumber": "289", 
-      "lat": 50.817236745436, 
-      "lon": 3.353085910044, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Otegemstraat"
-    }, 
-    {
-      "hnrlbls": [
         "29"
       ], 
       "housenumber": "29", 
@@ -2938,8 +2932,8 @@
         "303"
       ], 
       "housenumber": "303", 
-      "lat": 50.816865367429, 
-      "lon": 3.354563044046, 
+      "lat": 50.816851230869, 
+      "lon": 3.354550150422, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -4056,8 +4050,8 @@
         "385"
       ], 
       "housenumber": "385", 
-      "lat": 50.815164658632, 
-      "lon": 3.361920183051, 
+      "lat": 50.815130423313, 
+      "lon": 3.36185946785, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -4111,8 +4105,8 @@
         "391"
       ], 
       "housenumber": "391", 
-      "lat": 50.815113078813, 
-      "lon": 3.362750756358, 
+      "lat": 50.815093889278, 
+      "lon": 3.362767060517, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -5398,6 +5392,7 @@
         "208", 
         "209", 
         "211", 
+        "212", 
         "213", 
         "214", 
         "3", 
@@ -5422,12 +5417,12 @@
       "busnrs": [
         "101", 
         "102", 
+        "201", 
         "202", 
         "203", 
+        "204", 
         "301", 
-        "302", 
-        "6", 
-        "B000"
+        "302"
       ], 
       "hnrlbls": [
         "78"

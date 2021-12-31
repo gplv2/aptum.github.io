@@ -49,15 +49,15 @@
       "street": "Waterhoenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "12"
@@ -127,31 +127,19 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.219774995478, 
-      "lon": 4.381540248041, 
+      "lat": 51.219746223201, 
+      "lon": 4.381622682175, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Waterhoenlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "16A"
-      ], 
-      "housenumber": "16A", 
-      "lat": 51.219766196292, 
-      "lon": 4.381457230491, 
-      "municipality": "Antwerpen", 
-      "pcode": "2050", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {

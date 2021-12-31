@@ -98,9 +98,15 @@
       "street": "Tolpoortstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402"
       ], 
       "hnrlbls": [
         "104"
@@ -111,6 +117,18 @@
       "municipality": "Deinze", 
       "pcode": "9800", 
       "source": "afgeleidVanGebouw", 
+      "street": "Tolpoortstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "106"
+      ], 
+      "housenumber": "106", 
+      "lat": 50.979408758428, 
+      "lon": 3.530939289928, 
+      "municipality": "Deinze", 
+      "pcode": "9800", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Tolpoortstraat"
     }, 
     {
@@ -1333,6 +1351,7 @@
       "busnrs": [
         "1", 
         "10", 
+        "2", 
         "3", 
         "4", 
         "5", 

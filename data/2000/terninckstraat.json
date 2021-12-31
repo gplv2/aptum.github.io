@@ -35,7 +35,7 @@
     }, 
     {
       "hnrlbls": [
-        "11"
+        "9-11"
       ], 
       "housenumber": "11", 
       "lat": 51.211687680779, 
@@ -159,10 +159,11 @@
       "street": "Terninckstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "19"
@@ -172,7 +173,7 @@
       "lon": 4.402538088403, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Terninckstraat"
     }, 
     {
@@ -364,14 +365,14 @@
         "301"
       ], 
       "hnrlbls": [
-        "9"
+        "9-11"
       ], 
       "housenumber": "9", 
-      "lat": 51.211705320466, 
-      "lon": 4.401707505099, 
+      "lat": 51.211687680779, 
+      "lon": 4.401786056765, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Terninckstraat"
     }
   ]

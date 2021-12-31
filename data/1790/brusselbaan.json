@@ -133,6 +133,10 @@
       "street": "Brusselbaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "111"
       ], 
@@ -157,6 +161,11 @@
       "street": "Brusselbaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -491,8 +500,8 @@
         "143"
       ], 
       "housenumber": "143", 
-      "lat": 50.913204769802, 
-      "lon": 4.107799738172, 
+      "lat": 50.913190755025, 
+      "lon": 4.107803655152, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1473,14 +1482,14 @@
     }, 
     {
       "hnrlbls": [
-        "232-234A"
+        "1A-234A"
       ], 
       "housenumber": "232", 
-      "lat": 50.911699892644, 
-      "lon": 4.121011634654, 
+      "lat": 50.911580426669, 
+      "lon": 4.121312427302, 
       "municipality": "Affligem", 
       "pcode": "1790", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselbaan"
     }, 
     {
@@ -2298,8 +2307,8 @@
         "317"
       ], 
       "housenumber": "317", 
-      "lat": 50.912540007735, 
-      "lon": 4.126309031836, 
+      "lat": 50.912578591417, 
+      "lon": 4.126318360081, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -2629,8 +2638,8 @@
         "366"
       ], 
       "housenumber": "366", 
-      "lat": 50.91270071062, 
-      "lon": 4.137334331622, 
+      "lat": 50.912679062333, 
+      "lon": 4.137342543065, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -2641,8 +2650,8 @@
         "368"
       ], 
       "housenumber": "368", 
-      "lat": 50.912693543821, 
-      "lon": 4.137438452609, 
+      "lat": 50.912665354557, 
+      "lon": 4.13745750285, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 

@@ -3,11 +3,10 @@
     {
       "busnrs": [
         "0101", 
-        "0102", 
+        "0201", 
         "0301", 
-        "1", 
-        "1R", 
-        "3"
+        "0401", 
+        "0501"
       ], 
       "hnrlbls": [
         "1"
@@ -65,6 +64,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -267,8 +267,8 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "0201"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "130"
@@ -290,8 +290,8 @@
         "132"
       ], 
       "housenumber": "132", 
-      "lat": 51.226753781131, 
-      "lon": 2.910636544733, 
+      "lat": 51.226759060207, 
+      "lon": 2.91062721627, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -497,7 +497,10 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "21A"
@@ -576,6 +579,11 @@
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101"
+      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -816,18 +824,15 @@
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
-      "busnrs": [
-        "0301"
-      ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.227080441411, 
-      "lon": 2.912048961862, 
+      "lat": 51.227016706812, 
+      "lon": 2.912071283994, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
@@ -853,7 +858,7 @@
     }, 
     {
       "busnrs": [
-        "-101", 
+        "0001", 
         "0101", 
         "0201", 
         "0301"
@@ -883,6 +888,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -901,11 +907,11 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.227290034661, 
-      "lon": 2.91507739985, 
+      "lat": 51.227417387547, 
+      "lon": 2.915081734786, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
@@ -915,18 +921,6 @@
       "housenumber": "51", 
       "lat": 51.226993998136, 
       "lon": 2.911855220174, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Euphrosina Beernaertstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "52"
-      ], 
-      "housenumber": "52", 
-      "lat": 51.227419514781, 
-      "lon": 2.915064630032, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -951,20 +945,20 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
         "0401", 
         "0501", 
-        "0601", 
-        "0701"
+        "0601"
       ], 
       "hnrlbls": [
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.227332135106, 
-      "lon": 2.914889380908, 
+      "lat": 51.227383026365, 
+      "lon": 2.914868035592, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1063,11 +1057,11 @@
         "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.226901054755, 
-      "lon": 2.910922306958, 
+      "lat": 51.226973744202, 
+      "lon": 2.910911730426, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
@@ -1096,13 +1090,13 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0101", 
         "0201", 
-        "1", 
-        "2", 
-        "3", 
-        "5", 
-        "6", 
-        "7"
+        "0301", 
+        "0401", 
+        "0501", 
+        "0601"
       ], 
       "hnrlbls": [
         "64"
@@ -1346,10 +1340,6 @@
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "80"
       ], 
@@ -1381,7 +1371,7 @@
         "0401", 
         "0501", 
         "0601", 
-        "0602"
+        "0701"
       ], 
       "hnrlbls": [
         "82"
@@ -1419,18 +1409,15 @@
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 51.227017615397, 
-      "lon": 2.913131067364, 
+      "lat": 51.227049103958, 
+      "lon": 2.913118343883, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Euphrosina Beernaertstraat"
     }, 
     {
@@ -1448,6 +1435,7 @@
     {
       "busnrs": [
         "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -1456,8 +1444,7 @@
         "0302", 
         "0401", 
         "0402", 
-        "0501", 
-        "0502"
+        "0501"
       ], 
       "hnrlbls": [
         "87"

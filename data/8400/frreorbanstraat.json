@@ -5,10 +5,7 @@
         "0101", 
         "0201", 
         "0301", 
-        "0401", 
-        "1", 
-        "3", 
-        "4"
+        "0401"
       ], 
       "hnrlbls": [
         "1"
@@ -63,9 +60,9 @@
     }, 
     {
       "busnrs": [
-        "-101", 
-        "0101", 
-        "1"
+        "0001", 
+        "0002", 
+        "0101"
       ], 
       "hnrlbls": [
         "104"
@@ -226,6 +223,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -438,18 +436,18 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "135A"
       ], 
       "housenumber": "135A", 
-      "lat": 51.218310081668, 
-      "lon": 2.914520805986, 
+      "lat": 51.218316629489, 
+      "lon": 2.914526900559, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
@@ -501,6 +499,10 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0201"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -577,8 +579,8 @@
         "147"
       ], 
       "housenumber": "147", 
-      "lat": 51.217866720848, 
-      "lon": 2.915744968682, 
+      "lat": 51.21785649234, 
+      "lon": 2.915790522957, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -661,18 +663,15 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 51.21849973143, 
-      "lon": 2.914736780554, 
+      "lat": 51.218460518454, 
+      "lon": 2.914706222937, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
@@ -758,11 +757,11 @@
         "163"
       ], 
       "housenumber": "163", 
-      "lat": 51.217390128457, 
-      "lon": 2.91735363911, 
+      "lat": 51.217354064375, 
+      "lon": 2.917337869587, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
@@ -908,19 +907,15 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "173"
       ], 
       "housenumber": "173", 
-      "lat": 51.217303647758, 
-      "lon": 2.917691012431, 
+      "lat": 51.217268235941, 
+      "lon": 2.917669782726, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
@@ -1014,9 +1009,9 @@
     }, 
     {
       "busnrs": [
-        "0301", 
-        "1", 
-        "3"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "185"
@@ -1162,15 +1157,15 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0003"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.221302868886, 
-      "lon": 2.909300167031, 
+      "lat": 51.22127746927, 
+      "lon": 2.909267175626, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1291,22 +1286,6 @@
       "housenumber": "212", 
       "lat": 51.217036652384, 
       "lon": 2.921543991933, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Fr\u00e8re-Orbanstraat"
-    }, 
-    {
-      "busnrs": [
-        "0101", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "213"
-      ], 
-      "housenumber": "213", 
-      "lat": 51.216974740033, 
-      "lon": 2.919204584348, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -1434,8 +1413,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -1454,17 +1433,18 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "235"
       ], 
       "housenumber": "235", 
-      "lat": 51.216830267989, 
-      "lon": 2.920452023849, 
+      "lat": 51.216860744645, 
+      "lon": 2.920459380204, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
@@ -1528,9 +1508,6 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
-      "busnrs": [
-        "0301"
-      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -1840,10 +1817,9 @@
     }, 
     {
       "busnrs": [
-        "0201", 
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "3"
@@ -1972,12 +1948,6 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202"
-      ], 
       "hnrlbls": [
         "32"
       ], 
@@ -2101,9 +2071,9 @@
     }, 
     {
       "busnrs": [
-        "-101", 
+        "0001", 
         "0101", 
-        "3"
+        "0201"
       ], 
       "hnrlbls": [
         "35"
@@ -2241,8 +2211,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0201", 
         "0301"
@@ -2260,8 +2230,8 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201"
@@ -2303,7 +2273,6 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
         "0201"
       ], 
@@ -2332,6 +2301,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -2364,7 +2334,7 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "0001", 
         "0101"
       ], 
@@ -2393,9 +2363,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "1"
+        "0201"
       ], 
       "hnrlbls": [
         "52"
@@ -2485,18 +2455,15 @@
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.220445356552, 
-      "lon": 2.910886571798, 
+      "lat": 51.220403453486, 
+      "lon": 2.910842070625, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {
@@ -2611,7 +2578,8 @@
     {
       "busnrs": [
         "0001", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "64"
@@ -2686,7 +2654,7 @@
     }, 
     {
       "busnrs": [
-        "-101", 
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -2715,8 +2683,8 @@
     }, 
     {
       "busnrs": [
-        "0201", 
-        "2"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "72"
@@ -2732,10 +2700,10 @@
     {
       "busnrs": [
         "0001", 
+        "0002", 
         "0101", 
         "0102", 
-        "0201", 
-        "0202"
+        "0201"
       ], 
       "hnrlbls": [
         "8"
@@ -2831,19 +2799,20 @@
     }, 
     {
       "busnrs": [
-        "0301", 
-        "3", 
-        "4"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.219157659118, 
-      "lon": 2.912503240079, 
+      "lat": 51.219200296341, 
+      "lon": 2.912563608835, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fr\u00e8re-Orbanstraat"
     }, 
     {

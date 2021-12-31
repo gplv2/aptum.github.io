@@ -189,11 +189,11 @@
         "113"
       ], 
       "housenumber": "113", 
-      "lat": 50.945035812446, 
-      "lon": 5.261002292721, 
+      "lat": 50.945314408941, 
+      "lon": 5.261061528815, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diestersteenweg"
     }, 
     {
@@ -1184,11 +1184,11 @@
         "174"
       ], 
       "housenumber": "174", 
-      "lat": 50.946477818814, 
-      "lon": 5.257251815036, 
+      "lat": 50.946419094649, 
+      "lon": 5.257147530373, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diestersteenweg"
     }, 
     {
@@ -1479,11 +1479,11 @@
         "193"
       ], 
       "housenumber": "193", 
-      "lat": 50.94718106377, 
-      "lon": 5.253732074388, 
+      "lat": 50.94723061369, 
+      "lon": 5.253718067701, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diestersteenweg"
     }, 
     {
@@ -1701,7 +1701,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-208"
+        "208"
       ], 
       "housenumber": "208", 
       "lat": 50.947539860173, 
@@ -1824,6 +1824,10 @@
       "street": "Diestersteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "215"
       ], 
@@ -2163,30 +2167,6 @@
       "housenumber": "24", 
       "lat": 50.944101103455, 
       "lon": 5.2769203812, 
-      "municipality": "Hasselt", 
-      "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Diestersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "240"
-      ], 
-      "housenumber": "240", 
-      "lat": 50.947905613177, 
-      "lon": 5.248483852325, 
-      "municipality": "Hasselt", 
-      "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Diestersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "240A"
-      ], 
-      "housenumber": "240A", 
-      "lat": 50.947906767397, 
-      "lon": 5.248329752576, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
       "source": "afgeleidVanGebouw", 
@@ -2585,11 +2565,11 @@
         "274A"
       ], 
       "housenumber": "274A", 
-      "lat": 50.9479234701, 
-      "lon": 5.243505624815, 
+      "lat": 50.94791025239, 
+      "lon": 5.243518043664, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diestersteenweg"
     }, 
     {
@@ -2931,6 +2911,9 @@
         "1.01", 
         "1.02"
       ], 
+      "busnrs": [
+        "2.01"
+      ], 
       "hnrlbls": [
         "31"
       ], 
@@ -3236,6 +3219,14 @@
       "street": "Diestersteenweg"
     }, 
     {
+      "busnrs": [
+        "0.01", 
+        "0.02", 
+        "1.01", 
+        "1.02", 
+        "2.01", 
+        "2.02"
+      ], 
       "hnrlbls": [
         "33"
       ], 
@@ -4390,8 +4381,8 @@
         "418"
       ], 
       "housenumber": "418", 
-      "lat": 50.948150178084, 
-      "lon": 5.220862060519, 
+      "lat": 50.948133395248, 
+      "lon": 5.220882959529, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
       "source": "afgeleidVanPerceelKadaster", 
@@ -4469,11 +4460,11 @@
         "424"
       ], 
       "housenumber": "424", 
-      "lat": 50.94810022285, 
-      "lon": 5.220126834324, 
+      "lat": 50.948067284577, 
+      "lon": 5.220168928825, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diestersteenweg"
     }, 
     {
@@ -4553,8 +4544,8 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 50.944462664298, 
-      "lon": 5.275235014055, 
+      "lat": 50.944458343945, 
+      "lon": 5.275258979177, 
       "municipality": "Hasselt", 
       "pcode": "3510", 
       "source": "afgeleidVanPerceelGrb", 

@@ -413,11 +413,11 @@
         "472"
       ], 
       "housenumber": "472", 
-      "lat": 50.871516537285, 
-      "lon": 4.473888074538, 
+      "lat": 50.871536250746, 
+      "lon": 4.474157338849, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -541,9 +541,6 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "496"
       ], 
@@ -710,11 +707,23 @@
         "518"
       ], 
       "housenumber": "518", 
-      "lat": 50.871974085156, 
-      "lon": 4.484080488771, 
+      "lat": 50.872338203456, 
+      "lon": 4.483579024844, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "518A"
+      ], 
+      "housenumber": "518A", 
+      "lat": 50.872437547625, 
+      "lon": 4.48411487793, 
+      "municipality": "Zaventem", 
+      "pcode": "1930", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1672,8 +1681,8 @@
         "623"
       ], 
       "housenumber": "623", 
-      "lat": 50.877671044366, 
-      "lon": 4.501676850137, 
+      "lat": 50.877884865451, 
+      "lon": 4.501552136828, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
@@ -1713,8 +1722,8 @@
         "630"
       ], 
       "housenumber": "630", 
-      "lat": 50.877705374137, 
-      "lon": 4.506189072169, 
+      "lat": 50.877697454085, 
+      "lon": 4.50619700577, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
@@ -1737,11 +1746,11 @@
         "633C"
       ], 
       "housenumber": "633C", 
-      "lat": 50.878331145599, 
-      "lon": 4.502223071341, 
+      "lat": 50.87826483326, 
+      "lon": 4.502197021762, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1758,7 +1767,8 @@
     }, 
     {
       "apptnrs": [
-        "2.0"
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "636"
@@ -1772,6 +1782,12 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "011", 
+        "012", 
+        "021", 
+        "022"
+      ], 
       "hnrlbls": [
         "638"
       ], 
@@ -2014,9 +2030,9 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "657"
@@ -2042,6 +2058,10 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "659"
       ], 
@@ -2221,22 +2241,34 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "011", 
+        "012", 
+        "021", 
+        "022"
       ], 
       "hnrlbls": [
         "685"
       ], 
       "housenumber": "685", 
-      "lat": 50.878795048828, 
-      "lon": 4.508933772483, 
+      "lat": 50.878712431676, 
+      "lon": 4.50893721908, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "686"
+      ], 
+      "housenumber": "686", 
+      "lat": 50.879091021444, 
+      "lon": 4.511939043094, 
+      "municipality": "Zaventem", 
+      "pcode": "1930", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2273,6 +2305,18 @@
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "692"
+      ], 
+      "housenumber": "692", 
+      "lat": 50.879370721687, 
+      "lon": 4.513003603252, 
+      "municipality": "Zaventem", 
+      "pcode": "1930", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2516,6 +2560,18 @@
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "739"
+      ], 
+      "housenumber": "739", 
+      "lat": 50.880324997667, 
+      "lon": 4.514270769256, 
+      "municipality": "Zaventem", 
+      "pcode": "1930", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {

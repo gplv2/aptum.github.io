@@ -13,12 +13,37 @@
       "street": "Brusselsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0206", 
+        "0207", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0305", 
+        "0306", 
+        "0307", 
+        "0401", 
+        "0402", 
+        "0403", 
+        "0404", 
+        "0405"
+      ], 
       "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.041148838014, 
-      "lon": 3.741305911243, 
+      "lat": 51.041238778848, 
+      "lon": 3.740943387664, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanPerceel", 
@@ -215,6 +240,18 @@
       "housenumber": "11B", 
       "lat": 51.041308840194, 
       "lon": 3.741845320909, 
+      "municipality": "Gent", 
+      "pcode": "9050", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "12"
+      ], 
+      "housenumber": "12", 
+      "lat": 51.041171702395, 
+      "lon": 3.741210498694, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanPerceel", 
@@ -764,18 +801,6 @@
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Brusselsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "2"
-      ], 
-      "housenumber": "2", 
-      "lat": 51.041284100097, 
-      "lon": 3.740709933192, 
-      "municipality": "Gent", 
-      "pcode": "9050", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3221,11 +3246,11 @@
         "372"
       ], 
       "housenumber": "372", 
-      "lat": 51.03966233578, 
-      "lon": 3.744551484871, 
+      "lat": 51.039682595872, 
+      "lon": 3.744523981522, 
       "municipality": "Gent", 
       "pcode": "9050", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3621,8 +3646,8 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.0409436079, 
-      "lon": 3.740832273871, 
+      "lat": 51.041164410513, 
+      "lon": 3.7406345396, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanPerceel", 
@@ -3714,11 +3739,11 @@
     }, 
     {
       "hnrlbls": [
-        "406"
+        "406-408"
       ], 
       "housenumber": "406", 
-      "lat": 51.039224700874, 
-      "lon": 3.745411239509, 
+      "lat": 51.039190821128, 
+      "lon": 3.745481127688, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3738,7 +3763,7 @@
     }, 
     {
       "hnrlbls": [
-        "408"
+        "406-408"
       ], 
       "housenumber": "408", 
       "lat": 51.039190821128, 
@@ -3918,7 +3943,7 @@
     }, 
     {
       "hnrlbls": [
-        "418-420"
+        "418"
       ], 
       "housenumber": "418", 
       "lat": 51.038956219708, 
@@ -3942,14 +3967,14 @@
     }, 
     {
       "hnrlbls": [
-        "418-420"
+        "420"
       ], 
       "housenumber": "420", 
-      "lat": 51.038956219708, 
-      "lon": 3.745995117291, 
+      "lat": 51.038938704395, 
+      "lon": 3.745963696964, 
       "municipality": "Gent", 
       "pcode": "9050", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -5765,7 +5790,7 @@
       "lon": 3.75963787428, 
       "municipality": "Gent", 
       "pcode": "9050", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -5777,7 +5802,7 @@
       "lon": 3.75963787428, 
       "municipality": "Gent", 
       "pcode": "9050", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -6118,11 +6143,11 @@
     }, 
     {
       "hnrlbls": [
-        "6-8"
+        "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.041210169535, 
-      "lon": 3.741040303321, 
+      "lat": 51.041229436435, 
+      "lon": 3.740691416354, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanPerceel", 
@@ -6896,8 +6921,26 @@
         "670"
       ], 
       "housenumber": "670", 
-      "lat": 51.029324311643, 
-      "lon": 3.76481878156, 
+      "lat": 51.029372650193, 
+      "lon": 3.765042250539, 
+      "municipality": "Gent", 
+      "pcode": "9050", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "670A"
+      ], 
+      "housenumber": "670A", 
+      "lat": 51.029339521788, 
+      "lon": 3.765085585323, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanPerceel", 
@@ -7880,14 +7923,14 @@
     }, 
     {
       "hnrlbls": [
-        "737-747"
+        "741"
       ], 
       "housenumber": "741", 
-      "lat": 51.028273979673, 
-      "lon": 3.768545848061, 
+      "lat": 51.02847508722, 
+      "lon": 3.768354965573, 
       "municipality": "Gent", 
       "pcode": "9050", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -8219,31 +8262,12 @@
       "street": "Brusselsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0203", 
-        "0204", 
-        "0205", 
-        "0206", 
-        "0301", 
-        "0302", 
-        "0303", 
-        "0304", 
-        "0305", 
-        "0306", 
-        "0402", 
-        "0403", 
-        "0404"
-      ], 
       "hnrlbls": [
-        "6-8"
+        "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.041210169535, 
-      "lon": 3.741040303321, 
+      "lat": 51.041292797285, 
+      "lon": 3.74073947508, 
       "municipality": "Gent", 
       "pcode": "9050", 
       "source": "manueleAanduidingVanPerceel", 

@@ -805,11 +805,11 @@
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.088684703931, 
-      "lon": 4.138256724376, 
+      "lat": 51.088637586579, 
+      "lon": 4.138156474958, 
       "municipality": "Hamme", 
       "pcode": "9220", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Loystraat"
     }, 
     {
@@ -822,11 +822,11 @@
         "1A"
       ], 
       "housenumber": "1A", 
-      "lat": 51.087991314917, 
-      "lon": 4.137342684773, 
+      "lat": 51.087969111535, 
+      "lon": 4.137388181379, 
       "municipality": "Hamme", 
       "pcode": "9220", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Loystraat"
     }, 
     {
@@ -846,11 +846,11 @@
         "1B"
       ], 
       "housenumber": "1B", 
-      "lat": 51.0881059583, 
-      "lon": 4.13749854797, 
+      "lat": 51.088083945239, 
+      "lon": 4.1375494673, 
       "municipality": "Hamme", 
       "pcode": "9220", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Loystraat"
     }, 
     {
@@ -868,11 +868,11 @@
         "1C"
       ], 
       "housenumber": "1C", 
-      "lat": 51.088145814919, 
-      "lon": 4.137470947848, 
+      "lat": 51.088210143627, 
+      "lon": 4.137730679858, 
       "municipality": "Hamme", 
       "pcode": "9220", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Loystraat"
     }, 
     {
@@ -904,8 +904,8 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.088718073145, 
-      "lon": 4.138313366488, 
+      "lat": 51.088719746301, 
+      "lon": 4.138203314291, 
       "municipality": "Hamme", 
       "pcode": "9220", 
       "source": "afgeleidVanGebouw", 
@@ -1168,11 +1168,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.088563661319, 
-      "lon": 4.138783844334, 
+      "lat": 51.088551858253, 
+      "lon": 4.138769629367, 
       "municipality": "Hamme", 
       "pcode": "9220", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Loystraat"
     }, 
     {
@@ -1296,12 +1296,111 @@
       "street": "Loystraat"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "13", 
+        "2", 
+        "21", 
+        "22"
+      ], 
       "hnrlbls": [
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.089280312636, 
-      "lon": 4.139926171789, 
+      "lat": 51.089196665966, 
+      "lon": 4.139575320503, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "apptnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "2"
+      ], 
+      "hnrlbls": [
+        "52A"
+      ], 
+      "housenumber": "52A", 
+      "lat": 51.089308493843, 
+      "lon": 4.13971779024, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "hnrlbls": [
+        "52B"
+      ], 
+      "housenumber": "52B", 
+      "lat": 51.088907314496, 
+      "lon": 4.139853914907, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "hnrlbls": [
+        "52C"
+      ], 
+      "housenumber": "52C", 
+      "lat": 51.088854408556, 
+      "lon": 4.139920256759, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "hnrlbls": [
+        "52D"
+      ], 
+      "housenumber": "52D", 
+      "lat": 51.088801502576, 
+      "lon": 4.13998659846, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "hnrlbls": [
+        "52E"
+      ], 
+      "housenumber": "52E", 
+      "lat": 51.088951931682, 
+      "lon": 4.140289022423, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "hnrlbls": [
+        "52F"
+      ], 
+      "housenumber": "52F", 
+      "lat": 51.089004837829, 
+      "lon": 4.14022268085, 
+      "municipality": "Hamme", 
+      "pcode": "9220", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Loystraat"
+    }, 
+    {
+      "hnrlbls": [
+        "52G"
+      ], 
+      "housenumber": "52G", 
+      "lat": 51.089057743937, 
+      "lon": 4.140156339127, 
       "municipality": "Hamme", 
       "pcode": "9220", 
       "source": "afgeleidVanGebouw", 

@@ -23,11 +23,11 @@
         "101"
       ], 
       "housenumber": "101", 
-      "lat": 51.40367763182, 
-      "lon": 4.768949374066, 
+      "lat": 51.403688296235, 
+      "lon": 4.768905350772, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -335,8 +335,10 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3", 
+        "4", 
         "5"
       ], 
       "hnrlbls": [
@@ -351,6 +353,11 @@
       "street": "Gelmelstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -360,6 +367,18 @@
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
+      "street": "Gelmelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "17A"
+      ], 
+      "housenumber": "17A", 
+      "lat": 51.401962732633, 
+      "lon": 4.763219331937, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -1162,11 +1181,11 @@
         "68-68A"
       ], 
       "housenumber": "68", 
-      "lat": 51.403066322099, 
-      "lon": 4.772382031341, 
+      "lat": 51.403032521514, 
+      "lon": 4.772383892515, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -1174,11 +1193,11 @@
         "68-68A"
       ], 
       "housenumber": "68A", 
-      "lat": 51.403066322099, 
-      "lon": 4.772382031341, 
+      "lat": 51.403032521514, 
+      "lon": 4.772383892515, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Gelmelstraat"
     }, 
     {

@@ -909,6 +909,10 @@
       "street": "Kortrijksesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "189"
       ], 
@@ -942,18 +946,6 @@
       "municipality": "Sint-Martens-Latem", 
       "pcode": "9830", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kortrijksesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "191"
-      ], 
-      "housenumber": "191", 
-      "lat": 51.008116578649, 
-      "lon": 3.632085632264, 
-      "municipality": "Sint-Martens-Latem", 
-      "pcode": "9830", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -1270,11 +1262,11 @@
         "218"
       ], 
       "housenumber": "218", 
-      "lat": 51.004274503004, 
-      "lon": 3.621248558951, 
+      "lat": 51.00412782656, 
+      "lon": 3.62108377085, 
       "municipality": "Sint-Martens-Latem", 
       "pcode": "9830", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -2615,8 +2607,8 @@
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.011907686837, 
-      "lon": 3.641484144369, 
+      "lat": 51.011931297527, 
+      "lon": 3.641435327757, 
       "municipality": "Sint-Martens-Latem", 
       "pcode": "9830", 
       "source": "afgeleidVanGebouw", 

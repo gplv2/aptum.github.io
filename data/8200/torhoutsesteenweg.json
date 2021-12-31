@@ -458,11 +458,11 @@
         "128"
       ], 
       "housenumber": "128", 
-      "lat": 51.199230815804, 
-      "lon": 3.202808988747, 
+      "lat": 51.199297474989, 
+      "lon": 3.202768118507, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Torhoutse Steenweg"
     }, 
     {
@@ -548,11 +548,11 @@
         "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.198947660957, 
-      "lon": 3.202601008179, 
+      "lat": 51.198987298619, 
+      "lon": 3.202490988433, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Torhoutse Steenweg"
     }, 
     {
@@ -1587,14 +1587,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "205"
+        "205-207"
       ], 
       "housenumber": "205", 
-      "lat": 51.196523489204, 
-      "lon": 3.200829774555, 
+      "lat": 51.196443801325, 
+      "lon": 3.200771104462, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutse Steenweg"
     }, 
     {
@@ -1619,14 +1619,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "207"
+        "205-207"
       ], 
       "housenumber": "207", 
-      "lat": 51.196439575588, 
-      "lon": 3.200743739715, 
+      "lat": 51.196443801325, 
+      "lon": 3.200771104462, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutse Steenweg"
     }, 
     {
@@ -2020,12 +2020,18 @@
       "street": "Torhoutse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "238"
       ], 
       "housenumber": "238", 
-      "lat": 51.194721528531, 
-      "lon": 3.198375423811, 
+      "lat": 51.194705318639, 
+      "lon": 3.198354369713, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3435,12 +3441,19 @@
       "street": "Torhoutse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0203"
+      ], 
       "hnrlbls": [
-        "362"
+        "362-364"
       ], 
       "housenumber": "362", 
-      "lat": 51.188473744736, 
-      "lon": 3.192424054413, 
+      "lat": 51.188310243206, 
+      "lon": 3.192299571538, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3448,11 +3461,11 @@
     }, 
     {
       "hnrlbls": [
-        "364"
+        "362-364"
       ], 
       "housenumber": "364", 
-      "lat": 51.188299112824, 
-      "lon": 3.192373523156, 
+      "lat": 51.188310243206, 
+      "lon": 3.192299571538, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3679,11 +3692,47 @@
     }, 
     {
       "hnrlbls": [
-        "378"
+        "378-378C"
       ], 
       "housenumber": "378", 
-      "lat": 51.18638771434, 
-      "lon": 3.190457678386, 
+      "lat": 51.186444569193, 
+      "lon": 3.190398596284, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Torhoutse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "378-378C"
+      ], 
+      "housenumber": "378A", 
+      "lat": 51.186444569193, 
+      "lon": 3.190398596284, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Torhoutse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "378-378C"
+      ], 
+      "housenumber": "378B", 
+      "lat": 51.186444569193, 
+      "lon": 3.190398596284, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Torhoutse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "378-378C"
+      ], 
+      "housenumber": "378C", 
+      "lat": 51.186444569193, 
+      "lon": 3.190398596284, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3798,6 +3847,27 @@
       "street": "Torhoutse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "386-388"
+      ], 
+      "housenumber": "386", 
+      "lat": 51.184678520811, 
+      "lon": 3.188944255555, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Torhoutse Steenweg"
+    }, 
+    {
       "hnrlbls": [
         "387"
       ], 
@@ -3810,15 +3880,24 @@
       "street": "Torhoutse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "388"
+        "386-388"
       ], 
       "housenumber": "388", 
-      "lat": 51.184687975501, 
-      "lon": 3.18883773808, 
+      "lat": 51.184678520811, 
+      "lon": 3.188944255555, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutse Steenweg"
     }, 
     {
@@ -5853,11 +5932,11 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.200775431426, 
-      "lon": 3.203997673707, 
+      "lat": 51.200673586482, 
+      "lon": 3.204171778242, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Torhoutse Steenweg"
     }, 
     {

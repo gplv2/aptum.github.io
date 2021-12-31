@@ -441,12 +441,40 @@
       "street": "Puursesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "136"
       ], 
       "housenumber": "136", 
-      "lat": 51.094931318948, 
-      "lon": 4.239359983322, 
+      "lat": 51.095010014509, 
+      "lon": 4.239317370662, 
+      "municipality": "Bornem", 
+      "pcode": "2880", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Puursesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
+      "hnrlbls": [
+        "138"
+      ], 
+      "housenumber": "138", 
+      "lat": 51.095005801881, 
+      "lon": 4.239493247318, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -645,11 +673,11 @@
         "155"
       ], 
       "housenumber": "155", 
-      "lat": 51.094624952934, 
-      "lon": 4.243946556036, 
+      "lat": 51.09466845841, 
+      "lon": 4.243946155059, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Puursesteenweg"
     }, 
     {
@@ -1166,15 +1194,20 @@
       "street": "Puursesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.095895924876, 
-      "lon": 4.234762052018, 
+      "lat": 51.095803835268, 
+      "lon": 4.234802570081, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Puursesteenweg"
     }, 
     {
@@ -2462,11 +2495,11 @@
         "336"
       ], 
       "housenumber": "336", 
-      "lat": 51.089218490851, 
-      "lon": 4.250845911461, 
+      "lat": 51.089155019434, 
+      "lon": 4.250654955471, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Puursesteenweg"
     }, 
     {
@@ -3464,11 +3497,11 @@
         "397"
       ], 
       "housenumber": "397", 
-      "lat": 51.086592652409, 
-      "lon": 4.26455850276, 
+      "lat": 51.086059901178, 
+      "lon": 4.262149279858, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Puursesteenweg"
     }, 
     {
@@ -4171,12 +4204,20 @@
       "street": "Puursesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 51.09514156281, 
-      "lon": 4.236424362343, 
+      "lat": 51.095142156628, 
+      "lon": 4.2364731805, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -4189,25 +4230,6 @@
       "housenumber": "85", 
       "lat": 51.095417809793, 
       "lon": 4.238226502906, 
-      "municipality": "Bornem", 
-      "pcode": "2880", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Puursesteenweg"
-    }, 
-    {
-      "apptnrs": [
-        "0.0"
-      ], 
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "86"
-      ], 
-      "housenumber": "86", 
-      "lat": 51.09512109221, 
-      "lon": 4.236526342028, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -4259,14 +4281,14 @@
         "0101"
       ], 
       "hnrlbls": [
-        "89A-93"
+        "89A"
       ], 
       "housenumber": "89A", 
-      "lat": 51.095490597003, 
-      "lon": 4.238451416109, 
+      "lat": 51.09540692982, 
+      "lon": 4.238386697316, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Puursesteenweg"
     }, 
     {
@@ -4304,26 +4326,26 @@
     }, 
     {
       "hnrlbls": [
-        "89A-93"
+        "91-93"
       ], 
       "housenumber": "91", 
-      "lat": 51.095490597003, 
-      "lon": 4.238451416109, 
+      "lat": 51.095396708042, 
+      "lon": 4.238491646039, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Puursesteenweg"
     }, 
     {
       "hnrlbls": [
-        "89A-93"
+        "91-93"
       ], 
       "housenumber": "93", 
-      "lat": 51.095490597003, 
-      "lon": 4.238451416109, 
+      "lat": 51.095396708042, 
+      "lon": 4.238491646039, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Puursesteenweg"
     }, 
     {

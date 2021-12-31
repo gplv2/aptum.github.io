@@ -99,6 +99,26 @@
       "street": "Oude-Godstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
+      ], 
+      "hnrlbls": [
+        "109"
+      ], 
+      "housenumber": "109", 
+      "lat": 51.162736207865, 
+      "lon": 4.444670787208, 
+      "municipality": "Edegem", 
+      "pcode": "2650", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Oude-Godstraat"
+    }, 
+    {
       "hnrlbls": [
         "110"
       ], 
@@ -1538,7 +1558,8 @@
       "busnrs": [
         "0.1", 
         "0.2", 
-        "0.3"
+        "0.3", 
+        "GVL"
       ], 
       "hnrlbls": [
         "8"

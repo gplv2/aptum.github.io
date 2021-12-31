@@ -276,6 +276,18 @@
       "street": "Parijsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303"
+      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -292,7 +304,6 @@
         "0001", 
         "0101", 
         "0102", 
-        "0103", 
         "0201", 
         "0202", 
         "0301", 
@@ -687,11 +698,11 @@
     }, 
     {
       "hnrlbls": [
-        "41-45"
+        "45-47"
       ], 
       "housenumber": "45", 
-      "lat": 50.878166281065, 
-      "lon": 4.699116310435, 
+      "lat": 50.878171665574, 
+      "lon": 4.698960191598, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -741,7 +752,7 @@
         "0403"
       ], 
       "hnrlbls": [
-        "47"
+        "45-47"
       ], 
       "housenumber": "47", 
       "lat": 50.878171665574, 
@@ -753,7 +764,7 @@
     }, 
     {
       "hnrlbls": [
-        "48"
+        "2-48"
       ], 
       "housenumber": "48", 
       "lat": 50.877972345455, 
@@ -761,18 +772,6 @@
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
-      "street": "Parijsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "49"
-      ], 
-      "housenumber": "49", 
-      "lat": 50.878169039035, 
-      "lon": 4.698967135501, 
-      "municipality": "Leuven", 
-      "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Parijsstraat"
     }, 
     {
@@ -1345,9 +1344,21 @@
     }, 
     {
       "hnrlbls": [
-        "9"
+        "9-9C"
       ], 
       "housenumber": "9", 
+      "lat": 50.879142725404, 
+      "lon": 4.699815752286, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Parijsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "9-9C"
+      ], 
+      "housenumber": "9C", 
       "lat": 50.879142725404, 
       "lon": 4.699815752286, 
       "municipality": "Leuven", 

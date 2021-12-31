@@ -460,17 +460,19 @@
         "201", 
         "202", 
         "301", 
-        "302"
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "39"
       ], 
       "housenumber": "39", 
-      "lat": 51.214327952097, 
-      "lon": 4.400119272868, 
+      "lat": 51.214245074545, 
+      "lon": 4.400135530704, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Aalmoezenierstraat"
     }, 
     {
@@ -800,12 +802,13 @@
       "street": "Aalmoezenierstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "56"
@@ -931,6 +934,14 @@
       "street": "Aalmoezenierstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "402"
+      ], 
       "hnrlbls": [
         "62-64"
       ], 
@@ -1199,10 +1210,10 @@
       "street": "Aalmoezenierstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "80"

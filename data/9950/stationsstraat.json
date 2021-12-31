@@ -245,11 +245,11 @@
         "116-118"
       ], 
       "housenumber": "116", 
-      "lat": 51.152646033725, 
-      "lon": 3.613634718076, 
+      "lat": 51.152457118597, 
+      "lon": 3.613724671876, 
       "municipality": "Lievegem", 
       "pcode": "9950", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Stationsstraat"
     }, 
     {
@@ -272,11 +272,11 @@
         "116-118"
       ], 
       "housenumber": "118", 
-      "lat": 51.152646033725, 
-      "lon": 3.613634718076, 
+      "lat": 51.152457118597, 
+      "lon": 3.613724671876, 
       "municipality": "Lievegem", 
       "pcode": "9950", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Stationsstraat"
     }, 
     {
@@ -320,8 +320,8 @@
         "122"
       ], 
       "housenumber": "122", 
-      "lat": 51.152687974042, 
-      "lon": 3.614290094239, 
+      "lat": 51.152701821738, 
+      "lon": 3.614276721044, 
       "municipality": "Lievegem", 
       "pcode": "9950", 
       "source": "afgeleidVanGebouw", 
@@ -1372,8 +1372,8 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.151823348974, 
-      "lon": 3.610027630388, 
+      "lat": 51.151761858107, 
+      "lon": 3.61004077748, 
       "municipality": "Lievegem", 
       "pcode": "9950", 
       "source": "afgeleidVanGebouw", 
@@ -1542,8 +1542,8 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.151922637917, 
-      "lon": 3.610777681332, 
+      "lat": 51.151871063229, 
+      "lon": 3.610809247381, 
       "municipality": "Lievegem", 
       "pcode": "9950", 
       "source": "afgeleidVanGebouw", 
@@ -1655,15 +1655,25 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.152058900329, 
-      "lon": 3.611280440537, 
+      "lat": 51.152086777556, 
+      "lon": 3.611254118544, 
       "municipality": "Lievegem", 
       "pcode": "9950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1676,21 +1686,6 @@
       "municipality": "Lievegem", 
       "pcode": "9950", 
       "source": "afgeleidVanPerceelGrb", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "busnrs": [
-        "84"
-      ], 
-      "hnrlbls": [
-        "84"
-      ], 
-      "housenumber": "84", 
-      "lat": 51.152075810242, 
-      "lon": 3.611366209916, 
-      "municipality": "Lievegem", 
-      "pcode": "9950", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Stationsstraat"
     }, 
     {

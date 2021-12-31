@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "10"
+        "10-10A"
       ], 
       "housenumber": "10", 
-      "lat": 51.036298362157, 
-      "lon": 4.353392033311, 
+      "lat": 51.036371156489, 
+      "lon": 4.353260277105, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Jozef De Blockstraat"
     }, 
     {
@@ -74,14 +74,14 @@
     }, 
     {
       "hnrlbls": [
-        "10A"
+        "10-10A"
       ], 
       "housenumber": "10A", 
-      "lat": 51.036346641446, 
-      "lon": 4.353459738239, 
+      "lat": 51.036371156489, 
+      "lon": 4.353260277105, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Jozef De Blockstraat"
     }, 
     {
@@ -589,8 +589,8 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.039546219032, 
-      "lon": 4.35533963295, 
+      "lat": 51.039517372851, 
+      "lon": 4.355418058795, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -730,38 +730,30 @@
     }, 
     {
       "hnrlbls": [
-        "60-60B"
+        "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.039970922824, 
-      "lon": 4.355105829613, 
+      "lat": 51.039939743311, 
+      "lon": 4.355217620554, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Jozef De Blockstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
-        "60-60B"
+        "60A"
       ], 
       "housenumber": "60A", 
-      "lat": 51.039970922824, 
-      "lon": 4.355105829613, 
+      "lat": 51.039811274666, 
+      "lon": 4.355070514181, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Jozef De Blockstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "60-60B"
-      ], 
-      "housenumber": "60B", 
-      "lat": 51.039970922824, 
-      "lon": 4.355105829613, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jozef De Blockstraat"
     }, 
     {
@@ -892,8 +884,8 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 51.043463597439, 
-      "lon": 4.359059602501, 
+      "lat": 51.043468090473, 
+      "lon": 4.359040637137, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
