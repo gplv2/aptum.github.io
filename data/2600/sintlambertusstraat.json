@@ -628,7 +628,8 @@
       "street": "Sint-Lambertusstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -657,33 +658,21 @@
       "street": "Sint-Lambertusstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.198724815488, 
-      "lon": 4.419712573861, 
+      "lat": 51.198724277055, 
+      "lon": 4.419710570358, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelKadaster", 
-      "street": "Sint-Lambertusstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "35B"
-      ], 
-      "housenumber": "35B", 
-      "lat": 51.198732082381, 
-      "lon": 4.419744056167, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Lambertusstraat"
     }, 
     {
@@ -975,8 +964,8 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.198136987059, 
-      "lon": 4.420286750104, 
+      "lat": 51.198146772153, 
+      "lon": 4.420314658348, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -1183,8 +1172,9 @@
       "street": "Sint-Lambertusstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "71"
@@ -1308,8 +1298,8 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.199661038015, 
-      "lon": 4.419748948219, 
+      "lat": 51.199656464036, 
+      "lon": 4.419725766191, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -1385,8 +1375,8 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.197426815083, 
-      "lon": 4.420877797647, 
+      "lat": 51.197437497671, 
+      "lon": 4.420908424763, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -1409,8 +1399,8 @@
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 51.197386894271, 
-      "lon": 4.42090464786, 
+      "lat": 51.197399732291, 
+      "lon": 4.420939283099, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 

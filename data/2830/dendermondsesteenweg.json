@@ -131,6 +131,14 @@
       "street": "Dendermondsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "110"
       ], 
@@ -256,11 +264,11 @@
         "122"
       ], 
       "housenumber": "122", 
-      "lat": 51.060038752544, 
-      "lon": 4.353584858504, 
+      "lat": 51.060306560608, 
+      "lon": 4.353816425514, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Dendermondsesteenweg"
     }, 
     {
@@ -294,30 +302,6 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "manueleAanduidingVanToegangTotDeWeg", 
-      "street": "Dendermondsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "125"
-      ], 
-      "housenumber": "125", 
-      "lat": 51.059666381553, 
-      "lon": 4.353183443261, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Dendermondsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "127"
-      ], 
-      "housenumber": "127", 
-      "lat": 51.059633530911, 
-      "lon": 4.35286151638, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Dendermondsesteenweg"
     }, 
     {
@@ -1170,12 +1154,17 @@
     }, 
     {
       "busnrs": [
-        "001", 
-        "002", 
-        "004", 
-        "03", 
-        "22", 
-        "23"
+        "0001", 
+        "0002", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204"
       ], 
       "hnrlbls": [
         "190"
@@ -2357,9 +2346,6 @@
       "street": "Dendermondsesteenweg"
     }, 
     {
-      "busnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "95"
       ], 

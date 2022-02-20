@@ -1,6 +1,25 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
+      "hnrlbls": [
+        "1"
+      ], 
+      "housenumber": "1", 
+      "lat": 50.995333606833, 
+      "lon": 4.748790191851, 
+      "municipality": "Tremelo", 
+      "pcode": "3128", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Turfweg"
+    }, 
+    {
       "hnrlbls": [
         "17"
       ], 
@@ -13,15 +32,22 @@
       "street": "Turfweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "1A"
       ], 
       "housenumber": "1A", 
-      "lat": 50.995402934549, 
-      "lon": 4.748783775316, 
+      "lat": 50.995460404586, 
+      "lon": 4.748719286896, 
       "municipality": "Tremelo", 
       "pcode": "3128", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turfweg"
     }, 
     {
@@ -56,7 +82,7 @@
       "lon": 4.748613259299, 
       "municipality": "Tremelo", 
       "pcode": "3128", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Turfweg"
     }, 
     {

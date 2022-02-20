@@ -761,19 +761,35 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "3", 
-        "4"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
-        "154"
+        "154A"
       ], 
-      "housenumber": "154", 
-      "lat": 51.188883629079, 
-      "lon": 3.558724249916, 
+      "housenumber": "154A", 
+      "lat": 51.188881568482, 
+      "lon": 3.558764623809, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Molenstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
+      "hnrlbls": [
+        "154B"
+      ], 
+      "housenumber": "154B", 
+      "lat": 51.188749565226, 
+      "lon": 3.558600697786, 
+      "municipality": "Eeklo", 
+      "pcode": "9900", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Molenstraat"
     }, 
     {
@@ -2705,8 +2721,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "90"

@@ -414,6 +414,13 @@
       "street": "Sint Jansstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "29"
       ], 
@@ -1151,11 +1158,23 @@
     }, 
     {
       "hnrlbls": [
-        "91"
+        "91-91A"
       ], 
       "housenumber": "91", 
-      "lat": 50.972805610669, 
-      "lon": 4.699765681333, 
+      "lat": 50.972805701765, 
+      "lon": 4.699765254847, 
+      "municipality": "Rotselaar", 
+      "pcode": "3118", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Sint Jansstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "91-91A"
+      ], 
+      "housenumber": "91A", 
+      "lat": 50.972805701765, 
+      "lon": 4.699765254847, 
       "municipality": "Rotselaar", 
       "pcode": "3118", 
       "source": "afgeleidVanGebouw", 

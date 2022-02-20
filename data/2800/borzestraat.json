@@ -210,15 +210,20 @@
       "street": "Borzestraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.026598041115, 
-      "lon": 4.47975295612, 
+      "lat": 51.026795726968, 
+      "lon": 4.479355171975, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Borzestraat"
     }, 
     {
@@ -287,6 +292,18 @@
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
+      "street": "Borzestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "3A"
+      ], 
+      "housenumber": "3A", 
+      "lat": 51.026851390135, 
+      "lon": 4.479237708954, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Borzestraat"
     }, 
     {

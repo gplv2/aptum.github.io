@@ -77,13 +77,12 @@
     {
       "busnrs": [
         "0011", 
-        "13", 
-        "21", 
-        "22", 
-        "23", 
-        "31", 
-        "32", 
-        "B000"
+        "0013", 
+        "0021", 
+        "0022", 
+        "0023", 
+        "0031", 
+        "0032"
       ], 
       "hnrlbls": [
         "16"
@@ -727,18 +726,63 @@
       "street": "Veemarkt"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
       "hnrlbls": [
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 50.826306236408, 
-      "lon": 3.274161878226, 
+      "lat": 50.82629864296, 
+      "lon": 3.274195980238, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
       "street": "Veemarkt"
     }, 
     {
+      "hnrlbls": [
+        "62A"
+      ], 
+      "housenumber": "62A", 
+      "lat": 50.826094947151, 
+      "lon": 3.274208809372, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "62B"
+      ], 
+      "housenumber": "62B", 
+      "lat": 50.826043089104, 
+      "lon": 3.274258845191, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "62C"
+      ], 
+      "housenumber": "62C", 
+      "lat": 50.825983727501, 
+      "lon": 3.274265903771, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0021"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -815,12 +859,20 @@
       "street": "Veemarkt"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031"
+      ], 
       "hnrlbls": [
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 50.826364085094, 
-      "lon": 3.274946778974, 
+      "lat": 50.8263456876, 
+      "lon": 3.274950329468, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanLot", 
@@ -831,8 +883,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 50.826369216938, 
-      "lon": 3.27498612105, 
+      "lat": 50.826195903295, 
+      "lon": 3.274950120596, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanPerceel", 
@@ -840,14 +892,167 @@
     }, 
     {
       "hnrlbls": [
+        "76A"
+      ], 
+      "housenumber": "76A", 
+      "lat": 50.826148315382, 
+      "lon": 3.274956762701, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "76B"
+      ], 
+      "housenumber": "76B", 
+      "lat": 50.826106698212, 
+      "lon": 3.274957730087, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "76C"
+      ], 
+      "housenumber": "76C", 
+      "lat": 50.826075813194, 
+      "lon": 3.27496228056, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "76D"
+      ], 
+      "housenumber": "76D", 
+      "lat": 50.826034248957, 
+      "lon": 3.274968924563, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022"
+      ], 
+      "hnrlbls": [
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 50.82637207932, 
-      "lon": 3.275042407621, 
+      "lat": 50.825696751761, 
+      "lon": 3.27533617506, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "78A"
+      ], 
+      "housenumber": "78A", 
+      "lat": 50.825749204275, 
+      "lon": 3.275185913483, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "78B"
+      ], 
+      "housenumber": "78B", 
+      "lat": 50.825749094609, 
+      "lon": 3.275048796692, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "78C"
+      ], 
+      "housenumber": "78C", 
+      "lat": 50.82574317539, 
+      "lon": 3.274925015873, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "78D"
+      ], 
+      "housenumber": "78D", 
+      "lat": 50.825738495913, 
+      "lon": 3.274799219025, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "78E"
+      ], 
+      "housenumber": "78E", 
+      "lat": 50.825735924458, 
+      "lon": 3.274658468912, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veemarkt"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0011"
+      ], 
+      "hnrlbls": [
+        "78F"
+      ], 
+      "housenumber": "78F", 
+      "lat": 50.825725153497, 
+      "lon": 3.27452543259, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Veemarkt"
     }, 
     {

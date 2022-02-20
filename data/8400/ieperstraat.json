@@ -55,8 +55,6 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0103", 
@@ -75,6 +73,8 @@
         "0404", 
         "0501", 
         "0502", 
+        "0503", 
+        "0504", 
         "0601", 
         "0602", 
         "0603", 
@@ -163,6 +163,12 @@
       "street": "Ieperstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "17A"
       ], 
@@ -263,19 +269,18 @@
     }, 
     {
       "busnrs": [
-        "0100", 
         "0101", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "21A"
       ], 
       "housenumber": "21A", 
-      "lat": 51.22584194675, 
-      "lon": 2.915694949608, 
+      "lat": 51.225881434084, 
+      "lon": 2.915791794591, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ieperstraat"
     }, 
     {
@@ -602,7 +607,8 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "41"
@@ -723,10 +729,6 @@
       "street": "Ieperstraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "49"
       ], 
@@ -804,18 +806,17 @@
     }, 
     {
       "busnrs": [
-        "-101", 
+        "0001", 
         "0101", 
-        "1", 
-        "2", 
-        "3"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.225078375598, 
-      "lon": 2.916965488936, 
+      "lat": 51.225045850254, 
+      "lon": 2.916893769535, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1036,9 +1037,6 @@
       "street": "Ieperstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "9"
       ], 

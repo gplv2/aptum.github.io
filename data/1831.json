@@ -21,16 +21,16 @@
     {
       "b": 50.887957321902, 
       "l": 4.438702230821, 
-      "name": "A. Vandervekenstraat", 
+      "name": "Antoine Vandervekenstraat", 
       "numOfAddr": 16, 
       "r": 4.439767357704, 
-      "sanName": "avandervekenstraat", 
+      "sanName": "antoinevandervekenstraat", 
       "t": 50.889068877115
     }, 
     {
       "b": 50.89508966694, 
       "l": 4.450200035866, 
-      "name": "Bedrijvenzone Diegem Luchthaven", 
+      "name": "Bedrijvenzone Diegem-Luchthaven", 
       "numOfAddr": 9, 
       "r": 4.468486348833, 
       "sanName": "bedrijvenzonediegemluchthaven", 
@@ -39,7 +39,7 @@
     {
       "b": 50.896813952871, 
       "l": 4.447305004413, 
-      "name": "Bedrijvenzone Machelen Cargo", 
+      "name": "Bedrijvenzone Machelen-Cargo", 
       "numOfAddr": 2, 
       "otherPCs": [
         "1830"
@@ -142,7 +142,7 @@
       "b": 50.894924295575, 
       "l": 4.432692412904, 
       "name": "De Reinelaan", 
-      "numOfAddr": 22, 
+      "numOfAddr": 25, 
       "r": 4.433844257433, 
       "sanName": "dereinelaan", 
       "t": 50.895806046738
@@ -176,6 +176,15 @@
       "r": 4.435675876598, 
       "sanName": "drielindenstraat", 
       "t": 50.889257103223
+    }, 
+    {
+      "b": 50.891277206263, 
+      "l": 4.437270767274, 
+      "name": "Eugeen Vander Aastraat", 
+      "numOfAddr": 75, 
+      "r": 4.441210846155, 
+      "sanName": "eugeenvanderaastraat", 
+      "t": 50.893593546467
     }, 
     {
       "b": 50.898958060554, 
@@ -214,6 +223,15 @@
       "t": 50.895426187598
     }, 
     {
+      "b": 50.890863990134, 
+      "l": 4.442349813344, 
+      "name": "Fran\u00e7ois Tenaertslaan", 
+      "numOfAddr": 24, 
+      "r": 4.444919380383, 
+      "sanName": "franoistenaertslaan", 
+      "t": 50.892532966327
+    }, 
+    {
       "b": 50.891815017673, 
       "l": 4.437359848945, 
       "name": "Frans Buekenhoutstraat", 
@@ -239,6 +257,15 @@
       "r": 4.446293690986, 
       "sanName": "fransgurickxstraat", 
       "t": 50.89374112298
+    }, 
+    {
+      "b": 50.887553191451, 
+      "l": 4.434623718449, 
+      "name": "Frans Van Houtstraat", 
+      "numOfAddr": 7, 
+      "r": 4.435302301913, 
+      "sanName": "fransvanhoutstraat", 
+      "t": 50.888043745629
     }, 
     {
       "b": 50.890585897354, 
@@ -322,24 +349,6 @@
       "t": 50.88619737093
     }, 
     {
-      "b": 50.899748766815, 
-      "l": 4.433385133328, 
-      "name": "Jan Baptist Jacobsstraat", 
-      "numOfAddr": 32, 
-      "r": 4.435219984203, 
-      "sanName": "janbaptistjacobsstraat", 
-      "t": 50.900605199203
-    }, 
-    {
-      "b": 50.885271369336, 
-      "l": 4.434958320209, 
-      "name": "Jan Baptist Paulusstraat", 
-      "numOfAddr": 20, 
-      "r": 4.435783286117, 
-      "sanName": "janbaptistpaulusstraat", 
-      "t": 50.886718838535
-    }, 
-    {
       "b": 50.899156948046, 
       "l": 4.431838435004, 
       "name": "Jan Dilsstraat", 
@@ -349,13 +358,31 @@
       "t": 50.9005815287
     }, 
     {
+      "b": 50.899748766815, 
+      "l": 4.433385133328, 
+      "name": "Jan Jacobsstraat", 
+      "numOfAddr": 32, 
+      "r": 4.435219984203, 
+      "sanName": "janjacobsstraat", 
+      "t": 50.900605199203
+    }, 
+    {
       "b": 50.888047619506, 
       "l": 4.44374033405, 
-      "name": "Jan Emiel Mommaertslaan", 
+      "name": "Jan Mommaertslaan", 
       "numOfAddr": 13, 
       "r": 4.445788958593, 
-      "sanName": "janemielmommaertslaan", 
+      "sanName": "janmommaertslaan", 
       "t": 50.889505953414
+    }, 
+    {
+      "b": 50.885271369336, 
+      "l": 4.434958320209, 
+      "name": "Jan Paulusstraat", 
+      "numOfAddr": 20, 
+      "r": 4.435783286117, 
+      "sanName": "janpaulusstraat", 
+      "t": 50.886718838535
     }, 
     {
       "b": 50.893828514637, 
@@ -437,15 +464,6 @@
       "r": 4.447620691277, 
       "sanName": "lodewijkdegreefstraat", 
       "t": 50.893730334022
-    }, 
-    {
-      "b": 50.887553191451, 
-      "l": 4.434623718449, 
-      "name": "Lodewijk Vanhoutstraat", 
-      "numOfAddr": 7, 
-      "r": 4.435302301913, 
-      "sanName": "lodewijkvanhoutstraat", 
-      "t": 50.888043745629
     }, 
     {
       "b": 50.889600684917, 
@@ -602,24 +620,6 @@
       "r": 4.441527153908, 
       "sanName": "telecomlaan", 
       "t": 50.883600679784
-    }, 
-    {
-      "b": 50.890863990134, 
-      "l": 4.442349813344, 
-      "name": "Tenaertslaan", 
-      "numOfAddr": 24, 
-      "r": 4.444919380383, 
-      "sanName": "tenaertslaan", 
-      "t": 50.892532966327
-    }, 
-    {
-      "b": 50.891277206263, 
-      "l": 4.437270767274, 
-      "name": "Vander Aastraat", 
-      "numOfAddr": 75, 
-      "r": 4.441210846155, 
-      "sanName": "vanderaastraat", 
-      "t": 50.893593546467
     }, 
     {
       "b": 50.900558357021, 

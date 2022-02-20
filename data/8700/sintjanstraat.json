@@ -69,15 +69,21 @@
       "street": "Sint-Janstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.002982711519, 
-      "lon": 3.333719931389, 
+      "lat": 51.002952816088, 
+      "lon": 3.333734839533, 
       "municipality": "Tielt", 
       "pcode": "8700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Sint-Janstraat"
     }, 
     {
@@ -87,18 +93,6 @@
       "housenumber": "103", 
       "lat": 51.002488596117, 
       "lon": 3.333072728873, 
-      "municipality": "Tielt", 
-      "pcode": "8700", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Sint-Janstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "104"
-      ], 
-      "housenumber": "104", 
-      "lat": 51.003008394218, 
-      "lon": 3.333818958496, 
       "municipality": "Tielt", 
       "pcode": "8700", 
       "source": "afgeleidVanGebouw", 
@@ -600,8 +594,8 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.000714470141, 
-      "lon": 3.328916063076, 
+      "lat": 51.000722822764, 
+      "lon": 3.328894791642, 
       "municipality": "Tielt", 
       "pcode": "8700", 
       "source": "afgeleidVanGebouw", 
@@ -1284,11 +1278,11 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.001406151316, 
-      "lon": 3.33074920645, 
+      "lat": 51.00150568658, 
+      "lon": 3.330618488798, 
       "municipality": "Tielt", 
       "pcode": "8700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Janstraat"
     }, 
     {
@@ -1532,8 +1526,8 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.001882820104, 
-      "lon": 3.331506463579, 
+      "lat": 51.001890289108, 
+      "lon": 3.331507295663, 
       "municipality": "Tielt", 
       "pcode": "8700", 
       "source": "manueleAanduidingVanGebouw", 

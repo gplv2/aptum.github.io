@@ -151,18 +151,19 @@
       "street": "J. Bogemansstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1"
       ], 
       "hnrlbls": [
         "111"
       ], 
       "housenumber": "111", 
-      "lat": 50.903079252764, 
-      "lon": 4.316124882699, 
+      "lat": 50.903119098904, 
+      "lon": 4.316177439305, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "J. Bogemansstraat"
     }, 
     {
@@ -594,8 +595,14 @@
       "street": "J. Bogemansstraat"
     }, 
     {
+      "apptnrs": [
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B"
+      ], 
       "busnrs": [
-        "1"
+        "0"
       ], 
       "hnrlbls": [
         "179"

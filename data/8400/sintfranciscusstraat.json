@@ -85,9 +85,6 @@
       "street": "Sint-Franciscusstraat"
     }, 
     {
-      "busnrs": [
-        "0201"
-      ], 
       "hnrlbls": [
         "18"
       ], 
@@ -130,9 +127,15 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
-        "0201"
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501"
       ], 
       "hnrlbls": [
         "20"
@@ -234,9 +237,6 @@
       "street": "Sint-Franciscusstraat"
     }, 
     {
-      "busnrs": [
-        "0201"
-      ], 
       "hnrlbls": [
         "27"
       ], 
@@ -266,9 +266,6 @@
       "street": "Sint-Franciscusstraat"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "29"
       ], 
@@ -335,19 +332,19 @@
     }, 
     {
       "busnrs": [
+        "0101", 
         "0201", 
-        "1", 
-        "3"
+        "0301"
       ], 
       "hnrlbls": [
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.231619289314, 
-      "lon": 2.921110916726, 
+      "lat": 51.231635629908, 
+      "lon": 2.921123869607, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Franciscusstraat"
     }, 
     {
@@ -639,9 +636,6 @@
       "street": "Sint-Franciscusstraat"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "48"
       ], 
@@ -686,11 +680,11 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.230871617923, 
-      "lon": 2.922186577107, 
+      "lat": 51.230848271494, 
+      "lon": 2.92213002509, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Franciscusstraat"
     }, 
     {
@@ -711,9 +705,6 @@
       "street": "Sint-Franciscusstraat"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -870,6 +861,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -877,8 +869,8 @@
         "61"
       ], 
       "housenumber": "61", 
-      "lat": 51.230154546781, 
-      "lon": 2.923096587605, 
+      "lat": 51.230240622009, 
+      "lon": 2.923144035349, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 

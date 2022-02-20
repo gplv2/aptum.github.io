@@ -682,9 +682,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "140"
       ], 
@@ -721,9 +718,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0201"
-      ], 
       "hnrlbls": [
         "146"
       ], 
@@ -796,6 +790,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -1223,10 +1218,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "1", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "182"
@@ -1240,9 +1234,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "183"
       ], 
@@ -1271,9 +1262,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0189"
-      ], 
       "hnrlbls": [
         "185"
       ], 
@@ -1710,9 +1698,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0001"
-      ], 
       "hnrlbls": [
         "203"
       ], 
@@ -1799,9 +1784,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "210"
       ], 
@@ -1814,9 +1796,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "211"
       ], 
@@ -2151,7 +2130,18 @@
     {
       "busnrs": [
         "0001", 
-        "0302"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502", 
+        "0601", 
+        "0602"
       ], 
       "hnrlbls": [
         "234"
@@ -2177,9 +2167,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "236"
       ], 
@@ -2271,9 +2258,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "242"
       ], 
@@ -2682,9 +2666,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "271"
       ], 
@@ -3036,9 +3017,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "29"
       ], 
@@ -4295,9 +4273,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "367"
       ], 
@@ -4331,11 +4306,11 @@
         "369"
       ], 
       "housenumber": "369", 
-      "lat": 51.213886775151, 
-      "lon": 2.90614579181, 
+      "lat": 51.213884116065, 
+      "lon": 2.90617793832, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -4352,19 +4327,19 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "1", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "371"
       ], 
       "housenumber": "371", 
-      "lat": 51.213836532115, 
-      "lon": 2.906037722634, 
+      "lat": 51.213828328554, 
+      "lon": 2.906152204659, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -4380,18 +4355,15 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "373"
       ], 
       "housenumber": "373", 
-      "lat": 51.213794759249, 
-      "lon": 2.906025720479, 
+      "lat": 51.213786091443, 
+      "lon": 2.906124471699, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -4538,11 +4510,11 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
-        "0401", 
-        "1"
+        "0401"
       ], 
       "hnrlbls": [
         "382"
@@ -4591,9 +4563,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "385"
       ], 
@@ -4648,9 +4617,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "389"
       ], 
@@ -5036,9 +5002,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "424"
       ], 
@@ -5182,9 +5145,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "435"
       ], 
@@ -5221,9 +5181,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "439"
       ], 
@@ -5518,9 +5475,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "458C"
       ], 
@@ -5546,20 +5500,20 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
-        "3", 
-        "4"
+        "0301"
       ], 
       "hnrlbls": [
         "461"
       ], 
       "housenumber": "461", 
-      "lat": 51.21054370166, 
-      "lon": 2.905209047468, 
+      "lat": 51.210535129737, 
+      "lon": 2.905279163213, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Torhoutsesteenweg"
     }, 
     {
@@ -5727,9 +5681,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "480"
       ], 
@@ -5754,9 +5705,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "485"
       ], 
@@ -6857,9 +6805,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "609"
       ], 
@@ -7356,9 +7301,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "644"
       ], 
@@ -7419,9 +7361,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "65"
       ], 
@@ -7526,9 +7465,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "660"
       ], 
@@ -8058,9 +7994,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "72"
       ], 
@@ -8073,9 +8006,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "73"
       ], 
@@ -8656,9 +8586,6 @@
       "street": "Torhoutsesteenweg"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "95A"
       ], 

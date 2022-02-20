@@ -356,10 +356,27 @@
       "street": "Markt"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
-        "44"
+        "44-44A"
       ], 
       "housenumber": "44", 
+      "lat": 51.118564385546, 
+      "lon": 4.660043249494, 
+      "municipality": "Berlaar", 
+      "pcode": "2590", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Markt"
+    }, 
+    {
+      "hnrlbls": [
+        "44-44A"
+      ], 
+      "housenumber": "44A", 
       "lat": 51.118564385546, 
       "lon": 4.660043249494, 
       "municipality": "Berlaar", 
@@ -853,7 +870,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -861,11 +877,11 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 51.118387653351, 
-      "lon": 4.656393525224, 
+      "lat": 51.118046899318, 
+      "lon": 4.656462403786, 
       "municipality": "Berlaar", 
       "pcode": "2590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Markt"
     }, 
     {
