@@ -227,12 +227,15 @@
       "street": "Gudrunlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "1"
       ], 
       "hnrlbls": [
         "3"
@@ -246,6 +249,10 @@
       "street": "Gudrunlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "30"
       ], 
@@ -298,11 +305,11 @@
       "street": "Gudrunlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102"
       ], 
       "hnrlbls": [
         "34"
@@ -473,10 +480,6 @@
       "street": "Gudrunlaan"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "101"
-      ], 
       "hnrlbls": [
         "5"
       ], 
@@ -590,18 +593,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
-      "street": "Gudrunlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "59"
-      ], 
-      "housenumber": "59", 
-      "lat": 51.245116972406, 
-      "lon": 4.437680075792, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Gudrunlaan"
     }, 
     {

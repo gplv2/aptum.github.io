@@ -253,6 +253,12 @@
       "street": "Tiensevest"
     }, 
     {
+      "busnrs": [
+        "01K1", 
+        "02K2", 
+        "02K3", 
+        "03K4"
+      ], 
       "hnrlbls": [
         "122"
       ], 
@@ -296,7 +302,6 @@
       "busnrs": [
         "0201", 
         "0202", 
-        "0203", 
         "0301", 
         "0302", 
         "0401", 
@@ -446,6 +451,7 @@
         "0002", 
         "0003", 
         "0004", 
+        "0005", 
         "0101", 
         "0102", 
         "0103", 
@@ -842,9 +848,6 @@
       "street": "Tiensevest"
     }, 
     {
-      "apptnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "166-190"
       ], 
@@ -929,8 +932,8 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 50.881763149203, 
-      "lon": 4.714143385546, 
+      "lat": 50.881748799802, 
+      "lon": 4.714131911757, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -941,8 +944,8 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 50.881691428875, 
-      "lon": 4.714229396433, 
+      "lat": 50.881688653904, 
+      "lon": 4.714164435984, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -1212,14 +1215,14 @@
     }, 
     {
       "hnrlbls": [
-        "58"
+        "58-58A"
       ], 
       "housenumber": "58", 
-      "lat": 50.87927821815, 
-      "lon": 4.714768476936, 
+      "lat": 50.879276253929, 
+      "lon": 4.714763915451, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensevest"
     }, 
     {
@@ -1235,14 +1238,14 @@
         "0402"
       ], 
       "hnrlbls": [
-        "58A"
+        "58-58A"
       ], 
       "housenumber": "58A", 
-      "lat": 50.879347025888, 
-      "lon": 4.715029442311, 
+      "lat": 50.879276253929, 
+      "lon": 4.714763915451, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensevest"
     }, 
     {

@@ -460,18 +460,21 @@
       "street": "Lange Molensstraat"
     }, 
     {
-      "apptnrs": [
-        "02/1"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1", 
+        "03/1"
       ], 
       "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 50.928639021872, 
-      "lon": 4.421331544394, 
+      "lat": 50.928612151356, 
+      "lon": 4.421315013907, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lange Molensstraat"
     }, 
     {
@@ -511,9 +514,6 @@
       "street": "Lange Molensstraat"
     }, 
     {
-      "busnrs": [
-        "00/1"
-      ], 
       "hnrlbls": [
         "66"
       ], 
@@ -529,7 +529,7 @@
       "busnrs": [
         "00/1", 
         "01/1", 
-        "02"
+        "02/1"
       ], 
       "hnrlbls": [
         "66A"

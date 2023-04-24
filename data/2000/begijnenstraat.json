@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-4"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.213951372047, 
-      "lon": 4.401930089824, 
+      "lat": 51.213956779433, 
+      "lon": 4.401880004726, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Begijnenstraat"
     }, 
     {
@@ -49,12 +49,14 @@
       "street": "Begijnenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "01", 
-        "02", 
         "11", 
-        "21", 
-        "31", 
         "41"
       ], 
       "hnrlbls": [
@@ -231,8 +233,8 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.213282547504, 
-      "lon": 4.401603457664, 
+      "lat": 51.213302227293, 
+      "lon": 4.401620501849, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -466,18 +468,6 @@
       "housenumber": "62", 
       "lat": 51.21242687489, 
       "lon": 4.400875573406, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Begijnenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "63"
-      ], 
-      "housenumber": "63", 
-      "lat": 51.212753536463, 
-      "lon": 4.401437215206, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -788,15 +778,6 @@
       "street": "Begijnenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
-      ], 
       "hnrlbls": [
         "95"
       ], 
@@ -809,6 +790,14 @@
       "street": "Begijnenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "95A"
       ], 
@@ -818,6 +807,34 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Begijnenstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "95C"
+      ], 
+      "housenumber": "95C", 
+      "lat": 51.211941061351, 
+      "lon": 4.401479994627, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Begijnenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "95D"
+      ], 
+      "housenumber": "95D", 
+      "lat": 51.211912227892, 
+      "lon": 4.401091300165, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Begijnenstraat"
     }
   ]

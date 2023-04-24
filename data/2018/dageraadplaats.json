@@ -14,19 +14,19 @@
     }, 
     {
       "hnrlbls": [
-        "10-11"
+        "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.207528547499, 
-      "lon": 4.430863880873, 
+      "lat": 51.207472092556, 
+      "lon": 4.430878114019, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dageraadplaats"
     }, 
     {
       "hnrlbls": [
-        "10-11"
+        "11"
       ], 
       "housenumber": "11", 
       "lat": 51.207528547499, 
@@ -107,8 +107,10 @@
       "street": "Dageraadplaats"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "301"
       ], 
       "hnrlbls": [
         "16"
@@ -134,6 +136,10 @@
       "street": "Dageraadplaats"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "18-19"
       ], 
@@ -224,15 +230,15 @@
       "street": "Dageraadplaats"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "24-25"

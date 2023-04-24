@@ -66,6 +66,11 @@
       "street": "Lange Zavelstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "107"
       ], 
@@ -266,6 +271,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lange Zavelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2"
+      ], 
+      "housenumber": "2", 
+      "lat": 51.224209198406, 
+      "lon": 4.427630991961, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Zavelstraat"
     }, 
     {
@@ -515,11 +532,11 @@
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.223457973671, 
-      "lon": 4.427225230252, 
+      "lat": 51.223462412872, 
+      "lon": 4.427335024809, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Zavelstraat"
     }, 
     {
@@ -670,10 +687,10 @@
       "street": "Lange Zavelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "51"
@@ -702,27 +719,28 @@
       "street": "Lange Zavelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
-        "6-54"
+        "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.222919133626, 
-      "lon": 4.426837927937, 
+      "lat": 51.222978033857, 
+      "lon": 4.42732539124, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Zavelstraat"
     }, 
     {
@@ -767,7 +785,7 @@
     {
       "apptnrs": [
         "001", 
-        "101"
+        "002"
       ], 
       "hnrlbls": [
         "58"
@@ -809,8 +827,11 @@
       "street": "Lange Zavelstraat"
     }, 
     {
-      "busnrs": [
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "60"
@@ -1014,11 +1035,23 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.222485372425, 
-      "lon": 4.427877133445, 
+      "lat": 51.222459247625, 
+      "lon": 4.427636914985, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Zavelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "73A"
+      ], 
+      "housenumber": "73A", 
+      "lat": 51.222435335511, 
+      "lon": 4.427642896208, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Zavelstraat"
     }, 
     {

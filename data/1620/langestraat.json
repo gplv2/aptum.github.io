@@ -30,15 +30,14 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "1R", 
-        "2L", 
-        "2R", 
-        "3L"
-      ], 
-      "busnrs": [
-        "RCHD"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "77-107"
@@ -65,13 +64,10 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1R", 
-        "2L", 
-        "3L"
-      ], 
-      "busnrs": [
-        "RCHD"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "77-107"
@@ -738,9 +734,9 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "16"
@@ -830,6 +826,11 @@
       "street": "Langestraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "2"
       ], 
@@ -1294,21 +1295,17 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "0.1", 
-        "1.0", 
-        "1L", 
-        "1R", 
-        "2.0", 
-        "3.D", 
-        "3D", 
-        "3L", 
-        "3R"
-      ], 
-      "busnrs": [
-        "1", 
-        "RCHD", 
-        "RCHG"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
         "28"
@@ -1534,8 +1531,8 @@
         "295"
       ], 
       "housenumber": "295", 
-      "lat": 50.796225329361, 
-      "lon": 4.311683760641, 
+      "lat": 50.796255090093, 
+      "lon": 4.311694221234, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
@@ -1696,6 +1693,18 @@
       "street": "Langestraat"
     }, 
     {
+      "hnrlbls": [
+        "307"
+      ], 
+      "housenumber": "307", 
+      "lat": 50.796511888447, 
+      "lon": 4.311248388044, 
+      "municipality": "Drogenbos", 
+      "pcode": "1620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Langestraat"
+    }, 
+    {
       "apptnrs": [
         "1.0"
       ], 
@@ -1705,6 +1714,18 @@
       "housenumber": "308", 
       "lat": 50.796124415505, 
       "lon": 4.311208005699, 
+      "municipality": "Drogenbos", 
+      "pcode": "1620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Langestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "309"
+      ], 
+      "housenumber": "309", 
+      "lat": 50.796574583469, 
+      "lon": 4.311139944951, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
@@ -2157,15 +2178,13 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1R", 
-        "2L", 
-        "2R", 
-        "3L", 
-        "3R"
-      ], 
-      "busnrs": [
-        "4"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "46-48"
@@ -2540,18 +2559,6 @@
       "housenumber": "77", 
       "lat": 50.792285760723, 
       "lon": 4.316682995922, 
-      "municipality": "Drogenbos", 
-      "pcode": "1620", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Langestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2A-78"
-      ], 
-      "housenumber": "78", 
-      "lat": 50.79233484503, 
-      "lon": 4.316276601219, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 

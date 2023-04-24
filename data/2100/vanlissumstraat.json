@@ -219,8 +219,12 @@
       "street": "Van Lissumstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -282,10 +286,10 @@
       "street": "Van Lissumstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "23"
@@ -299,10 +303,14 @@
       "street": "Van Lissumstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "24"
@@ -316,10 +324,10 @@
       "street": "Van Lissumstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "25"
@@ -398,10 +406,14 @@
       "street": "Van Lissumstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "33"
@@ -639,9 +651,9 @@
       "street": "Van Lissumstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "55"
@@ -896,19 +908,23 @@
     }, 
     {
       "hnrlbls": [
-        "72-74"
+        "72"
       ], 
       "housenumber": "72", 
-      "lat": 51.206108135518, 
-      "lon": 4.455919304696, 
+      "lat": 51.206134370995, 
+      "lon": 4.455933805961, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Lissumstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2"
       ], 
       "hnrlbls": [
@@ -924,11 +940,11 @@
     }, 
     {
       "hnrlbls": [
-        "72-74"
+        "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.206108135518, 
-      "lon": 4.455919304696, 
+      "lat": 51.206088691144, 
+      "lon": 4.455958760204, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -951,8 +967,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.206046166604, 
-      "lon": 4.455971128663, 
+      "lat": 51.206024098493, 
+      "lon": 4.455791655661, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1069,9 +1085,9 @@
       "street": "Van Lissumstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "84"

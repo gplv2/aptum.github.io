@@ -1,14 +1,6 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "0001", 
-        "0002", 
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202"
-      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -441,18 +433,15 @@
       "street": "Overwinningsstraat"
     }, 
     {
-      "busnrs": [
-        "135"
-      ], 
       "hnrlbls": [
-        "133-135"
+        "133"
       ], 
       "housenumber": "133", 
-      "lat": 51.056496835442, 
-      "lon": 4.358828317121, 
+      "lat": 51.056599394109, 
+      "lon": 4.3587646838, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Overwinningsstraat"
     }, 
     {
@@ -469,14 +458,14 @@
     }, 
     {
       "hnrlbls": [
-        "133-135"
+        "135"
       ], 
       "housenumber": "135", 
-      "lat": 51.056496835442, 
-      "lon": 4.358828317121, 
+      "lat": 51.056613683143, 
+      "lon": 4.358722177138, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Overwinningsstraat"
     }, 
     {
@@ -552,9 +541,6 @@
       "street": "Overwinningsstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "139"
       ], 
@@ -564,6 +550,18 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Overwinningsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "139A"
+      ], 
+      "housenumber": "139A", 
+      "lat": 51.056396976605, 
+      "lon": 4.358933026964, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Overwinningsstraat"
     }, 
     {
@@ -592,10 +590,9 @@
     }, 
     {
       "busnrs": [
-        "001", 
-        "101", 
-        "201", 
-        "301"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "14"
@@ -629,11 +626,11 @@
         "141"
       ], 
       "housenumber": "141", 
-      "lat": 51.056379803384, 
-      "lon": 4.358876834264, 
+      "lat": 51.056448475365, 
+      "lon": 4.358832890815, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Overwinningsstraat"
     }, 
     {
@@ -846,6 +843,10 @@
       "street": "Overwinningsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0201"
+      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -895,11 +896,23 @@
     }, 
     {
       "hnrlbls": [
-        "163"
+        "163A"
       ], 
-      "housenumber": "163", 
-      "lat": 51.056235016311, 
-      "lon": 4.35807400332, 
+      "housenumber": "163A", 
+      "lat": 51.056271610438, 
+      "lon": 4.358182964249, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Overwinningsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "163B"
+      ], 
+      "housenumber": "163B", 
+      "lat": 51.056215421171, 
+      "lon": 4.358082565246, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -945,35 +958,35 @@
         "165"
       ], 
       "housenumber": "165", 
-      "lat": 51.056136234951, 
-      "lon": 4.358156606491, 
+      "lat": 51.056165615444, 
+      "lon": 4.357999565836, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Overwinningsstraat"
     }, 
     {
       "hnrlbls": [
-        "165B-165C"
+        "165A"
+      ], 
+      "housenumber": "165A", 
+      "lat": 51.056123451315, 
+      "lon": 4.357928973652, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Overwinningsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "165B"
       ], 
       "housenumber": "165B", 
-      "lat": 51.056064559346, 
-      "lon": 4.357761968302, 
+      "lat": 51.056058378125, 
+      "lon": 4.358006720322, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Overwinningsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "165B-165C"
-      ], 
-      "housenumber": "165C", 
-      "lat": 51.056064559346, 
-      "lon": 4.357761968302, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Overwinningsstraat"
     }, 
     {
@@ -1178,18 +1191,6 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
-      "street": "Overwinningsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "201"
-      ], 
-      "housenumber": "201", 
-      "lat": 51.056131290212, 
-      "lon": 4.35814676615, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Overwinningsstraat"
     }, 
     {
@@ -1447,8 +1448,8 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.058857014314, 
-      "lon": 4.359446183362, 
+      "lat": 51.058912368442, 
+      "lon": 4.359208396812, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1872,8 +1873,9 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "201"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "7"

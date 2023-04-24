@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-59"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.220753055242, 
-      "lon": 4.410107173041, 
+      "lat": 51.220727092138, 
+      "lon": 4.410069648968, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
@@ -302,23 +302,41 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.220212795835, 
-      "lon": 4.411263182003, 
+      "lat": 51.220343835423, 
+      "lon": 4.411293647216, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.220238361085, 
-      "lon": 4.411404332651, 
+      "lat": 51.220332477784, 
+      "lon": 4.41138180543, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Jacobsmarkt"
+    }, 
+    {
+      "hnrlbls": [
+        "36A"
+      ], 
+      "housenumber": "36A", 
+      "lat": 51.220314821585, 
+      "lon": 4.411487992247, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
@@ -528,18 +546,6 @@
     }, 
     {
       "hnrlbls": [
-        "5"
-      ], 
-      "housenumber": "5", 
-      "lat": 51.22077726983, 
-      "lon": 4.410258915268, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Sint-Jacobsmarkt"
-    }, 
-    {
-      "hnrlbls": [
         "54"
       ], 
       "housenumber": "54", 
@@ -744,15 +750,19 @@
       "street": "Sint-Jacobsmarkt"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
         "66-68"
@@ -779,20 +789,27 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
         "101", 
         "102", 
         "201", 
-        "202"
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "7"
       ], 
       "housenumber": "7", 
-      "lat": 51.220781076794, 
-      "lon": 4.410421230918, 
+      "lat": 51.220700753056, 
+      "lon": 4.410330555254, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
@@ -808,8 +825,14 @@
       "street": "Sint-Jacobsmarkt"
     }, 
     {
+      "apptnrs": [
+        "002", 
+        "003", 
+        "102", 
+        "201"
+      ], 
       "hnrlbls": [
-        "71-71A"
+        "71"
       ], 
       "housenumber": "71", 
       "lat": 51.220231194137, 
@@ -821,14 +844,14 @@
     }, 
     {
       "hnrlbls": [
-        "71-71A"
+        "71A"
       ], 
       "housenumber": "71A", 
-      "lat": 51.220231194137, 
-      "lon": 4.414192084008, 
+      "lat": 51.220100876034, 
+      "lon": 4.414157317525, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
@@ -903,25 +926,24 @@
       "street": "Sint-Jacobsmarkt"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "2"
       ], 
       "hnrlbls": [
-        "76-78"
+        "76"
       ], 
       "housenumber": "76", 
       "lat": 51.219894537834, 
@@ -938,18 +960,6 @@
       "housenumber": "77", 
       "lat": 51.220130880398, 
       "lon": 4.414430296984, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Sint-Jacobsmarkt"
-    }, 
-    {
-      "hnrlbls": [
-        "76-78"
-      ], 
-      "housenumber": "78", 
-      "lat": 51.219894537834, 
-      "lon": 4.413835214753, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -1172,14 +1182,14 @@
     }, 
     {
       "hnrlbls": [
-        "92-153"
+        "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.219853317023, 
-      "lon": 4.414435030491, 
+      "lat": 51.219914824327, 
+      "lon": 4.414595826432, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {
@@ -1215,14 +1225,14 @@
     }, 
     {
       "hnrlbls": [
-        "92-153"
+        "94"
       ], 
       "housenumber": "94", 
-      "lat": 51.219853317023, 
-      "lon": 4.414435030491, 
+      "lat": 51.21990709544, 
+      "lon": 4.414592956123, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jacobsmarkt"
     }, 
     {

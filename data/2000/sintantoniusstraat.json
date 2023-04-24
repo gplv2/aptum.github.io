@@ -19,14 +19,14 @@
         "301"
       ], 
       "hnrlbls": [
-        "10-14"
+        "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.215541597544, 
-      "lon": 4.399671866792, 
+      "lat": 51.215669532063, 
+      "lon": 4.399561324267, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Antoniusstraat"
     }, 
     {
@@ -48,31 +48,46 @@
     }, 
     {
       "hnrlbls": [
-        "10-14"
+        "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.215541597544, 
-      "lon": 4.399671866792, 
+      "lat": 51.215672033854, 
+      "lon": 4.399617427728, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Antoniusstraat"
     }, 
     {
       "apptnrs": [
         "101", 
+        "102", 
         "201", 
-        "301"
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "10-14"
+        "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.215541597544, 
-      "lon": 4.399671866792, 
+      "lat": 51.215679659353, 
+      "lon": 4.399672246619, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Antoniusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "14A"
+      ], 
+      "housenumber": "14A", 
+      "lat": 51.215462592339, 
+      "lon": 4.399661079525, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Antoniusstraat"
     }, 
     {
@@ -178,8 +193,8 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.215581404503, 
-      "lon": 4.400049435069, 
+      "lat": 51.215620059905, 
+      "lon": 4.400029997728, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -340,11 +355,14 @@
       "street": "Sint-Antoniusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "39"

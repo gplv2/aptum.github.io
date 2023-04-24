@@ -220,6 +220,15 @@
         "401", 
         "402"
       ], 
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
+      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -376,8 +385,7 @@
         "202", 
         "301", 
         "302", 
-        "401", 
-        "402"
+        "401"
       ], 
       "hnrlbls": [
         "31"
@@ -403,22 +411,13 @@
       "street": "Karel Van Overmeirelaan"
     }, 
     {
-      "hnrlbls": [
-        "33"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
-      "housenumber": "33", 
-      "lat": 51.229363074907, 
-      "lon": 4.481049726557, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Karel Van Overmeirelaan"
-    }, 
-    {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "34"
@@ -662,7 +661,14 @@
         "402"
       ], 
       "busnrs": [
-        "1"
+        "1", 
+        "10", 
+        "2", 
+        "4", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
       ], 
       "hnrlbls": [
         "49"
@@ -730,7 +736,7 @@
     }, 
     {
       "apptnrs": [
-        "002", 
+        "001", 
         "101", 
         "102", 
         "201", 
@@ -778,8 +784,8 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 51.229455445113, 
-      "lon": 4.482111189814, 
+      "lat": 51.229459089875, 
+      "lon": 4.48215314439, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -790,11 +796,11 @@
         "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.229462550295, 
-      "lon": 4.482199822776, 
+      "lat": 51.229462011961, 
+      "lon": 4.482198819343, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Karel Van Overmeirelaan"
     }, 
     {

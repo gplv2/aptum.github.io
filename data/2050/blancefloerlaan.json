@@ -13,11 +13,11 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.220036502929, 
-      "lon": 4.386009133214, 
+      "lat": 51.220170091059, 
+      "lon": 4.385872494954, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Blancefloerlaan"
     }, 
     {
@@ -46,7 +46,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "01", 
         "11", 
         "12", 
         "21", 
@@ -66,10 +66,22 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "hnrlbls": [
+        "101A"
+      ], 
+      "housenumber": "101A", 
+      "lat": 51.220012150791, 
+      "lon": 4.377380527253, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
       "busnrs": [
+        "02", 
         "11", 
         "12", 
-        "2", 
         "21", 
         "22", 
         "31", 
@@ -90,10 +102,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "01", 
+        "02", 
         "11", 
         "12", 
-        "2", 
         "21", 
         "22", 
         "31", 
@@ -112,10 +124,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "01", 
+        "02", 
         "11", 
         "12", 
-        "2", 
         "21", 
         "22"
       ], 
@@ -337,10 +349,6 @@
         "0005", 
         "0006", 
         "0007", 
-        "0008", 
-        "0009", 
-        "0010", 
-        "0011", 
         "0101", 
         "0102", 
         "0103", 
@@ -349,6 +357,7 @@
         "0106", 
         "0107", 
         "0108", 
+        "0109", 
         "0201", 
         "0202", 
         "0203", 
@@ -357,6 +366,7 @@
         "0206", 
         "0207", 
         "0208", 
+        "0209", 
         "0301", 
         "0302", 
         "0303", 
@@ -365,6 +375,7 @@
         "0306", 
         "0307", 
         "0308", 
+        "0309", 
         "0401", 
         "0402", 
         "0403", 
@@ -373,6 +384,7 @@
         "0406", 
         "0407", 
         "0408", 
+        "0409", 
         "0501", 
         "0502", 
         "0503", 
@@ -381,6 +393,7 @@
         "0506", 
         "0507", 
         "0508", 
+        "0509", 
         "0601", 
         "0602", 
         "0603", 
@@ -389,6 +402,7 @@
         "0606", 
         "0607", 
         "0608", 
+        "0609", 
         "0701", 
         "0702", 
         "0703", 
@@ -397,6 +411,7 @@
         "0706", 
         "0707", 
         "0708", 
+        "0709", 
         "0801", 
         "0802", 
         "0803", 
@@ -405,6 +420,7 @@
         "0806", 
         "0807", 
         "0808", 
+        "0809", 
         "0901", 
         "0902", 
         "0903", 
@@ -413,14 +429,7 @@
         "0906", 
         "0907", 
         "0908", 
-        "1001", 
-        "1002", 
-        "1003", 
-        "1004", 
-        "1005", 
-        "1006", 
-        "1007", 
-        "1008"
+        "0909"
       ], 
       "hnrlbls": [
         "165"
@@ -517,9 +526,7 @@
         "801", 
         "802", 
         "803", 
-        "901", 
-        "902", 
-        "903"
+        "901"
       ], 
       "hnrlbls": [
         "171"
@@ -565,6 +572,28 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801", 
+        "802", 
+        "901", 
+        "902"
+      ], 
       "hnrlbls": [
         "175"
       ], 
@@ -793,6 +822,54 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 51.22018011208, 
+      "lon": 4.386175076854, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "1C"
+      ], 
+      "housenumber": "1C", 
+      "lat": 51.220177610946, 
+      "lon": 4.386072880645, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "1D"
+      ], 
+      "housenumber": "1D", 
+      "lat": 51.220178884846, 
+      "lon": 4.385970685897, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "1E"
+      ], 
+      "housenumber": "1E", 
+      "lat": 51.220166682514, 
+      "lon": 4.385825689961, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
       "busnrs": [
         "1", 
         "2", 
@@ -816,6 +893,15 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "busnrs": [
+        "10", 
+        "11", 
+        "12", 
+        "13", 
+        "14", 
+        "8", 
+        "9"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -825,6 +911,30 @@
       "municipality": "Antwerpen", 
       "pcode": "2050", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
+      "hnrlbls": [
+        "20A"
+      ], 
+      "housenumber": "20A", 
+      "lat": 51.220754301479, 
+      "lon": 4.383568000973, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "afgeleidVanGebouw", 
       "street": "Blancefloerlaan"
     }, 
     {
@@ -848,15 +958,22 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
         "22"
@@ -882,6 +999,16 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -993,6 +1120,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2050", 
       "source": "afgeleidVanGebouw", 
+      "street": "Blancefloerlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "292"
+      ], 
+      "housenumber": "292", 
+      "lat": 51.219484463384, 
+      "lon": 4.347004842324, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Blancefloerlaan"
     }, 
     {
@@ -1460,12 +1599,23 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "2", 
         "3", 
-        "4", 
         "5", 
         "6", 
         "7", 
@@ -2037,14 +2187,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "50-92"
+        "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.221111159206, 
-      "lon": 4.377402360115, 
+      "lat": 51.220615631548, 
+      "lon": 4.377375924545, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Blancefloerlaan"
     }, 
     {
@@ -2052,8 +2202,8 @@
         "501"
       ], 
       "housenumber": "501", 
-      "lat": 51.219108615782, 
-      "lon": 4.350006391606, 
+      "lat": 51.219149553411, 
+      "lon": 4.350881170606, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
       "source": "afgeleidVanGebouw", 
@@ -2061,14 +2211,14 @@
     }, 
     {
       "hnrlbls": [
-        "11-51"
+        "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.220052078893, 
-      "lon": 4.382542525797, 
+      "lat": 51.220128389788, 
+      "lon": 4.382546843414, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Blancefloerlaan"
     }, 
     {
@@ -2274,11 +2424,14 @@
       "street": "Blancefloerlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+        "1"
       ], 
       "hnrlbls": [
         "67"
@@ -2383,12 +2536,6 @@
       "street": "Blancefloerlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "77"
       ], 

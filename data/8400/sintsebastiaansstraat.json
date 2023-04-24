@@ -13,17 +13,6 @@
       "street": "Sint-Sebastiaansstraat"
     }, 
     {
-      "busnrs": [
-        "-001", 
-        "-101", 
-        "0101", 
-        "0201", 
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -139,6 +128,7 @@
     }, 
     {
       "busnrs": [
+        "0201", 
         "0301", 
         "0401"
       ], 
@@ -571,20 +561,26 @@
       "street": "Sint-Sebastiaansstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.230957612095, 
-      "lon": 2.915251748046, 
+      "lat": 51.230910686719, 
+      "lon": 2.915295881526, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Sebastiaansstraat"
     }, 
     {
       "busnrs": [
         "0001", 
+        "0101", 
         "0201"
       ], 
       "hnrlbls": [
@@ -667,11 +663,12 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
         "0401", 
-        "0402"
+        "0501"
       ], 
       "hnrlbls": [
         "7"

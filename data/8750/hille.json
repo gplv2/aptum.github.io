@@ -280,11 +280,23 @@
         "127"
       ], 
       "housenumber": "127", 
-      "lat": 51.046338424897, 
-      "lon": 3.225555015985, 
+      "lat": 51.046503981797, 
+      "lon": 3.225161774387, 
       "municipality": "Wingene", 
       "pcode": "8750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Hille"
+    }, 
+    {
+      "hnrlbls": [
+        "127B"
+      ], 
+      "housenumber": "127B", 
+      "lat": 51.046223450149, 
+      "lon": 3.225481665994, 
+      "municipality": "Wingene", 
+      "pcode": "8750", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hille"
     }, 
     {
@@ -342,18 +354,6 @@
       "housenumber": "128D", 
       "lat": 51.046940542462, 
       "lon": 3.22635808706, 
-      "municipality": "Wingene", 
-      "pcode": "8750", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Hille"
-    }, 
-    {
-      "hnrlbls": [
-        "129"
-      ], 
-      "housenumber": "129", 
-      "lat": 51.046224086218, 
-      "lon": 3.225482363543, 
       "municipality": "Wingene", 
       "pcode": "8750", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1238,11 +1238,11 @@
         "187"
       ], 
       "housenumber": "187", 
-      "lat": 51.040564362976, 
-      "lon": 3.227582811779, 
+      "lat": 51.040556948842, 
+      "lon": 3.2275691604, 
       "municipality": "Wingene", 
       "pcode": "8750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hille"
     }, 
     {
@@ -1250,11 +1250,11 @@
         "187A"
       ], 
       "housenumber": "187A", 
-      "lat": 51.04051176543, 
-      "lon": 3.227600777293, 
+      "lat": 51.040508733288, 
+      "lon": 3.227584737591, 
       "municipality": "Wingene", 
       "pcode": "8750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hille"
     }, 
     {
@@ -1262,11 +1262,11 @@
         "187B"
       ], 
       "housenumber": "187B", 
-      "lat": 51.040454153833, 
-      "lon": 3.227630130164, 
+      "lat": 51.040461210533, 
+      "lon": 3.227597588511, 
       "municipality": "Wingene", 
       "pcode": "8750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hille"
     }, 
     {
@@ -1274,11 +1274,11 @@
         "187C"
       ], 
       "housenumber": "187C", 
-      "lat": 51.04038771474, 
-      "lon": 3.227657701662, 
+      "lat": 51.040414587949, 
+      "lon": 3.227610560069, 
       "municipality": "Wingene", 
       "pcode": "8750", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hille"
     }, 
     {
@@ -1510,6 +1510,73 @@
       "street": "Hille"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
+      ], 
+      "hnrlbls": [
+        "200"
+      ], 
+      "housenumber": "200", 
+      "lat": 51.038499937157, 
+      "lon": 3.229101806077, 
+      "municipality": "Wingene", 
+      "pcode": "8750", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hille"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "202"
+      ], 
+      "housenumber": "202", 
+      "lat": 51.038471311896, 
+      "lon": 3.228874926061, 
+      "municipality": "Wingene", 
+      "pcode": "8750", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hille"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "204"
+      ], 
+      "housenumber": "204", 
+      "lat": 51.038252111596, 
+      "lon": 3.228984066921, 
+      "municipality": "Wingene", 
+      "pcode": "8750", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hille"
+    }, 
+    {
       "hnrlbls": [
         "205"
       ], 
@@ -1519,6 +1586,28 @@
       "municipality": "Wingene", 
       "pcode": "8750", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Hille"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "206"
+      ], 
+      "housenumber": "206", 
+      "lat": 51.038119039628, 
+      "lon": 3.229019245398, 
+      "municipality": "Wingene", 
+      "pcode": "8750", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hille"
     }, 
     {
@@ -2594,6 +2683,18 @@
       "municipality": "Wingene", 
       "pcode": "8750", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Hille"
+    }, 
+    {
+      "hnrlbls": [
+        "90"
+      ], 
+      "housenumber": "90", 
+      "lat": 51.04875472426, 
+      "lon": 3.226190745212, 
+      "municipality": "Wingene", 
+      "pcode": "8750", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hille"
     }, 
     {

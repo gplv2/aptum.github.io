@@ -105,8 +105,8 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.319570498993, 
-      "lon": 5.085080266745, 
+      "lat": 51.319546598038, 
+      "lon": 5.085078894303, 
       "municipality": "Arendonk", 
       "pcode": "2370", 
       "source": "afgeleidVanGebouw", 
@@ -877,6 +877,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3", 
         "4", 
@@ -895,7 +896,9 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "A", 
+        "Bus1", 
+        "Bus2"
       ], 
       "hnrlbls": [
         "58"
@@ -1024,18 +1027,19 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "3"
+        "bus1", 
+        "bus2", 
+        "bus3"
       ], 
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.321403036309, 
-      "lon": 5.089851784257, 
+      "lat": 51.321396761708, 
+      "lon": 5.089834186166, 
       "municipality": "Arendonk", 
       "pcode": "2370", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Vrijheid"
     }, 
     {
@@ -1051,6 +1055,11 @@
       "street": "Vrijheid"
     }, 
     {
+      "busnrs": [
+        "bus1", 
+        "bus2", 
+        "bus3"
+      ], 
       "hnrlbls": [
         "69"
       ], 

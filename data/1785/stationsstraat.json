@@ -190,7 +190,7 @@
       "lon": 4.2283499054, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -310,7 +310,7 @@
       "lon": 4.224212075741, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1149,7 +1149,9 @@
     }, 
     {
       "busnrs": [
-        "6"
+        "3", 
+        "6", 
+        "8"
       ], 
       "hnrlbls": [
         "51B-51C"
@@ -1431,12 +1433,13 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "12", 
-        "21", 
-        "22", 
-        "31"
+      "apptnrs": [
+        "0001", 
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031"
       ], 
       "hnrlbls": [
         "75"

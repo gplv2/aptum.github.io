@@ -787,10 +787,13 @@
       "street": "Veltwijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "20"
@@ -939,17 +942,48 @@
       "street": "Veltwijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "220"
       ], 
       "housenumber": "220", 
-      "lat": 51.281588631158, 
-      "lon": 4.433592817397, 
+      "lat": 51.281465572793, 
+      "lon": 4.433448895242, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veltwijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "220A"
+      ], 
+      "housenumber": "220A", 
+      "lat": 51.281550861509, 
+      "lon": 4.433627734145, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veltwijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "220C"
+      ], 
+      "housenumber": "220C", 
+      "lat": 51.281627693557, 
+      "lon": 4.433658082749, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veltwijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "220D"
+      ], 
+      "housenumber": "220D", 
+      "lat": 51.281710391172, 
+      "lon": 4.433646447028, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -989,8 +1023,8 @@
         "223"
       ], 
       "housenumber": "223", 
-      "lat": 51.28099121626, 
-      "lon": 4.437790464468, 
+      "lat": 51.281016137782, 
+      "lon": 4.437749226307, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -1087,7 +1121,7 @@
         "201"
       ], 
       "hnrlbls": [
-        "23"
+        "23-23A"
       ], 
       "housenumber": "23", 
       "lat": 51.277218551418, 
@@ -1170,6 +1204,48 @@
       "street": "Veltwijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "239"
+      ], 
+      "housenumber": "239", 
+      "lat": 51.281787567246, 
+      "lon": 4.442943151663, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Veltwijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "239A"
+      ], 
+      "housenumber": "239A", 
+      "lat": 51.281815154236, 
+      "lon": 4.44309568862, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Veltwijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "23-23A"
+      ], 
+      "housenumber": "23A", 
+      "lat": 51.277218551418, 
+      "lon": 4.42128242033, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "street": "Veltwijcklaan"
+    }, 
+    {
       "hnrlbls": [
         "24"
       ], 
@@ -1211,24 +1287,6 @@
       "street": "Veltwijcklaan"
     }, 
     {
-      "apptnrs": [
-        "002", 
-        "101", 
-        "102", 
-        "202"
-      ], 
-      "hnrlbls": [
-        "242"
-      ], 
-      "housenumber": "242", 
-      "lat": 51.281811009628, 
-      "lon": 4.437053736996, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Veltwijcklaan"
-    }, 
-    {
       "hnrlbls": [
         "243"
       ], 
@@ -1246,17 +1304,17 @@
         "002", 
         "101", 
         "102", 
-        "202"
+        "201"
       ], 
       "hnrlbls": [
         "244"
       ], 
       "housenumber": "244", 
-      "lat": 51.281773188047, 
-      "lon": 4.437329715212, 
+      "lat": 51.28175656875, 
+      "lon": 4.437314641898, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Veltwijcklaan"
     }, 
     {
@@ -1668,8 +1726,8 @@
         "293"
       ], 
       "housenumber": "293", 
-      "lat": 51.283245285928, 
-      "lon": 4.447468387596, 
+      "lat": 51.283278222264, 
+      "lon": 4.447409250698, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -1748,14 +1806,6 @@
       "street": "Veltwijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
-      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -1861,11 +1911,11 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.277241195673, 
-      "lon": 4.425894033203, 
+      "lat": 51.27855422059, 
+      "lon": 4.425460861225, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Veltwijcklaan"
     }, 
     {
@@ -2092,14 +2142,14 @@
       "street": "Veltwijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "65"

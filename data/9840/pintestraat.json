@@ -101,14 +101,14 @@
     }, 
     {
       "hnrlbls": [
-        "16"
+        "16-18"
       ], 
       "housenumber": "16", 
-      "lat": 50.991195827201, 
-      "lon": 3.648270260087, 
+      "lat": 50.991162988075, 
+      "lon": 3.648251108096, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Pintestraat"
     }, 
     {
@@ -125,7 +125,7 @@
     }, 
     {
       "hnrlbls": [
-        "18"
+        "16-18"
       ], 
       "housenumber": "18", 
       "lat": 50.991162988075, 
@@ -251,8 +251,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.990890498881, 
-      "lon": 3.647690388774, 
+      "lat": 50.990922290223, 
+      "lon": 3.647655857601, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
       "source": "afgeleidVanGebouw", 
@@ -311,8 +311,8 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 50.990748291294, 
-      "lon": 3.647500712877, 
+      "lat": 50.990671521414, 
+      "lon": 3.647588921914, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
       "source": "afgeleidVanGebouw", 
@@ -335,11 +335,11 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.990790575179, 
-      "lon": 3.647315322347, 
+      "lat": 50.990775152115, 
+      "lon": 3.647336355309, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Pintestraat"
     }, 
     {
@@ -395,11 +395,11 @@
         "38"
       ], 
       "housenumber": "38", 
-      "lat": 50.990715185339, 
-      "lon": 3.647232586831, 
+      "lat": 50.990670183323, 
+      "lon": 3.647297090528, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Pintestraat"
     }, 
     {
@@ -419,8 +419,8 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.991361447929, 
-      "lon": 3.648804851178, 
+      "lat": 50.991354151206, 
+      "lon": 3.648817070435, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
       "source": "afgeleidVanGebouw", 
@@ -431,11 +431,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 50.99064061752, 
-      "lon": 3.647181317335, 
+      "lat": 50.99063500787, 
+      "lon": 3.647219434093, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Pintestraat"
     }, 
     {
@@ -472,11 +472,11 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 50.990567417063, 
-      "lon": 3.647015793306, 
+      "lat": 50.990556261336, 
+      "lon": 3.646941043648, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Pintestraat"
     }, 
     {
@@ -677,18 +677,6 @@
     }, 
     {
       "hnrlbls": [
-        "61"
-      ], 
-      "housenumber": "61", 
-      "lat": 50.990192209338, 
-      "lon": 3.645743498585, 
-      "municipality": "De Pinte", 
-      "pcode": "9840", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Pintestraat"
-    }, 
-    {
-      "hnrlbls": [
         "62"
       ], 
       "housenumber": "62", 
@@ -701,14 +689,16 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 50.990206301129, 
-      "lon": 3.645578911483, 
+      "lat": 50.990204070096, 
+      "lon": 3.6456108513, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
       "source": "afgeleidVanGebouw", 
@@ -770,8 +760,8 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 50.989788162771, 
-      "lon": 3.645675803435, 
+      "lat": 50.98980195465, 
+      "lon": 3.645667329675, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
       "source": "afgeleidVanGebouw", 
@@ -842,8 +832,8 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 50.989511967689, 
-      "lon": 3.644499720304, 
+      "lat": 50.989498994845, 
+      "lon": 3.644524419047, 
       "municipality": "De Pinte", 
       "pcode": "9840", 
       "source": "afgeleidVanGebouw", 

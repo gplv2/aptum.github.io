@@ -335,19 +335,19 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "201"
+      "apptnrs": [
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
-        "3-5"
+        "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.105970615388, 
-      "lon": 3.988217831371, 
+      "lat": 51.105970009633, 
+      "lon": 3.988225118213, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -469,10 +469,13 @@
         "0002", 
         "0101", 
         "0102", 
+        "0103", 
         "0201", 
         "0202", 
+        "0203", 
         "0301", 
         "0302", 
+        "0303", 
         "0401", 
         "0402", 
         "0501"
@@ -501,6 +504,11 @@
       "street": "Stationsstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "4"
       ], 
@@ -629,7 +637,7 @@
     }, 
     {
       "hnrlbls": [
-        "3-5"
+        "5"
       ], 
       "housenumber": "5", 
       "lat": 51.105970615388, 

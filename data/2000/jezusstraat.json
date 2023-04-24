@@ -240,11 +240,11 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.219400199152, 
-      "lon": 4.414007914607, 
+      "lat": 51.219339436802, 
+      "lon": 4.414010001652, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
@@ -265,14 +265,14 @@
         "501"
       ], 
       "hnrlbls": [
-        "25-136"
+        "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.219465562424, 
-      "lon": 4.413962464178, 
+      "lat": 51.219379675171, 
+      "lon": 4.414086185485, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
@@ -289,26 +289,26 @@
     }, 
     {
       "hnrlbls": [
-        "25-136"
+        "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.219465562424, 
-      "lon": 4.413962464178, 
+      "lat": 51.219416202323, 
+      "lon": 4.413998054526, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
       "hnrlbls": [
-        "25-136"
+        "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.219465562424, 
-      "lon": 4.413962464178, 
+      "lat": 51.219451414218, 
+      "lon": 4.414056199338, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
@@ -357,14 +357,14 @@
     }, 
     {
       "hnrlbls": [
-        "33-35"
+        "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.219548126334, 
-      "lon": 4.414294317727, 
+      "lat": 51.219513066802, 
+      "lon": 4.41430659202, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
@@ -381,14 +381,14 @@
     }, 
     {
       "hnrlbls": [
-        "33-35"
+        "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.219548126334, 
-      "lon": 4.414294317727, 
+      "lat": 51.219541992948, 
+      "lon": 4.414348700535, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
@@ -453,15 +453,20 @@
       "street": "Jezusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
-        "4", 
         "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
         "40"
@@ -469,6 +474,30 @@
       "housenumber": "40", 
       "lat": 51.219450515461, 
       "lon": 4.414515783667, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jezusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "40A"
+      ], 
+      "housenumber": "40A", 
+      "lat": 51.219435608788, 
+      "lon": 4.414479986733, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jezusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "40C"
+      ], 
+      "housenumber": "40C", 
+      "lat": 51.219473341921, 
+      "lon": 4.414526111657, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -540,7 +569,7 @@
     }, 
     {
       "hnrlbls": [
-        "44A-44B"
+        "44A"
       ], 
       "housenumber": "44A", 
       "lat": 51.219429958725, 
@@ -552,17 +581,21 @@
     }, 
     {
       "hnrlbls": [
-        "44A-44B"
+        "44C"
       ], 
-      "housenumber": "44B", 
-      "lat": 51.219429958725, 
-      "lon": 4.414676353154, 
+      "housenumber": "44C", 
+      "lat": 51.219429599076, 
+      "lon": 4.414676639051, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "46"
       ], 
@@ -572,6 +605,30 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Jezusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "46A"
+      ], 
+      "housenumber": "46A", 
+      "lat": 51.21957638286, 
+      "lon": 4.414668198073, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jezusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "46C"
+      ], 
+      "housenumber": "46C", 
+      "lat": 51.219636761912, 
+      "lon": 4.414726368779, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jezusstraat"
     }, 
     {

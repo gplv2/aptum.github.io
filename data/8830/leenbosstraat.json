@@ -1,15 +1,24 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0013", 
+        "0021", 
+        "0022"
+      ], 
       "hnrlbls": [
-        "1"
+        "1-3"
       ], 
       "housenumber": "1", 
-      "lat": 50.996785486534, 
-      "lon": 3.09513112316, 
+      "lat": 50.996970679874, 
+      "lon": 3.094997298937, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Leenbosstraat"
     }, 
     {
@@ -305,8 +314,8 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 50.997345067444, 
-      "lon": 3.089635206114, 
+      "lat": 50.997374689133, 
+      "lon": 3.089688821776, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
       "source": "afgeleidVanGebouw", 
@@ -431,76 +440,74 @@
       "street": "Leenbosstraat"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "13", 
-        "21", 
-        "22", 
-        "3"
-      ], 
       "busnrs": [
-        "2"
+        "001", 
+        "002", 
+        "003", 
+        "011", 
+        "012", 
+        "013", 
+        "021", 
+        "022"
       ], 
       "hnrlbls": [
         "2C"
       ], 
       "housenumber": "2C", 
-      "lat": 50.996048659941, 
-      "lon": 3.094676869809, 
+      "lat": 50.995969377458, 
+      "lon": 3.094694695937, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leenbosstraat"
     }, 
     {
-      "apptnrs": [
-        "6", 
-        "7"
+      "busnrs": [
+        "001", 
+        "002"
       ], 
       "hnrlbls": [
         "2D"
       ], 
       "housenumber": "2D", 
-      "lat": 50.995759591503, 
-      "lon": 3.095098162627, 
+      "lat": 50.995797026939, 
+      "lon": 3.095101419503, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Leenbosstraat"
     }, 
     {
-      "apptnrs": [
-        "4", 
-        "5"
+      "busnrs": [
+        "001", 
+        "002"
       ], 
       "hnrlbls": [
         "2E"
       ], 
       "housenumber": "2E", 
-      "lat": 50.995972758043, 
-      "lon": 3.094998770362, 
+      "lat": 50.995949826419, 
+      "lon": 3.095031448437, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Leenbosstraat"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "2", 
-        "3"
+      "busnrs": [
+        "001", 
+        "002", 
+        "003"
       ], 
       "hnrlbls": [
         "2F"
       ], 
       "housenumber": "2F", 
-      "lat": 50.996102671104, 
-      "lon": 3.094982275873, 
+      "lat": 50.996116388933, 
+      "lon": 3.094945574021, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leenbosstraat"
     }, 
     {
@@ -858,18 +865,6 @@
       "housenumber": "92", 
       "lat": 51.002966255963, 
       "lon": 3.082062297184, 
-      "municipality": "Hooglede", 
-      "pcode": "8830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Leenbosstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "99B"
-      ], 
-      "housenumber": "99B", 
-      "lat": 50.988788839898, 
-      "lon": 3.106765001374, 
       "municipality": "Hooglede", 
       "pcode": "8830", 
       "source": "afgeleidVanGebouw", 

@@ -448,7 +448,7 @@
       "lon": 5.202101317017, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tongersesteenweg"
     }, 
     {
@@ -724,8 +724,8 @@
         "153"
       ], 
       "housenumber": "153", 
-      "lat": 50.810501456319, 
-      "lon": 5.207291359967, 
+      "lat": 50.810487806209, 
+      "lon": 5.207289271843, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -1008,8 +1008,8 @@
         "175"
       ], 
       "housenumber": "175", 
-      "lat": 50.810348843164, 
-      "lon": 5.210980969848, 
+      "lat": 50.810339086971, 
+      "lon": 5.210974977434, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -1152,8 +1152,8 @@
         "191"
       ], 
       "housenumber": "191", 
-      "lat": 50.809813358568, 
-      "lon": 5.219689031181, 
+      "lat": 50.809859899988, 
+      "lon": 5.219692853439, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -1200,8 +1200,8 @@
         "202"
       ], 
       "housenumber": "202", 
-      "lat": 50.810405371742, 
-      "lon": 5.219848594373, 
+      "lat": 50.81033214774, 
+      "lon": 5.219792781666, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -1236,8 +1236,8 @@
         "207"
       ], 
       "housenumber": "207", 
-      "lat": 50.809686947603, 
-      "lon": 5.223959790337, 
+      "lat": 50.809677478322, 
+      "lon": 5.223951530268, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 
@@ -1639,11 +1639,11 @@
         "254"
       ], 
       "housenumber": "254", 
-      "lat": 50.809884159067, 
-      "lon": 5.228298453347, 
+      "lat": 50.809909836092, 
+      "lon": 5.228254226954, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Tongersesteenweg"
     }, 
     {
@@ -1675,11 +1675,11 @@
         "256A"
       ], 
       "housenumber": "256A", 
-      "lat": 50.809828915562, 
-      "lon": 5.22901442133, 
+      "lat": 50.809856889602, 
+      "lon": 5.22898797387, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tongersesteenweg"
     }, 
     {
@@ -2447,6 +2447,9 @@
       "street": "Tongersesteenweg"
     }, 
     {
+      "busnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "315"
       ], 
@@ -2978,11 +2981,11 @@
         "42A-42B"
       ], 
       "housenumber": "42A", 
-      "lat": 50.813053743376, 
-      "lon": 5.192513523186, 
+      "lat": 50.81326102001, 
+      "lon": 5.192608114659, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Tongersesteenweg"
     }, 
     {
@@ -2997,11 +3000,11 @@
         "42A-42B"
       ], 
       "housenumber": "42B", 
-      "lat": 50.813053743376, 
-      "lon": 5.192513523186, 
+      "lat": 50.81326102001, 
+      "lon": 5.192608114659, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Tongersesteenweg"
     }, 
     {
@@ -3017,22 +3020,24 @@
       "street": "Tongersesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "103", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "101", 
+        "102", 
+        "103"
       ], 
       "hnrlbls": [
         "44A"
       ], 
       "housenumber": "44A", 
-      "lat": 50.812948345032, 
-      "lon": 5.192543887281, 
+      "lat": 50.813007071668, 
+      "lon": 5.192604798549, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tongersesteenweg"
     }, 
     {
@@ -3307,8 +3312,8 @@
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 50.811471981711, 
-      "lon": 5.195668807798, 
+      "lat": 50.811491379713, 
+      "lon": 5.195684473821, 
       "municipality": "Sint-Truiden", 
       "pcode": "3800", 
       "source": "afgeleidVanGebouw", 

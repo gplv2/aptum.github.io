@@ -414,22 +414,6 @@
       "street": "Vleminckveld"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
       "hnrlbls": [
         "37"
       ], 
@@ -498,12 +482,11 @@
       "street": "Vleminckveld"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "40"
@@ -582,15 +565,20 @@
       "street": "Vleminckveld"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.214155500703, 
-      "lon": 4.403756777984, 
+      "lat": 51.214185886277, 
+      "lon": 4.403741058901, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vleminckveld"
     }, 
     {
@@ -606,7 +594,7 @@
       "street": "Vleminckveld"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "101", 
         "201"
       ], 
@@ -614,21 +602,22 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.214164125382, 
-      "lon": 4.403770666464, 
+      "lat": 51.214143083294, 
+      "lon": 4.403801133223, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vleminckveld"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "12", 
-        "2", 
-        "22", 
-        "31", 
-        "32"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "52"
@@ -689,11 +678,15 @@
       "street": "Vleminckveld"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "62"
@@ -786,8 +779,8 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.213783935169, 
-      "lon": 4.404297023711, 
+      "lat": 51.213776751019, 
+      "lon": 4.404275551486, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 

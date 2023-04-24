@@ -1,6 +1,12 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -79,14 +85,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "24-115"
+        "24"
       ], 
       "housenumber": "24", 
-      "lat": 51.200469181471, 
-      "lon": 4.391497499202, 
+      "lat": 51.200492000504, 
+      "lon": 4.391556169444, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -138,18 +144,15 @@
       "street": "Brusselstraat"
     }, 
     {
-      "apptnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.203590906842, 
-      "lon": 4.389411248948, 
+      "lat": 51.20358543607, 
+      "lon": 4.389343712838, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -246,6 +249,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Brusselstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "3A"
+      ], 
+      "housenumber": "3A", 
+      "lat": 51.203561522471, 
+      "lon": 4.389367739299, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -379,6 +394,11 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -408,13 +428,17 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "3"
       ], 
       "hnrlbls": [
         "75-77"

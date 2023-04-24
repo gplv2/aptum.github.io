@@ -18,6 +18,10 @@
       "street": "Dokter Persoonslaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -148,7 +152,8 @@
     {
       "busnrs": [
         "0001", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "15E"
@@ -175,11 +180,23 @@
     }, 
     {
       "hnrlbls": [
-        "17"
+        "17-17A"
       ], 
       "housenumber": "17", 
-      "lat": 51.059772144417, 
-      "lon": 4.361788447468, 
+      "lat": 51.059771784898, 
+      "lon": 4.361789160716, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Dokter Persoonslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "17-17A"
+      ], 
+      "housenumber": "17A", 
+      "lat": 51.059771784898, 
+      "lon": 4.361789160716, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -234,9 +251,8 @@
     }, 
     {
       "busnrs": [
-        "001", 
-        "101", 
-        "201"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "20"
@@ -362,6 +378,10 @@
       "street": "Dokter Persoonslaan"
     }, 
     {
+      "busnrs": [
+        "28/0101", 
+        "28/0201"
+      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -444,8 +464,8 @@
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.059706919948, 
-      "lon": 4.360831771677, 
+      "lat": 51.059717077434, 
+      "lon": 4.360831912747, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -551,15 +571,24 @@
       "street": "Dokter Persoonslaan"
     }, 
     {
-      "busnrs": [
-        "41A"
-      ], 
       "hnrlbls": [
         "41"
       ], 
       "housenumber": "41", 
-      "lat": 51.059782950825, 
-      "lon": 4.360585420751, 
+      "lat": 51.059901607321, 
+      "lon": 4.360629335009, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dokter Persoonslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "41A"
+      ], 
+      "housenumber": "41A", 
+      "lat": 51.059779804821, 
+      "lon": 4.360587275573, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -648,8 +677,12 @@
     }, 
     {
       "busnrs": [
-        "5", 
-        "6"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "8"

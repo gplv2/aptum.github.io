@@ -38,11 +38,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.312724292722, 
-      "lon": 3.125799816095, 
+      "lat": 51.312806668712, 
+      "lon": 3.125725899041, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "de Smet de Naeyerlaan"
     }, 
     {
@@ -107,6 +107,13 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
+      "apptnrs": [
+        "-101", 
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "104"
       ], 
@@ -453,9 +460,6 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
-      "apptnrs": [
-        "VER1"
-      ], 
       "hnrlbls": [
         "13"
       ], 
@@ -762,8 +766,8 @@
         "153"
       ], 
       "housenumber": "153", 
-      "lat": 51.311688432504, 
-      "lon": 3.130220364318, 
+      "lat": 51.311683955582, 
+      "lon": 3.130222061166, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 
@@ -774,8 +778,8 @@
         "155"
       ], 
       "housenumber": "155", 
-      "lat": 51.311694828491, 
-      "lon": 3.130342111374, 
+      "lat": 51.311687814308, 
+      "lon": 3.130350473571, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 
@@ -851,6 +855,7 @@
         "0001", 
         "0101", 
         "0102", 
+        "0103", 
         "0201", 
         "0202", 
         "0203", 
@@ -1232,8 +1237,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.31258687991, 
-      "lon": 3.126729213445, 
+      "lat": 51.312585966204, 
+      "lon": 3.126727803472, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1452,9 +1457,9 @@
     }, 
     {
       "apptnrs": [
-        "GLVL", 
-        "VER1", 
-        "VER2"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "46"
@@ -1721,14 +1726,14 @@
     }, 
     {
       "hnrlbls": [
-        "62"
+        "62-64"
       ], 
       "housenumber": "62", 
-      "lat": 51.312266280129, 
-      "lon": 3.128399304027, 
+      "lat": 51.312321688596, 
+      "lon": 3.128497084174, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "de Smet de Naeyerlaan"
     }, 
     {
@@ -1761,14 +1766,14 @@
         "0402"
       ], 
       "hnrlbls": [
-        "64"
+        "62-64"
       ], 
       "housenumber": "64", 
-      "lat": 51.312243104627, 
-      "lon": 3.128478236291, 
+      "lat": 51.312321688596, 
+      "lon": 3.128497084174, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "de Smet de Naeyerlaan"
     }, 
     {
@@ -1803,6 +1808,10 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "69"
       ], 
@@ -1862,18 +1871,6 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
-      "hnrlbls": [
-        "72"
-      ], 
-      "housenumber": "72", 
-      "lat": 51.312128628726, 
-      "lon": 3.128903840694, 
-      "municipality": "Blankenberge", 
-      "pcode": "8370", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "de Smet de Naeyerlaan"
-    }, 
-    {
       "apptnrs": [
         "-101", 
         "0001", 
@@ -1893,16 +1890,12 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
-      "apptnrs": [
-        "0101", 
-        "0201"
-      ], 
       "hnrlbls": [
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.312110417883, 
-      "lon": 3.12896757976, 
+      "lat": 51.312119979274, 
+      "lon": 3.12892773754, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1926,14 +1919,28 @@
     }, 
     {
       "apptnrs": [
-        "0101"
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0401", 
+        "0402"
       ], 
       "hnrlbls": [
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.31209096985, 
-      "lon": 3.129033359786, 
+      "lat": 51.312090590881, 
+      "lon": 3.129031505244, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1959,18 +1966,6 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
-      "hnrlbls": [
-        "78"
-      ], 
-      "housenumber": "78", 
-      "lat": 51.312070347609, 
-      "lon": 3.129107203279, 
-      "municipality": "Blankenberge", 
-      "pcode": "8370", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "de Smet de Naeyerlaan"
-    }, 
-    {
       "apptnrs": [
         "0001", 
         "0101", 
@@ -1982,18 +1977,6 @@
       "housenumber": "79", 
       "lat": 51.312525086231, 
       "lon": 3.125679485652, 
-      "municipality": "Blankenberge", 
-      "pcode": "8370", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "de Smet de Naeyerlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "8"
-      ], 
-      "housenumber": "8", 
-      "lat": 51.312740336075, 
-      "lon": 3.125700991107, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2037,12 +2020,18 @@
       "street": "de Smet de Naeyerlaan"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
+      ], 
       "hnrlbls": [
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.3120206318, 
-      "lon": 3.129287244601, 
+      "lat": 51.312019456018, 
+      "lon": 3.129286558738, 
       "municipality": "Blankenberge", 
       "pcode": "8370", 
       "source": "manueleAanduidingVanGebouw", 

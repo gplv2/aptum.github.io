@@ -542,31 +542,23 @@
       "street": "Eethuisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "40-42"
+        "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.248480509641, 
-      "lon": 4.461167201445, 
+      "lat": 51.248426450162, 
+      "lon": 4.461217792412, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Eethuisstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "40-42"
-      ], 
-      "housenumber": "42", 
-      "lat": 51.248480509641, 
-      "lon": 4.461167201445, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Eethuisstraat"
     }, 
     {
@@ -598,6 +590,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -630,10 +623,14 @@
       "street": "Eethuisstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "52"
@@ -647,6 +644,11 @@
       "street": "Eethuisstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -664,9 +666,13 @@
       "street": "Eethuisstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [

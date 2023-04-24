@@ -638,8 +638,8 @@
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.224409059898, 
-      "lon": 4.919140490414, 
+      "lat": 51.224439727241, 
+      "lon": 4.919156312836, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
       "source": "afgeleidVanGebouw", 
@@ -698,11 +698,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.225597616288, 
-      "lon": 4.92338852183, 
+      "lat": 51.225522536597, 
+      "lon": 4.923393783035, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leistraat"
     }, 
     {
@@ -849,6 +849,18 @@
       "municipality": "Kasterlee", 
       "pcode": "2460", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leistraat"
+    }, 
+    {
+      "hnrlbls": [
+        "49A"
+      ], 
+      "housenumber": "49A", 
+      "lat": 51.224499139622, 
+      "lon": 4.918288251249, 
+      "municipality": "Kasterlee", 
+      "pcode": "2460", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leistraat"
     }, 
     {
@@ -1023,19 +1035,28 @@
       "lon": 4.91733663575, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leistraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
+      ], 
       "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.225545981116, 
-      "lon": 4.923148271928, 
+      "lat": 51.225519004755, 
+      "lon": 4.923054759466, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Leistraat"
     }, 
     {
@@ -1104,14 +1125,14 @@
         "6"
       ], 
       "hnrlbls": [
-        "63-67A"
+        "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.224373023066, 
-      "lon": 4.916373884601, 
+      "lat": 51.224469793032, 
+      "lon": 4.916556390736, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leistraat"
     }, 
     {
@@ -1135,14 +1156,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "63-67A"
+        "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.224373023066, 
-      "lon": 4.916373884601, 
+      "lat": 51.224152144663, 
+      "lon": 4.916457461291, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leistraat"
     }, 
     {
@@ -1171,26 +1192,26 @@
         "5"
       ], 
       "hnrlbls": [
-        "63-67A"
+        "67-67A"
       ], 
       "housenumber": "67", 
-      "lat": 51.224373023066, 
-      "lon": 4.916373884601, 
+      "lat": 51.223896473154, 
+      "lon": 4.916678191092, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leistraat"
     }, 
     {
       "hnrlbls": [
-        "63-67A"
+        "67-67A"
       ], 
       "housenumber": "67A", 
-      "lat": 51.224373023066, 
-      "lon": 4.916373884601, 
+      "lat": 51.223896473154, 
+      "lon": 4.916678191092, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leistraat"
     }, 
     {
@@ -1334,18 +1355,6 @@
     }, 
     {
       "hnrlbls": [
-        "8"
-      ], 
-      "housenumber": "8", 
-      "lat": 51.225500342133, 
-      "lon": 4.922990119396, 
-      "municipality": "Kasterlee", 
-      "pcode": "2460", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Leistraat"
-    }, 
-    {
-      "hnrlbls": [
         "80"
       ], 
       "housenumber": "80", 
@@ -1405,15 +1414,22 @@
       "street": "Leistraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
+      ], 
       "hnrlbls": [
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 51.224764606327, 
-      "lon": 4.916462374879, 
+      "lat": 51.224853188088, 
+      "lon": 4.916375380287, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Leistraat"
     }, 
     {
@@ -1450,23 +1466,6 @@
       "housenumber": "9", 
       "lat": 51.225216095162, 
       "lon": 4.923646657828, 
-      "municipality": "Kasterlee", 
-      "pcode": "2460", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Leistraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "90"
-      ], 
-      "housenumber": "90", 
-      "lat": 51.224749911192, 
-      "lon": 4.916374881436, 
       "municipality": "Kasterlee", 
       "pcode": "2460", 
       "source": "afgeleidVanGebouw", 

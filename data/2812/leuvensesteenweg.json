@@ -50,6 +50,7 @@
     }, 
     {
       "busnrs": [
+        "101", 
         "102", 
         "201", 
         "202"
@@ -1358,14 +1359,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "435O"
+        "435O-437"
       ], 
       "housenumber": "435O", 
-      "lat": 51.013583151781, 
-      "lon": 4.502538931331, 
+      "lat": 51.013687040673, 
+      "lon": 4.502639264459, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1640,11 +1641,11 @@
         "459"
       ], 
       "housenumber": "459", 
-      "lat": 51.011007916057, 
-      "lon": 4.506455330654, 
+      "lat": 51.011046202261, 
+      "lon": 4.506537946509, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1652,8 +1653,8 @@
         "460"
       ], 
       "housenumber": "460", 
-      "lat": 51.009121121693, 
-      "lon": 4.508718132201, 
+      "lat": 51.009144986955, 
+      "lon": 4.508681157502, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanPerceelGrb", 
@@ -1664,20 +1665,8 @@
         "461"
       ], 
       "housenumber": "461", 
-      "lat": 51.010970725593, 
-      "lon": 4.50651107746, 
-      "municipality": "Mechelen", 
-      "pcode": "2812", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Leuvensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "463-465"
-      ], 
-      "housenumber": "463", 
-      "lat": 51.010937333333, 
-      "lon": 4.506776440322, 
+      "lat": 51.011007766875, 
+      "lon": 4.506582147788, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -1685,7 +1674,19 @@
     }, 
     {
       "hnrlbls": [
-        "463-465"
+        "463"
+      ], 
+      "housenumber": "463", 
+      "lat": 51.01097089061, 
+      "lon": 4.50667636814, 
+      "municipality": "Mechelen", 
+      "pcode": "2812", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Leuvensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "465"
       ], 
       "housenumber": "465", 
       "lat": 51.010937333333, 
@@ -2829,27 +2830,21 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "GLV"
+      ], 
       "hnrlbls": [
         "565"
       ], 
       "housenumber": "565", 
-      "lat": 51.009320753645, 
-      "lon": 4.509705593383, 
+      "lat": 51.009248473867, 
+      "lon": 4.509337902613, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Leuvensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "567"
-      ], 
-      "housenumber": "567", 
-      "lat": 51.00920704775, 
-      "lon": 4.509401469002, 
-      "municipality": "Mechelen", 
-      "pcode": "2812", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -2869,8 +2864,8 @@
         "569"
       ], 
       "housenumber": "569", 
-      "lat": 51.009182175666, 
-      "lon": 4.509453258901, 
+      "lat": 51.009198729732, 
+      "lon": 4.509441482516, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -2896,8 +2891,8 @@
         "571"
       ], 
       "housenumber": "571", 
-      "lat": 51.009141842899, 
-      "lon": 4.509504574604, 
+      "lat": 51.009165621598, 
+      "lon": 4.509465035278, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -2908,8 +2903,8 @@
         "573"
       ], 
       "housenumber": "573", 
-      "lat": 51.009114116024, 
-      "lon": 4.509538260043, 
+      "lat": 51.009141842899, 
+      "lon": 4.509504574604, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -2932,8 +2927,8 @@
         "575"
       ], 
       "housenumber": "575", 
-      "lat": 51.00909580349, 
-      "lon": 4.509592064388, 
+      "lat": 51.009114116024, 
+      "lon": 4.509538260043, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -2956,8 +2951,8 @@
         "577"
       ], 
       "housenumber": "577", 
-      "lat": 51.009069942696, 
-      "lon": 4.509643708589, 
+      "lat": 51.00909580349, 
+      "lon": 4.509592064388, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -2980,8 +2975,8 @@
         "579"
       ], 
       "housenumber": "579", 
-      "lat": 51.009043363441, 
-      "lon": 4.509694780619, 
+      "lat": 51.009069942696, 
+      "lon": 4.509643708589, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -3004,8 +2999,8 @@
         "581"
       ], 
       "housenumber": "581", 
-      "lat": 51.008987427687, 
-      "lon": 4.509714416982, 
+      "lat": 51.009043363441, 
+      "lon": 4.509694780619, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
       "source": "afgeleidVanGebouw", 
@@ -3033,11 +3028,11 @@
         "583"
       ], 
       "housenumber": "583", 
-      "lat": 51.009042379099, 
-      "lon": 4.509840398018, 
+      "lat": 51.008987427687, 
+      "lon": 4.509714416982, 
       "municipality": "Mechelen", 
       "pcode": "2812", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {

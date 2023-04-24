@@ -75,11 +75,11 @@
         "109"
       ], 
       "housenumber": "109", 
-      "lat": 51.067237748699, 
-      "lon": 5.097290543054, 
+      "lat": 51.067234157729, 
+      "lon": 5.097289773732, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Stationsstraat"
     }, 
     {
@@ -114,8 +114,8 @@
         "113"
       ], 
       "housenumber": "113", 
-      "lat": 51.067146347782, 
-      "lon": 5.097417948687, 
+      "lat": 51.067250461697, 
+      "lon": 5.09747321561, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
       "source": "afgeleidVanGebouw", 
@@ -551,6 +551,9 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "30"
       ], 
@@ -600,6 +603,7 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2"
       ], 

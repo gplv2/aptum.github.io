@@ -444,21 +444,9 @@
     }, 
     {
       "hnrlbls": [
-        "138-140"
+        "138"
       ], 
       "housenumber": "138", 
-      "lat": 50.912553968785, 
-      "lon": 4.108260498357, 
-      "municipality": "Affligem", 
-      "pcode": "1790", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Brusselbaan"
-    }, 
-    {
-      "hnrlbls": [
-        "138-140"
-      ], 
-      "housenumber": "140", 
       "lat": 50.912553968785, 
       "lon": 4.108260498357, 
       "municipality": "Affligem", 
@@ -1481,15 +1469,57 @@
       "street": "Brusselbaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "21"
+      ], 
       "hnrlbls": [
         "1A-234A"
       ], 
       "housenumber": "232", 
-      "lat": 50.911580426669, 
-      "lon": 4.121312427302, 
+      "lat": 50.91160967232, 
+      "lon": 4.121283977668, 
       "municipality": "Affligem", 
       "pcode": "1790", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselbaan"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "2"
+      ], 
+      "hnrlbls": [
+        "1A-234A"
+      ], 
+      "housenumber": "234", 
+      "lat": 50.91160967232, 
+      "lon": 4.121283977668, 
+      "municipality": "Affligem", 
+      "pcode": "1790", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselbaan"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "2"
+      ], 
+      "hnrlbls": [
+        "1A-234A"
+      ], 
+      "housenumber": "234A", 
+      "lat": 50.91160967232, 
+      "lon": 4.121283977668, 
+      "municipality": "Affligem", 
+      "pcode": "1790", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselbaan"
     }, 
     {
@@ -1766,8 +1796,8 @@
         "255A-255_2"
       ], 
       "housenumber": "255A", 
-      "lat": 50.912297933739, 
-      "lon": 4.118915412545, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1775,11 +1805,11 @@
     }, 
     {
       "hnrlbls": [
-        "255B-255_2"
+        "255A-255_2"
       ], 
       "housenumber": "255B", 
-      "lat": 50.912286175323, 
-      "lon": 4.119135731202, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1790,8 +1820,8 @@
         "255A-255_2"
       ], 
       "housenumber": "255_11", 
-      "lat": 50.912297933739, 
-      "lon": 4.118915412545, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1799,11 +1829,11 @@
     }, 
     {
       "hnrlbls": [
-        "255_12-255"
+        "255A-255_2"
       ], 
       "housenumber": "255_12", 
-      "lat": 50.91229277659, 
-      "lon": 4.119026918886, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1811,11 +1841,11 @@
     }, 
     {
       "hnrlbls": [
-        "255B-255_2"
+        "255A-255_2"
       ], 
       "housenumber": "255_13", 
-      "lat": 50.912286175323, 
-      "lon": 4.119135731202, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1826,8 +1856,8 @@
         "255A-255_2"
       ], 
       "housenumber": "255_21", 
-      "lat": 50.912297933739, 
-      "lon": 4.118915412545, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1835,11 +1865,11 @@
     }, 
     {
       "hnrlbls": [
-        "255_12-255"
+        "255A-255_2"
       ], 
       "housenumber": "255_22", 
-      "lat": 50.91229277659, 
-      "lon": 4.119026918886, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1847,11 +1877,11 @@
     }, 
     {
       "hnrlbls": [
-        "255B-255_2"
+        "255A-255_2"
       ], 
       "housenumber": "255_23", 
-      "lat": 50.912286175323, 
-      "lon": 4.119135731202, 
+      "lat": 50.912292409783, 
+      "lon": 4.119023508211, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1863,11 +1893,11 @@
         "23"
       ], 
       "hnrlbls": [
-        "257-257_21"
+        "257-259_21"
       ], 
       "housenumber": "257", 
-      "lat": 50.912280272313, 
-      "lon": 4.119234728501, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1875,11 +1905,11 @@
     }, 
     {
       "hnrlbls": [
-        "257-257_21"
+        "257-259_21"
       ], 
       "housenumber": "257_11", 
-      "lat": 50.912280272313, 
-      "lon": 4.119234728501, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1887,11 +1917,11 @@
     }, 
     {
       "hnrlbls": [
-        "257_12-257"
+        "257-259_21"
       ], 
       "housenumber": "257_12", 
-      "lat": 50.912273672057, 
-      "lon": 4.119344109522, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1899,11 +1929,11 @@
     }, 
     {
       "hnrlbls": [
-        "257_13-257"
+        "257-259_21"
       ], 
       "housenumber": "257_13", 
-      "lat": 50.912267608951, 
-      "lon": 4.119452492319, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1911,11 +1941,11 @@
     }, 
     {
       "hnrlbls": [
-        "257-257_21"
+        "257-259_21"
       ], 
       "housenumber": "257_21", 
-      "lat": 50.912280272313, 
-      "lon": 4.119234728501, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1923,11 +1953,11 @@
     }, 
     {
       "hnrlbls": [
-        "257_12-257"
+        "257-259_21"
       ], 
       "housenumber": "257_22", 
-      "lat": 50.912273672057, 
-      "lon": 4.119344109522, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1935,11 +1965,11 @@
     }, 
     {
       "hnrlbls": [
-        "257_13-257"
+        "257-259_21"
       ], 
       "housenumber": "257_23", 
-      "lat": 50.912267608951, 
-      "lon": 4.119452492319, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1950,11 +1980,11 @@
         "1"
       ], 
       "hnrlbls": [
-        "259-259_21"
+        "257-259_21"
       ], 
       "housenumber": "259", 
-      "lat": 50.912251177671, 
-      "lon": 4.11954656854, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1962,11 +1992,11 @@
     }, 
     {
       "hnrlbls": [
-        "259-259_21"
+        "257-259_21"
       ], 
       "housenumber": "259_11", 
-      "lat": 50.912251177671, 
-      "lon": 4.11954656854, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1974,11 +2004,11 @@
     }, 
     {
       "hnrlbls": [
-        "259_12"
+        "257-259_21"
       ], 
       "housenumber": "259_12", 
-      "lat": 50.912249655007, 
-      "lon": 4.119634167136, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -1986,11 +2016,11 @@
     }, 
     {
       "hnrlbls": [
-        "259-259_21"
+        "257-259_21"
       ], 
       "housenumber": "259_21", 
-      "lat": 50.912251177671, 
-      "lon": 4.11954656854, 
+      "lat": 50.912266375026, 
+      "lon": 4.119421643086, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -2394,8 +2424,20 @@
         "333"
       ], 
       "housenumber": "333", 
-      "lat": 50.911975769063, 
-      "lon": 4.128823751385, 
+      "lat": 50.911962907514, 
+      "lon": 4.128776324972, 
+      "municipality": "Affligem", 
+      "pcode": "1790", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselbaan"
+    }, 
+    {
+      "hnrlbls": [
+        "333A"
+      ], 
+      "housenumber": "333A", 
+      "lat": 50.911990200472, 
+      "lon": 4.128891645412, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 
@@ -2614,8 +2656,8 @@
         "364"
       ], 
       "housenumber": "364", 
-      "lat": 50.912614602786, 
-      "lon": 4.136973867953, 
+      "lat": 50.912570643017, 
+      "lon": 4.136881658723, 
       "municipality": "Affligem", 
       "pcode": "1790", 
       "source": "afgeleidVanGebouw", 

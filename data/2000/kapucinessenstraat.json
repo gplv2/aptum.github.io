@@ -49,14 +49,17 @@
       "street": "Kapucinessenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
         "8"
       ], 
       "hnrlbls": [
@@ -160,13 +163,17 @@
       "street": "Kapucinessenstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
-        "4", 
-        "5", 
-        "6"
+        "5"
       ], 
       "hnrlbls": [
         "2"
@@ -229,9 +236,13 @@
     {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
+        "102", 
         "201", 
-        "301"
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "23"
@@ -242,18 +253,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kapucinessenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "23A"
-      ], 
-      "housenumber": "23A", 
-      "lat": 51.211183708441, 
-      "lon": 4.404191253639, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Kapucinessenstraat"
     }, 
     {

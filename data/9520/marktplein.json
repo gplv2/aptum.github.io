@@ -44,6 +44,11 @@
       "street": "Marktplein"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "12"
       ], 
@@ -262,31 +267,20 @@
       "street": "Marktplein"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
+      ], 
       "hnrlbls": [
-        "22-22A"
+        "22"
       ], 
       "housenumber": "22", 
-      "lat": 50.920785972803, 
-      "lon": 3.857860156518, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "apptnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302", 
-        "401"
-      ], 
-      "hnrlbls": [
-        "22-22A"
-      ], 
-      "housenumber": "22A", 
       "lat": 50.920785972803, 
       "lon": 3.857860156518, 
       "municipality": "Sint-Lievens-Houtem", 
@@ -529,82 +523,18 @@
       "street": "Marktplein"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
-        "37-370301"
+        "37"
       ], 
       "housenumber": "37", 
-      "lat": 50.92028451565, 
-      "lon": 3.856408570614, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "37-370301"
-      ], 
-      "housenumber": "37_0001", 
-      "lat": 50.92028451565, 
-      "lon": 3.856408570614, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "37-370301"
-      ], 
-      "housenumber": "37_0101", 
-      "lat": 50.92028451565, 
-      "lon": 3.856408570614, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "37-370301"
-      ], 
-      "housenumber": "37_0102", 
-      "lat": 50.92028451565, 
-      "lon": 3.856408570614, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "37-370301"
-      ], 
-      "housenumber": "37_0201", 
-      "lat": 50.92028451565, 
-      "lon": 3.856408570614, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "37-370301"
-      ], 
-      "housenumber": "37_0202", 
-      "lat": 50.92028451565, 
-      "lon": 3.856408570614, 
-      "municipality": "Sint-Lievens-Houtem", 
-      "pcode": "9520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Marktplein"
-    }, 
-    {
-      "hnrlbls": [
-        "37-370301"
-      ], 
-      "housenumber": "37_0301", 
       "lat": 50.92028451565, 
       "lon": 3.856408570614, 
       "municipality": "Sint-Lievens-Houtem", 
@@ -791,6 +721,30 @@
       "housenumber": "49B", 
       "lat": 50.920370349378, 
       "lon": 3.855456327825, 
+      "municipality": "Sint-Lievens-Houtem", 
+      "pcode": "9520", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Marktplein"
+    }, 
+    {
+      "hnrlbls": [
+        "49C"
+      ], 
+      "housenumber": "49C", 
+      "lat": 50.919681725834, 
+      "lon": 3.855203448627, 
+      "municipality": "Sint-Lievens-Houtem", 
+      "pcode": "9520", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Marktplein"
+    }, 
+    {
+      "hnrlbls": [
+        "49D"
+      ], 
+      "housenumber": "49D", 
+      "lat": 50.919573587612, 
+      "lon": 3.855225394003, 
       "municipality": "Sint-Lievens-Houtem", 
       "pcode": "9520", 
       "source": "manueleAanduidingVanGebouw", 
@@ -988,7 +942,7 @@
       "lon": 3.854512575652, 
       "municipality": "Sint-Lievens-Houtem", 
       "pcode": "9520", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Marktplein"
     }, 
     {

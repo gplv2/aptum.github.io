@@ -202,13 +202,6 @@
       "street": "Scheldestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -510,13 +503,18 @@
       "street": "Scheldestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
-        "6"
+        "4"
       ], 
       "hnrlbls": [
         "39"
@@ -543,14 +541,14 @@
     }, 
     {
       "hnrlbls": [
-        "11-40"
+        "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.211746469235, 
-      "lon": 4.394331488367, 
+      "lat": 51.211730898691, 
+      "lon": 4.39442392521, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Scheldestraat"
     }, 
     {
@@ -761,7 +759,6 @@
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4"
       ], 
       "hnrlbls": [
@@ -776,6 +773,11 @@
       "street": "Scheldestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -836,16 +838,16 @@
       "street": "Scheldestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "59"
@@ -856,6 +858,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Scheldestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "59A"
+      ], 
+      "housenumber": "59A", 
+      "lat": 51.211642027126, 
+      "lon": 4.395113781252, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Scheldestraat"
     }, 
     {
@@ -931,12 +945,15 @@
       "street": "Scheldestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "69"
@@ -1167,9 +1184,7 @@
     {
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4"
+        "2"
       ], 
       "hnrlbls": [
         "84"

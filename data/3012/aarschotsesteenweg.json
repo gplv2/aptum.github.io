@@ -5,8 +5,8 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.901616528475, 
-      "lon": 4.706934173666, 
+      "lat": 50.901628478059, 
+      "lon": 4.706936392325, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -473,8 +473,8 @@
         "171"
       ], 
       "housenumber": "171", 
-      "lat": 50.911117855691, 
-      "lon": 4.713653827842, 
+      "lat": 50.911110681382, 
+      "lon": 4.713678516035, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -725,11 +725,11 @@
         "0102"
       ], 
       "hnrlbls": [
-        "211-215"
+        "211"
       ], 
       "housenumber": "211", 
-      "lat": 50.9127675377, 
-      "lon": 4.714498096817, 
+      "lat": 50.912656434136, 
+      "lon": 4.714435137893, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -743,11 +743,11 @@
         "0102"
       ], 
       "hnrlbls": [
-        "211-215"
+        "213"
       ], 
       "housenumber": "213", 
-      "lat": 50.9127675377, 
-      "lon": 4.714498096817, 
+      "lat": 50.912763678197, 
+      "lon": 4.714496077606, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -760,11 +760,11 @@
         "0102"
       ], 
       "hnrlbls": [
-        "211-215"
+        "215"
       ], 
       "housenumber": "215", 
-      "lat": 50.9127675377, 
-      "lon": 4.714498096817, 
+      "lat": 50.912876759778, 
+      "lon": 4.714558909224, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -772,26 +772,26 @@
     }, 
     {
       "hnrlbls": [
-        "217"
+        "217-221"
       ], 
       "housenumber": "217", 
-      "lat": 50.913025968945, 
-      "lon": 4.714655566015, 
+      "lat": 50.913256479155, 
+      "lon": 4.71361113046, 
       "municipality": "Leuven", 
       "pcode": "3012", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
       "hnrlbls": [
-        "219"
+        "217-221"
       ], 
       "housenumber": "219", 
-      "lat": 50.913082477462, 
-      "lon": 4.714728360863, 
+      "lat": 50.913256479155, 
+      "lon": 4.71361113046, 
       "municipality": "Leuven", 
       "pcode": "3012", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -808,14 +808,14 @@
     }, 
     {
       "hnrlbls": [
-        "221"
+        "217-221"
       ], 
       "housenumber": "221", 
-      "lat": 50.913141541317, 
-      "lon": 4.71469680299, 
+      "lat": 50.913256479155, 
+      "lon": 4.71361113046, 
       "municipality": "Leuven", 
       "pcode": "3012", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -1164,11 +1164,11 @@
         "261"
       ], 
       "housenumber": "261", 
-      "lat": 50.915868891442, 
-      "lon": 4.715958386549, 
+      "lat": 50.915778792957, 
+      "lon": 4.715996967023, 
       "municipality": "Leuven", 
       "pcode": "3012", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -1468,32 +1468,42 @@
         "289-289D"
       ], 
       "housenumber": "289", 
-      "lat": 50.917374929255, 
-      "lon": 4.717066547469, 
+      "lat": 50.917397513446, 
+      "lon": 4.717029314487, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
         "289-289D"
       ], 
       "housenumber": "289C", 
-      "lat": 50.917374929255, 
-      "lon": 4.717066547469, 
+      "lat": 50.917397513446, 
+      "lon": 4.717029314487, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
         "289-289D"
       ], 
       "housenumber": "289D", 
-      "lat": 50.917374929255, 
-      "lon": 4.717066547469, 
+      "lat": 50.917397513446, 
+      "lon": 4.717029314487, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -1528,8 +1538,8 @@
         "291"
       ], 
       "housenumber": "291", 
-      "lat": 50.917615234529, 
-      "lon": 4.717181533038, 
+      "lat": 50.917620616363, 
+      "lon": 4.717155264318, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -2617,8 +2627,8 @@
         "386"
       ], 
       "housenumber": "386", 
-      "lat": 50.912705909626, 
-      "lon": 4.715124151197, 
+      "lat": 50.91269549681, 
+      "lon": 4.715119097401, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -2672,8 +2682,8 @@
         "39"
       ], 
       "housenumber": "39", 
-      "lat": 50.905928394662, 
-      "lon": 4.710688833256, 
+      "lat": 50.905945934096, 
+      "lon": 4.710685406908, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -2789,6 +2799,18 @@
     }, 
     {
       "hnrlbls": [
+        "39C"
+      ], 
+      "housenumber": "39C", 
+      "lat": 50.906024892348, 
+      "lon": 4.710736455013, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "4"
       ], 
       "housenumber": "4", 
@@ -2813,9 +2835,21 @@
     }, 
     {
       "hnrlbls": [
-        "401"
+        "401-403"
       ], 
       "housenumber": "401", 
+      "lat": 50.922804981296, 
+      "lon": 4.71978175752, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "401-403"
+      ], 
+      "housenumber": "403", 
       "lat": 50.922804981296, 
       "lon": 4.71978175752, 
       "municipality": "Leuven", 
@@ -2945,7 +2979,7 @@
     }, 
     {
       "hnrlbls": [
-        "414"
+        "414-414A"
       ], 
       "housenumber": "414", 
       "lat": 50.914888116068, 
@@ -2957,11 +2991,11 @@
     }, 
     {
       "hnrlbls": [
-        "414A"
+        "414-414A"
       ], 
       "housenumber": "414A", 
-      "lat": 50.914889648033, 
-      "lon": 4.71633066365, 
+      "lat": 50.914888116068, 
+      "lon": 4.716331932094, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -3032,8 +3066,20 @@
         "420"
       ], 
       "housenumber": "420", 
-      "lat": 50.915052751432, 
-      "lon": 4.716440089298, 
+      "lat": 50.915029354585, 
+      "lon": 4.716478594484, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "421-427"
+      ], 
+      "housenumber": "421", 
+      "lat": 50.923868650317, 
+      "lon": 4.720637552947, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -3053,11 +3099,40 @@
     }, 
     {
       "hnrlbls": [
+        "421-427"
+      ], 
+      "housenumber": "423", 
+      "lat": 50.923868650317, 
+      "lon": 4.720637552947, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
+      "hnrlbls": [
         "424"
       ], 
       "housenumber": "424", 
-      "lat": 50.915166063095, 
-      "lon": 4.716455292701, 
+      "lat": 50.915173907713, 
+      "lon": 4.716416956374, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "421-427"
+      ], 
+      "housenumber": "425", 
+      "lat": 50.923868650317, 
+      "lon": 4.720637552947, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -3068,8 +3143,20 @@
         "426"
       ], 
       "housenumber": "426", 
-      "lat": 50.915215408635, 
-      "lon": 4.716548374777, 
+      "lat": 50.915236199427, 
+      "lon": 4.716479276645, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "421-427"
+      ], 
+      "housenumber": "427", 
+      "lat": 50.923868650317, 
+      "lon": 4.720637552947, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -3747,8 +3834,8 @@
         "482"
       ], 
       "housenumber": "482", 
-      "lat": 50.917324155489, 
-      "lon": 4.71784675277, 
+      "lat": 50.917309648285, 
+      "lon": 4.7177072803, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -5641,6 +5728,18 @@
     }, 
     {
       "hnrlbls": [
+        "657"
+      ], 
+      "housenumber": "657", 
+      "lat": 50.933875869525, 
+      "lon": 4.726182744526, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "658"
       ], 
       "housenumber": "658", 
@@ -6165,8 +6264,8 @@
         "720"
       ], 
       "housenumber": "720", 
-      "lat": 50.927028774761, 
-      "lon": 4.723029843565, 
+      "lat": 50.927067283849, 
+      "lon": 4.723048199106, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -6277,11 +6376,11 @@
         "733"
       ], 
       "housenumber": "733", 
-      "lat": 50.936395675573, 
-      "lon": 4.730028946529, 
+      "lat": 50.936270299681, 
+      "lon": 4.730283062389, 
       "municipality": "Leuven", 
       "pcode": "3012", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {
@@ -6432,8 +6531,8 @@
         "749"
       ], 
       "housenumber": "749", 
-      "lat": 50.936883258238, 
-      "lon": 4.731194895387, 
+      "lat": 50.936764530886, 
+      "lon": 4.731100364346, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -6516,11 +6615,11 @@
     }, 
     {
       "hnrlbls": [
-        "759"
+        "1-761"
       ], 
       "housenumber": "759", 
-      "lat": 50.936821212714, 
-      "lon": 4.731259147001, 
+      "lat": 50.936877984219, 
+      "lon": 4.731417930736, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -6533,6 +6632,18 @@
       "housenumber": "760", 
       "lat": 50.930057109723, 
       "lon": 4.724696987983, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "1-761"
+      ], 
+      "housenumber": "761", 
+      "lat": 50.936877984219, 
+      "lon": 4.731417930736, 
       "municipality": "Leuven", 
       "pcode": "3012", 
       "source": "afgeleidVanGebouw", 
@@ -6591,6 +6702,11 @@
       "street": "Aarschotsesteenweg"
     }, 
     {
+      "busnrs": [
+        "01K1", 
+        "01K2", 
+        "01K3"
+      ], 
       "hnrlbls": [
         "767"
       ], 
@@ -7260,6 +7376,18 @@
     }, 
     {
       "hnrlbls": [
+        "860"
+      ], 
+      "housenumber": "860", 
+      "lat": 50.934173048088, 
+      "lon": 4.727187659318, 
+      "municipality": "Leuven", 
+      "pcode": "3012", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Aarschotsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "864"
       ], 
       "housenumber": "864", 
@@ -7707,11 +7835,11 @@
         "944"
       ], 
       "housenumber": "944", 
-      "lat": 50.937818498308, 
-      "lon": 4.733981821756, 
+      "lat": 50.937809971449, 
+      "lon": 4.733977629397, 
       "municipality": "Leuven", 
       "pcode": "3012", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Aarschotsesteenweg"
     }, 
     {

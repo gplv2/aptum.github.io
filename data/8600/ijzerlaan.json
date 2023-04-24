@@ -360,11 +360,11 @@
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.032408504285, 
-      "lon": 2.858694606727, 
+      "lat": 51.032506596523, 
+      "lon": 2.858722813002, 
       "municipality": "Diksmuide", 
       "pcode": "8600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Ijzerlaan"
     }, 
     {
@@ -429,6 +429,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "11", 
         "21"
       ], 
@@ -502,11 +503,23 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.032610199702, 
-      "lon": 2.858051881966, 
+      "lat": 51.032626988594, 
+      "lon": 2.85810609372, 
       "municipality": "Diksmuide", 
       "pcode": "8600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Ijzerlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "44A"
+      ], 
+      "housenumber": "44A", 
+      "lat": 51.032644935157, 
+      "lon": 2.858026236612, 
+      "municipality": "Diksmuide", 
+      "pcode": "8600", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ijzerlaan"
     }, 
     {
@@ -588,6 +601,9 @@
       "street": "Ijzerlaan"
     }, 
     {
+      "apptnrs": [
+        "11"
+      ], 
       "busnrs": [
         "21"
       ], 

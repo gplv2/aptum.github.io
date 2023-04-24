@@ -2,6 +2,18 @@
   "addresses": [
     {
       "hnrlbls": [
+        "1"
+      ], 
+      "housenumber": "1", 
+      "lat": 51.171752613443, 
+      "lon": 5.16906408366, 
+      "municipality": "Balen", 
+      "pcode": "2490", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Molenstraat"
+    }, 
+    {
+      "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
@@ -494,6 +506,30 @@
       "housenumber": "142", 
       "lat": 51.172556148746, 
       "lon": 5.184489518298, 
+      "municipality": "Balen", 
+      "pcode": "2490", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Molenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "143"
+      ], 
+      "housenumber": "143", 
+      "lat": 51.172941835694, 
+      "lon": 5.182202635385, 
+      "municipality": "Balen", 
+      "pcode": "2490", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Molenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "145"
+      ], 
+      "housenumber": "145", 
+      "lat": 51.172929707341, 
+      "lon": 5.182305951693, 
       "municipality": "Balen", 
       "pcode": "2490", 
       "source": "manueleAanduidingVanPerceel", 
@@ -1030,17 +1066,30 @@
     {
       "busnrs": [
         "1", 
-        "2"
+        "10", 
+        "11", 
+        "12", 
+        "13", 
+        "14", 
+        "15", 
+        "16", 
+        "17", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
       ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.171480952133, 
-      "lon": 5.168853659772, 
+      "lat": 51.17150045827, 
+      "lon": 5.169198313446, 
       "municipality": "Balen", 
       "pcode": "2490", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Molenstraat"
     }, 
     {
@@ -1975,15 +2024,23 @@
       "street": "Molenstraat"
     }, 
     {
-      "hnrlbls": [
-        "2_3"
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
       ], 
-      "housenumber": "2_3", 
-      "lat": 51.171378812009, 
-      "lon": 5.169175349132, 
+      "hnrlbls": [
+        "3"
+      ], 
+      "housenumber": "3", 
+      "lat": 51.171780245365, 
+      "lon": 5.169191390408, 
       "municipality": "Balen", 
       "pcode": "2490", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Molenstraat"
     }, 
     {
@@ -2187,11 +2244,23 @@
     }, 
     {
       "hnrlbls": [
+        "315"
+      ], 
+      "housenumber": "315", 
+      "lat": 51.173218820533, 
+      "lon": 5.204683341826, 
+      "municipality": "Balen", 
+      "pcode": "2490", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Molenstraat"
+    }, 
+    {
+      "hnrlbls": [
         "317"
       ], 
       "housenumber": "317", 
-      "lat": 51.173220161476, 
-      "lon": 5.204976220964, 
+      "lat": 51.173254232283, 
+      "lon": 5.204963247285, 
       "municipality": "Balen", 
       "pcode": "2490", 
       "source": "manueleAanduidingVanPerceel", 
@@ -2654,6 +2723,28 @@
       "street": "Molenstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8"
+      ], 
+      "hnrlbls": [
+        "4"
+      ], 
+      "housenumber": "4", 
+      "lat": 51.17127608252, 
+      "lon": 5.169530772373, 
+      "municipality": "Balen", 
+      "pcode": "2490", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Molenstraat"
+    }, 
+    {
       "hnrlbls": [
         "40"
       ], 
@@ -2826,15 +2917,26 @@
       "street": "Molenstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
       "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.171597387103, 
-      "lon": 5.169393156492, 
+      "lat": 51.171225310351, 
+      "lon": 5.16992569358, 
       "municipality": "Balen", 
       "pcode": "2490", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Molenstraat"
     }, 
     {
@@ -3111,8 +3213,8 @@
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 51.172873418638, 
-      "lon": 5.176747791866, 
+      "lat": 51.17286932357, 
+      "lon": 5.176860114186, 
       "municipality": "Balen", 
       "pcode": "2490", 
       "source": "manueleAanduidingVanPerceel", 

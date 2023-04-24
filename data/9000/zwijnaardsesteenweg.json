@@ -382,7 +382,7 @@
       "street": "Zwijnaardsesteenweg"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "0001", 
         "0101", 
         "0201"
@@ -1038,7 +1038,7 @@
     }, 
     {
       "hnrlbls": [
-        "164-166B"
+        "164-166A"
       ], 
       "housenumber": "164", 
       "lat": 51.032919996287, 
@@ -1050,7 +1050,7 @@
     }, 
     {
       "hnrlbls": [
-        "164-166B"
+        "164-166A"
       ], 
       "housenumber": "164A", 
       "lat": 51.032919996287, 
@@ -1062,7 +1062,19 @@
     }, 
     {
       "hnrlbls": [
-        "164-166B"
+        "164-166A"
+      ], 
+      "housenumber": "164B", 
+      "lat": 51.032919996287, 
+      "lon": 3.723959048626, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zwijnaardsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "164-166A"
       ], 
       "housenumber": "166", 
       "lat": 51.032919996287, 
@@ -1074,21 +1086,9 @@
     }, 
     {
       "hnrlbls": [
-        "164-166B"
+        "164-166A"
       ], 
       "housenumber": "166A", 
-      "lat": 51.032919996287, 
-      "lon": 3.723959048626, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Zwijnaardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "164-166B"
-      ], 
-      "housenumber": "166B", 
       "lat": 51.032919996287, 
       "lon": 3.723959048626, 
       "municipality": "Gent", 
@@ -1160,18 +1160,6 @@
       "housenumber": "170", 
       "lat": 51.032820565977, 
       "lon": 3.723842516795, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Zwijnaardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "171"
-      ], 
-      "housenumber": "171", 
-      "lat": 51.032895305168, 
-      "lon": 3.724309666576, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
@@ -4690,33 +4678,9 @@
     }, 
     {
       "hnrlbls": [
-        "440-440E"
+        "440"
       ], 
       "housenumber": "440", 
-      "lat": 51.027657135406, 
-      "lon": 3.721948683345, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Zwijnaardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "440-440E"
-      ], 
-      "housenumber": "440D", 
-      "lat": 51.027657135406, 
-      "lon": 3.721948683345, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Zwijnaardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "440-440E"
-      ], 
-      "housenumber": "440E", 
       "lat": 51.027657135406, 
       "lon": 3.721948683345, 
       "municipality": "Gent", 
@@ -5756,6 +5720,10 @@
       "street": "Zwijnaardsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0301"
+      ], 
       "hnrlbls": [
         "490"
       ], 
@@ -5873,18 +5841,6 @@
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
-      "street": "Zwijnaardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "49A"
-      ], 
-      "housenumber": "49A", 
-      "lat": 51.035774499296, 
-      "lon": 3.726401528654, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Zwijnaardsesteenweg"
     }, 
     {
@@ -6996,11 +6952,11 @@
         "56-56B"
       ], 
       "housenumber": "56", 
-      "lat": 51.03512639602, 
-      "lon": 3.72581290004, 
+      "lat": 51.035116417832, 
+      "lon": 3.725812894356, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zwijnaardsesteenweg"
     }, 
     {
@@ -7128,11 +7084,11 @@
         "56-56B"
       ], 
       "housenumber": "56A", 
-      "lat": 51.03512639602, 
-      "lon": 3.72581290004, 
+      "lat": 51.035116417832, 
+      "lon": 3.725812894356, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zwijnaardsesteenweg"
     }, 
     {
@@ -7140,11 +7096,11 @@
         "56-56B"
       ], 
       "housenumber": "56B", 
-      "lat": 51.03512639602, 
-      "lon": 3.72581290004, 
+      "lat": 51.035116417832, 
+      "lon": 3.725812894356, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zwijnaardsesteenweg"
     }, 
     {
@@ -8373,7 +8329,7 @@
     }, 
     {
       "hnrlbls": [
-        "66-66C"
+        "66-66B"
       ], 
       "housenumber": "66", 
       "lat": 51.034867804923, 
@@ -8381,6 +8337,36 @@
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Zwijnaardsesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0107", 
+        "0108", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0206", 
+        "0207", 
+        "0208"
+      ], 
+      "hnrlbls": [
+        "660"
+      ], 
+      "housenumber": "660", 
+      "lat": 51.0226771493, 
+      "lon": 3.720236880311, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Zwijnaardsesteenweg"
     }, 
     {
@@ -8577,7 +8563,7 @@
     }, 
     {
       "hnrlbls": [
-        "66-66C"
+        "66-66B"
       ], 
       "housenumber": "66A", 
       "lat": 51.034867804923, 
@@ -8589,21 +8575,9 @@
     }, 
     {
       "hnrlbls": [
-        "66-66C"
+        "66-66B"
       ], 
       "housenumber": "66B", 
-      "lat": 51.034867804923, 
-      "lon": 3.72570339001, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Zwijnaardsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "66-66C"
-      ], 
-      "housenumber": "66C", 
       "lat": 51.034867804923, 
       "lon": 3.72570339001, 
       "municipality": "Gent", 
@@ -9812,6 +9786,10 @@
       "street": "Zwijnaardsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "76"
       ], 

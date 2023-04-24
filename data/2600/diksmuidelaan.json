@@ -631,6 +631,10 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201"
+      ], 
       "hnrlbls": [
         "145"
       ], 
@@ -825,6 +829,7 @@
     {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
         "201", 
         "301"
@@ -1003,11 +1008,11 @@
         "170"
       ], 
       "housenumber": "170", 
-      "lat": 51.195568845333, 
-      "lon": 4.444200977199, 
+      "lat": 51.195691507332, 
+      "lon": 4.444248671828, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {
@@ -1023,10 +1028,10 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "172"
@@ -1307,24 +1312,15 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
-      ], 
       "hnrlbls": [
         "192"
       ], 
       "housenumber": "192", 
-      "lat": 51.194601481364, 
-      "lon": 4.445619477549, 
+      "lat": 51.19454728001, 
+      "lon": 4.44548363107, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {
@@ -1520,8 +1516,12 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -1846,6 +1846,14 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "24"
       ], 
@@ -1985,16 +1993,18 @@
         "252"
       ], 
       "housenumber": "252", 
-      "lat": 51.192711246619, 
-      "lon": 4.447180261585, 
+      "lat": 51.19271994983, 
+      "lon": 4.447203592912, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "253"
@@ -2425,6 +2435,11 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "298"
       ], 
@@ -2649,10 +2664,9 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "32"
@@ -2831,6 +2845,18 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "hnrlbls": [
+        "32A"
+      ], 
+      "housenumber": "32A", 
+      "lat": 51.200321223648, 
+      "lon": 4.439458676184, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Diksmuidelaan"
+    }, 
+    {
       "apptnrs": [
         "001", 
         "101", 
@@ -2866,12 +2892,12 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "331"
@@ -2979,13 +3005,13 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "343"
@@ -3384,8 +3410,8 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 51.199088975898, 
-      "lon": 4.440523919065, 
+      "lat": 51.199082158879, 
+      "lon": 4.440500731796, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -3407,11 +3433,11 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "48"
@@ -3584,19 +3610,22 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "4"
       ], 
       "hnrlbls": [
         "6"
@@ -3837,11 +3866,10 @@
       "street": "Diksmuidelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "8"
@@ -3963,6 +3991,18 @@
     }, 
     {
       "hnrlbls": [
+        "8A"
+      ], 
+      "housenumber": "8A", 
+      "lat": 51.200985146889, 
+      "lon": 4.439101440698, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Diksmuidelaan"
+    }, 
+    {
+      "hnrlbls": [
         "90"
       ], 
       "housenumber": "90", 
@@ -3986,6 +4026,10 @@
       "street": "Diksmuidelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "92"
       ], 
@@ -3995,6 +4039,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
+      "street": "Diksmuidelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "92A"
+      ], 
+      "housenumber": "92A", 
+      "lat": 51.197579046002, 
+      "lon": 4.442193531268, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Diksmuidelaan"
     }, 
     {

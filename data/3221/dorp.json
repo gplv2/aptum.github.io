@@ -13,10 +13,6 @@
       "street": "Dorp"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "102"
-      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -173,8 +169,8 @@
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 50.950193135692, 
-      "lon": 4.834212452642, 
+      "lat": 50.950204495769, 
+      "lon": 4.834204026976, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
       "source": "afgeleidVanGebouw", 
@@ -287,11 +283,11 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 50.949900334168, 
-      "lon": 4.833762978333, 
+      "lat": 50.95080810782, 
+      "lon": 4.834867788985, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Dorp"
     }, 
     {
@@ -299,11 +295,11 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.949642274898, 
-      "lon": 4.834164427856, 
+      "lat": 50.949705793573, 
+      "lon": 4.834082947374, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Dorp"
     }, 
     {
@@ -388,14 +384,14 @@
         "12"
       ], 
       "hnrlbls": [
-        "3"
+        "3-3A"
       ], 
       "housenumber": "3", 
-      "lat": 50.950896235778, 
-      "lon": 4.836012851382, 
+      "lat": 50.950925347661, 
+      "lon": 4.835971159887, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorp"
     }, 
     {
@@ -463,6 +459,21 @@
       "street": "Dorp"
     }, 
     {
+      "apptnrs": [
+        "A"
+      ], 
+      "hnrlbls": [
+        "34"
+      ], 
+      "housenumber": "34", 
+      "lat": 50.950259290733, 
+      "lon": 4.834146224598, 
+      "municipality": "Holsbeek", 
+      "pcode": "3221", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dorp"
+    }, 
+    {
       "hnrlbls": [
         "35"
       ], 
@@ -518,7 +529,7 @@
     }, 
     {
       "hnrlbls": [
-        "3A"
+        "3-3A"
       ], 
       "housenumber": "3A", 
       "lat": 50.950925347661, 
@@ -533,11 +544,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.950479067206, 
-      "lon": 4.835847167004, 
+      "lat": 50.950835754136, 
+      "lon": 4.836076288087, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Dorp"
     }, 
     {
@@ -643,12 +654,18 @@
       "street": "Dorp"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102"
+      ], 
       "hnrlbls": [
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 50.949242119201, 
-      "lon": 4.833197889748, 
+      "lat": 50.949253217259, 
+      "lon": 4.833142073316, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
       "source": "afgeleidVanGebouw", 
@@ -829,18 +846,6 @@
       "municipality": "Holsbeek", 
       "pcode": "3221", 
       "source": "afgeleidVanGebouw", 
-      "street": "Dorp"
-    }, 
-    {
-      "hnrlbls": [
-        "6"
-      ], 
-      "housenumber": "6", 
-      "lat": 50.950517188017, 
-      "lon": 4.835687590253, 
-      "municipality": "Holsbeek", 
-      "pcode": "3221", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorp"
     }, 
     {
@@ -1100,15 +1105,18 @@
       "street": "Dorp"
     }, 
     {
+      "apptnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.950419205283, 
-      "lon": 4.835506306381, 
+      "lat": 50.950470898122, 
+      "lon": 4.835482771125, 
       "municipality": "Holsbeek", 
       "pcode": "3221", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorp"
     }, 
     {

@@ -60,11 +60,19 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701", 
+        "801"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4", 
         "5", 
         "6", 
         "7", 
@@ -151,14 +159,14 @@
     }, 
     {
       "hnrlbls": [
-        "31-106"
+        "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.214909095415, 
-      "lon": 4.41200947604, 
+      "lat": 51.214842863154, 
+      "lon": 4.412217644827, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -215,14 +223,14 @@
     }, 
     {
       "hnrlbls": [
-        "35-110"
+        "110"
       ], 
       "housenumber": "110", 
-      "lat": 51.214765628012, 
-      "lon": 4.411800537511, 
+      "lat": 51.214688161565, 
+      "lon": 4.412006119318, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -367,11 +375,11 @@
         "117"
       ], 
       "housenumber": "117", 
-      "lat": 51.212110539214, 
-      "lon": 4.410069042427, 
+      "lat": 51.212137068257, 
+      "lon": 4.410031858783, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -411,34 +419,15 @@
       "street": "Frankrijklei"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201", 
-        "301", 
-        "401", 
-        "402"
-      ], 
       "hnrlbls": [
-        "120-120A"
+        "120"
       ], 
       "housenumber": "120", 
-      "lat": 51.214475267089, 
-      "lon": 4.411408278372, 
+      "lat": 51.214411202529, 
+      "lon": 4.41159083089, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Frankrijklei"
-    }, 
-    {
-      "hnrlbls": [
-        "120-120A"
-      ], 
-      "housenumber": "120A", 
-      "lat": 51.214475267089, 
-      "lon": 4.411408278372, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -455,33 +444,38 @@
     }, 
     {
       "apptnrs": [
-        "101", 
+        "102", 
         "201", 
+        "202", 
         "301", 
+        "302", 
         "401", 
-        "501"
+        "402", 
+        "501", 
+        "502", 
+        "503"
       ], 
       "hnrlbls": [
-        "122-122A"
+        "122"
       ], 
       "housenumber": "122", 
-      "lat": 51.214406719771, 
-      "lon": 4.411314761935, 
+      "lat": 51.214364663958, 
+      "lon": 4.411532683665, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
       "hnrlbls": [
-        "122-122A"
+        "122A"
       ], 
       "housenumber": "122A", 
-      "lat": 51.214406719771, 
-      "lon": 4.411314761935, 
+      "lat": 51.214318123151, 
+      "lon": 4.411480547285, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -551,8 +545,8 @@
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 51.214276635396, 
-      "lon": 4.411129024372, 
+      "lat": 51.214220153274, 
+      "lon": 4.41122471435, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -687,15 +681,36 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
+      ], 
       "hnrlbls": [
-        "55-134"
+        "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.213770228227, 
-      "lon": 4.410382519356, 
+      "lat": 51.213719678485, 
+      "lon": 4.410479788812, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "hnrlbls": [
+        "134A"
+      ], 
+      "housenumber": "134A", 
+      "lat": 51.213645570686, 
+      "lon": 4.41060022049, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -723,16 +738,23 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701", 
+        "801"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "138"
@@ -743,6 +765,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "hnrlbls": [
+        "138A"
+      ], 
+      "housenumber": "138A", 
+      "lat": 51.213520063546, 
+      "lon": 4.410430377339, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -842,11 +876,11 @@
         "9"
       ], 
       "hnrlbls": [
-        "61-146"
+        "146"
       ], 
       "housenumber": "146", 
-      "lat": 51.213428293048, 
-      "lon": 4.409922396964, 
+      "lat": 51.213377294511, 
+      "lon": 4.410018950254, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -885,21 +919,27 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
         "4", 
         "5", 
-        "6", 
-        "7"
+        "6"
       ], 
       "hnrlbls": [
-        "65-150"
+        "150"
       ], 
       "housenumber": "150", 
-      "lat": 51.213289039215, 
-      "lon": 4.40973393991, 
+      "lat": 51.213237681191, 
+      "lon": 4.409830779013, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -1067,26 +1107,26 @@
     }, 
     {
       "hnrlbls": [
-        "164-166"
+        "164"
       ], 
       "housenumber": "164", 
-      "lat": 51.211997737025, 
-      "lon": 4.407987042034, 
+      "lat": 51.211883137902, 
+      "lon": 4.40824281592, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
       "hnrlbls": [
-        "164-166"
+        "166"
       ], 
       "housenumber": "166", 
-      "lat": 51.211997737025, 
-      "lon": 4.407987042034, 
+      "lat": 51.211816473782, 
+      "lon": 4.408154605837, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -1130,11 +1170,15 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
         "5", 
         "6"
       ], 
@@ -1282,11 +1326,11 @@
     }, 
     {
       "hnrlbls": [
-        "19-28"
+        "26-28"
       ], 
       "housenumber": "26", 
-      "lat": 51.218723967983, 
-      "lon": 4.415010276287, 
+      "lat": 51.218679705835, 
+      "lon": 4.415108988668, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -1326,11 +1370,11 @@
         "9"
       ], 
       "hnrlbls": [
-        "19-28"
+        "26-28"
       ], 
       "housenumber": "28", 
-      "lat": 51.218723967983, 
-      "lon": 4.415010276287, 
+      "lat": 51.218679705835, 
+      "lon": 4.415108988668, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -1378,18 +1422,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
-      "street": "Frankrijklei"
-    }, 
-    {
-      "hnrlbls": [
-        "2A"
-      ], 
-      "housenumber": "2A", 
-      "lat": 51.219512312207, 
-      "lon": 4.415530197387, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -1711,21 +1743,21 @@
       "street": "Frankrijklei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702"
       ], 
       "hnrlbls": [
         "47"
@@ -1763,13 +1795,22 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
-        "5", 
-        "6", 
         "7", 
         "8", 
         "9"
@@ -1783,6 +1824,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "hnrlbls": [
+        "49A"
+      ], 
+      "housenumber": "49A", 
+      "lat": 51.216395598094, 
+      "lon": 4.414820875467, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -2045,14 +2098,22 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
-        "7"
+        "6"
       ], 
       "hnrlbls": [
         "50"
@@ -2066,15 +2127,29 @@
       "street": "Frankrijklei"
     }, 
     {
+      "hnrlbls": [
+        "50A"
+      ], 
+      "housenumber": "50A", 
+      "lat": 51.217454278018, 
+      "lon": 4.414527105274, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+        "1"
       ], 
       "hnrlbls": [
         "51"
@@ -2088,12 +2163,32 @@
       "street": "Frankrijklei"
     }, 
     {
+      "hnrlbls": [
+        "51A"
+      ], 
+      "housenumber": "51A", 
+      "lat": 51.216306009367, 
+      "lon": 4.414755952847, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701", 
+        "801"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
-        "5", 
         "6", 
         "7", 
         "8"
@@ -2111,7 +2206,19 @@
     }, 
     {
       "hnrlbls": [
-        "53-55"
+        "52A"
+      ], 
+      "housenumber": "52A", 
+      "lat": 51.217390475359, 
+      "lon": 4.414488971229, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "hnrlbls": [
+        "53"
       ], 
       "housenumber": "53", 
       "lat": 51.216128817322, 
@@ -2122,23 +2229,44 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "005", 
+        "006", 
+        "007", 
+        "008", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801", 
+        "802", 
+        "901"
+      ], 
       "busnrs": [
-        "1", 
-        "10", 
         "11", 
         "12", 
         "13", 
         "14", 
         "15", 
         "16", 
-        "17", 
         "2", 
         "3", 
-        "4", 
         "5", 
         "6", 
-        "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
@@ -2147,30 +2275,6 @@
       "housenumber": "54", 
       "lat": 51.217357059362, 
       "lon": 4.414206128983, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Frankrijklei"
-    }, 
-    {
-      "hnrlbls": [
-        "53-55"
-      ], 
-      "housenumber": "55", 
-      "lat": 51.216128817322, 
-      "lon": 4.414833345466, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Frankrijklei"
-    }, 
-    {
-      "hnrlbls": [
-        "56"
-      ], 
-      "housenumber": "56", 
-      "lat": 51.217370563117, 
-      "lon": 4.414151899111, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -2208,6 +2312,15 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "005", 
+        "006", 
+        "007", 
+        "008", 
+        "009", 
         "101", 
         "102", 
         "201", 
@@ -2226,15 +2339,24 @@
         "802", 
         "901"
       ], 
+      "busnrs": [
+        "1", 
+        "10", 
+        "13", 
+        "15", 
+        "2", 
+        "4", 
+        "5"
+      ], 
       "hnrlbls": [
-        "47-58"
+        "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.217255696144, 
-      "lon": 4.414139620232, 
+      "lat": 51.217225630272, 
+      "lon": 4.414253944638, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -2420,14 +2542,14 @@
     }, 
     {
       "hnrlbls": [
-        "1-70"
+        "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.216694686751, 
-      "lon": 4.413787992702, 
+      "lat": 51.216641028545, 
+      "lon": 4.414013210573, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -2467,17 +2589,28 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702"
+      ], 
       "busnrs": [
-        "1", 
         "10", 
         "11", 
         "12", 
-        "13", 
-        "14", 
         "15", 
         "2", 
-        "3", 
-        "4", 
         "5", 
         "6", 
         "7", 
@@ -2485,7 +2618,7 @@
         "9"
       ], 
       "hnrlbls": [
-        "74-76"
+        "74"
       ], 
       "housenumber": "74", 
       "lat": 51.216401413911, 
@@ -2493,6 +2626,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Frankrijklei"
+    }, 
+    {
+      "hnrlbls": [
+        "74A"
+      ], 
+      "housenumber": "74A", 
+      "lat": 51.216412879426, 
+      "lon": 4.413841958475, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -2509,14 +2654,14 @@
     }, 
     {
       "hnrlbls": [
-        "74-76"
+        "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.216401413911, 
-      "lon": 4.413739474002, 
+      "lat": 51.21634494263, 
+      "lon": 4.4138018185, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -2841,14 +2986,14 @@
         "9"
       ], 
       "hnrlbls": [
-        "11-88"
+        "88"
       ], 
       "housenumber": "88", 
-      "lat": 51.21571256408, 
-      "lon": 4.412979564059, 
+      "lat": 51.215569208704, 
+      "lon": 4.413190093401, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Frankrijklei"
     }, 
     {
@@ -2888,9 +3033,26 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801", 
+        "802", 
+        "901", 
+        "902"
+      ], 
       "busnrs": [
         "19", 
-        "20", 
         "21", 
         "22", 
         "23", 
@@ -2905,7 +3067,6 @@
         "32", 
         "33", 
         "34", 
-        "35", 
         "36"
       ], 
       "hnrlbls": [
@@ -2932,6 +3093,24 @@
       "street": "Frankrijklei"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801", 
+        "802", 
+        "901", 
+        "902"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -2939,12 +3118,8 @@
         "12", 
         "13", 
         "14", 
-        "15", 
         "16", 
-        "17", 
-        "18", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 

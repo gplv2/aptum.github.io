@@ -18,6 +18,12 @@
       "street": "Delvastraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -46,16 +52,19 @@
       "street": "Delvastraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "2", 
         "3"
       ], 
       "hnrlbls": [
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.211061963794, 
-      "lon": 4.439459521279, 
+      "lat": 51.21108073584, 
+      "lon": 4.439482303351, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -74,18 +83,20 @@
       "street": "Delvastraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.211059795359, 
-      "lon": 4.439329151432, 
+      "lat": 51.211043191744, 
+      "lon": 4.439436739224, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Delvastraat"
     }, 
     {
@@ -318,10 +329,14 @@
       "street": "Delvastraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "5"
@@ -359,12 +374,16 @@
       "street": "Delvastraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "9"

@@ -275,6 +275,7 @@
       "busnrs": [
         "1", 
         "2", 
+        "3", 
         "A", 
         "A1", 
         "A2"
@@ -367,7 +368,8 @@
     {
       "busnrs": [
         "1", 
-        "2"
+        "2", 
+        "21G"
       ], 
       "hnrlbls": [
         "21"
@@ -754,10 +756,28 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
-        "47"
+        "47-47A"
       ], 
       "housenumber": "47", 
+      "lat": 51.467777317392, 
+      "lon": 4.468085033558, 
+      "municipality": "Essen", 
+      "pcode": "2910", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "busnrs": [
+        "A"
+      ], 
+      "hnrlbls": [
+        "47-47A"
+      ], 
+      "housenumber": "47A", 
       "lat": 51.467777317392, 
       "lon": 4.468085033558, 
       "municipality": "Essen", 
@@ -815,6 +835,18 @@
       "housenumber": "50", 
       "lat": 51.467812786999, 
       "lon": 4.469500172933, 
+      "municipality": "Essen", 
+      "pcode": "2910", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "50A"
+      ], 
+      "housenumber": "50A", 
+      "lat": 51.468055757272, 
+      "lon": 4.469136936089, 
       "municipality": "Essen", 
       "pcode": "2910", 
       "source": "afgeleidVanGebouw", 
@@ -1230,8 +1262,8 @@
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.468958997088, 
-      "lon": 4.466672916284, 
+      "lat": 51.468950921301, 
+      "lon": 4.466657358076, 
       "municipality": "Essen", 
       "pcode": "2910", 
       "source": "afgeleidVanGebouw", 
@@ -1299,7 +1331,8 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "2", 
+        "85G"
       ], 
       "hnrlbls": [
         "85"
@@ -1310,6 +1343,18 @@
       "municipality": "Essen", 
       "pcode": "2910", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "85G"
+      ], 
+      "housenumber": "85G", 
+      "lat": 51.469211028859, 
+      "lon": 4.466209377072, 
+      "municipality": "Essen", 
+      "pcode": "2910", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelKadaster", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -1332,6 +1377,7 @@
       "busnrs": [
         "1", 
         "2", 
+        "88A/0", 
         "A", 
         "A1", 
         "A2"
@@ -1377,6 +1423,7 @@
       "busnrs": [
         "1", 
         "2", 
+        "90A0", 
         "A", 
         "A1"
       ], 

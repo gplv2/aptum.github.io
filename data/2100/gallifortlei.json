@@ -77,6 +77,10 @@
       "street": "Gallifortlei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "108"
       ], 
@@ -101,10 +105,9 @@
       "street": "Gallifortlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "110"
@@ -130,10 +133,10 @@
       "street": "Gallifortlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "112"
@@ -560,10 +563,6 @@
       "street": "Gallifortlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "143"
       ], 
@@ -576,6 +575,11 @@
       "street": "Gallifortlei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -872,23 +876,6 @@
       "street": "Gallifortlei"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201", 
-        "301"
-      ], 
-      "hnrlbls": [
-        "17"
-      ], 
-      "housenumber": "17", 
-      "lat": 51.220811943202, 
-      "lon": 4.461186810088, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Gallifortlei"
-    }, 
-    {
       "hnrlbls": [
         "170"
       ], 
@@ -1140,6 +1127,11 @@
       "street": "Gallifortlei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -1247,11 +1239,23 @@
     }, 
     {
       "hnrlbls": [
-        "2-119"
+        "19A"
+      ], 
+      "housenumber": "19A", 
+      "lat": 51.22083613603, 
+      "lon": 4.46128304359, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Gallifortlei"
+    }, 
+    {
+      "hnrlbls": [
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.220308904081, 
-      "lon": 4.461362429177, 
+      "lat": 51.220418246241, 
+      "lon": 4.461421474988, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1836,8 +1840,8 @@
         "247"
       ], 
       "housenumber": "247", 
-      "lat": 51.225523269781, 
-      "lon": 4.465676152634, 
+      "lat": 51.225564160329, 
+      "lon": 4.465575176298, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -2389,11 +2393,6 @@
       "street": "Gallifortlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "293"
       ], 
@@ -2506,10 +2505,10 @@
       "street": "Gallifortlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "35"
@@ -2622,9 +2621,7 @@
     {
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "49"
@@ -2651,8 +2648,8 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.22062553921, 
-      "lon": 4.460938819319, 
+      "lat": 51.220623832429, 
+      "lon": 4.460937527731, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3125,21 +3122,15 @@
       "street": "Gallifortlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
-        "83-98"
+        "98"
       ], 
       "housenumber": "98", 
-      "lat": 51.222397097991, 
-      "lon": 4.463377403538, 
+      "lat": 51.222411119573, 
+      "lon": 4.463266214323, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gallifortlei"
     }
   ]

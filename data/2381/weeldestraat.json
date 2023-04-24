@@ -44,8 +44,8 @@
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.412871824863, 
-      "lon": 5.016059141432, 
+      "lat": 51.412733437355, 
+      "lon": 5.016136405077, 
       "municipality": "Ravels", 
       "pcode": "2381", 
       "source": "afgeleidVanGebouw", 
@@ -372,7 +372,7 @@
       "street": "Weeldestraat"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "1", 
         "10", 
         "11", 
@@ -422,14 +422,16 @@
     }, 
     {
       "apptnrs": [
+        "8"
+      ], 
+      "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
         "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
         "134"
@@ -485,7 +487,8 @@
       "street": "Weeldestraat"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
+        "00-1", 
         "01-1", 
         "02-1"
       ], 
@@ -498,6 +501,18 @@
       "municipality": "Ravels", 
       "pcode": "2381", 
       "source": "afgeleidVanGebouw", 
+      "street": "Weeldestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "138A"
+      ], 
+      "housenumber": "138A", 
+      "lat": 51.415298148342, 
+      "lon": 5.015595242405, 
+      "municipality": "Ravels", 
+      "pcode": "2381", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Weeldestraat"
     }, 
     {
@@ -660,30 +675,6 @@
       "housenumber": "152", 
       "lat": 51.41634886863, 
       "lon": 5.015195061224, 
-      "municipality": "Ravels", 
-      "pcode": "2381", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Weeldestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "153-153A"
-      ], 
-      "housenumber": "153", 
-      "lat": 51.416302616083, 
-      "lon": 5.014660563893, 
-      "municipality": "Ravels", 
-      "pcode": "2381", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Weeldestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "153-153A"
-      ], 
-      "housenumber": "153A", 
-      "lat": 51.416302616083, 
-      "lon": 5.014660563893, 
       "municipality": "Ravels", 
       "pcode": "2381", 
       "source": "afgeleidVanGebouw", 
@@ -1039,32 +1030,6 @@
       "housenumber": "24", 
       "lat": 51.408738495443, 
       "lon": 5.01204765771, 
-      "municipality": "Ravels", 
-      "pcode": "2381", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Weeldestraat"
-    }, 
-    {
-      "apptnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
-      "hnrlbls": [
-        "26"
-      ], 
-      "housenumber": "26", 
-      "lat": 51.408821280009, 
-      "lon": 5.012609878582, 
       "municipality": "Ravels", 
       "pcode": "2381", 
       "source": "afgeleidVanGebouw", 
@@ -1575,18 +1540,6 @@
     }, 
     {
       "hnrlbls": [
-        "77-79"
-      ], 
-      "housenumber": "79", 
-      "lat": 51.412032951823, 
-      "lon": 5.014381346164, 
-      "municipality": "Ravels", 
-      "pcode": "2381", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Weeldestraat"
-    }, 
-    {
-      "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
@@ -1627,7 +1580,7 @@
       "street": "Weeldestraat"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "1", 
         "2", 
         "3", 
@@ -1661,11 +1614,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "21", 
-        "22"
+        "00-1", 
+        "01-1", 
+        "01-2", 
+        "02-1", 
+        "02-2"
       ], 
       "hnrlbls": [
         "87"

@@ -1,6 +1,40 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0305", 
+        "0401", 
+        "0402", 
+        "0403"
+      ], 
+      "hnrlbls": [
+        "10"
+      ], 
+      "housenumber": "10", 
+      "lat": 50.931012481191, 
+      "lon": 5.329682652241, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Geraetsstraat"
+    }, 
+    {
       "hnrlbls": [
         "11"
       ], 
@@ -10,6 +44,32 @@
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Geraetsstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "12"
+      ], 
+      "housenumber": "12", 
+      "lat": 50.930905768618, 
+      "lon": 5.329957303307, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Geraetsstraat"
     }, 
     {
@@ -83,15 +143,27 @@
       "street": "Geraetsstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502"
+      ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 50.930792011051, 
-      "lon": 5.329895506639, 
+      "lat": 50.930798146902, 
+      "lon": 5.329640133903, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Geraetsstraat"
     }, 
     {
@@ -111,8 +183,8 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 50.93108596864, 
-      "lon": 5.330885407188, 
+      "lat": 50.93106959928, 
+      "lon": 5.330908259759, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -198,39 +270,72 @@
       "street": "Geraetsstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.930814059626, 
-      "lon": 5.330002511213, 
+      "lat": 50.93082790352, 
+      "lon": 5.329486391806, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Geraetsstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0305", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502", 
+        "0601", 
+        "0602", 
+        "0701"
+      ], 
       "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 50.930853884358, 
-      "lon": 5.330046574701, 
+      "lat": 50.93088263178, 
+      "lon": 5.32933515276, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Geraetsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.930931873512, 
-      "lon": 5.329997102279, 
+      "lat": 50.931153987678, 
+      "lon": 5.329209832205, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Geraetsstraat"
     }
   ]

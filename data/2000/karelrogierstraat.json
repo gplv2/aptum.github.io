@@ -134,7 +134,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "102", 
         "201", 
@@ -157,19 +156,20 @@
     }, 
     {
       "hnrlbls": [
-        "19B"
+        "19A"
       ], 
-      "housenumber": "19B", 
-      "lat": 51.209892183921, 
-      "lon": 4.39617141278, 
+      "housenumber": "19A", 
+      "lat": 51.209917820028, 
+      "lon": 4.396091006536, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Karel Rogierstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "19C"
@@ -412,11 +412,11 @@
       "street": "Karel Rogierstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "33"
@@ -460,6 +460,11 @@
       "street": "Karel Rogierstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "36"
       ], 
@@ -490,6 +495,11 @@
       "street": "Karel Rogierstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "38"
       ], 
@@ -509,11 +519,11 @@
         "31"
       ], 
       "hnrlbls": [
-        "38A-67"
+        "38A"
       ], 
       "housenumber": "38A", 
-      "lat": 51.209916011324, 
-      "lon": 4.394978266858, 
+      "lat": 51.209881395878, 
+      "lon": 4.39502217827, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 

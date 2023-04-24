@@ -120,6 +120,12 @@
       "street": "Essenhoutstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -2480,11 +2486,11 @@
         "308"
       ], 
       "housenumber": "308", 
-      "lat": 51.307256247879, 
-      "lon": 4.41756217138, 
+      "lat": 51.307245380642, 
+      "lon": 4.417542227446, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Essenhoutstraat"
     }, 
     {
@@ -3040,6 +3046,10 @@
       "street": "Essenhoutstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "77"
       ], 
@@ -3048,7 +3058,7 @@
       "lon": 4.424327459395, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Essenhoutstraat"
     }, 
     {
@@ -3077,14 +3087,9 @@
     }, 
     {
       "apptnrs": [
-        "0001 - glv", 
-        "0002 - 1ste", 
-        "0003 - 2de"
-      ], 
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "8"

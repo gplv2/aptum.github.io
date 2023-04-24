@@ -14,11 +14,11 @@
     }, 
     {
       "hnrlbls": [
-        "1-20"
+        "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.221883692814, 
-      "lon": 4.400432925851, 
+      "lat": 51.221777009414, 
+      "lon": 4.400401075697, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -38,14 +38,14 @@
     }, 
     {
       "hnrlbls": [
-        "1-20"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.221883692814, 
-      "lon": 4.400432925851, 
+      "lat": 51.22191511555, 
+      "lon": 4.400566350353, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Wisselstraat"
     }, 
     {
@@ -66,7 +66,7 @@
       "street": "Wisselstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "101", 
         "102", 
         "103", 
@@ -83,8 +83,14 @@
         "208", 
         "209", 
         "210", 
-        "211", 
+        "301", 
+        "302", 
         "303", 
+        "401", 
+        "402", 
+        "403"
+      ], 
+      "busnrs": [
         "304", 
         "305", 
         "405", 
@@ -119,35 +125,23 @@
     }, 
     {
       "hnrlbls": [
-        "5-7"
+        "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.221694043174, 
-      "lon": 4.400740534959, 
+      "lat": 51.221705576626, 
+      "lon": 4.400637915044, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Wisselstraat"
     }, 
     {
       "hnrlbls": [
-        "1-20"
+        "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.221883692814, 
-      "lon": 4.400432925851, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Wisselstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "5-7"
-      ], 
-      "housenumber": "7", 
-      "lat": 51.221694043174, 
-      "lon": 4.400740534959, 
+      "lat": 51.22184171268, 
+      "lon": 4.400448927902, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -156,11 +150,28 @@
     {
       "apptnrs": [
         "101", 
+        "201", 
+        "301"
+      ], 
+      "hnrlbls": [
+        "7"
+      ], 
+      "housenumber": "7", 
+      "lat": 51.221670352099, 
+      "lon": 4.400601820368, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Wisselstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
         "102", 
         "201", 
+        "202", 
         "301", 
         "302", 
-        "303", 
         "401", 
         "402", 
         "403", 
@@ -170,17 +181,16 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.221880025312, 
-      "lon": 4.400368082778, 
+      "lat": 51.221792997021, 
+      "lon": 4.400443884317, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Wisselstraat"
     }, 
     {
       "busnrs": [
-        "302", 
-        "404"
+        "302"
       ], 
       "hnrlbls": [
         "8A"

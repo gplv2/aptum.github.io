@@ -119,8 +119,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
         "4"
       ], 
@@ -180,6 +178,9 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "121"
       ], 
@@ -192,6 +193,10 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "0011", 
+        "0012"
+      ], 
       "hnrlbls": [
         "123"
       ], 
@@ -216,6 +221,9 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "125"
       ], 
@@ -344,14 +352,14 @@
     }, 
     {
       "hnrlbls": [
-        "138"
+        "138-140"
       ], 
       "housenumber": "138", 
-      "lat": 51.024906571506, 
-      "lon": 5.319333436664, 
+      "lat": 51.024950465311, 
+      "lon": 5.31930824256, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -380,7 +388,7 @@
     }, 
     {
       "hnrlbls": [
-        "140"
+        "138-140"
       ], 
       "housenumber": "140", 
       "lat": 51.024950465311, 

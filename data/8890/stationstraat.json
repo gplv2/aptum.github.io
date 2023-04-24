@@ -323,11 +323,11 @@
         "128"
       ], 
       "housenumber": "128", 
-      "lat": 50.891952740162, 
-      "lon": 3.052682292014, 
+      "lat": 50.892032288067, 
+      "lon": 3.052632300381, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Stationstraat"
     }, 
     {
@@ -767,8 +767,8 @@
         "175"
       ], 
       "housenumber": "175", 
-      "lat": 50.894064108889, 
-      "lon": 3.040451767677, 
+      "lat": 50.89404228423, 
+      "lon": 3.040453806339, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -1007,8 +1007,8 @@
         "194"
       ], 
       "housenumber": "194", 
-      "lat": 50.893047117818, 
-      "lon": 3.047526630959, 
+      "lat": 50.893042020963, 
+      "lon": 3.047513127323, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -1146,8 +1146,8 @@
         "201"
       ], 
       "housenumber": "201", 
-      "lat": 50.894471951023, 
-      "lon": 3.038626125201, 
+      "lat": 50.894497313384, 
+      "lon": 3.038634789718, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -1218,8 +1218,8 @@
         "211"
       ], 
       "housenumber": "211", 
-      "lat": 50.894706885503, 
-      "lon": 3.037848674723, 
+      "lat": 50.894728911406, 
+      "lon": 3.037864399295, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -1436,11 +1436,11 @@
         "229"
       ], 
       "housenumber": "229", 
-      "lat": 50.894203233416, 
-      "lon": 3.032860620331, 
+      "lat": 50.894290564828, 
+      "lon": 3.032649872216, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Stationstraat"
     }, 
     {
@@ -1784,8 +1784,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.89232496772, 
-      "lon": 3.05836795689, 
+      "lat": 50.892282109238, 
+      "lon": 3.058370431647, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -1964,8 +1964,8 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 50.891889343258, 
-      "lon": 3.056047390093, 
+      "lat": 50.891888083071, 
+      "lon": 3.056063346348, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -2048,8 +2048,8 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.891730148366, 
-      "lon": 3.05378380692, 
+      "lat": 50.89174223442, 
+      "lon": 3.053779204094, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
       "source": "afgeleidVanGebouw", 
@@ -2369,25 +2369,20 @@
     }, 
     {
       "apptnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "0.01", 
+        "0.02", 
+        "0.03", 
+        "0.04", 
+        "0.05", 
+        "0.06", 
+        "1.01", 
+        "1.02", 
+        "1.03", 
+        "1.04", 
+        "1.05", 
+        "2.01", 
+        "2.02", 
+        "2.03"
       ], 
       "hnrlbls": [
         "79"
@@ -2397,7 +2392,7 @@
       "lon": 3.052078930097, 
       "municipality": "Moorslede", 
       "pcode": "8890", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationstraat"
     }, 
     {

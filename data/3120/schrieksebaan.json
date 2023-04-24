@@ -209,11 +209,11 @@
         "114"
       ], 
       "housenumber": "114", 
-      "lat": 50.998096303358, 
-      "lon": 4.706726798351, 
+      "lat": 50.998089957301, 
+      "lon": 4.706620482094, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -221,11 +221,11 @@
         "116"
       ], 
       "housenumber": "116", 
-      "lat": 50.998204804572, 
-      "lon": 4.70678869535, 
+      "lat": 50.998233334043, 
+      "lon": 4.706620805834, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -233,11 +233,11 @@
         "116A"
       ], 
       "housenumber": "116A", 
-      "lat": 50.998320966913, 
-      "lon": 4.706843525316, 
+      "lat": 50.998297762282, 
+      "lon": 4.706629248818, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -951,11 +951,11 @@
         "176"
       ], 
       "housenumber": "176", 
-      "lat": 51.003126779341, 
-      "lon": 4.707681232517, 
+      "lat": 51.003179527205, 
+      "lon": 4.707656540338, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -1007,6 +1007,18 @@
       "municipality": "Tremelo", 
       "pcode": "3120", 
       "source": "afgeleidVanGebouw", 
+      "street": "Schrieksebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "188C"
+      ], 
+      "housenumber": "188C", 
+      "lat": 51.00451276853, 
+      "lon": 4.708415043712, 
+      "municipality": "Tremelo", 
+      "pcode": "3120", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -1734,12 +1746,27 @@
     {
       "busnrs": [
         "0101", 
-        "0201"
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
-        "34"
+        "34-34A"
       ], 
       "housenumber": "34", 
+      "lat": 50.992757051808, 
+      "lon": 4.706672684779, 
+      "municipality": "Tremelo", 
+      "pcode": "3120", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Schrieksebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "34-34A"
+      ], 
+      "housenumber": "34A", 
       "lat": 50.992757051808, 
       "lon": 4.706672684779, 
       "municipality": "Tremelo", 
@@ -2002,7 +2029,14 @@
     {
       "busnrs": [
         "0001", 
-        "0002"
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
       ], 
       "hnrlbls": [
         "53"
@@ -2175,11 +2209,11 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 50.994563064882, 
-      "lon": 4.707081584397, 
+      "lat": 50.99452710387, 
+      "lon": 4.707051838563, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -2219,15 +2253,49 @@
       "street": "Schrieksebaan"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.994842228799, 
-      "lon": 4.706939736007, 
+      "lat": 50.994852340396, 
+      "lon": 4.706924567652, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Schrieksebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "66A"
+      ], 
+      "housenumber": "66A", 
+      "lat": 50.994988376184, 
+      "lon": 4.706883245512, 
+      "municipality": "Tremelo", 
+      "pcode": "3120", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Schrieksebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "66B"
+      ], 
+      "housenumber": "66B", 
+      "lat": 50.994980118593, 
+      "lon": 4.706878912477, 
+      "municipality": "Tremelo", 
+      "pcode": "3120", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -2243,15 +2311,22 @@
       "street": "Schrieksebaan"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 50.995068332091, 
-      "lon": 4.706899919885, 
+      "lat": 50.99508873218, 
+      "lon": 4.706870581396, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -2415,11 +2490,11 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 50.993916922567, 
-      "lon": 4.706987314246, 
+      "lat": 50.993782314819, 
+      "lon": 4.706595056561, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Schrieksebaan"
     }, 
     {
@@ -2439,11 +2514,11 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.994081588932, 
-      "lon": 4.706867999832, 
+      "lat": 50.993845734597, 
+      "lon": 4.706360345147, 
       "municipality": "Tremelo", 
       "pcode": "3120", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Schrieksebaan"
     }, 
     {

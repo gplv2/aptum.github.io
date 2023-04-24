@@ -17,11 +17,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.982461753699, 
-      "lon": 5.053217140793, 
+      "lat": 50.982391755088, 
+      "lon": 5.052965047871, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hasseltsestraat"
     }, 
     {
@@ -73,11 +73,11 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 50.982393262771, 
-      "lon": 5.053308136729, 
+      "lat": 50.982317828974, 
+      "lon": 5.053032324502, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hasseltsestraat"
     }, 
     {
@@ -85,11 +85,11 @@
         "12A"
       ], 
       "housenumber": "12A", 
-      "lat": 50.98231157676, 
-      "lon": 5.05331862009, 
+      "lat": 50.982243991555, 
+      "lon": 5.053084364346, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hasseltsestraat"
     }, 
     {
@@ -181,11 +181,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 50.981934071538, 
-      "lon": 5.05329373316, 
+      "lat": 50.981933455597, 
+      "lon": 5.05329144561, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hasseltsestraat"
     }, 
     {
@@ -234,9 +234,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0021"
       ], 
       "hnrlbls": [
         "21"
@@ -308,6 +309,18 @@
       "housenumber": "26", 
       "lat": 50.981644748409, 
       "lon": 5.053439459143, 
+      "municipality": "Diest", 
+      "pcode": "3290", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Hasseltsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "264"
+      ], 
+      "housenumber": "264", 
+      "lat": 51.021151385173, 
+      "lon": 5.114411423111, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "manueleAanduidingVanPerceel", 
@@ -564,8 +577,8 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 50.980756815039, 
-      "lon": 5.053646349303, 
+      "lat": 50.980774539425, 
+      "lon": 5.053690042255, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -645,8 +658,8 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 50.981014235119, 
-      "lon": 5.053930797428, 
+      "lat": 50.981013985384, 
+      "lon": 5.053927376022, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "manueleAanduidingVanGebouw", 
@@ -662,11 +675,11 @@
         "52B"
       ], 
       "housenumber": "52B", 
-      "lat": 50.981027238322, 
-      "lon": 5.053951636625, 
+      "lat": 50.981025818387, 
+      "lon": 5.053948482907, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hasseltsestraat"
     }, 
     {
@@ -782,8 +795,8 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 50.980853632054, 
-      "lon": 5.054155157346, 
+      "lat": 50.980838365727, 
+      "lon": 5.054121610929, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -1018,8 +1031,8 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.979864634064, 
-      "lon": 5.054719832984, 
+      "lat": 50.979846067931, 
+      "lon": 5.054697203762, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -1050,15 +1063,21 @@
       "street": "Hasseltsestraat"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
+      "busnrs": [
+        "0008"
+      ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.982553501918, 
-      "lon": 5.053238561957, 
+      "lat": 50.982454681357, 
+      "lon": 5.052887926379, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hasseltsestraat"
     }, 
     {
@@ -1090,8 +1109,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 50.980448433871, 
-      "lon": 5.05473194569, 
+      "lat": 50.980430243806, 
+      "lon": 5.054691093911, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -1162,23 +1181,11 @@
         "89"
       ], 
       "housenumber": "89", 
-      "lat": 50.979657842886, 
-      "lon": 5.055110118426, 
+      "lat": 50.97962759296, 
+      "lon": 5.055056274236, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
-      "street": "Hasseltsestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "8A"
-      ], 
-      "housenumber": "8A", 
-      "lat": 50.982483250481, 
-      "lon": 5.052844623717, 
-      "municipality": "Diest", 
-      "pcode": "3290", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Hasseltsestraat"
     }, 
     {

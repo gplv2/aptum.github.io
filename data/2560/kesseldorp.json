@@ -33,8 +33,8 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 51.140460292521, 
-      "lon": 4.632513851916, 
+      "lat": 51.140472979257, 
+      "lon": 4.632508208254, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -201,6 +201,12 @@
       "street": "Kessel-Dorp"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -231,37 +237,6 @@
       "housenumber": "19", 
       "lat": 51.139004433196, 
       "lon": 4.626529396435, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kessel-Dorp"
-    }, 
-    {
-      "busnrs": [
-        "A", 
-        "B", 
-        "C", 
-        "D", 
-        "E", 
-        "F", 
-        "G", 
-        "H", 
-        "I", 
-        "J", 
-        "K", 
-        "L", 
-        "M", 
-        "N", 
-        "O", 
-        "P", 
-        "Q"
-      ], 
-      "hnrlbls": [
-        "2"
-      ], 
-      "housenumber": "2", 
-      "lat": 51.140102059022, 
-      "lon": 4.631805537709, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -482,35 +457,11 @@
     }, 
     {
       "hnrlbls": [
-        "33"
-      ], 
-      "housenumber": "33", 
-      "lat": 51.139055237997, 
-      "lon": 4.627422409736, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kessel-Dorp"
-    }, 
-    {
-      "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
       "lat": 51.138760456587, 
       "lon": 4.627236598121, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kessel-Dorp"
-    }, 
-    {
-      "hnrlbls": [
-        "35"
-      ], 
-      "housenumber": "35", 
-      "lat": 51.138996610108, 
-      "lon": 4.62751395778, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
@@ -526,18 +477,6 @@
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kessel-Dorp"
-    }, 
-    {
-      "hnrlbls": [
-        "37"
-      ], 
-      "housenumber": "37", 
-      "lat": 51.138982858585, 
-      "lon": 4.627636046067, 
-      "municipality": "Nijlen", 
-      "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Kessel-Dorp"
     }, 
     {
@@ -1448,11 +1387,11 @@
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 51.139969493315, 
-      "lon": 4.630507101296, 
+      "lat": 51.140042490344, 
+      "lon": 4.630462788148, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Kessel-Dorp"
     }, 
     {
@@ -1614,15 +1553,80 @@
       "street": "Kessel-Dorp"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "95"
       ], 
       "housenumber": "95", 
-      "lat": 51.140358836194, 
-      "lon": 4.631255444197, 
+      "lat": 51.14038543641, 
+      "lon": 4.631258308933, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 
+      "street": "Kessel-Dorp"
+    }, 
+    {
+      "hnrlbls": [
+        "95B"
+      ], 
+      "housenumber": "95B", 
+      "lat": 51.140957280942, 
+      "lon": 4.630903166271, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kessel-Dorp"
+    }, 
+    {
+      "hnrlbls": [
+        "95C"
+      ], 
+      "housenumber": "95C", 
+      "lat": 51.140944500245, 
+      "lon": 4.630829935348, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kessel-Dorp"
+    }, 
+    {
+      "hnrlbls": [
+        "95D"
+      ], 
+      "housenumber": "95D", 
+      "lat": 51.140941092771, 
+      "lon": 4.630745468978, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kessel-Dorp"
+    }, 
+    {
+      "hnrlbls": [
+        "95E"
+      ], 
+      "housenumber": "95E", 
+      "lat": 51.140922375683, 
+      "lon": 4.630673919412, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kessel-Dorp"
+    }, 
+    {
+      "hnrlbls": [
+        "95F"
+      ], 
+      "housenumber": "95F", 
+      "lat": 51.140908688672, 
+      "lon": 4.630603969951, 
+      "municipality": "Nijlen", 
+      "pcode": "2560", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kessel-Dorp"
     }, 
     {

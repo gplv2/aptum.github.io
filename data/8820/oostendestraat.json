@@ -440,6 +440,7 @@
     }, 
     {
       "busnrs": [
+        "0000", 
         "V001", 
         "V002", 
         "V003", 
@@ -494,8 +495,8 @@
         "132"
       ], 
       "housenumber": "132", 
-      "lat": 51.067447402927, 
-      "lon": 3.094294322357, 
+      "lat": 51.067461127912, 
+      "lon": 3.094316492768, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -705,11 +706,23 @@
         "143"
       ], 
       "housenumber": "143", 
-      "lat": 51.068124640129, 
-      "lon": 3.093970389989, 
+      "lat": 51.068021324676, 
+      "lon": 3.093885594666, 
       "municipality": "Torhout", 
       "pcode": "8820", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oostendestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "143A"
+      ], 
+      "housenumber": "143A", 
+      "lat": 51.068063997539, 
+      "lon": 3.0938744443, 
+      "municipality": "Torhout", 
+      "pcode": "8820", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oostendestraat"
     }, 
     {
@@ -765,11 +778,11 @@
         "149"
       ], 
       "housenumber": "149", 
-      "lat": 51.068459951743, 
-      "lon": 3.093120400192, 
+      "lat": 51.068430450567, 
+      "lon": 3.09301946815, 
       "municipality": "Torhout", 
       "pcode": "8820", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oostendestraat"
     }, 
     {
@@ -2150,8 +2163,8 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.065828413591, 
-      "lon": 3.099332893301, 
+      "lat": 51.065742838088, 
+      "lon": 3.099283849712, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -2426,11 +2439,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.065754954732, 
-      "lon": 3.099165097523, 
+      "lat": 51.06563514864, 
+      "lon": 3.099168204447, 
       "municipality": "Torhout", 
       "pcode": "8820", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oostendestraat"
     }, 
     {
@@ -2558,11 +2571,11 @@
         "27A"
       ], 
       "housenumber": "27A", 
-      "lat": 51.065671469343, 
-      "lon": 3.099118137802, 
+      "lat": 51.065645112693, 
+      "lon": 3.099100019139, 
       "municipality": "Torhout", 
       "pcode": "8820", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oostendestraat"
     }, 
     {
@@ -2878,8 +2891,8 @@
         "299"
       ], 
       "housenumber": "299", 
-      "lat": 51.077753681494, 
-      "lon": 3.070819542849, 
+      "lat": 51.077754806372, 
+      "lon": 3.070840062831, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -3646,11 +3659,11 @@
     }, 
     {
       "hnrlbls": [
-        "345"
+        "345-347"
       ], 
       "housenumber": "345", 
-      "lat": 51.081801431128, 
-      "lon": 3.061798969055, 
+      "lat": 51.081825535883, 
+      "lon": 3.061881078724, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -3670,11 +3683,11 @@
     }, 
     {
       "hnrlbls": [
-        "347"
+        "345-347"
       ], 
       "housenumber": "347", 
-      "lat": 51.081804455754, 
-      "lon": 3.061812301115, 
+      "lat": 51.081825535883, 
+      "lon": 3.061881078724, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -4166,8 +4179,8 @@
         "41-41A"
       ], 
       "housenumber": "41", 
-      "lat": 51.065909411194, 
-      "lon": 3.098239198561, 
+      "lat": 51.066096825785, 
+      "lon": 3.09830302587, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -4181,8 +4194,8 @@
         "41-41A"
       ], 
       "housenumber": "41A", 
-      "lat": 51.065909411194, 
-      "lon": 3.098239198561, 
+      "lat": 51.066096825785, 
+      "lon": 3.09830302587, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -4354,11 +4367,23 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 51.066032915922, 
-      "lon": 3.097670120409, 
+      "lat": 51.065894164172, 
+      "lon": 3.097642070824, 
       "municipality": "Torhout", 
       "pcode": "8820", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oostendestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "53A"
+      ], 
+      "housenumber": "53A", 
+      "lat": 51.065909778753, 
+      "lon": 3.097572732576, 
+      "municipality": "Torhout", 
+      "pcode": "8820", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oostendestraat"
     }, 
     {
@@ -4667,8 +4692,8 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 51.066357915256, 
-      "lon": 3.096336930441, 
+      "lat": 51.066401331481, 
+      "lon": 3.096269688848, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -4691,8 +4716,8 @@
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.066450020069, 
-      "lon": 3.096324438906, 
+      "lat": 51.066465763776, 
+      "lon": 3.096258805575, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -4727,11 +4752,11 @@
         "81"
       ], 
       "housenumber": "81", 
-      "lat": 51.066465763776, 
-      "lon": 3.096258805575, 
+      "lat": 51.066462462627, 
+      "lon": 3.096177852369, 
       "municipality": "Torhout", 
       "pcode": "8820", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oostendestraat"
     }, 
     {
@@ -4747,12 +4772,22 @@
       "street": "Oostendestraat"
     }, 
     {
+      "apptnrs": [
+        "V001", 
+        "V002", 
+        "V004", 
+        "V005", 
+        "V007", 
+        "V008", 
+        "V009", 
+        "V010"
+      ], 
       "hnrlbls": [
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 51.066605644732, 
-      "lon": 3.096449763196, 
+      "lat": 51.066612561155, 
+      "lon": 3.096132679112, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
@@ -4768,18 +4803,6 @@
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 
-      "street": "Oostendestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "85"
-      ], 
-      "housenumber": "85", 
-      "lat": 51.066600128874, 
-      "lon": 3.096221907821, 
-      "municipality": "Torhout", 
-      "pcode": "8820", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Oostendestraat"
     }, 
     {
@@ -4892,8 +4915,8 @@
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.066581132279, 
-      "lon": 3.095628155314, 
+      "lat": 51.066553124518, 
+      "lon": 3.095590393106, 
       "municipality": "Torhout", 
       "pcode": "8820", 
       "source": "afgeleidVanGebouw", 

@@ -124,9 +124,9 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201"
+      "busnrs": [
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "109"
@@ -1064,10 +1064,10 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "102", 
-        "201"
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "173A"
@@ -1996,15 +1996,24 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.105682735078, 
-      "lon": 3.157253180829, 
+      "lat": 51.105666278605, 
+      "lon": 3.157287736075, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {
@@ -2032,10 +2041,10 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "101", 
-        "201"
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "38A"
@@ -2101,8 +2110,8 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 51.106252013317, 
-      "lon": 3.156739916382, 
+      "lat": 51.106254585378, 
+      "lon": 3.156719000814, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -2177,7 +2186,7 @@
       "lon": 3.156728473964, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Koning Albertstraat"
     }, 
     {
@@ -2243,12 +2252,12 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "2", 
-        "201"
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "51"
@@ -2656,6 +2665,30 @@
       "housenumber": "85", 
       "lat": 51.107296331229, 
       "lon": 3.153832923318, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Koning Albertstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "86"
+      ], 
+      "housenumber": "86", 
+      "lat": 51.107759311472, 
+      "lon": 3.153832605685, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Koning Albertstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "86A"
+      ], 
+      "housenumber": "86A", 
+      "lat": 51.107806247789, 
+      "lon": 3.15374613139, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 

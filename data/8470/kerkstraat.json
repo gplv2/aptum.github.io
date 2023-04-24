@@ -1,6 +1,17 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "1/0101", 
+        "1/0102", 
+        "1/0103", 
+        "1/0201", 
+        "1/0202", 
+        "1/0203", 
+        "1/0301", 
+        "1/0302", 
+        "1/0303"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -253,15 +264,19 @@
       "street": "Kerkstraat"
     }, 
     {
+      "apptnrs": [
+        "25/0001", 
+        "25/0002"
+      ], 
       "hnrlbls": [
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.157797368036, 
-      "lon": 2.966654727416, 
+      "lat": 51.157750591804, 
+      "lon": 2.966713031452, 
       "municipality": "Gistel", 
       "pcode": "8470", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -281,11 +296,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.157780029625, 
-      "lon": 2.966602779787, 
+      "lat": 51.157798402765, 
+      "lon": 2.966734327774, 
       "municipality": "Gistel", 
       "pcode": "8470", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -317,11 +332,11 @@
         "29A"
       ], 
       "housenumber": "29A", 
-      "lat": 51.158028873971, 
-      "lon": 2.966814476068, 
+      "lat": 51.158028641649, 
+      "lon": 2.966810051109, 
       "municipality": "Gistel", 
       "pcode": "8470", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -362,18 +377,6 @@
       "housenumber": "31", 
       "lat": 51.158140977677, 
       "lon": 2.966859576831, 
-      "municipality": "Gistel", 
-      "pcode": "8470", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kerkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "31A"
-      ], 
-      "housenumber": "31A", 
-      "lat": 51.158070444754, 
-      "lon": 2.966802362976, 
       "municipality": "Gistel", 
       "pcode": "8470", 
       "source": "manueleAanduidingVanGebouw", 

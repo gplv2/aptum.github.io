@@ -384,7 +384,7 @@
     }, 
     {
       "hnrlbls": [
-        "151"
+        "151-151A"
       ], 
       "housenumber": "151", 
       "lat": 50.872317929898, 
@@ -396,14 +396,14 @@
     }, 
     {
       "hnrlbls": [
-        "151A"
+        "151-151A"
       ], 
       "housenumber": "151A", 
-      "lat": 50.872347001805, 
-      "lon": 4.722059915334, 
+      "lat": 50.872317929898, 
+      "lon": 4.722041937237, 
       "municipality": "Leuven", 
       "pcode": "3010", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensesteenweg"
     }, 
     {
@@ -427,8 +427,8 @@
         "155"
       ], 
       "housenumber": "155", 
-      "lat": 50.872248327595, 
-      "lon": 4.722139016411, 
+      "lat": 50.872403432083, 
+      "lon": 4.722276433012, 
       "municipality": "Leuven", 
       "pcode": "3010", 
       "source": "afgeleidVanGebouw", 
@@ -823,6 +823,9 @@
       "street": "Tiensesteenweg"
     }, 
     {
+      "busnrs": [
+        "02K1"
+      ], 
       "hnrlbls": [
         "219"
       ], 
@@ -2013,11 +2016,11 @@
         "0101"
       ], 
       "hnrlbls": [
-        "57-59"
+        "1C-59"
       ], 
       "housenumber": "57", 
-      "lat": 50.873382696115, 
-      "lon": 4.716833228635, 
+      "lat": 50.873383682409, 
+      "lon": 4.71683408841, 
       "municipality": "Leuven", 
       "pcode": "3010", 
       "source": "afgeleidVanGebouw", 
@@ -2025,11 +2028,11 @@
     }, 
     {
       "hnrlbls": [
-        "57-59"
+        "1C-59"
       ], 
       "housenumber": "59", 
-      "lat": 50.873382696115, 
-      "lon": 4.716833228635, 
+      "lat": 50.873383682409, 
+      "lon": 4.71683408841, 
       "municipality": "Leuven", 
       "pcode": "3010", 
       "source": "afgeleidVanGebouw", 
@@ -2240,7 +2243,7 @@
     }, 
     {
       "hnrlbls": [
-        "91"
+        "91-325"
       ], 
       "housenumber": "91", 
       "lat": 50.872620948988, 
@@ -2270,9 +2273,21 @@
     }, 
     {
       "hnrlbls": [
-        "95"
+        "95-95C"
       ], 
       "housenumber": "95", 
+      "lat": 50.872572910335, 
+      "lon": 4.719817430123, 
+      "municipality": "Leuven", 
+      "pcode": "3010", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Tiensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "95-95C"
+      ], 
+      "housenumber": "95C", 
       "lat": 50.872572910335, 
       "lon": 4.719817430123, 
       "municipality": "Leuven", 
@@ -2285,6 +2300,35 @@
         "97-99"
       ], 
       "housenumber": "97", 
+      "lat": 50.872611758453, 
+      "lon": 4.719992897302, 
+      "municipality": "Leuven", 
+      "pcode": "3010", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Tiensesteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0206", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304"
+      ], 
+      "hnrlbls": [
+        "97-99"
+      ], 
+      "housenumber": "97C", 
       "lat": 50.872611758453, 
       "lon": 4.719992897302, 
       "municipality": "Leuven", 

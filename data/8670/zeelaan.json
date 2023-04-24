@@ -2217,20 +2217,20 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "002", 
         "101", 
-        "201"
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "233"
       ], 
       "housenumber": "233", 
-      "lat": 51.116495039809, 
-      "lon": 2.63749239556, 
+      "lat": 51.11647929976, 
+      "lon": 2.637510406438, 
       "municipality": "Koksijde", 
       "pcode": "8670", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Zeelaan"
     }, 
     {
@@ -2693,7 +2693,7 @@
       "lon": 2.635830991908, 
       "municipality": "Koksijde", 
       "pcode": "8670", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Zeelaan"
     }, 
     {
@@ -2732,7 +2732,7 @@
       "lon": 2.635730585089, 
       "municipality": "Koksijde", 
       "pcode": "8670", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Zeelaan"
     }, 
     {
@@ -3715,14 +3715,26 @@
         "501"
       ], 
       "hnrlbls": [
-        "315"
+        "315-317"
       ], 
       "housenumber": "315", 
-      "lat": 51.119348294978, 
-      "lon": 2.634332639338, 
+      "lat": 51.119332534853, 
+      "lon": 2.634288080169, 
       "municipality": "Koksijde", 
       "pcode": "8670", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Zeelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "315-317"
+      ], 
+      "housenumber": "317", 
+      "lat": 51.119332534853, 
+      "lon": 2.634288080169, 
+      "municipality": "Koksijde", 
+      "pcode": "8670", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zeelaan"
     }, 
     {

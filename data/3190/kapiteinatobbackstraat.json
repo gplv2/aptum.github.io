@@ -29,15 +29,24 @@
       "street": "Kapitein A.Tobbackstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 50.982073034106, 
-      "lon": 4.569741590033, 
+      "lat": 50.982136265287, 
+      "lon": 4.569614980003, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kapitein A.Tobbackstraat"
     }, 
     {
@@ -53,6 +62,15 @@
       "street": "Kapitein A.Tobbackstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "15"
       ], 
@@ -89,6 +107,10 @@
       "street": "Kapitein A.Tobbackstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "18"
       ], 
@@ -201,8 +223,8 @@
         "26A"
       ], 
       "housenumber": "26A", 
-      "lat": 50.983142641008, 
-      "lon": 4.569907967138, 
+      "lat": 50.983132323565, 
+      "lon": 4.569896245316, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
       "source": "afgeleidVanGebouw", 
@@ -237,8 +259,8 @@
         "28A"
       ], 
       "housenumber": "28A", 
-      "lat": 50.983254902831, 
-      "lon": 4.569863164994, 
+      "lat": 50.983255996427, 
+      "lon": 4.569854482842, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
       "source": "afgeleidVanGebouw", 
@@ -249,8 +271,8 @@
         "28B"
       ], 
       "housenumber": "28B", 
-      "lat": 50.983320212889, 
-      "lon": 4.569834822233, 
+      "lat": 50.98331761484, 
+      "lon": 4.56982968437, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
       "source": "afgeleidVanGebouw", 
@@ -454,9 +476,8 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "7/0001", 
-        "7/0002"
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "7"

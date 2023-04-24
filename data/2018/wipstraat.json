@@ -72,6 +72,25 @@
       "street": "Wipstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
+      "hnrlbls": [
+        "12A"
+      ], 
+      "housenumber": "12A", 
+      "lat": 51.211362860457, 
+      "lon": 4.42550580859, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wipstraat"
+    }, 
+    {
       "busnrs": [
         "1", 
         "10", 
@@ -179,14 +198,14 @@
         "2"
       ], 
       "hnrlbls": [
-        "2-220"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.211145237208, 
-      "lon": 4.425902221777, 
+      "lat": 51.211087469256, 
+      "lon": 4.425845767656, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Wipstraat"
     }, 
     {
@@ -481,6 +500,11 @@
       "street": "Wipstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "39"
       ], 
@@ -537,11 +561,17 @@
       "street": "Wipstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "42"

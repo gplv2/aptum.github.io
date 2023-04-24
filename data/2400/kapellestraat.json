@@ -90,11 +90,11 @@
         "105"
       ], 
       "housenumber": "105", 
-      "lat": 51.198473802829, 
-      "lon": 5.127883406974, 
+      "lat": 51.19844832567, 
+      "lon": 5.127973270052, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kapellestraat"
     }, 
     {
@@ -102,11 +102,11 @@
         "105A"
       ], 
       "housenumber": "105A", 
-      "lat": 51.19850689586, 
-      "lon": 5.127895248648, 
+      "lat": 51.198503900252, 
+      "lon": 5.127955719126, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kapellestraat"
     }, 
     {
@@ -320,8 +320,8 @@
         "127"
       ], 
       "housenumber": "127", 
-      "lat": 51.198586247564, 
-      "lon": 5.130981885505, 
+      "lat": 51.198523409514, 
+      "lon": 5.130982717756, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanGebouw", 
@@ -1066,6 +1066,22 @@
     }, 
     {
       "apptnrs": [
+        "101", 
+        "4"
+      ], 
+      "hnrlbls": [
+        "41"
+      ], 
+      "housenumber": "41", 
+      "lat": 51.197199084218, 
+      "lon": 5.12345230259, 
+      "municipality": "Mol", 
+      "pcode": "2400", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Kapellestraat"
+    }, 
+    {
+      "apptnrs": [
         "1", 
         "101", 
         "103", 
@@ -1436,8 +1452,12 @@
     }, 
     {
       "apptnrs": [
+        "1", 
         "101", 
-        "102"
+        "102", 
+        "2", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "81"
@@ -1487,7 +1507,7 @@
       "street": "Kapellestraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "101", 
         "102", 

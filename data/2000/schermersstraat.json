@@ -2,6 +2,8 @@
   "addresses": [
     {
       "apptnrs": [
+        "001", 
+        "002", 
         "101", 
         "102", 
         "201", 
@@ -12,14 +14,15 @@
         "402", 
         "501", 
         "502", 
-        "601"
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.212352683197, 
-      "lon": 4.404090267428, 
+      "lat": 51.212322727933, 
+      "lon": 4.404168380428, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -134,18 +137,12 @@
       "street": "Schermersstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.211943406237, 
-      "lon": 4.403309597883, 
+      "lat": 51.211922728824, 
+      "lon": 4.403323177254, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -222,11 +219,11 @@
     }, 
     {
       "hnrlbls": [
-        "16-27"
+        "25-27"
       ], 
       "housenumber": "25", 
-      "lat": 51.212546635343, 
-      "lon": 4.40587424825, 
+      "lat": 51.212486688248, 
+      "lon": 4.405856597481, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -245,12 +242,30 @@
       "street": "Schermersstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "11", 
         "12", 
-        "13", 
         "14", 
         "15", 
         "16", 
@@ -259,17 +274,14 @@
         "3", 
         "4", 
         "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "7"
       ], 
       "hnrlbls": [
-        "16-27"
+        "25-27"
       ], 
       "housenumber": "27", 
-      "lat": 51.212546635343, 
-      "lon": 4.40587424825, 
+      "lat": 51.212486688248, 
+      "lon": 4.405856597481, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -482,23 +494,11 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.212279756724, 
-      "lon": 4.406193015929, 
+      "lat": 51.212315909296, 
+      "lon": 4.406133656304, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Schermersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "46"
-      ], 
-      "housenumber": "46", 
-      "lat": 51.212266905645, 
-      "lon": 4.406185706998, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Schermersstraat"
     }, 
     {

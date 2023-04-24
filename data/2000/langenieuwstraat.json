@@ -78,6 +78,11 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -157,12 +162,13 @@
     }, 
     {
       "apptnrs": [
-        "101", 
         "102", 
         "201", 
         "202", 
         "301", 
-        "302"
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "123"
@@ -260,22 +266,14 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
-        "131-133"
+        "131"
       ], 
       "housenumber": "131", 
-      "lat": 51.219688698105, 
-      "lon": 4.41361688392, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Lange Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "131-133"
-      ], 
-      "housenumber": "133", 
       "lat": 51.219688698105, 
       "lon": 4.41361688392, 
       "municipality": "Antwerpen", 
@@ -310,14 +308,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "25-136"
+        "136"
       ], 
       "housenumber": "136", 
-      "lat": 51.219465562424, 
-      "lon": 4.413962464178, 
+      "lat": 51.219552619641, 
+      "lon": 4.413834592832, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -362,15 +360,22 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "142"
       ], 
       "housenumber": "142", 
-      "lat": 51.219564887169, 
-      "lon": 4.414185699642, 
+      "lat": 51.219641480468, 
+      "lon": 4.414154430167, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -477,14 +482,14 @@
     }, 
     {
       "hnrlbls": [
-        "15-27"
+        "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.220048006592, 
-      "lon": 4.40640390202, 
+      "lat": 51.220002813368, 
+      "lon": 4.406347185351, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -513,14 +518,14 @@
     }, 
     {
       "hnrlbls": [
-        "92-153"
+        "153"
       ], 
       "housenumber": "153", 
-      "lat": 51.219853317023, 
-      "lon": 4.414435030491, 
+      "lat": 51.219862523116, 
+      "lon": 4.414567291435, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -630,8 +635,8 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.2197307077, 
-      "lon": 4.406430692517, 
+      "lat": 51.219729627978, 
+      "lon": 4.40643412673, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -639,14 +644,14 @@
     }, 
     {
       "hnrlbls": [
-        "21-23"
+        "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.220121780532, 
-      "lon": 4.407017276573, 
+      "lat": 51.220021841632, 
+      "lon": 4.406980838023, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -663,14 +668,14 @@
     }, 
     {
       "hnrlbls": [
-        "21-23"
+        "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.220121780532, 
-      "lon": 4.407017276573, 
+      "lat": 51.220119173616, 
+      "lon": 4.407018133178, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -686,6 +691,10 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -760,12 +769,24 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "busnrs": [
-        "10", 
         "2", 
         "3", 
         "5", 
-        "7", 
         "8"
       ], 
       "hnrlbls": [
@@ -777,6 +798,61 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Lange Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "29A"
+      ], 
+      "housenumber": "29A", 
+      "lat": 51.22035319351, 
+      "lon": 4.407940236376, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "29C"
+      ], 
+      "housenumber": "29C", 
+      "lat": 51.220317859992, 
+      "lon": 4.408232765984, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "29D"
+      ], 
+      "housenumber": "29D", 
+      "lat": 51.220259982947, 
+      "lon": 4.408208670135, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Nieuwstraat"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "29E"
+      ], 
+      "housenumber": "29E", 
+      "lat": 51.220141770412, 
+      "lon": 4.407988147392, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -804,19 +880,32 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.21961868959, 
-      "lon": 4.40759108933, 
+      "lat": 51.219748489202, 
+      "lon": 4.407569443723, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "30A"
+      ], 
+      "housenumber": "30A", 
+      "lat": 51.219743428893, 
+      "lon": 4.407649591825, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -839,14 +928,14 @@
     }, 
     {
       "hnrlbls": [
-        "11B-36"
+        "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.219456823518, 
-      "lon": 4.4078148049, 
+      "lat": 51.219740155638, 
+      "lon": 4.407761229867, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -896,23 +985,23 @@
         "510"
       ], 
       "hnrlbls": [
-        "11B-36"
+        "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.219456823518, 
-      "lon": 4.4078148049, 
+      "lat": 51.219735083732, 
+      "lon": 4.407875442684, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
       "hnrlbls": [
-        "11B-36"
+        "34A"
       ], 
       "housenumber": "34A", 
-      "lat": 51.219456823518, 
-      "lon": 4.4078148049, 
+      "lat": 51.219595401512, 
+      "lon": 4.407883195495, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -938,14 +1027,14 @@
     }, 
     {
       "hnrlbls": [
-        "11B-36"
+        "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.219456823518, 
-      "lon": 4.4078148049, 
+      "lat": 51.219730012393, 
+      "lon": 4.407987651668, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -1202,6 +1291,14 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "49"
       ], 
@@ -1242,26 +1339,26 @@
     }, 
     {
       "hnrlbls": [
-        "55-57"
+        "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.219882986927, 
-      "lon": 4.409319604494, 
+      "lat": 51.21983456631, 
+      "lon": 4.40924270108, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
       "hnrlbls": [
-        "55-57"
+        "57"
       ], 
       "housenumber": "57", 
-      "lat": 51.219882986927, 
-      "lon": 4.409319604494, 
+      "lat": 51.219823223481, 
+      "lon": 4.409292786392, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -1290,14 +1387,14 @@
         "9"
       ], 
       "hnrlbls": [
-        "1-58"
+        "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.2195316314, 
-      "lon": 4.409317576048, 
+      "lat": 51.219604711934, 
+      "lon": 4.409560387231, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Nieuwstraat"
     }, 
     {
@@ -1319,6 +1416,25 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
+      "hnrlbls": [
+        "59A"
+      ], 
+      "housenumber": "59A", 
+      "lat": 51.219758297809, 
+      "lon": 4.409633663008, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lange Nieuwstraat"
+    }, 
+    {
       "hnrlbls": [
         "6"
       ], 
@@ -1333,6 +1449,7 @@
     {
       "apptnrs": [
         "001", 
+        "002", 
         "101"
       ], 
       "hnrlbls": [
@@ -1433,6 +1550,11 @@
       "street": "Lange Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "67"
       ], 

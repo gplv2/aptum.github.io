@@ -103,7 +103,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-2A"
+        "2"
       ], 
       "housenumber": "2", 
       "lat": 51.229546844147, 
@@ -185,6 +185,11 @@
       "street": "Van de Wervestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "27"
       ], 
@@ -230,14 +235,14 @@
         "51"
       ], 
       "hnrlbls": [
-        "2-2A"
+        "2A"
       ], 
       "housenumber": "2A", 
-      "lat": 51.229546844147, 
-      "lon": 4.41508087373, 
+      "lat": 51.229594653933, 
+      "lon": 4.415101680084, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van de Wervestraat"
     }, 
     {
@@ -484,6 +489,10 @@
       "street": "Van de Wervestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "44"
       ], 
@@ -593,12 +602,27 @@
       "street": "Van de Wervestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "11", 
-        "12", 
-        "13", 
         "14", 
         "15", 
         "2", 
@@ -606,8 +630,6 @@
         "4", 
         "5", 
         "6", 
-        "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
@@ -1148,9 +1170,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "87"

@@ -2,18 +2,6 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
-      ], 
-      "housenumber": "1", 
-      "lat": 50.857608276481, 
-      "lon": 5.482689220622, 
-      "municipality": "Hoeselt", 
-      "pcode": "3730", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Groenstraat"
-    }, 
-    {
-      "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
@@ -256,18 +244,6 @@
       "municipality": "Hoeselt", 
       "pcode": "3730", 
       "source": "afgeleidVanGebouw", 
-      "street": "Groenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "1A"
-      ], 
-      "housenumber": "1A", 
-      "lat": 50.857724337203, 
-      "lon": 5.482869668785, 
-      "municipality": "Hoeselt", 
-      "pcode": "3730", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Groenstraat"
     }, 
     {
@@ -695,11 +671,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.858181658969, 
-      "lon": 5.482039475086, 
+      "lat": 50.858229631538, 
+      "lon": 5.481939192758, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Groenstraat"
     }, 
     {
@@ -939,11 +915,11 @@
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 50.864353865702, 
-      "lon": 5.479454937372, 
+      "lat": 50.864350410241, 
+      "lon": 5.479629876742, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenstraat"
     }, 
     {
@@ -1137,7 +1113,11 @@
       "busnrs": [
         "1", 
         "2", 
-        "3"
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
       ], 
       "hnrlbls": [
         "6"
@@ -1287,34 +1267,31 @@
       "street": "Groenstraat"
     }, 
     {
-      "busnrs": [
-        "Abu1", 
-        "Abu2"
-      ], 
       "hnrlbls": [
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.866104788475, 
-      "lon": 5.47888233659, 
+      "lat": 50.86604139478, 
+      "lon": 5.478921469197, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Groenstraat"
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "66A"
       ], 
       "housenumber": "66A", 
-      "lat": 50.866168628963, 
-      "lon": 5.478957437164, 
+      "lat": 50.866168309541, 
+      "lon": 5.479019655423, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Groenstraat"
     }, 
     {
@@ -1946,10 +1923,6 @@
       "street": "Groenstraat"
     }, 
     {
-      "busnrs": [
-        "BBU1", 
-        "BBU2"
-      ], 
       "hnrlbls": [
         "9"
       ], 

@@ -186,6 +186,9 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "0102"
+      ], 
       "busnrs": [
         "0101", 
         "0201"
@@ -266,6 +269,11 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "0102", 
+        "0103", 
+        "0201"
+      ], 
       "busnrs": [
         "0101", 
         "0202", 
@@ -410,6 +418,15 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
         "9"
       ], 
@@ -418,7 +435,7 @@
       "lon": 3.034818259903, 
       "municipality": "De Haan", 
       "pcode": "8420", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Nieuwstraat"
     }
   ]

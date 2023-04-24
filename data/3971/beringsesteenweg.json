@@ -22,6 +22,10 @@
       "street": "Beringsesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -67,18 +71,6 @@
       "municipality": "Leopoldsburg", 
       "pcode": "3971", 
       "source": "afgeleidVanGebouw", 
-      "street": "Beringsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "15"
-      ], 
-      "housenumber": "15", 
-      "lat": 51.107382820721, 
-      "lon": 5.228566084773, 
-      "municipality": "Leopoldsburg", 
-      "pcode": "3971", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Beringsesteenweg"
     }, 
     {
@@ -442,11 +434,23 @@
         "46A"
       ], 
       "housenumber": "46A", 
-      "lat": 51.10433492354, 
-      "lon": 5.226784557863, 
+      "lat": 51.104309672363, 
+      "lon": 5.226820361462, 
       "municipality": "Leopoldsburg", 
       "pcode": "3971", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Beringsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "46B"
+      ], 
+      "housenumber": "46B", 
+      "lat": 51.10435365621, 
+      "lon": 5.226829165489, 
+      "municipality": "Leopoldsburg", 
+      "pcode": "3971", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Beringsesteenweg"
     }, 
     {
@@ -730,6 +734,12 @@
       "street": "Beringsesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
       "hnrlbls": [
         "9"
       ], 

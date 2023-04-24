@@ -117,11 +117,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.189628976824, 
-      "lon": 4.378357549781, 
+      "lat": 51.189163030303, 
+      "lon": 4.378159342851, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Bosschaertstraat"
     }, 
     {
@@ -1210,7 +1210,8 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "191"
@@ -1285,7 +1286,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "201", 
         "301"
@@ -1806,11 +1806,17 @@
       "street": "De Bosschaertstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4", 
         "5", 
         "6"
       ], 
@@ -2111,10 +2117,11 @@
       "street": "De Bosschaertstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "254"
@@ -2758,7 +2765,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -3286,10 +3292,9 @@
       "street": "De Bosschaertstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "49"
@@ -3304,38 +3309,38 @@
     }, 
     {
       "hnrlbls": [
-        "49A-49C"
+        "49A"
       ], 
       "housenumber": "49A", 
-      "lat": 51.18864005538, 
-      "lon": 4.379415066777, 
+      "lat": 51.188784049152, 
+      "lon": 4.379435555723, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Bosschaertstraat"
     }, 
     {
       "hnrlbls": [
-        "49A-49C"
-      ], 
-      "housenumber": "49B", 
-      "lat": 51.18864005538, 
-      "lon": 4.379415066777, 
-      "municipality": "Antwerpen", 
-      "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "De Bosschaertstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "49A-49C"
+        "49C"
       ], 
       "housenumber": "49C", 
-      "lat": 51.18864005538, 
-      "lon": 4.379415066777, 
+      "lat": 51.188794085978, 
+      "lon": 4.379745942632, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "De Bosschaertstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "49D"
+      ], 
+      "housenumber": "49D", 
+      "lat": 51.188674552344, 
+      "lon": 4.379609744375, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Bosschaertstraat"
     }, 
     {
@@ -3520,6 +3525,11 @@
       "street": "De Bosschaertstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "61"
       ], 
@@ -3532,6 +3542,11 @@
       "street": "De Bosschaertstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "63"
       ], 
@@ -3599,18 +3614,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
-      "street": "De Bosschaertstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "7-9"
-      ], 
-      "housenumber": "7", 
-      "lat": 51.18919637536, 
-      "lon": 4.378185811645, 
-      "municipality": "Antwerpen", 
-      "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "De Bosschaertstraat"
     }, 
     {
@@ -3798,6 +3801,11 @@
       "street": "De Bosschaertstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -3816,14 +3824,14 @@
     }, 
     {
       "hnrlbls": [
-        "7-9"
+        "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.18919637536, 
-      "lon": 4.378185811645, 
+      "lat": 51.189389522421, 
+      "lon": 4.378367652496, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Bosschaertstraat"
     }, 
     {
@@ -3908,21 +3916,25 @@
       "street": "De Bosschaertstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.18802095877, 
-      "lon": 4.380009642932, 
+      "lat": 51.188118841888, 
+      "lon": 4.380025973677, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Bosschaertstraat"
     }, 
     {
@@ -3938,6 +3950,10 @@
       "street": "De Bosschaertstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "98"
       ], 

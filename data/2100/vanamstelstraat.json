@@ -277,10 +277,10 @@
       "street": "Van Amstelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "12"
@@ -318,6 +318,13 @@
       "street": "Van Amstelstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "122"
       ], 
@@ -327,6 +334,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Van Amstelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "122A"
+      ], 
+      "housenumber": "122A", 
+      "lat": 51.232514348237, 
+      "lon": 4.448453727106, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Amstelstraat"
     }, 
     {
@@ -342,10 +361,10 @@
       "street": "Van Amstelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "124"
@@ -1657,6 +1676,11 @@
       "street": "Van Amstelstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -1686,6 +1710,11 @@
       "street": "Van Amstelstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "45"
       ], 
@@ -2078,8 +2107,8 @@
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 51.232785477077, 
-      "lon": 4.446520119644, 
+      "lat": 51.232703687274, 
+      "lon": 4.446513825708, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

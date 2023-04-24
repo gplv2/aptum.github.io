@@ -473,15 +473,19 @@
       "street": "Vissersstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
-        "35"
+        "2-35"
       ], 
       "housenumber": "35", 
-      "lat": 51.332191855443, 
-      "lon": 3.205254427189, 
+      "lat": 51.332224697844, 
+      "lon": 3.205175258948, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vissersstraat"
     }, 
     {
@@ -846,6 +850,7 @@
         "1", 
         "101", 
         "102", 
+        "103", 
         "201", 
         "202", 
         "203", 

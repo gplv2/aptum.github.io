@@ -2,6 +2,7 @@
   "addresses": [
     {
       "busnrs": [
+        "0001", 
         "0011", 
         "0021"
       ], 
@@ -499,11 +500,23 @@
     }, 
     {
       "hnrlbls": [
-        "143"
+        "143_1"
       ], 
-      "housenumber": "143", 
-      "lat": 51.044294500506, 
-      "lon": 5.279899332544, 
+      "housenumber": "143_1", 
+      "lat": 51.044319586249, 
+      "lon": 5.280026453212, 
+      "municipality": "Heusden-Zolder", 
+      "pcode": "3550", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Koerselsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "143_2"
+      ], 
+      "housenumber": "143_2", 
+      "lat": 51.044392444084, 
+      "lon": 5.279986232486, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -1448,6 +1461,18 @@
       "housenumber": "67", 
       "lat": 51.037845453767, 
       "lon": 5.281842604871, 
+      "municipality": "Heusden-Zolder", 
+      "pcode": "3550", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Koerselsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "7"
+      ], 
+      "housenumber": "7", 
+      "lat": 51.034267406846, 
+      "lon": 5.281364721993, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

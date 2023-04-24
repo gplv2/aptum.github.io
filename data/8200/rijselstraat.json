@@ -1,27 +1,22 @@
 {
   "addresses": [
     {
-      "hnrlbls": [
-        "1"
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
-      "housenumber": "1", 
-      "lat": 51.194655961418, 
-      "lon": 3.216290549, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Rijselstraat"
-    }, 
-    {
       "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.191749555755, 
-      "lon": 3.212737429839, 
+      "lat": 51.19177887336, 
+      "lon": 3.212655874479, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rijselstraat"
     }, 
     {
@@ -169,8 +164,8 @@
         "109"
       ], 
       "housenumber": "109", 
-      "lat": 51.186450267204, 
-      "lon": 3.210742573909, 
+      "lat": 51.186455131185, 
+      "lon": 3.210761907323, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1037,8 +1032,8 @@
         "174"
       ], 
       "housenumber": "174", 
-      "lat": 51.184856456702, 
-      "lon": 3.209683273997, 
+      "lat": 51.184897558916, 
+      "lon": 3.209666948363, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1061,8 +1056,8 @@
         "176"
       ], 
       "housenumber": "176", 
-      "lat": 51.18481105087, 
-      "lon": 3.209664089597, 
+      "lat": 51.184856456702, 
+      "lon": 3.209683273997, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1085,8 +1080,8 @@
         "178"
       ], 
       "housenumber": "178", 
-      "lat": 51.1847614546, 
-      "lon": 3.209648442212, 
+      "lat": 51.18481105087, 
+      "lon": 3.209664089597, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1133,8 +1128,8 @@
         "180"
       ], 
       "housenumber": "180", 
-      "lat": 51.184725916564, 
-      "lon": 3.209636307906, 
+      "lat": 51.1847614546, 
+      "lon": 3.209648442212, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1161,8 +1156,8 @@
         "182"
       ], 
       "housenumber": "182", 
-      "lat": 51.184672955424, 
-      "lon": 3.209635048027, 
+      "lat": 51.184725916564, 
+      "lon": 3.209636307906, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1185,8 +1180,8 @@
         "184"
       ], 
       "housenumber": "184", 
-      "lat": 51.184635763694, 
-      "lon": 3.209582617813, 
+      "lat": 51.184672955424, 
+      "lon": 3.209635048027, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1209,8 +1204,8 @@
         "186"
       ], 
       "housenumber": "186", 
-      "lat": 51.184592893396, 
-      "lon": 3.209501148745, 
+      "lat": 51.184635763694, 
+      "lon": 3.209582617813, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -1233,11 +1228,11 @@
         "188"
       ], 
       "housenumber": "188", 
-      "lat": 51.184546734285, 
-      "lon": 3.209524322795, 
+      "lat": 51.184592893396, 
+      "lon": 3.209501148745, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rijselstraat"
     }, 
     {
@@ -2506,6 +2501,45 @@
       "street": "Rijselstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "2F-73"
+      ], 
+      "housenumber": "2F", 
+      "lat": 51.192507784732, 
+      "lon": 3.212990615887, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijselstraat"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "2F-73"
+      ], 
+      "housenumber": "2K", 
+      "lat": 51.192507784732, 
+      "lon": 3.212990615887, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijselstraat"
+    }, 
+    {
       "hnrlbls": [
         "3"
       ], 
@@ -2719,9 +2753,21 @@
     }, 
     {
       "hnrlbls": [
-        "38"
+        "38-38A"
       ], 
       "housenumber": "38", 
+      "lat": 51.190520998083, 
+      "lon": 3.211997920003, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rijselstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "38-38A"
+      ], 
+      "housenumber": "38A", 
       "lat": 51.190520998083, 
       "lon": 3.211997920003, 
       "municipality": "Brugge", 
@@ -3237,8 +3283,8 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.18991805711, 
-      "lon": 3.211574396, 
+      "lat": 51.189915514879, 
+      "lon": 3.211590195078, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3305,12 +3351,27 @@
       "street": "Rijselstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0205", 
+        "0206", 
+        "0301"
+      ], 
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.188165981241, 
-      "lon": 3.211628981848, 
+      "lat": 51.188144552519, 
+      "lon": 3.211699035115, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3667,6 +3728,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "2", 
         "3"
       ], 

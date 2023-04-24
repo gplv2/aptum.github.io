@@ -1,6 +1,22 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "1", 
+        "2"
+      ], 
+      "hnrlbls": [
+        "1-35"
+      ], 
+      "housenumber": "1", 
+      "lat": 51.098161947885, 
+      "lon": 4.233918605481, 
+      "municipality": "Bornem", 
+      "pcode": "2880", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
       "busnrs": [
         "1"
       ], 
@@ -96,8 +112,12 @@
       "street": "Nieuwstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "16"
@@ -159,15 +179,20 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.097947725903, 
-      "lon": 4.233981319241, 
+      "lat": 51.097985688392, 
+      "lon": 4.233928390382, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -293,6 +318,7 @@
         "E001", 
         "E002", 
         "EGVL", 
+        "F001", 
         "F002", 
         "FGVL", 
         "G001", 
@@ -339,30 +365,6 @@
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
-      "street": "Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2A"
-      ], 
-      "housenumber": "2A", 
-      "lat": 51.097935760446, 
-      "lon": 4.234051304277, 
-      "municipality": "Bornem", 
-      "pcode": "2880", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2B"
-      ], 
-      "housenumber": "2B", 
-      "lat": 51.097925766155, 
-      "lon": 4.234115716125, 
-      "municipality": "Bornem", 
-      "pcode": "2880", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -478,6 +480,18 @@
     }, 
     {
       "hnrlbls": [
+        "4"
+      ], 
+      "housenumber": "4", 
+      "lat": 51.097947725903, 
+      "lon": 4.233981319241, 
+      "municipality": "Bornem", 
+      "pcode": "2880", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
@@ -554,6 +568,30 @@
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanPerceelGrb", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "4A"
+      ], 
+      "housenumber": "4A", 
+      "lat": 51.097935760446, 
+      "lon": 4.234051304277, 
+      "municipality": "Bornem", 
+      "pcode": "2880", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "4B"
+      ], 
+      "housenumber": "4B", 
+      "lat": 51.097925766155, 
+      "lon": 4.234115716125, 
+      "municipality": "Bornem", 
+      "pcode": "2880", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -817,8 +855,8 @@
         "86"
       ], 
       "housenumber": "86", 
-      "lat": 51.097254574218, 
-      "lon": 4.239364865665, 
+      "lat": 51.097358219766, 
+      "lon": 4.239369005766, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 

@@ -5,11 +5,11 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.407216566378, 
-      "lon": 4.763892622977, 
+      "lat": 51.406936594808, 
+      "lon": 4.76397387469, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -309,8 +309,8 @@
         "119"
       ], 
       "housenumber": "119", 
-      "lat": 51.402455296709, 
-      "lon": 4.762399148573, 
+      "lat": 51.4024572398, 
+      "lon": 4.762355338299, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -484,8 +484,8 @@
         "125"
       ], 
       "housenumber": "125", 
-      "lat": 51.402113821475, 
-      "lon": 4.762163897115, 
+      "lat": 51.40213098788, 
+      "lon": 4.762055698019, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -520,8 +520,8 @@
         "128"
       ], 
       "housenumber": "128", 
-      "lat": 51.402975548093, 
-      "lon": 4.761250262478, 
+      "lat": 51.40289372553, 
+      "lon": 4.761585817631, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -556,11 +556,11 @@
         "12B"
       ], 
       "housenumber": "12B", 
-      "lat": 51.406957315518, 
-      "lon": 4.76252820243, 
+      "lat": 51.406957306446, 
+      "lon": 4.76253093281, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -723,11 +723,11 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.406850100446, 
-      "lon": 4.762768721013, 
+      "lat": 51.406850358129, 
+      "lon": 4.762772315902, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -743,6 +743,11 @@
       "street": "Vrijheid"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "142"
       ], 
@@ -917,14 +922,14 @@
     }, 
     {
       "hnrlbls": [
-        "154-158"
+        "154"
       ], 
       "housenumber": "154", 
-      "lat": 51.401944810355, 
-      "lon": 4.761200152604, 
+      "lat": 51.401939211658, 
+      "lon": 4.761289482085, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -952,14 +957,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "156-160"
+        "156"
       ], 
       "housenumber": "156", 
-      "lat": 51.401831301749, 
-      "lon": 4.761089267073, 
+      "lat": 51.401918167218, 
+      "lon": 4.76118483934, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -993,14 +998,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "154-158"
+        "158"
       ], 
       "housenumber": "158", 
-      "lat": 51.401944810355, 
-      "lon": 4.761200152604, 
+      "lat": 51.401839322714, 
+      "lon": 4.761245528605, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -1034,14 +1039,14 @@
     }, 
     {
       "hnrlbls": [
-        "156-160"
+        "160"
       ], 
       "housenumber": "160", 
-      "lat": 51.401831301749, 
-      "lon": 4.761089267073, 
+      "lat": 51.401767692272, 
+      "lon": 4.761217620666, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -1235,7 +1240,6 @@
     {
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5"
@@ -1313,7 +1317,7 @@
         "2"
       ], 
       "hnrlbls": [
-        "18-20"
+        "18"
       ], 
       "housenumber": "18", 
       "lat": 51.406717418067, 
@@ -1610,23 +1614,59 @@
     }, 
     {
       "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 51.406900098627, 
+      "lon": 4.763975575448, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Vrijheid"
+    }, 
+    {
+      "hnrlbls": [
+        "1B"
+      ], 
+      "housenumber": "1B", 
+      "lat": 51.406846618138, 
+      "lon": 4.764003429951, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Vrijheid"
+    }, 
+    {
+      "hnrlbls": [
+        "1C"
+      ], 
+      "housenumber": "1C", 
+      "lat": 51.406813900082, 
+      "lon": 4.764004156941, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Vrijheid"
+    }, 
+    {
+      "hnrlbls": [
+        "1D"
+      ], 
+      "housenumber": "1D", 
+      "lat": 51.406749732292, 
+      "lon": 4.764002603872, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Vrijheid"
+    }, 
+    {
+      "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
       "lat": 51.407165191459, 
       "lon": 4.763018434843, 
-      "municipality": "Hoogstraten", 
-      "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Vrijheid"
-    }, 
-    {
-      "hnrlbls": [
-        "18-20"
-      ], 
-      "housenumber": "20", 
-      "lat": 51.406717418067, 
-      "lon": 4.762991633282, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -1800,8 +1840,8 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.406264013561, 
-      "lon": 4.763468474322, 
+      "lat": 51.406268859383, 
+      "lon": 4.763416781371, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -2027,11 +2067,15 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
-        "3"
+        "3", 
+        "4", 
+        "5", 
+        "6"
       ], 
       "hnrlbls": [
-        "226-228"
+        "226"
       ], 
       "housenumber": "226", 
       "lat": 51.399434294668, 
@@ -2055,14 +2099,14 @@
     }, 
     {
       "hnrlbls": [
-        "226-228"
+        "228"
       ], 
       "housenumber": "228", 
-      "lat": 51.399434294668, 
-      "lon": 4.759851253026, 
+      "lat": 51.399351553355, 
+      "lon": 4.759812909667, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -2078,6 +2122,11 @@
       "street": "Vrijheid"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "23"
       ], 
@@ -2094,11 +2143,11 @@
         "230"
       ], 
       "housenumber": "230", 
-      "lat": 51.399293133245, 
-      "lon": 4.759730947787, 
+      "lat": 51.399283308411, 
+      "lon": 4.759902855273, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vrijheid"
     }, 
     {
@@ -2202,8 +2251,8 @@
         "241"
       ], 
       "housenumber": "241", 
-      "lat": 51.39803844577, 
-      "lon": 4.760216352969, 
+      "lat": 51.398053502136, 
+      "lon": 4.760528554558, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -2311,12 +2360,17 @@
       "street": "Vrijheid"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.407053857947, 
-      "lon": 4.763712606293, 
+      "lat": 51.406958519149, 
+      "lon": 4.763706045667, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -2716,8 +2770,8 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 51.405228815297, 
-      "lon": 4.763355044384, 
+      "lat": 51.405267686318, 
+      "lon": 4.763233946186, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -2901,8 +2955,8 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.404918252161, 
-      "lon": 4.763284286137, 
+      "lat": 51.404896727645, 
+      "lon": 4.763162387449, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -3255,11 +3309,11 @@
     }, 
     {
       "hnrlbls": [
-        "93-97"
+        "93"
       ], 
       "housenumber": "93", 
-      "lat": 51.403717101245, 
-      "lon": 4.762722550172, 
+      "lat": 51.40377339645, 
+      "lon": 4.76274012869, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -3298,11 +3352,11 @@
     }, 
     {
       "hnrlbls": [
-        "93-97"
+        "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.403717101245, 
-      "lon": 4.762722550172, 
+      "lat": 51.403660716161, 
+      "lon": 4.762704970933, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 

@@ -552,20 +552,19 @@
       "street": "Steenweg op Brussel"
     }, 
     {
-      "busnrs": [
-        "1", 
+      "apptnrs": [
+        "0A", 
+        "0B", 
+        "0C", 
         "1A", 
         "1B", 
         "1C", 
-        "2", 
+        "2A", 
         "2B", 
-        "3", 
+        "2C", 
+        "3A", 
         "3B", 
-        "3C", 
-        "4", 
-        "A", 
-        "B", 
-        "C"
+        "3C"
       ], 
       "hnrlbls": [
         "88-149"
@@ -682,11 +681,11 @@
         "162"
       ], 
       "housenumber": "162", 
-      "lat": 50.904045490325, 
-      "lon": 4.306058260533, 
+      "lat": 50.904117368575, 
+      "lon": 4.306159104212, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg op Brussel"
     }, 
     {
@@ -1510,7 +1509,14 @@
     }, 
     {
       "apptnrs": [
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B", 
         "3"
+      ], 
+      "busnrs": [
+        "0"
       ], 
       "hnrlbls": [
         "27-29"
@@ -1765,18 +1771,6 @@
       "housenumber": "289", 
       "lat": 50.898540254223, 
       "lon": 4.310546245321, 
-      "municipality": "Wemmel", 
-      "pcode": "1780", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Steenweg op Brussel"
-    }, 
-    {
-      "hnrlbls": [
-        "27-29"
-      ], 
-      "housenumber": "29", 
-      "lat": 50.906406280096, 
-      "lon": 4.307093865706, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 
@@ -2077,8 +2071,8 @@
         "318"
       ], 
       "housenumber": "318", 
-      "lat": 50.898238120606, 
-      "lon": 4.311098438759, 
+      "lat": 50.8982239919, 
+      "lon": 4.311066756628, 
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 

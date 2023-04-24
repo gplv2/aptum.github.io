@@ -282,10 +282,13 @@
       "street": "Maasstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "29"
@@ -709,27 +712,21 @@
       "street": "Maasstraat"
     }, 
     {
-      "hnrlbls": [
-        "65"
+      "apptnrs": [
+        "001", 
+        "301", 
+        "401", 
+        "501"
       ], 
-      "housenumber": "65", 
-      "lat": 51.234714467123, 
-      "lon": 4.427024039162, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Maasstraat"
-    }, 
-    {
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.234714555364, 
-      "lon": 4.427027332304, 
+      "lat": 51.234714467123, 
+      "lon": 4.427024039162, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maasstraat"
     }, 
     {

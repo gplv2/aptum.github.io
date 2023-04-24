@@ -1,6 +1,10 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -118,10 +122,6 @@
       "street": "Sint-Paulusstraat"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "0101"
-      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -278,8 +278,8 @@
     }, 
     {
       "busnrs": [
-        "0101", 
-        "0201"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "36"
@@ -315,8 +315,8 @@
         "38"
       ], 
       "housenumber": "38", 
-      "lat": 51.230028728383, 
-      "lon": 2.919727121244, 
+      "lat": 51.230058340553, 
+      "lon": 2.91969326787, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -351,11 +351,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.230043234167, 
-      "lon": 2.919861840122, 
+      "lat": 51.229996344682, 
+      "lon": 2.919923722236, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Paulusstraat"
     }, 
     {
@@ -469,6 +469,11 @@
       "street": "Sint-Paulusstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -657,12 +662,6 @@
       "street": "Sint-Paulusstraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0201", 
-        "0202", 
-        "2"
-      ], 
       "hnrlbls": [
         "70"
       ], 

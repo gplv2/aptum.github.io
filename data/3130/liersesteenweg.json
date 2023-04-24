@@ -690,8 +690,8 @@
       "street": "Liersesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "0011"
       ], 
       "hnrlbls": [
         "186"
@@ -730,6 +730,9 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0011"
+      ], 
       "hnrlbls": [
         "188"
       ], 
@@ -802,18 +805,18 @@
       "street": "Liersesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "0011"
       ], 
       "hnrlbls": [
         "198"
       ], 
       "housenumber": "198", 
-      "lat": 51.02053132703, 
-      "lon": 4.793418160775, 
+      "lat": 51.020533767933, 
+      "lon": 4.793414334831, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -1349,11 +1352,11 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.030598941373, 
-      "lon": 4.772468191673, 
+      "lat": 51.030555249165, 
+      "lon": 4.772312574067, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Liersesteenweg"
     }, 
     {
@@ -1524,12 +1527,12 @@
     {
       "apptnrs": [
         "0001", 
-        "0002"
+        "0002", 
+        "0021"
       ], 
       "busnrs": [
         "3", 
         "4", 
-        "5", 
         "6"
       ], 
       "hnrlbls": [
@@ -2492,6 +2495,18 @@
       "housenumber": "322", 
       "lat": 51.011999405609, 
       "lon": 4.808787909866, 
+      "municipality": "Begijnendijk", 
+      "pcode": "3130", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Liersesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "324"
+      ], 
+      "housenumber": "324", 
+      "lat": 51.011772261711, 
+      "lon": 4.808928268879, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
       "source": "afgeleidVanGebouw", 

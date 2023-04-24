@@ -205,11 +205,10 @@
       "street": "Terelststraat"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "0.0 + 1.0", 
-        "1.0", 
-        "2.0"
+      "busnrs": [
+        "001V", 
+        "002V", 
+        "00GV"
       ], 
       "hnrlbls": [
         "159"
@@ -666,8 +665,8 @@
         "392"
       ], 
       "housenumber": "392", 
-      "lat": 51.151498801457, 
-      "lon": 4.429494098739, 
+      "lat": 51.151496473487, 
+      "lon": 4.429476659422, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
@@ -807,14 +806,26 @@
     }, 
     {
       "hnrlbls": [
-        "62"
+        "62A"
       ], 
-      "housenumber": "62", 
-      "lat": 51.154908259234, 
-      "lon": 4.441194593126, 
+      "housenumber": "62A", 
+      "lat": 51.154947947606, 
+      "lon": 4.441261260995, 
       "municipality": "Edegem", 
       "pcode": "2650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Terelststraat"
+    }, 
+    {
+      "hnrlbls": [
+        "62B"
+      ], 
+      "housenumber": "62B", 
+      "lat": 51.15489579569, 
+      "lon": 4.441145119637, 
+      "municipality": "Edegem", 
+      "pcode": "2650", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Terelststraat"
     }, 
     {
@@ -882,8 +893,8 @@
         "81"
       ], 
       "housenumber": "81", 
-      "lat": 51.154626921904, 
-      "lon": 4.439866192459, 
+      "lat": 51.15465480745, 
+      "lon": 4.439831932188, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 

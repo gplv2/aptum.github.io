@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-3"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.197615454939, 
-      "lon": 4.409957277179, 
+      "lat": 51.197734577349, 
+      "lon": 4.409886139414, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
@@ -25,14 +25,18 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "5"
       ], 
       "hnrlbls": [
         "100"
@@ -401,22 +405,28 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702"
+      ], 
       "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
         "2", 
         "3", 
         "4", 
-        "5", 
-        "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "123-125"
@@ -687,6 +697,14 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -707,6 +725,14 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1031,6 +1057,12 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1212,29 +1244,34 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
+      ], 
       "busnrs": [
-        "11", 
-        "21", 
-        "22", 
-        "31", 
-        "32", 
         "41", 
         "42", 
-        "51", 
         "52", 
-        "61", 
         "62", 
         "71"
       ], 
       "hnrlbls": [
-        "1-3"
+        "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.197615454939, 
-      "lon": 4.409957277179, 
+      "lat": 51.197680008701, 
+      "lon": 4.409910554019, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
@@ -1270,33 +1307,6 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
-      "busnrs": [
-        "01", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "21", 
-        "22", 
-        "23", 
-        "24", 
-        "31", 
-        "32", 
-        "33", 
-        "34", 
-        "41", 
-        "42", 
-        "43", 
-        "44", 
-        "51", 
-        "52", 
-        "53", 
-        "54", 
-        "61", 
-        "62", 
-        "63", 
-        "64"
-      ], 
       "hnrlbls": [
         "32"
       ], 
@@ -1330,51 +1340,79 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "20", 
-        "21", 
-        "22", 
-        "23", 
-        "24", 
-        "25", 
-        "26", 
-        "27", 
-        "28", 
-        "29", 
-        "3", 
-        "30", 
-        "31", 
-        "32", 
-        "33", 
-        "34", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003"
       ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.198008335368, 
-      "lon": 4.408423569934, 
+      "lat": 51.198004739884, 
+      "lon": 4.408423852948, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801", 
+        "802"
+      ], 
+      "hnrlbls": [
+        "34A"
+      ], 
+      "housenumber": "34A", 
+      "lat": 51.198017289488, 
+      "lon": 4.408524007634, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801"
+      ], 
+      "hnrlbls": [
+        "34C"
+      ], 
+      "housenumber": "34C", 
+      "lat": 51.198007287404, 
+      "lon": 4.408333725726, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
@@ -1404,6 +1442,9 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -1457,6 +1498,98 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "36A"
+      ], 
+      "housenumber": "36A", 
+      "lat": 51.197918716169, 
+      "lon": 4.40817184579, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701", 
+        "702", 
+        "801", 
+        "802"
+      ], 
+      "hnrlbls": [
+        "36C"
+      ], 
+      "housenumber": "36C", 
+      "lat": 51.197969073989, 
+      "lon": 4.408105794232, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503", 
+        "601", 
+        "602", 
+        "603", 
+        "701", 
+        "702", 
+        "703", 
+        "801", 
+        "802", 
+        "803"
+      ], 
+      "hnrlbls": [
+        "36D"
+      ], 
+      "housenumber": "36D", 
+      "lat": 51.197923862766, 
+      "lon": 4.407837370501, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "36E"
+      ], 
+      "housenumber": "36E", 
+      "lat": 51.197855920077, 
+      "lon": 4.407807269524, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
@@ -1562,14 +1695,19 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "4"
       ], 
       "hnrlbls": [
         "5"
@@ -1679,10 +1817,18 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -1764,8 +1910,8 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.197584726847, 
-      "lon": 4.406757540885, 
+      "lat": 51.197614219599, 
+      "lon": 4.40672523348, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
@@ -1836,10 +1982,14 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
         "4", 
         "5"
       ], 
@@ -1852,6 +2002,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "hnrlbls": [
+        "67A"
+      ], 
+      "housenumber": "67A", 
+      "lat": 51.196800316395, 
+      "lon": 4.406441016213, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
@@ -1909,30 +2071,27 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "20", 
-        "21", 
-        "22", 
-        "23", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503", 
+        "601", 
+        "602", 
+        "603", 
+        "701", 
+        "702"
       ], 
       "hnrlbls": [
         "71"
@@ -2058,6 +2217,11 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "8"
       ], 
@@ -2201,30 +2365,30 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
-        "89-91"
+        "89"
       ], 
       "housenumber": "89", 
-      "lat": 51.195965041847, 
-      "lon": 4.405525197779, 
+      "lat": 51.196045796904, 
+      "lon": 4.40540337844, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
@@ -2240,21 +2404,31 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
+      ], 
       "busnrs": [
         "1", 
-        "10", 
         "11", 
         "12", 
         "13", 
-        "14", 
-        "15", 
         "2", 
         "3", 
         "4", 
-        "5", 
         "6", 
         "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
@@ -2270,7 +2444,7 @@
     }, 
     {
       "hnrlbls": [
-        "89-91"
+        "91"
       ], 
       "housenumber": "91", 
       "lat": 51.195965041847, 
@@ -2281,11 +2455,18 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
         "5", 
         "6", 
         "7"
@@ -2302,13 +2483,27 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "hnrlbls": [
+        "92A"
+      ], 
+      "housenumber": "92A", 
+      "lat": 51.196732301019, 
+      "lon": 4.405515370671, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Jan Van Rijswijcklaan"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
       ], 
       "hnrlbls": [
         "93"
@@ -2322,9 +2517,16 @@
       "street": "Jan Van Rijswijcklaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
         "4", 
         "5", 

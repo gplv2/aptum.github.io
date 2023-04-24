@@ -627,18 +627,30 @@
     }, 
     {
       "apptnrs": [
-        "111", 
-        "121"
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "155"
       ], 
       "housenumber": "155", 
-      "lat": 51.218751756718, 
-      "lon": 4.441758883127, 
+      "lat": 51.218727984705, 
+      "lon": 4.441827259879, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Florastraat"
+    }, 
+    {
+      "hnrlbls": [
+        "157"
+      ], 
+      "housenumber": "157", 
+      "lat": 51.218795953178, 
+      "lon": 4.441801318398, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Florastraat"
     }, 
     {
@@ -1553,6 +1565,10 @@
       "street": "Florastraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "72"
       ], 
@@ -1782,6 +1798,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -1798,9 +1815,13 @@
       "street": "Florastraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [

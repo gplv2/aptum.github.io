@@ -1,9 +1,6 @@
 {
   "addresses": [
     {
-      "apptnrs": [
-        "2.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
@@ -102,11 +99,11 @@
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 50.900001620806, 
-      "lon": 4.212651046111, 
+      "lat": 50.899954880047, 
+      "lon": 4.212586236114, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bergestraat"
     }, 
     {
@@ -126,11 +123,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.899898565195, 
-      "lon": 4.212758856041, 
+      "lat": 50.899899346207, 
+      "lon": 4.212669722561, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bergestraat"
     }, 
     {
@@ -228,8 +225,8 @@
         "113"
       ], 
       "housenumber": "113", 
-      "lat": 50.903237632852, 
-      "lon": 4.20996579099, 
+      "lat": 50.903240459358, 
+      "lon": 4.209995351723, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -432,11 +429,11 @@
         "139"
       ], 
       "housenumber": "139", 
-      "lat": 50.902185394883, 
-      "lon": 4.210612472592, 
+      "lat": 50.902163408826, 
+      "lon": 4.210573736258, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bergestraat"
     }, 
     {
@@ -776,6 +773,18 @@
     }, 
     {
       "hnrlbls": [
+        "201"
+      ], 
+      "housenumber": "201", 
+      "lat": 50.899306721561, 
+      "lon": 4.213932436489, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Bergestraat"
+    }, 
+    {
+      "hnrlbls": [
         "203"
       ], 
       "housenumber": "203", 
@@ -803,11 +812,11 @@
         "207"
       ], 
       "housenumber": "207", 
-      "lat": 50.899102083899, 
-      "lon": 4.214795402976, 
+      "lat": 50.899046803762, 
+      "lon": 4.21424900916, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bergestraat"
     }, 
     {
@@ -1199,11 +1208,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 50.903220423546, 
-      "lon": 4.209270237508, 
+      "lat": 50.903267464218, 
+      "lon": 4.209422621191, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bergestraat"
     }, 
     {
@@ -1268,9 +1277,21 @@
     }, 
     {
       "hnrlbls": [
-        "62"
+        "62-62A"
       ], 
       "housenumber": "62", 
+      "lat": 50.90269821771, 
+      "lon": 4.209593860735, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Bergestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "62-62A"
+      ], 
+      "housenumber": "62A", 
       "lat": 50.90269821771, 
       "lon": 4.209593860735, 
       "municipality": "Asse", 
@@ -1307,11 +1328,11 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.902451768215, 
-      "lon": 4.209956637705, 
+      "lat": 50.902089693132, 
+      "lon": 4.20943640973, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bergestraat"
     }, 
     {
@@ -1514,7 +1535,6 @@
       "busnrs": [
         "1", 
         "2", 
-        "2R", 
         "3", 
         "4", 
         "5", 

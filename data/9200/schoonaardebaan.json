@@ -691,15 +691,19 @@
       "street": "Schoonaardebaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.005060888928, 
-      "lon": 4.014192998316, 
+      "lat": 51.004913732303, 
+      "lon": 4.014341286041, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schoonaardebaan"
     }, 
     {
@@ -790,7 +794,7 @@
       "street": "Schoonaardebaan"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "1", 
         "10", 
         "11", 
@@ -801,6 +805,7 @@
         "16", 
         "17", 
         "18", 
+        "19", 
         "2", 
         "20", 
         "21", 
@@ -819,9 +824,9 @@
         "33", 
         "34", 
         "35", 
+        "36", 
         "37", 
         "38", 
-        "39", 
         "4", 
         "40", 
         "41", 
@@ -846,11 +851,11 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.004750594677, 
-      "lon": 4.01464584495, 
+      "lat": 51.004382274775, 
+      "lon": 4.014754623334, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schoonaardebaan"
     }, 
     {
@@ -1404,6 +1409,25 @@
       "municipality": "Dendermonde", 
       "pcode": "9200", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Schoonaardebaan"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
+      ], 
+      "hnrlbls": [
+        "99"
+      ], 
+      "housenumber": "99", 
+      "lat": 51.005745597615, 
+      "lon": 4.017075550347, 
+      "municipality": "Dendermonde", 
+      "pcode": "9200", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Schoonaardebaan"
     }
   ]

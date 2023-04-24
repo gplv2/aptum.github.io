@@ -155,6 +155,12 @@
       "street": "Liersebaan"
     }, 
     {
+      "busnrs": [
+        "Bus 1", 
+        "Bus 2", 
+        "Bus 3", 
+        "Bus 4"
+      ], 
       "hnrlbls": [
         "112"
       ], 
@@ -318,6 +324,14 @@
       "street": "Liersebaan"
     }, 
     {
+      "busnrs": [
+        "bus1", 
+        "bus2", 
+        "bus3", 
+        "bus4", 
+        "bus5", 
+        "bus6"
+      ], 
       "hnrlbls": [
         "122A"
       ], 
@@ -670,11 +684,11 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.214638063766, 
-      "lon": 4.658539122988, 
+      "lat": 51.214655830099, 
+      "lon": 4.65844191564, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Liersebaan"
     }, 
     {
@@ -776,11 +790,11 @@
         "157"
       ], 
       "housenumber": "157", 
-      "lat": 51.201459382617, 
-      "lon": 4.644297721053, 
+      "lat": 51.201508568107, 
+      "lon": 4.644328344069, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Liersebaan"
     }, 
     {
@@ -796,10 +810,6 @@
       "street": "Liersebaan"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "4"
-      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -908,6 +918,10 @@
       "street": "Liersebaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "16A"
       ], 
@@ -1351,11 +1365,11 @@
         "202"
       ], 
       "housenumber": "202", 
-      "lat": 51.191492289832, 
-      "lon": 4.637159771708, 
+      "lat": 51.191371308951, 
+      "lon": 4.637315420111, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Liersebaan"
     }, 
     {
@@ -1937,8 +1951,8 @@
         "263"
       ], 
       "housenumber": "263", 
-      "lat": 51.186397023397, 
-      "lon": 4.628379656737, 
+      "lat": 51.186391225723, 
+      "lon": 4.628400077372, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -2021,6 +2035,30 @@
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
+      "street": "Liersebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "273A"
+      ], 
+      "housenumber": "273A", 
+      "lat": 51.186206722263, 
+      "lon": 4.627527582945, 
+      "municipality": "Zandhoven", 
+      "pcode": "2240", 
+      "source": "manueleAanduidingVanLot", 
+      "street": "Liersebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "273B"
+      ], 
+      "housenumber": "273B", 
+      "lat": 51.186183798662, 
+      "lon": 4.627651603073, 
+      "municipality": "Zandhoven", 
+      "pcode": "2240", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Liersebaan"
     }, 
     {
@@ -2108,8 +2146,8 @@
         "281"
       ], 
       "housenumber": "281", 
-      "lat": 51.186121597008, 
-      "lon": 4.628224080145, 
+      "lat": 51.186082514249, 
+      "lon": 4.628216138794, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -2193,11 +2231,11 @@
         "293"
       ], 
       "housenumber": "293", 
-      "lat": 51.185496505086, 
-      "lon": 4.628154803546, 
+      "lat": 51.185523577832, 
+      "lon": 4.62831027977, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersebaan"
     }, 
     {
@@ -2205,8 +2243,8 @@
         "295"
       ], 
       "housenumber": "295", 
-      "lat": 51.185243581273, 
-      "lon": 4.628352340615, 
+      "lat": 51.185246784976, 
+      "lon": 4.628366946965, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -2278,11 +2316,11 @@
         "313"
       ], 
       "housenumber": "313", 
-      "lat": 51.183281537902, 
-      "lon": 4.629012724676, 
+      "lat": 51.18325673012, 
+      "lon": 4.629419043736, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersebaan"
     }, 
     {
@@ -2450,6 +2488,10 @@
       "street": "Liersebaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "38"
       ], 
@@ -2565,6 +2607,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [
@@ -2661,7 +2704,7 @@
     }, 
     {
       "hnrlbls": [
-        "49-49A"
+        "49"
       ], 
       "housenumber": "49", 
       "lat": 51.212674709324, 
@@ -2673,18 +2716,19 @@
     }, 
     {
       "hnrlbls": [
-        "49-49A"
+        "49A"
       ], 
       "housenumber": "49A", 
-      "lat": 51.212674709324, 
-      "lon": 4.655819707935, 
+      "lat": 51.212608615876, 
+      "lon": 4.655646568254, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Liersebaan"
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3", 
         "Abs2"
@@ -3232,8 +3276,8 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.210269779102, 
-      "lon": 4.654957137765, 
+      "lat": 51.210280623755, 
+      "lon": 4.65497008359, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -3328,11 +3372,11 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.208884187348, 
-      "lon": 4.654333297518, 
+      "lat": 51.208874712834, 
+      "lon": 4.654348407641, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Liersebaan"
     }, 
     {

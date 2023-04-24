@@ -278,6 +278,9 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "apptnrs": [
+        "11"
+      ], 
       "hnrlbls": [
         "120"
       ], 
@@ -696,11 +699,11 @@
         "154A"
       ], 
       "housenumber": "154A", 
-      "lat": 50.924474488509, 
-      "lon": 5.453353139247, 
+      "lat": 50.92447304249, 
+      "lon": 5.453353959267, 
       "municipality": "Diepenbeek", 
       "pcode": "3590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -1076,23 +1079,21 @@
     }, 
     {
       "apptnrs": [
+        "01", 
         "02", 
+        "11", 
         "12", 
         "21"
-      ], 
-      "busnrs": [
-        "01", 
-        "11"
       ], 
       "hnrlbls": [
         "190"
       ], 
       "housenumber": "190", 
-      "lat": 50.926990229965, 
-      "lon": 5.458227962809, 
+      "lat": 50.927017808492, 
+      "lon": 5.458152783385, 
       "municipality": "Diepenbeek", 
       "pcode": "3590", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -1172,8 +1173,20 @@
         "196"
       ], 
       "housenumber": "196", 
-      "lat": 50.927445705093, 
-      "lon": 5.459019087104, 
+      "lat": 50.927408293754, 
+      "lon": 5.45901067789, 
+      "municipality": "Diepenbeek", 
+      "pcode": "3590", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "197"
+      ], 
+      "housenumber": "197", 
+      "lat": 50.926496201984, 
+      "lon": 5.455552141396, 
       "municipality": "Diepenbeek", 
       "pcode": "3590", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1649,6 +1662,18 @@
       "municipality": "Diepenbeek", 
       "pcode": "3590", 
       "source": "afgeleidVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "74"
+      ], 
+      "housenumber": "74", 
+      "lat": 50.918870214632, 
+      "lon": 5.441742148627, 
+      "municipality": "Diepenbeek", 
+      "pcode": "3590", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Nieuwstraat"
     }, 
     {

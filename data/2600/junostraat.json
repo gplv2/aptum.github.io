@@ -70,6 +70,11 @@
       "street": "Junostraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -94,10 +99,10 @@
       "street": "Junostraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "16"
@@ -123,8 +128,10 @@
       "street": "Junostraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "18"
@@ -153,6 +160,12 @@
       "street": "Junostraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -160,7 +173,7 @@
         "4"
       ], 
       "hnrlbls": [
-        "2-4"
+        "2"
       ], 
       "housenumber": "2", 
       "lat": 51.20010606483, 
@@ -273,6 +286,12 @@
       "street": "Junostraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "2", 
         "3", 
@@ -380,18 +399,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Junostraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2-4"
-      ], 
-      "housenumber": "4", 
-      "lat": 51.20010606483, 
-      "lon": 4.441760757314, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
       "street": "Junostraat"
     }, 
     {

@@ -13,6 +13,18 @@
       "street": "Gelmelstraat"
     }, 
     {
+      "hnrlbls": [
+        "8-10"
+      ], 
+      "housenumber": "10", 
+      "lat": 51.401574562211, 
+      "lon": 4.762323129533, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gelmelstraat"
+    }, 
+    {
       "busnrs": [
         "1", 
         "2", 
@@ -65,18 +77,6 @@
       "street": "Gelmelstraat"
     }, 
     {
-      "hnrlbls": [
-        "105"
-      ], 
-      "housenumber": "105", 
-      "lat": 51.40381834081, 
-      "lon": 4.769652700165, 
-      "municipality": "Hoogstraten", 
-      "pcode": "2320", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Gelmelstraat"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2", 
@@ -119,11 +119,11 @@
         "109B"
       ], 
       "housenumber": "109B", 
-      "lat": 51.404615967656, 
-      "lon": 4.770647111637, 
+      "lat": 51.404547514679, 
+      "lon": 4.770080049319, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -131,8 +131,8 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.401999450313, 
-      "lon": 4.762853945849, 
+      "lat": 51.40206889504, 
+      "lon": 4.762809272837, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -191,8 +191,8 @@
         "119"
       ], 
       "housenumber": "119", 
-      "lat": 51.403504652607, 
-      "lon": 4.771670664152, 
+      "lat": 51.403527979233, 
+      "lon": 4.77168293749, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -203,8 +203,8 @@
         "119A"
       ], 
       "housenumber": "119A", 
-      "lat": 51.403499310285, 
-      "lon": 4.771761578341, 
+      "lat": 51.403541694892, 
+      "lon": 4.771799164508, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -215,8 +215,8 @@
         "119B"
       ], 
       "housenumber": "119B", 
-      "lat": 51.403492989818, 
-      "lon": 4.771928643755, 
+      "lat": 51.403527036388, 
+      "lon": 4.771986562633, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -227,8 +227,8 @@
         "119C"
       ], 
       "housenumber": "119C", 
-      "lat": 51.40348846684, 
-      "lon": 4.772042844036, 
+      "lat": 51.403523203127, 
+      "lon": 4.772082950474, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -238,6 +238,7 @@
       "busnrs": [
         "1", 
         "10", 
+        "11", 
         "2", 
         "3", 
         "4", 
@@ -394,29 +395,27 @@
       "street": "Gelmelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
-        "19-19A"
+        "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.402011310815, 
-      "lon": 4.763287137268, 
+      "lat": 51.401984498515, 
+      "lon": 4.763349702887, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
       "busnrs": [
-        "4"
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
       ], 
       "hnrlbls": [
-        "19-19A"
+        "19A"
       ], 
       "housenumber": "19A", 
       "lat": 51.402011310815, 
@@ -697,9 +696,6 @@
       "street": "Gelmelstraat"
     }, 
     {
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
         "38"
       ], 
@@ -772,11 +768,11 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 51.402110192595, 
-      "lon": 4.765087018655, 
+      "lat": 51.402082227785, 
+      "lon": 4.765090803, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -1193,11 +1189,11 @@
         "68-68A"
       ], 
       "housenumber": "68", 
-      "lat": 51.403032521514, 
-      "lon": 4.772383892515, 
+      "lat": 51.403002844615, 
+      "lon": 4.772362510815, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -1205,11 +1201,11 @@
         "68-68A"
       ], 
       "housenumber": "68A", 
-      "lat": 51.403032521514, 
-      "lon": 4.772383892515, 
+      "lat": 51.403002844615, 
+      "lon": 4.772362510815, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -1222,6 +1218,18 @@
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Gelmelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "6A"
+      ], 
+      "housenumber": "6A", 
+      "lat": 51.401475752551, 
+      "lon": 4.762441410812, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gelmelstraat"
     }, 
     {
@@ -1423,7 +1431,7 @@
         "3"
       ], 
       "hnrlbls": [
-        "8"
+        "8-10"
       ], 
       "housenumber": "8", 
       "lat": 51.401574562211, 
@@ -1587,8 +1595,8 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.401929726234, 
-      "lon": 4.762793433288, 
+      "lat": 51.402018000948, 
+      "lon": 4.762789154313, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -1675,8 +1683,8 @@
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 51.399015851257, 
-      "lon": 4.778201168372, 
+      "lat": 51.399153442565, 
+      "lon": 4.777501922524, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 

@@ -42,9 +42,9 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "3", 
-        "4"
+        "0101", 
+        "0301", 
+        "3"
       ], 
       "hnrlbls": [
         "12"
@@ -58,11 +58,6 @@
       "street": "Steenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0", 
-        "3.0"
-      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -120,8 +115,8 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 50.910833417652, 
-      "lon": 4.198143323803, 
+      "lat": 50.910805852923, 
+      "lon": 4.19810375323, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -143,16 +138,12 @@
       "street": "Steenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
       "hnrlbls": [
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 50.91093257048, 
-      "lon": 4.198081255303, 
+      "lat": 50.910919325923, 
+      "lon": 4.198060401629, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -481,18 +472,6 @@
     }, 
     {
       "hnrlbls": [
-        "41"
-      ], 
-      "housenumber": "41", 
-      "lat": 50.911584686748, 
-      "lon": 4.196985737298, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "geinterpoleerdObvWegverbinding", 
-      "street": "Steenweg"
-    }, 
-    {
-      "hnrlbls": [
         "42"
       ], 
       "housenumber": "42", 
@@ -501,22 +480,6 @@
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
-      "street": "Steenweg"
-    }, 
-    {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
-      "hnrlbls": [
-        "43"
-      ], 
-      "housenumber": "43", 
-      "lat": 50.911641972499, 
-      "lon": 4.19687845933, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Steenweg"
     }, 
     {
@@ -533,8 +496,8 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "201"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "46"
@@ -548,8 +511,8 @@
       "street": "Steenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0"
+      "busnrs": [
+        "1V"
       ], 
       "hnrlbls": [
         "48"
@@ -591,11 +554,11 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 50.911833644109, 
-      "lon": 4.196952694884, 
+      "lat": 50.911741794727, 
+      "lon": 4.196844396167, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -603,11 +566,11 @@
         "52A"
       ], 
       "housenumber": "52A", 
-      "lat": 50.911751855925, 
-      "lon": 4.196839667183, 
+      "lat": 50.911764412987, 
+      "lon": 4.196820425658, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -660,6 +623,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "2", 
         "3"
       ], 
@@ -675,9 +639,6 @@
       "street": "Steenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "hnrlbls": [
         "60-62"
       ], 
@@ -727,8 +688,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "5-7"

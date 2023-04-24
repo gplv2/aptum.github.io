@@ -748,6 +748,10 @@
       "street": "Gentsestraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "159"
       ], 
@@ -1134,36 +1138,22 @@
     {
       "busnrs": [
         "1", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "192"
-      ], 
-      "housenumber": "192", 
-      "lat": 50.776904469659, 
-      "lon": 3.874749393396, 
-      "municipality": "Geraardsbergen", 
-      "pcode": "9500", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Gentsestraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
-        "5"
+        "5", 
+        "6", 
+        "7"
       ], 
       "hnrlbls": [
         "194"
       ], 
       "housenumber": "194", 
-      "lat": 50.776848176375, 
-      "lon": 3.874980243419, 
+      "lat": 50.776877209916, 
+      "lon": 3.87487260741, 
       "municipality": "Geraardsbergen", 
       "pcode": "9500", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gentsestraat"
     }, 
     {
@@ -2452,8 +2442,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 50.774617968201, 
-      "lon": 3.87448979343, 
+      "lat": 50.774624656343, 
+      "lon": 3.874540905574, 
       "municipality": "Geraardsbergen", 
       "pcode": "9500", 
       "source": "afgeleidVanGebouw", 
@@ -2524,11 +2514,11 @@
         "89"
       ], 
       "housenumber": "89", 
-      "lat": 50.775661894105, 
-      "lon": 3.874345431975, 
+      "lat": 50.775658923989, 
+      "lon": 3.874344612429, 
       "municipality": "Geraardsbergen", 
       "pcode": "9500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gentsestraat"
     }, 
     {

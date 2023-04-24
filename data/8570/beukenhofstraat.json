@@ -133,9 +133,6 @@
       "street": "Beukenhofstraat"
     }, 
     {
-      "busnrs": [
-        "A"
-      ], 
       "hnrlbls": [
         "108"
       ], 
@@ -184,9 +181,6 @@
       "street": "Beukenhofstraat"
     }, 
     {
-      "busnrs": [
-        "A"
-      ], 
       "hnrlbls": [
         "110A"
       ], 
@@ -199,9 +193,6 @@
       "street": "Beukenhofstraat"
     }, 
     {
-      "busnrs": [
-        "B"
-      ], 
       "hnrlbls": [
         "110B"
       ], 
@@ -322,18 +313,15 @@
       "street": "Beukenhofstraat"
     }, 
     {
-      "busnrs": [
-        "B"
-      ], 
       "hnrlbls": [
-        "120"
+        "120B"
       ], 
-      "housenumber": "120", 
-      "lat": 50.832549379923, 
-      "lon": 3.388836370194, 
+      "housenumber": "120B", 
+      "lat": 50.833213486297, 
+      "lon": 3.388426315147, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Beukenhofstraat"
     }, 
     {
@@ -557,11 +545,23 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 50.837816556877, 
-      "lon": 3.400970484336, 
+      "lat": 50.837837956824, 
+      "lon": 3.40086185641, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Beukenhofstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "20A"
+      ], 
+      "housenumber": "20A", 
+      "lat": 50.837929365035, 
+      "lon": 3.400488559051, 
+      "municipality": "Anzegem", 
+      "pcode": "8570", 
+      "source": "afgeleidVanGebouw", 
       "street": "Beukenhofstraat"
     }, 
     {
@@ -581,11 +581,23 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 50.837537424874, 
-      "lon": 3.400918015194, 
+      "lat": 50.837571804224, 
+      "lon": 3.400878831979, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Beukenhofstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "22A"
+      ], 
+      "housenumber": "22A", 
+      "lat": 50.837564415098, 
+      "lon": 3.400800470253, 
+      "municipality": "Anzegem", 
+      "pcode": "8570", 
+      "source": "afgeleidVanGebouw", 
       "street": "Beukenhofstraat"
     }, 
     {
@@ -605,11 +617,23 @@
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 50.837509018248, 
-      "lon": 3.400743967036, 
+      "lat": 50.837552248103, 
+      "lon": 3.400731435413, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Beukenhofstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "24A"
+      ], 
+      "housenumber": "24A", 
+      "lat": 50.837531463264, 
+      "lon": 3.400653065425, 
+      "municipality": "Anzegem", 
+      "pcode": "8570", 
+      "source": "afgeleidVanGebouw", 
       "street": "Beukenhofstraat"
     }, 
     {
@@ -652,11 +676,11 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.837471634303, 
-      "lon": 3.400571523597, 
+      "lat": 50.837508490262, 
+      "lon": 3.400516529694, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Beukenhofstraat"
     }, 
     {
@@ -1535,8 +1559,8 @@
         "97A"
       ], 
       "housenumber": "97A", 
-      "lat": 50.831115249811, 
-      "lon": 3.389235612619, 
+      "lat": 50.831139853916, 
+      "lon": 3.38914595037, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1547,8 +1571,8 @@
         "97B"
       ], 
       "housenumber": "97B", 
-      "lat": 50.831263168279, 
-      "lon": 3.389465062413, 
+      "lat": 50.831308189393, 
+      "lon": 3.389408761343, 
       "municipality": "Anzegem", 
       "pcode": "8570", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

@@ -77,11 +77,11 @@
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 51.220853416059, 
-      "lon": 4.427212049171, 
+      "lat": 51.220812057559, 
+      "lon": 4.427055982198, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Offerandestraat"
     }, 
     {
@@ -247,7 +247,9 @@
     {
       "apptnrs": [
         "101", 
-        "201"
+        "201", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "17"
@@ -1574,8 +1576,12 @@
       "street": "Offerandestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -1588,6 +1594,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Offerandestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "98A"
+      ], 
+      "housenumber": "98A", 
+      "lat": 51.221080293616, 
+      "lon": 4.427010805171, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Offerandestraat"
     }
   ]

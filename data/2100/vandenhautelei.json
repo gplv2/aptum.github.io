@@ -734,34 +734,34 @@
     }, 
     {
       "apptnrs": [
-        "0101", 
-        "0211", 
-        "0301", 
-        "0401", 
-        "0501", 
-        "0601", 
-        "0701", 
-        "0801", 
-        "0911", 
-        "0912", 
-        "1001", 
-        "1101", 
-        "1211", 
-        "1212", 
-        "1301", 
-        "1401", 
-        "1511", 
-        "1512"
+        "001", 
+        "002", 
+        "003", 
+        "004", 
+        "005", 
+        "006", 
+        "007", 
+        "008", 
+        "009", 
+        "010", 
+        "011", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "105", 
+        "106", 
+        "107"
       ], 
       "hnrlbls": [
         "177"
       ], 
       "housenumber": "177", 
-      "lat": 51.201886551162, 
-      "lon": 4.468421936923, 
+      "lat": 51.201944492185, 
+      "lon": 4.467932173593, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van den Hautelei"
     }, 
     {
@@ -1028,8 +1028,8 @@
         "194"
       ], 
       "housenumber": "194", 
-      "lat": 51.20136619323, 
-      "lon": 4.466840433144, 
+      "lat": 51.201366373836, 
+      "lon": 4.466839432015, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1416,25 +1416,30 @@
       "street": "Van den Hautelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+        "3"
       ], 
       "hnrlbls": [
-        "216-218"
+        "216"
       ], 
       "housenumber": "216", 
-      "lat": 51.200863180113, 
-      "lon": 4.46675524197, 
+      "lat": 51.200866454567, 
+      "lon": 4.466816626551, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Van den Hautelei"
     }, 
     {
@@ -1456,18 +1461,6 @@
     }, 
     {
       "hnrlbls": [
-        "216-218"
-      ], 
-      "housenumber": "218", 
-      "lat": 51.200863180113, 
-      "lon": 4.46675524197, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Van den Hautelei"
-    }, 
-    {
-      "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
@@ -1479,15 +1472,23 @@
       "street": "Van den Hautelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
-        "4", 
         "5", 
         "6", 
         "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
@@ -1663,22 +1664,21 @@
       "street": "Van den Hautelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "240", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
       ], 
       "hnrlbls": [
-        "238"
+        "238-240"
       ], 
       "housenumber": "238", 
-      "lat": 51.20038719676, 
-      "lon": 4.466700440608, 
+      "lat": 51.20035672687, 
+      "lon": 4.466699231619, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1698,11 +1698,11 @@
     }, 
     {
       "hnrlbls": [
-        "240"
+        "238-240"
       ], 
       "housenumber": "240", 
-      "lat": 51.20032365009, 
-      "lon": 4.466698303259, 
+      "lat": 51.20035672687, 
+      "lon": 4.466699231619, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -2272,11 +2272,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "68"
@@ -2538,6 +2535,11 @@
       "street": "Van den Hautelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "99"
       ], 

@@ -17,12 +17,8 @@
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
-        "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "10-10A"
@@ -135,12 +131,16 @@
       "street": "Volkstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "16"
@@ -151,6 +151,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Volkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "16A"
+      ], 
+      "housenumber": "16A", 
+      "lat": 51.211631197742, 
+      "lon": 4.396448223141, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Volkstraat"
     }, 
     {
@@ -696,6 +708,10 @@
       "street": "Volkstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "45"
       ], 
@@ -824,10 +840,8 @@
       "apptnrs": [
         "001", 
         "101", 
-        "301", 
-        "401", 
-        "501", 
-        "601"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "51"
@@ -1081,11 +1095,11 @@
     }, 
     {
       "hnrlbls": [
-        "38A-67"
+        "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.209916011324, 
-      "lon": 4.394978266858, 
+      "lat": 51.209950716669, 
+      "lon": 4.394934212335, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 

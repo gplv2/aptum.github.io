@@ -1189,8 +1189,7 @@
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "251"
@@ -1260,10 +1259,6 @@
       "street": "Rietschoorvelden"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "257"
       ], 
@@ -1571,6 +1566,11 @@
       "street": "Rietschoorvelden"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "281"
       ], 
@@ -1607,10 +1607,16 @@
       "street": "Rietschoorvelden"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "5", 
         "6"
       ], 
@@ -1673,9 +1679,13 @@
       "street": "Rietschoorvelden"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -1925,10 +1935,10 @@
       "street": "Rietschoorvelden"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "321"
@@ -2746,11 +2756,11 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.249388840913, 
-      "lon": 4.430256472413, 
+      "lat": 51.249420517438, 
+      "lon": 4.430184618027, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Rietschoorvelden"
     }, 
     {

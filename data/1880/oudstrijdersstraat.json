@@ -160,6 +160,10 @@
       "street": "Oudstrijdersstraat"
     }, 
     {
+      "busnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -173,30 +177,18 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "001", 
         "101"
       ], 
-      "hnrlbls": [
-        "113A"
-      ], 
-      "housenumber": "113A", 
-      "lat": 51.008275557161, 
-      "lon": 4.35381728671, 
-      "municipality": "Kapelle-op-den-Bos", 
-      "pcode": "1880", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
       "hnrlbls": [
         "115"
       ], 
       "housenumber": "115", 
-      "lat": 51.008313866182, 
-      "lon": 4.353946507342, 
+      "lat": 51.008316460717, 
+      "lon": 4.353844346086, 
       "municipality": "Kapelle-op-den-Bos", 
       "pcode": "1880", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -212,15 +204,19 @@
       "street": "Oudstrijdersstraat"
     }, 
     {
+      "busnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "117"
       ], 
       "housenumber": "117", 
-      "lat": 51.008216422424, 
-      "lon": 4.353928156406, 
+      "lat": 51.008268470116, 
+      "lon": 4.353936119756, 
       "municipality": "Kapelle-op-den-Bos", 
       "pcode": "1880", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -1232,8 +1228,8 @@
         "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.009297006164, 
-      "lon": 4.353989954369, 
+      "lat": 51.009317392527, 
+      "lon": 4.353833355831, 
       "municipality": "Kapelle-op-den-Bos", 
       "pcode": "1880", 
       "source": "afgeleidVanGebouw", 

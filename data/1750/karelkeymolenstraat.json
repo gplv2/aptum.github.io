@@ -2,7 +2,12 @@
   "addresses": [
     {
       "apptnrs": [
-        "1.0"
+        "/2", 
+        "/3", 
+        "/4"
+      ], 
+      "busnrs": [
+        "/1"
       ], 
       "hnrlbls": [
         "1-1A"
@@ -224,9 +229,11 @@
       "street": "Karel Keymolenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "EVL", 
+      "apptnrs": [
+        "1eVL", 
+        "1eVR", 
+        "2eVL", 
+        "2eVR", 
         "glvl"
       ], 
       "hnrlbls": [
@@ -490,11 +497,11 @@
         "bus 9"
       ], 
       "hnrlbls": [
-        "38"
+        "38-40"
       ], 
       "housenumber": "38", 
-      "lat": 50.807036284204, 
-      "lon": 4.152305828098, 
+      "lat": 50.80699724133, 
+      "lon": 4.151803063358, 
       "municipality": "Lennik", 
       "pcode": "1750", 
       "source": "afgeleidVanGebouw", 
@@ -541,11 +548,11 @@
         "bus 9"
       ], 
       "hnrlbls": [
-        "40"
+        "38-40"
       ], 
       "housenumber": "40", 
-      "lat": 50.807068635886, 
-      "lon": 4.151763435994, 
+      "lat": 50.80699724133, 
+      "lon": 4.151803063358, 
       "municipality": "Lennik", 
       "pcode": "1750", 
       "source": "afgeleidVanGebouw", 
@@ -706,8 +713,10 @@
     }, 
     {
       "apptnrs": [
-        "1L", 
-        "1R"
+        "/1", 
+        "/2", 
+        "/3", 
+        "/4"
       ], 
       "hnrlbls": [
         "56A"

@@ -498,8 +498,14 @@
       "street": "Sint-Michielsplein"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "7"
+        "7-7A"
       ], 
       "housenumber": "7", 
       "lat": 51.053404898329, 
@@ -507,6 +513,18 @@
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Sint-Michielsplein"
+    }, 
+    {
+      "hnrlbls": [
+        "7-7A"
+      ], 
+      "housenumber": "7A", 
+      "lat": 51.053404898329, 
+      "lon": 3.718878168409, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Michielsplein"
     }, 
     {

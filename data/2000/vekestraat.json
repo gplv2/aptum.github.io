@@ -43,6 +43,10 @@
       "street": "Vekestraat"
     }, 
     {
+      "apptnrs": [
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "12"
       ], 
@@ -124,8 +128,7 @@
         "003", 
         "004", 
         "005", 
-        "006", 
-        "007"
+        "006"
       ], 
       "hnrlbls": [
         "16"
@@ -256,8 +259,8 @@
         "24-28"
       ], 
       "housenumber": "24", 
-      "lat": 51.224234051212, 
-      "lon": 4.41042794681, 
+      "lat": 51.224196759923, 
+      "lon": 4.410398711763, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -304,8 +307,8 @@
         "24-28"
       ], 
       "housenumber": "28", 
-      "lat": 51.224234051212, 
-      "lon": 4.41042794681, 
+      "lat": 51.224196759923, 
+      "lon": 4.410398711763, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -384,9 +387,6 @@
       "street": "Vekestraat"
     }, 
     {
-      "busnrs": [
-        "_13"
-      ], 
       "hnrlbls": [
         "32"
       ], 
@@ -396,6 +396,30 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Vekestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "32_13"
+      ], 
+      "housenumber": "32_13", 
+      "lat": 51.22379155788, 
+      "lon": 4.410415520805, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Vekestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "32_8"
+      ], 
+      "housenumber": "32_8", 
+      "lat": 51.223696774641, 
+      "lon": 4.410039688507, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vekestraat"
     }, 
     {
@@ -634,9 +658,6 @@
       "street": "Vekestraat"
     }, 
     {
-      "busnrs": [
-        "5"
-      ], 
       "hnrlbls": [
         "51"
       ], 

@@ -28,10 +28,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "100"
@@ -45,10 +45,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "102"
@@ -62,10 +62,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "104"
@@ -79,10 +79,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "106"
@@ -96,10 +96,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "108"
@@ -125,10 +125,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "110"
@@ -159,10 +159,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "114"
@@ -176,10 +176,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "116"
@@ -307,8 +307,12 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -336,10 +340,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "2"
@@ -423,11 +427,19 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "26", 
-        "2R", 
         "3", 
         "4", 
         "5", 
@@ -436,7 +448,7 @@
         "8"
       ], 
       "hnrlbls": [
-        "24-26"
+        "24"
       ], 
       "housenumber": "24", 
       "lat": 51.2111768063, 
@@ -444,21 +456,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
-      "street": "Ergo-de Waellaan"
-    }, 
-    {
-      "busnrs": [
-        "R"
-      ], 
-      "hnrlbls": [
-        "24_2"
-      ], 
-      "housenumber": "24_2", 
-      "lat": 51.211189237006, 
-      "lon": 4.456603464862, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Ergo-de Waellaan"
     }, 
     {
@@ -473,18 +470,6 @@
       "housenumber": "25", 
       "lat": 51.211244834671, 
       "lon": 4.457730651756, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ergo-de Waellaan"
-    }, 
-    {
-      "hnrlbls": [
-        "24-26"
-      ], 
-      "housenumber": "26", 
-      "lat": 51.2111768063, 
-      "lon": 4.456639073923, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -812,6 +797,15 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1189,8 +1183,12 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -1206,10 +1204,14 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "82"
@@ -1223,9 +1225,13 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -1295,11 +1301,11 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "90"
@@ -1313,10 +1319,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "92"
@@ -1330,10 +1336,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "94"
@@ -1347,10 +1353,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "96"
@@ -1364,10 +1370,10 @@
       "street": "Ergo-de Waellaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "98"

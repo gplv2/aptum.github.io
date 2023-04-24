@@ -14,18 +14,6 @@
     }, 
     {
       "hnrlbls": [
-        "2-102"
-      ], 
-      "housenumber": "100", 
-      "lat": 50.866198021146, 
-      "lon": 4.695768305482, 
-      "municipality": "Leuven", 
-      "pcode": "3001", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Naamsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "101"
       ], 
       "housenumber": "101", 
@@ -212,11 +200,11 @@
     }, 
     {
       "hnrlbls": [
-        "110"
+        "110-112"
       ], 
       "housenumber": "110", 
-      "lat": 50.865451636662, 
-      "lon": 4.695794067329, 
+      "lat": 50.865407037846, 
+      "lon": 4.695797875755, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -247,11 +235,11 @@
         "0202"
       ], 
       "hnrlbls": [
-        "112"
+        "110-112"
       ], 
       "housenumber": "112", 
-      "lat": 50.865382669889, 
-      "lon": 4.695800120666, 
+      "lat": 50.865407037846, 
+      "lon": 4.695797875755, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -897,8 +885,8 @@
         "150-154"
       ], 
       "housenumber": "150", 
-      "lat": 50.864372731016, 
-      "lon": 4.695722336767, 
+      "lat": 50.864358892132, 
+      "lon": 4.695720535692, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -926,8 +914,8 @@
         "150-154"
       ], 
       "housenumber": "152", 
-      "lat": 50.864372731016, 
-      "lon": 4.695722336767, 
+      "lat": 50.864358892132, 
+      "lon": 4.695720535692, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -943,8 +931,8 @@
         "153"
       ], 
       "housenumber": "153", 
-      "lat": 50.864154011611, 
-      "lon": 4.696173943087, 
+      "lat": 50.864152505778, 
+      "lon": 4.696198080642, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -955,8 +943,8 @@
         "150-154"
       ], 
       "housenumber": "154", 
-      "lat": 50.864372731016, 
-      "lon": 4.695722336767, 
+      "lat": 50.864358892132, 
+      "lon": 4.695720535692, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -991,12 +979,6 @@
       "street": "Naamsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0101"
-      ], 
-      "busnrs": [
-        "0001"
-      ], 
       "hnrlbls": [
         "157"
       ], 
@@ -1013,8 +995,8 @@
         "158-158D"
       ], 
       "housenumber": "158", 
-      "lat": 50.864254762724, 
-      "lon": 4.69528045585, 
+      "lat": 50.864242856293, 
+      "lon": 4.695327106643, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1025,8 +1007,8 @@
         "158-158D"
       ], 
       "housenumber": "158C", 
-      "lat": 50.864254762724, 
-      "lon": 4.69528045585, 
+      "lat": 50.864242856293, 
+      "lon": 4.695327106643, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1043,8 +1025,8 @@
         "158-158D"
       ], 
       "housenumber": "158D", 
-      "lat": 50.864254762724, 
-      "lon": 4.69528045585, 
+      "lat": 50.864242856293, 
+      "lon": 4.695327106643, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1352,8 +1334,8 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 50.867934116427, 
-      "lon": 4.697681872271, 
+      "lat": 50.86794450818, 
+      "lon": 4.697694730477, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1396,7 +1378,7 @@
       "lon": 4.69566443985, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Naamsesteenweg"
     }, 
     {
@@ -1563,6 +1545,20 @@
       "street": "Naamsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302", 
+        "0303"
+      ], 
       "hnrlbls": [
         "192-192C"
       ], 
@@ -1577,9 +1573,9 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
         "0101", 
-        "0201"
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "194"
@@ -1615,11 +1611,12 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0201", 
-        "0202"
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "196"
@@ -1809,9 +1806,21 @@
     }, 
     {
       "hnrlbls": [
-        "210"
+        "210-210C"
       ], 
       "housenumber": "210", 
+      "lat": 50.861399815412, 
+      "lon": 4.695650331955, 
+      "municipality": "Leuven", 
+      "pcode": "3001", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Naamsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "210-210C"
+      ], 
+      "housenumber": "210C", 
       "lat": 50.861399815412, 
       "lon": 4.695650331955, 
       "municipality": "Leuven", 
@@ -1857,8 +1866,8 @@
         "213"
       ], 
       "housenumber": "213", 
-      "lat": 50.862216930622, 
-      "lon": 4.696177889039, 
+      "lat": 50.862214596477, 
+      "lon": 4.696273182663, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1976,14 +1985,14 @@
     }, 
     {
       "hnrlbls": [
-        "222-226"
+        "222"
       ], 
       "housenumber": "222", 
-      "lat": 50.861033909341, 
-      "lon": 4.695532588406, 
+      "lat": 50.861091888168, 
+      "lon": 4.695630572679, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Naamsesteenweg"
     }, 
     {
@@ -2008,7 +2017,7 @@
     }, 
     {
       "hnrlbls": [
-        "224"
+        "224-226"
       ], 
       "housenumber": "224", 
       "lat": 50.861007936404, 
@@ -2028,7 +2037,7 @@
         "0102", 
         "0201", 
         "0202", 
-        "0301"
+        "0203"
       ], 
       "hnrlbls": [
         "225"
@@ -2047,20 +2056,27 @@
         "0102", 
         "0103", 
         "0104", 
+        "0105", 
+        "0106", 
         "0201", 
         "0202", 
         "0203", 
-        "0204"
+        "0204", 
+        "0205", 
+        "0206", 
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
-        "222-226"
+        "224-226"
       ], 
       "housenumber": "226", 
-      "lat": 50.861033909341, 
-      "lon": 4.695532588406, 
+      "lat": 50.861007936404, 
+      "lon": 4.69562672062, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Naamsesteenweg"
     }, 
     {
@@ -2086,8 +2102,8 @@
         "228"
       ], 
       "housenumber": "228", 
-      "lat": 50.860913303464, 
-      "lon": 4.695520384963, 
+      "lat": 50.860926389961, 
+      "lon": 4.695630697416, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -2208,11 +2224,11 @@
     }, 
     {
       "hnrlbls": [
-        "239"
+        "61-239"
       ], 
       "housenumber": "239", 
-      "lat": 50.861572272524, 
-      "lon": 4.696119554856, 
+      "lat": 50.86156610426, 
+      "lon": 4.696171498307, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -2474,6 +2490,18 @@
       "housenumber": "256", 
       "lat": 50.860212592787, 
       "lon": 4.695639925535, 
+      "municipality": "Leuven", 
+      "pcode": "3001", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Naamsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "257"
+      ], 
+      "housenumber": "257", 
+      "lat": 50.860898532094, 
+      "lon": 4.696077637693, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -2765,8 +2793,8 @@
         "275"
       ], 
       "housenumber": "275", 
-      "lat": 50.860235324467, 
-      "lon": 4.696319582426, 
+      "lat": 50.860346837149, 
+      "lon": 4.696111710515, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -3242,11 +3270,11 @@
         "0302"
       ], 
       "hnrlbls": [
-        "30-36"
+        "13-38"
       ], 
       "housenumber": "30", 
-      "lat": 50.867687615549, 
-      "lon": 4.697492484189, 
+      "lat": 50.867711820549, 
+      "lon": 4.697420204192, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -3303,6 +3331,9 @@
       "street": "Naamsesteenweg"
     }, 
     {
+      "busnrs": [
+        "01K1"
+      ], 
       "hnrlbls": [
         "302"
       ], 
@@ -3395,6 +3426,18 @@
       "street": "Naamsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
         "308"
       ], 
@@ -3575,11 +3618,11 @@
         "0204"
       ], 
       "hnrlbls": [
-        "317"
+        "317-319"
       ], 
       "housenumber": "317", 
-      "lat": 50.859088982858, 
-      "lon": 4.696059610323, 
+      "lat": 50.859068398339, 
+      "lon": 4.696059040561, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -3599,11 +3642,11 @@
     }, 
     {
       "hnrlbls": [
-        "319"
+        "317-319"
       ], 
       "housenumber": "319", 
-      "lat": 50.859047813821, 
-      "lon": 4.696058470799, 
+      "lat": 50.859068398339, 
+      "lon": 4.696059040561, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -3611,11 +3654,11 @@
     }, 
     {
       "hnrlbls": [
-        "30-36"
+        "13-38"
       ], 
       "housenumber": "32", 
-      "lat": 50.867687615549, 
-      "lon": 4.697492484189, 
+      "lat": 50.867711820549, 
+      "lon": 4.697420204192, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -3869,11 +3912,11 @@
     }, 
     {
       "hnrlbls": [
-        "30-36"
+        "13-38"
       ], 
       "housenumber": "34", 
-      "lat": 50.867687615549, 
-      "lon": 4.697492484189, 
+      "lat": 50.867711820549, 
+      "lon": 4.697420204192, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4138,6 +4181,11 @@
       "street": "Naamsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "357"
       ], 
@@ -4198,11 +4246,11 @@
         "0301"
       ], 
       "hnrlbls": [
-        "30-36"
+        "13-38"
       ], 
       "housenumber": "36", 
-      "lat": 50.867687615549, 
-      "lon": 4.697492484189, 
+      "lat": 50.867711820549, 
+      "lon": 4.697420204192, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4362,11 +4410,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "376", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4401,11 +4449,11 @@
         "0603"
       ], 
       "hnrlbls": [
-        "378-384"
+        "376-384"
       ], 
       "housenumber": "378", 
-      "lat": 50.855991226535, 
-      "lon": 4.695172362532, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4413,11 +4461,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "378C", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4437,11 +4485,11 @@
     }, 
     {
       "hnrlbls": [
-        "15-38"
+        "13-38"
       ], 
       "housenumber": "38", 
-      "lat": 50.867710464568, 
-      "lon": 4.697422893793, 
+      "lat": 50.867711820549, 
+      "lon": 4.697420204192, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4483,11 +4531,11 @@
         "0602"
       ], 
       "hnrlbls": [
-        "378-384"
+        "376-384"
       ], 
       "housenumber": "380", 
-      "lat": 50.855991226535, 
-      "lon": 4.695172362532, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4495,11 +4543,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "380C", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4507,11 +4555,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "380D", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4519,11 +4567,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "380E", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4531,11 +4579,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "380F", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4585,11 +4633,11 @@
         "0604"
       ], 
       "hnrlbls": [
-        "378-384"
+        "376-384"
       ], 
       "housenumber": "382", 
-      "lat": 50.855991226535, 
-      "lon": 4.695172362532, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4597,11 +4645,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "382C", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4609,11 +4657,11 @@
     }, 
     {
       "hnrlbls": [
-        "376-382D"
+        "376-384"
       ], 
       "housenumber": "382D", 
-      "lat": 50.855991137037, 
-      "lon": 4.695172219886, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4646,11 +4694,11 @@
         "0601"
       ], 
       "hnrlbls": [
-        "378-384"
+        "376-384"
       ], 
       "housenumber": "384", 
-      "lat": 50.855991226535, 
-      "lon": 4.695172362532, 
+      "lat": 50.855990777857, 
+      "lon": 4.695172075363, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4982,7 +5030,7 @@
     }, 
     {
       "hnrlbls": [
-        "412A"
+        "1-412A"
       ], 
       "housenumber": "412A", 
       "lat": 50.852557047504, 
@@ -5072,11 +5120,11 @@
     }, 
     {
       "hnrlbls": [
-        "42"
+        "42-44"
       ], 
       "housenumber": "42", 
-      "lat": 50.867439913233, 
-      "lon": 4.69728263341, 
+      "lat": 50.86744053651, 
+      "lon": 4.697284768639, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -5289,7 +5337,7 @@
         "0301"
       ], 
       "hnrlbls": [
-        "44"
+        "42-44"
       ], 
       "housenumber": "44", 
       "lat": 50.86744053651, 
@@ -5373,9 +5421,21 @@
     }, 
     {
       "hnrlbls": [
-        "451"
+        "451-451C"
       ], 
       "housenumber": "451", 
+      "lat": 50.85569861448, 
+      "lon": 4.696009959517, 
+      "municipality": "Leuven", 
+      "pcode": "3001", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Naamsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "451-451C"
+      ], 
+      "housenumber": "451C", 
       "lat": 50.85569861448, 
       "lon": 4.696009959517, 
       "municipality": "Leuven", 
@@ -5954,35 +6014,24 @@
       "street": "Naamsesteenweg"
     }, 
     {
-      "busnrs": [
-        "7777"
-      ], 
       "hnrlbls": [
-        "531"
+        "531-533"
       ], 
       "housenumber": "531", 
-      "lat": 50.849908776516, 
-      "lon": 4.696975381746, 
+      "lat": 50.849916444781, 
+      "lon": 4.697029823111, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
       "street": "Naamsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0001", 
-        "0002"
-      ], 
-      "busnrs": [
-        "101", 
-        "7777"
-      ], 
       "hnrlbls": [
-        "533"
+        "531-533"
       ], 
       "housenumber": "533", 
-      "lat": 50.849922790899, 
-      "lon": 4.697074882943, 
+      "lat": 50.849916444781, 
+      "lon": 4.697029823111, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -6394,11 +6443,11 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 50.866535178674, 
-      "lon": 4.69687527404, 
+      "lat": 50.866434323809, 
+      "lon": 4.697128987661, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Naamsesteenweg"
     }, 
     {
@@ -6756,11 +6805,11 @@
     }, 
     {
       "hnrlbls": [
-        "95"
+        "2-95"
       ], 
       "housenumber": "95", 
-      "lat": 50.865874594722, 
-      "lon": 4.696276587162, 
+      "lat": 50.865867139587, 
+      "lon": 4.696306508198, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 

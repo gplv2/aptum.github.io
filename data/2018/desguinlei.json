@@ -229,8 +229,7 @@
       "apptnrs": [
         "001", 
         "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "172"
@@ -290,11 +289,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.193457846015, 
-      "lon": 4.411176895457, 
+      "lat": 51.193419554514, 
+      "lon": 4.411178433603, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Desguinlei"
     }, 
     {
@@ -315,6 +314,11 @@
       "street": "Desguinlei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "182"
       ], 
@@ -1022,20 +1026,20 @@
     }, 
     {
       "apptnrs": [
-        "4.0"
-      ], 
-      "busnrs": [
-        "3"
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.193534891097, 
-      "lon": 4.411629430235, 
+      "lat": 51.19341677793, 
+      "lon": 4.411641622106, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Desguinlei"
     }, 
     {
@@ -1102,6 +1106,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Desguinlei"
+    }, 
+    {
+      "hnrlbls": [
+        "6A"
+      ], 
+      "housenumber": "6A", 
+      "lat": 51.193418054034, 
+      "lon": 4.411593558997, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Desguinlei"
     }, 
     {
@@ -1248,17 +1264,14 @@
         "0702", 
         "0703", 
         "0704", 
-        "0705", 
         "0801", 
         "0802", 
         "0803", 
         "0804", 
-        "0805", 
         "0901", 
         "0902", 
         "0903", 
         "0904", 
-        "0905", 
         "1001", 
         "1002", 
         "1003", 
@@ -1268,20 +1281,16 @@
         "1102", 
         "1103", 
         "1104", 
-        "1105", 
         "1201", 
         "1202", 
         "1203", 
         "1204", 
-        "1205", 
         "1301", 
         "1302", 
         "1303", 
         "1304", 
-        "1305", 
         "1401", 
-        "1403", 
-        "1405"
+        "1403"
       ], 
       "hnrlbls": [
         "86"

@@ -57,19 +57,40 @@
       "street": "Lindeboomstraat"
     }, 
     {
-      "apptnrs": [
-        "bus A", 
-        "bus B"
+      "busnrs": [
+        "01", 
+        "02", 
+        "11", 
+        "12", 
+        "13", 
+        "21", 
+        "22"
       ], 
       "hnrlbls": [
-        "104"
+        "104A"
       ], 
-      "housenumber": "104", 
-      "lat": 50.817141266049, 
-      "lon": 4.510148732107, 
+      "housenumber": "104A", 
+      "lat": 50.81751400845, 
+      "lon": 4.509972618062, 
       "municipality": "Tervuren", 
       "pcode": "3080", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lindeboomstraat"
+    }, 
+    {
+      "busnrs": [
+        "01", 
+        "02"
+      ], 
+      "hnrlbls": [
+        "104B"
+      ], 
+      "housenumber": "104B", 
+      "lat": 50.81749212638, 
+      "lon": 4.509854912439, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lindeboomstraat"
     }, 
     {
@@ -1040,21 +1061,6 @@
       "street": "Lindeboomstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "2"
-      ], 
-      "housenumber": "2", 
-      "lat": 50.820214219174, 
-      "lon": 4.51137194437, 
-      "municipality": "Tervuren", 
-      "pcode": "3080", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Lindeboomstraat"
-    }, 
-    {
       "hnrlbls": [
         "20"
       ], 
@@ -1186,6 +1192,40 @@
       "housenumber": "28", 
       "lat": 50.819565709878, 
       "lon": 4.511885675603, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lindeboomstraat"
+    }, 
+    {
+      "busnrs": [
+        "01", 
+        "02", 
+        "11", 
+        "21"
+      ], 
+      "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 50.820328494472, 
+      "lon": 4.511284022043, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lindeboomstraat"
+    }, 
+    {
+      "busnrs": [
+        "01", 
+        "11"
+      ], 
+      "hnrlbls": [
+        "2B"
+      ], 
+      "housenumber": "2B", 
+      "lat": 50.820214219174, 
+      "lon": 4.51137194437, 
       "municipality": "Tervuren", 
       "pcode": "3080", 
       "source": "afgeleidVanGebouw", 

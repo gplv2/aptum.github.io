@@ -62,6 +62,7 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2", 
         "3", 
@@ -109,6 +110,7 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2", 
         "3", 
@@ -976,18 +978,15 @@
       "street": "Diesterstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "172"
       ], 
       "housenumber": "172", 
-      "lat": 51.056799905903, 
-      "lon": 5.088502011523, 
+      "lat": 51.056400345992, 
+      "lon": 5.088161092426, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -1016,6 +1015,18 @@
     }, 
     {
       "hnrlbls": [
+        "174"
+      ], 
+      "housenumber": "174", 
+      "lat": 51.05637319724, 
+      "lon": 5.088514127263, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Diesterstraat"
+    }, 
+    {
+      "hnrlbls": [
         "175"
       ], 
       "housenumber": "175", 
@@ -1028,11 +1039,35 @@
     }, 
     {
       "hnrlbls": [
+        "176"
+      ], 
+      "housenumber": "176", 
+      "lat": 51.056279735923, 
+      "lon": 5.088494858815, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Diesterstraat"
+    }, 
+    {
+      "hnrlbls": [
         "177"
       ], 
       "housenumber": "177", 
       "lat": 51.057429956496, 
       "lon": 5.089282821031, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Diesterstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "178"
+      ], 
+      "housenumber": "178", 
+      "lat": 51.056187273801, 
+      "lon": 5.088473894199, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
       "source": "afgeleidVanGebouw", 
@@ -1453,11 +1488,11 @@
         "213"
       ], 
       "housenumber": "213", 
-      "lat": 51.055561794185, 
-      "lon": 5.08901768393, 
+      "lat": 51.05585427228, 
+      "lon": 5.089067547924, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -1465,11 +1500,11 @@
         "213A"
       ], 
       "housenumber": "213A", 
-      "lat": 51.05543025388, 
-      "lon": 5.088786873379, 
+      "lat": 51.055449917802, 
+      "lon": 5.08881998193, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -1477,11 +1512,11 @@
         "213B"
       ], 
       "housenumber": "213B", 
-      "lat": 51.055364939694, 
-      "lon": 5.08876589878, 
+      "lat": 51.055389517635, 
+      "lon": 5.088803932493, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -1489,11 +1524,11 @@
         "215"
       ], 
       "housenumber": "215", 
-      "lat": 51.05530213007, 
-      "lon": 5.088746959674, 
+      "lat": 51.055327411394, 
+      "lon": 5.088787571554, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -1501,11 +1536,11 @@
         "215A"
       ], 
       "housenumber": "215A", 
-      "lat": 51.055240603261, 
-      "lon": 5.088724046657, 
+      "lat": 51.055265304276, 
+      "lon": 5.088771353279, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -1513,11 +1548,11 @@
         "215B"
       ], 
       "housenumber": "215B", 
-      "lat": 51.0551777692, 
-      "lon": 5.088709100995, 
+      "lat": 51.055201404688, 
+      "lon": 5.088754251645, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -2250,8 +2285,8 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.06700162521, 
-      "lon": 5.087826356328, 
+      "lat": 51.066998068021, 
+      "lon": 5.087805329311, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
       "source": "afgeleidVanGebouw", 
@@ -2417,6 +2452,18 @@
       "housenumber": "59", 
       "lat": 51.064582161941, 
       "lon": 5.088633261283, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Diesterstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "6"
+      ], 
+      "housenumber": "6", 
+      "lat": 51.067006123212, 
+      "lon": 5.087384152711, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2724,15 +2771,16 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 51.063535691073, 
-      "lon": 5.089004461085, 
+      "lat": 51.063495641536, 
+      "lon": 5.088424224634, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Diesterstraat"
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2", 
         "3", 
@@ -2757,14 +2805,14 @@
         "4"
       ], 
       "hnrlbls": [
-        "79"
+        "78-80"
       ], 
       "housenumber": "79", 
-      "lat": 51.063466559148, 
-      "lon": 5.089034495242, 
+      "lat": 51.063419374785, 
+      "lon": 5.088445019668, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Diesterstraat"
     }, 
     {
@@ -2786,6 +2834,7 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2", 
         "3", 
@@ -2951,18 +3000,6 @@
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Diesterstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "97"
-      ], 
-      "housenumber": "97", 
-      "lat": 51.062845337, 
-      "lon": 5.089132342448, 
-      "municipality": "Tessenderlo", 
-      "pcode": "3980", 
-      "source": "afgeleidVanGebouw", 
       "street": "Diesterstraat"
     }, 
     {

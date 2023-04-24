@@ -552,13 +552,10 @@
       "street": "Jozef Reusenslei"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "Agel"
+        "0001", 
+        "0002", 
+        "gel0"
       ], 
       "hnrlbls": [
         "148"
@@ -573,8 +570,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002", 
+        "gel0"
       ], 
       "hnrlbls": [
         "148A"
@@ -673,7 +671,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R", 
         "gelL", 
         "gelR"
       ], 
@@ -1276,6 +1277,18 @@
     }, 
     {
       "hnrlbls": [
+        "4"
+      ], 
+      "housenumber": "4", 
+      "lat": 51.193100787964, 
+      "lon": 4.487441681422, 
+      "municipality": "Borsbeek", 
+      "pcode": "2150", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Jozef Reusenslei"
+    }, 
+    {
+      "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
@@ -1574,12 +1587,15 @@
       "street": "Jozef Reusenslei"
     }, 
     {
-      "hnrlbls": [
-        "66"
+      "busnrs": [
+        "001A"
       ], 
-      "housenumber": "66", 
-      "lat": 51.195001523116, 
-      "lon": 4.48882872834, 
+      "hnrlbls": [
+        "65"
+      ], 
+      "housenumber": "65", 
+      "lat": 51.194990790232, 
+      "lon": 4.489303352065, 
       "municipality": "Borsbeek", 
       "pcode": "2150", 
       "source": "afgeleidVanGebouw", 
@@ -1587,11 +1603,11 @@
     }, 
     {
       "hnrlbls": [
-        "67"
+        "66"
       ], 
-      "housenumber": "67", 
-      "lat": 51.195046545321, 
-      "lon": 4.489365153092, 
+      "housenumber": "66", 
+      "lat": 51.195001523116, 
+      "lon": 4.48882872834, 
       "municipality": "Borsbeek", 
       "pcode": "2150", 
       "source": "afgeleidVanGebouw", 

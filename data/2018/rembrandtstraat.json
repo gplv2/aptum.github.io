@@ -253,9 +253,20 @@
       "street": "Rembrandtstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5", 
@@ -270,18 +281,6 @@
       "housenumber": "29", 
       "lat": 51.209468320134, 
       "lon": 4.414123054119, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Rembrandtstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "31"
-      ], 
-      "housenumber": "31", 
-      "lat": 51.209440628759, 
-      "lon": 4.414141057074, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanGebouw", 
@@ -373,13 +372,19 @@
       "street": "Rembrandtstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
-        "6"
+        "5"
       ], 
       "hnrlbls": [
         "6"

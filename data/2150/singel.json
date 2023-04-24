@@ -699,12 +699,11 @@
       "street": "Singel"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
-        "1", 
-        "R", 
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R", 
         "gelL", 
         "gelR"
       ], 
@@ -807,10 +806,9 @@
     }, 
     {
       "apptnrs": [
-        "0.0"
-      ], 
-      "busnrs": [
-        "1"
+        "0001", 
+        "0002", 
+        "gel0"
       ], 
       "hnrlbls": [
         "44"
@@ -818,6 +816,18 @@
       "housenumber": "44", 
       "lat": 51.199491281053, 
       "lon": 4.486058551176, 
+      "municipality": "Borsbeek", 
+      "pcode": "2150", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Singel"
+    }, 
+    {
+      "hnrlbls": [
+        "45"
+      ], 
+      "housenumber": "45", 
+      "lat": 51.198887612409, 
+      "lon": 4.48551995658, 
       "municipality": "Borsbeek", 
       "pcode": "2150", 
       "source": "afgeleidVanGebouw", 
@@ -1506,15 +1516,19 @@
       "street": "Singel"
     }, 
     {
-      "apptnrs": [
-        "0.0"
+      "busnrs": [
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R", 
+        "Gel0"
       ], 
       "hnrlbls": [
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.200261785918, 
-      "lon": 4.486852962993, 
+      "lat": 51.200261875659, 
+      "lon": 4.486853106291, 
       "municipality": "Borsbeek", 
       "pcode": "2150", 
       "source": "afgeleidVanGebouw", 

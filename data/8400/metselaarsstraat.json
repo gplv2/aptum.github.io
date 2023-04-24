@@ -129,18 +129,19 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002", 
+        "0101"
       ], 
       "hnrlbls": [
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.220844146023, 
-      "lon": 2.90291324602, 
+      "lat": 51.220873787676, 
+      "lon": 2.902954690042, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Metselaarsstraat"
     }, 
     {
@@ -197,11 +198,11 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
         "0002", 
         "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "21"
@@ -378,6 +379,10 @@
       "street": "Metselaarsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "35"
       ], 
@@ -619,8 +624,8 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.220471902819, 
-      "lon": 2.90407021884, 
+      "lat": 51.220468389168, 
+      "lon": 2.904069613375, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 
@@ -664,9 +669,9 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "56"

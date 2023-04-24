@@ -219,6 +219,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "11", 
         "2", 
         "21"
@@ -227,11 +228,11 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.213449602997, 
-      "lon": 4.597283156654, 
+      "lat": 51.213439178843, 
+      "lon": 4.597420920904, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schildesteenweg"
     }, 
     {
@@ -475,7 +476,7 @@
         "21"
       ], 
       "hnrlbls": [
-        "4"
+        "4-6"
       ], 
       "housenumber": "4", 
       "lat": 51.211395779133, 
@@ -498,12 +499,19 @@
       "street": "Schildesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0021"
+      ], 
       "hnrlbls": [
         "41"
       ], 
       "housenumber": "41", 
-      "lat": 51.214100288623, 
-      "lon": 4.598387177162, 
+      "lat": 51.214115017442, 
+      "lon": 4.598485711417, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -527,17 +535,18 @@
         "0002", 
         "0011", 
         "0012", 
-        "0021"
+        "0021", 
+        "0022"
       ], 
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.214166291725, 
-      "lon": 4.598649542718, 
+      "lat": 51.214181218744, 
+      "lon": 4.598508077904, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schildesteenweg"
     }, 
     {
@@ -780,11 +789,11 @@
         "3"
       ], 
       "hnrlbls": [
-        "6-8"
+        "4-6"
       ], 
       "housenumber": "6", 
-      "lat": 51.21161344548, 
-      "lon": 4.596863134403, 
+      "lat": 51.211395779133, 
+      "lon": 4.596845466434, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -1080,7 +1089,7 @@
     }, 
     {
       "hnrlbls": [
-        "6-8"
+        "8"
       ], 
       "housenumber": "8", 
       "lat": 51.21161344548, 
@@ -1160,11 +1169,11 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.217216440447, 
-      "lon": 4.599931829282, 
+      "lat": 51.217239829409, 
+      "lon": 4.599738730534, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Schildesteenweg"
     }, 
     {

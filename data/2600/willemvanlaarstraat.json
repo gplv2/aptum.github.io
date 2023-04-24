@@ -231,10 +231,14 @@
       "street": "Willem Van Laarstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "23-25"
@@ -398,14 +402,8 @@
       "street": "Willem Van Laarstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001"
       ], 
       "hnrlbls": [
         "42"
@@ -419,24 +417,46 @@
       "street": "Willem Van Laarstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "42A"
+      ], 
+      "housenumber": "42A", 
+      "lat": 51.195436489511, 
+      "lon": 4.421494971233, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Willem Van Laarstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
+      "hnrlbls": [
+        "42C"
+      ], 
+      "housenumber": "42C", 
+      "lat": 51.195399972754, 
+      "lon": 4.421547001283, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Willem Van Laarstraat"
+    }, 
+    {
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
       "lat": 51.194681516525, 
       "lon": 4.421760899251, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Willem Van Laarstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "44-46"
-      ], 
-      "housenumber": "44", 
-      "lat": 51.195495377894, 
-      "lon": 4.421662842072, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -456,14 +476,14 @@
     }, 
     {
       "hnrlbls": [
-        "44-46"
+        "46"
       ], 
       "housenumber": "46", 
-      "lat": 51.195495377894, 
-      "lon": 4.421662842072, 
+      "lat": 51.195327012628, 
+      "lon": 4.421488837559, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Willem Van Laarstraat"
     }, 
     {
@@ -699,23 +719,15 @@
       "street": "Willem Van Laarstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
-      ], 
       "hnrlbls": [
-        "32A-62"
+        "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.195017508457, 
-      "lon": 4.421952691484, 
+      "lat": 51.194994288908, 
+      "lon": 4.421819625039, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Willem Van Laarstraat"
     }, 
     {

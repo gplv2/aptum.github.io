@@ -65,17 +65,11 @@
       "street": "Kalkoven"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0", 
-        "3.0", 
-        "3.4", 
-        "4.0"
-      ], 
       "busnrs": [
+        "1", 
+        "2V", 
         "3", 
-        "4"
+        "GV"
       ], 
       "hnrlbls": [
         "11"
@@ -89,10 +83,6 @@
       "street": "Kalkoven"
     }, 
     {
-      "busnrs": [
-        "0001", 
-        "2V"
-      ], 
       "hnrlbls": [
         "113-115"
       ], 
@@ -147,7 +137,6 @@
     {
       "busnrs": [
         "2", 
-        "3", 
         "4"
       ], 
       "hnrlbls": [
@@ -246,9 +235,6 @@
       "street": "Kalkoven"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
@@ -302,8 +288,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "14"
@@ -326,30 +315,6 @@
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kalkoven"
-    }, 
-    {
-      "hnrlbls": [
-        "143-145"
-      ], 
-      "housenumber": "143", 
-      "lat": 50.913085570502, 
-      "lon": 4.194791182286, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanStraat", 
-      "street": "Kalkoven"
-    }, 
-    {
-      "hnrlbls": [
-        "143-145"
-      ], 
-      "housenumber": "145", 
-      "lat": 50.913085570502, 
-      "lon": 4.194791182286, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanStraat", 
       "street": "Kalkoven"
     }, 
     {
@@ -408,7 +373,7 @@
     }, 
     {
       "hnrlbls": [
-        "19A-19B"
+        "19A"
       ], 
       "housenumber": "19A", 
       "lat": 50.91245353876, 
@@ -420,14 +385,14 @@
     }, 
     {
       "hnrlbls": [
-        "19A-19B"
+        "19B"
       ], 
       "housenumber": "19B", 
-      "lat": 50.91245353876, 
-      "lon": 4.19540878278, 
+      "lat": 50.912417259078, 
+      "lon": 4.195495369272, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kalkoven"
     }, 
     {
@@ -435,11 +400,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 50.912230938933, 
-      "lon": 4.1962512357, 
+      "lat": 50.912191682025, 
+      "lon": 4.196269437747, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Kalkoven"
     }, 
     {
@@ -464,12 +429,9 @@
       "street": "Kalkoven"
     }, 
     {
-      "apptnrs": [
-        "2.0"
-      ], 
       "busnrs": [
-        "1", 
         "2", 
+        "3", 
         "4", 
         "5"
       ], 
@@ -604,21 +566,6 @@
     }, 
     {
       "hnrlbls": [
-        "4"
-      ], 
-      "housenumber": "4", 
-      "lat": 50.912299684974, 
-      "lon": 4.196174342507, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kalkoven"
-    }, 
-    {
-      "apptnrs": [
-        "1.0"
-      ], 
-      "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
@@ -684,7 +631,8 @@
         "0201", 
         "0301", 
         "0302", 
-        "0401"
+        "0401", 
+        "4"
       ], 
       "hnrlbls": [
         "5-7"
@@ -771,18 +719,6 @@
     }, 
     {
       "hnrlbls": [
-        "6"
-      ], 
-      "housenumber": "6", 
-      "lat": 50.912340694148, 
-      "lon": 4.19612499381, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kalkoven"
-    }, 
-    {
-      "hnrlbls": [
         "60"
       ], 
       "housenumber": "60", 
@@ -806,18 +742,15 @@
       "street": "Kalkoven"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
-        "63-69"
+        "2-67"
       ], 
       "housenumber": "63", 
-      "lat": 50.912725574249, 
-      "lon": 4.194871001908, 
+      "lat": 50.91272180859, 
+      "lon": 4.194877698894, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kalkoven"
     }, 
     {
@@ -834,14 +767,14 @@
     }, 
     {
       "hnrlbls": [
-        "63-69"
+        "2-67"
       ], 
       "housenumber": "65", 
-      "lat": 50.912725574249, 
-      "lon": 4.194871001908, 
+      "lat": 50.91272180859, 
+      "lon": 4.194877698894, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kalkoven"
     }, 
     {
@@ -866,14 +799,14 @@
         "0302"
       ], 
       "hnrlbls": [
-        "63-69"
+        "2-67"
       ], 
       "housenumber": "67", 
-      "lat": 50.912725574249, 
-      "lon": 4.194871001908, 
+      "lat": 50.91272180859, 
+      "lon": 4.194877698894, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kalkoven"
     }, 
     {
@@ -890,14 +823,14 @@
     }, 
     {
       "hnrlbls": [
-        "63-69"
+        "69"
       ], 
       "housenumber": "69", 
-      "lat": 50.912725574249, 
-      "lon": 4.194871001908, 
+      "lat": 50.912819064822, 
+      "lon": 4.19487179452, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kalkoven"
     }, 
     {
@@ -1067,10 +1000,6 @@
       "street": "Kalkoven"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "hnrlbls": [
         "87"
       ], 
@@ -1155,10 +1084,6 @@
       "street": "Kalkoven"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "hnrlbls": [
         "99"
       ], 

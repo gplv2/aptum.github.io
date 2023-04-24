@@ -1,15 +1,39 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "0/1", 
+        "0/2", 
+        "0/3", 
+        "1/1", 
+        "1/2", 
+        "1/3", 
+        "1/4", 
+        "2/1", 
+        "2/2", 
+        "2/3"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.077510915775, 
-      "lon": 4.79313451608, 
+      "lat": 51.077096345964, 
+      "lon": 4.792834370878, 
       "municipality": "Hulshout", 
       "pcode": "2235", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Borgerhoutstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 51.077523287612, 
+      "lon": 4.793168590251, 
+      "municipality": "Hulshout", 
+      "pcode": "2235", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Borgerhoutstraat"
     }, 
     {
@@ -17,11 +41,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.077169761409, 
-      "lon": 4.793364722527, 
+      "lat": 51.077151266576, 
+      "lon": 4.79338339013, 
       "municipality": "Hulshout", 
       "pcode": "2235", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Borgerhoutstraat"
     }, 
     {

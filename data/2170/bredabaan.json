@@ -586,8 +586,10 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "148"
@@ -627,6 +629,18 @@
       "housenumber": "150", 
       "lat": 51.237953665555, 
       "lon": 4.435784199389, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "150A"
+      ], 
+      "housenumber": "150A", 
+      "lat": 51.237953663096, 
+      "lon": 4.435788494943, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -898,10 +912,10 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "176"
@@ -927,10 +941,16 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6"
@@ -980,19 +1000,19 @@
         "6"
       ], 
       "hnrlbls": [
-        "181-181A"
+        "181"
       ], 
       "housenumber": "181", 
-      "lat": 51.238624490965, 
-      "lon": 4.436983222147, 
+      "lat": 51.238626651248, 
+      "lon": 4.436977927411, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
       "hnrlbls": [
-        "181-181A"
+        "181A"
       ], 
       "housenumber": "181A", 
       "lat": 51.238624490965, 
@@ -1198,23 +1218,23 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "197"
+        "197-197C"
       ], 
       "housenumber": "197", 
-      "lat": 51.238970641575, 
-      "lon": 4.437273690433, 
+      "lat": 51.238969288384, 
+      "lon": 4.437282136536, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -1222,23 +1242,23 @@
         "197A"
       ], 
       "housenumber": "197A", 
-      "lat": 51.238926633698, 
-      "lon": 4.437367556552, 
+      "lat": 51.239062053774, 
+      "lon": 4.437272107916, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
       "hnrlbls": [
-        "197B"
+        "197-197C"
       ], 
-      "housenumber": "197B", 
-      "lat": 51.23904252482, 
-      "lon": 4.437313603603, 
+      "housenumber": "197C", 
+      "lat": 51.238969288384, 
+      "lon": 4.437282136536, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -1532,8 +1552,9 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "247"
@@ -1832,14 +1853,14 @@
     }, 
     {
       "hnrlbls": [
-        "1-267"
+        "267"
       ], 
       "housenumber": "267", 
-      "lat": 51.240034704115, 
-      "lon": 4.438299090692, 
+      "lat": 51.240049335867, 
+      "lon": 4.438179977275, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -2483,18 +2504,6 @@
     }, 
     {
       "hnrlbls": [
-        "320"
-      ], 
-      "housenumber": "320", 
-      "lat": 51.242028249788, 
-      "lon": 4.439455982613, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
         "322"
       ], 
       "housenumber": "322", 
@@ -2609,12 +2618,17 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "342"
@@ -2625,6 +2639,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "342A"
+      ], 
+      "housenumber": "342A", 
+      "lat": 51.242317167128, 
+      "lon": 4.440142776285, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -2719,8 +2745,8 @@
         "358"
       ], 
       "housenumber": "358", 
-      "lat": 51.242710010522, 
-      "lon": 4.440788642395, 
+      "lat": 51.242728362684, 
+      "lon": 4.440762608651, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -2902,7 +2928,8 @@
         "101", 
         "102", 
         "201", 
-        "202"
+        "202", 
+        "301"
       ], 
       "hnrlbls": [
         "372"
@@ -3288,8 +3315,10 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "393"
@@ -3410,8 +3439,8 @@
         "399"
       ], 
       "housenumber": "399", 
-      "lat": 51.243327051007, 
-      "lon": 4.443385423358, 
+      "lat": 51.243404609654, 
+      "lon": 4.443401873741, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3497,8 +3526,8 @@
         "407"
       ], 
       "housenumber": "407", 
-      "lat": 51.243472782991, 
-      "lon": 4.44375855742, 
+      "lat": 51.243521462088, 
+      "lon": 4.443676724747, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3769,11 +3798,11 @@
         "426"
       ], 
       "housenumber": "426", 
-      "lat": 51.244227644222, 
-      "lon": 4.44428262324, 
+      "lat": 51.244141927571, 
+      "lon": 4.444372701725, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -3786,18 +3815,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
-        "428"
-      ], 
-      "housenumber": "428", 
-      "lat": 51.244223467234, 
-      "lon": 4.444348347276, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Bredabaan"
     }, 
     {
@@ -4247,6 +4264,11 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "461"
       ], 
@@ -4256,6 +4278,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "461A"
+      ], 
+      "housenumber": "461A", 
+      "lat": 51.244519909038, 
+      "lon": 4.445991685085, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -4423,6 +4457,18 @@
     }, 
     {
       "hnrlbls": [
+        "470A"
+      ], 
+      "housenumber": "470A", 
+      "lat": 51.244762883861, 
+      "lon": 4.445686489444, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
         "472"
       ], 
       "housenumber": "472", 
@@ -4582,10 +4628,11 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "483"
@@ -4596,6 +4643,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "483A"
+      ], 
+      "housenumber": "483A", 
+      "lat": 51.244933311806, 
+      "lon": 4.44689515137, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -4774,14 +4833,14 @@
     }, 
     {
       "hnrlbls": [
-        "1A-499"
+        "499"
       ], 
       "housenumber": "499", 
-      "lat": 51.245219144438, 
-      "lon": 4.447693587478, 
+      "lat": 51.24528837917, 
+      "lon": 4.447656758177, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -4799,11 +4858,11 @@
         "499A"
       ], 
       "housenumber": "499A", 
-      "lat": 51.245242084829, 
-      "lon": 4.447663553073, 
+      "lat": 51.245277070105, 
+      "lon": 4.44763267996, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -5083,7 +5142,7 @@
     }, 
     {
       "apptnrs": [
-        "102", 
+        "101", 
         "201", 
         "202", 
         "301", 
@@ -5184,8 +5243,8 @@
         "524"
       ], 
       "housenumber": "524", 
-      "lat": 51.245392228269, 
-      "lon": 4.446934737096, 
+      "lat": 51.245382237416, 
+      "lon": 4.446955485356, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -5318,11 +5377,16 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
-        "4"
+        "5"
       ], 
       "hnrlbls": [
         "531"
@@ -5442,11 +5506,11 @@
     }, 
     {
       "hnrlbls": [
-        "538-540"
+        "538"
       ], 
       "housenumber": "538", 
-      "lat": 51.245642028095, 
-      "lon": 4.447315952268, 
+      "lat": 51.245664785168, 
+      "lon": 4.447291072616, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -5466,23 +5530,24 @@
     }, 
     {
       "hnrlbls": [
-        "538-540"
+        "540"
       ], 
       "housenumber": "540", 
-      "lat": 51.245642028095, 
-      "lon": 4.447315952268, 
+      "lat": 51.245675279981, 
+      "lon": 4.447323169268, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
       ], 
       "hnrlbls": [
         "541"
@@ -5659,11 +5724,23 @@
     }, 
     {
       "hnrlbls": [
+        "553A"
+      ], 
+      "housenumber": "553A", 
+      "lat": 51.245539558515, 
+      "lon": 4.452264063352, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
         "554-556"
       ], 
       "housenumber": "554", 
-      "lat": 51.245808092393, 
-      "lon": 4.447909407947, 
+      "lat": 51.245839226574, 
+      "lon": 4.447858049091, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -5674,11 +5751,11 @@
         "555"
       ], 
       "housenumber": "555", 
-      "lat": 51.24677237056, 
-      "lon": 4.450639685056, 
+      "lat": 51.244642617204, 
+      "lon": 4.454135001905, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -5686,8 +5763,8 @@
         "554-556"
       ], 
       "housenumber": "556", 
-      "lat": 51.245808092393, 
-      "lon": 4.447909407947, 
+      "lat": 51.245839226574, 
+      "lon": 4.447858049091, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -5698,11 +5775,11 @@
         "557"
       ], 
       "housenumber": "557", 
-      "lat": 51.246809356206, 
-      "lon": 4.450705771542, 
+      "lat": 51.244849775406, 
+      "lon": 4.453545946782, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Bredabaan"
     }, 
     {
@@ -5726,11 +5803,11 @@
         "559"
       ], 
       "housenumber": "559", 
-      "lat": 51.245053781774, 
-      "lon": 4.452961033691, 
+      "lat": 51.24532163375, 
+      "lon": 4.45345988515, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -5752,14 +5829,26 @@
     }, 
     {
       "hnrlbls": [
+        "560A"
+      ], 
+      "housenumber": "560A", 
+      "lat": 51.245855210695, 
+      "lon": 4.448146357237, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
         "561"
       ], 
       "housenumber": "561", 
-      "lat": 51.244642617204, 
-      "lon": 4.454135001905, 
+      "lat": 51.246765020924, 
+      "lon": 4.451379220492, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -5767,8 +5856,8 @@
         "562"
       ], 
       "housenumber": "562", 
-      "lat": 51.245940521994, 
-      "lon": 4.448128172994, 
+      "lat": 51.245935390428, 
+      "lon": 4.448140337008, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -6040,6 +6129,28 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
+      "hnrlbls": [
+        "582"
+      ], 
+      "housenumber": "582", 
+      "lat": 51.246263040339, 
+      "lon": 4.44889461838, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
       "hnrlbls": [
         "583"
       ], 
@@ -6065,7 +6176,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
@@ -6117,11 +6227,16 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
-        "4", 
         "5"
       ], 
       "hnrlbls": [
@@ -6148,9 +6263,14 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4"
       ], 
@@ -6509,6 +6629,13 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "63"
       ], 
@@ -6864,14 +6991,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-702"
+        "702"
       ], 
       "housenumber": "702", 
-      "lat": 51.247964623129, 
-      "lon": 4.452486420137, 
+      "lat": 51.247907828006, 
+      "lon": 4.45247113636, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -6914,6 +7041,11 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "71"
       ], 
@@ -7212,6 +7344,11 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "730"
       ], 
@@ -7221,6 +7358,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "730A"
+      ], 
+      "housenumber": "730A", 
+      "lat": 51.248503983796, 
+      "lon": 4.453400839668, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -7405,8 +7554,8 @@
         "743"
       ], 
       "housenumber": "743", 
-      "lat": 51.250278471168, 
-      "lon": 4.455832008121, 
+      "lat": 51.250234533222, 
+      "lon": 4.455933184021, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -7653,6 +7802,9 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "758"
       ], 
@@ -7768,6 +7920,18 @@
     }, 
     {
       "hnrlbls": [
+        "766A"
+      ], 
+      "housenumber": "766A", 
+      "lat": 51.24930484693, 
+      "lon": 4.454136596035, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
         "765-767"
       ], 
       "housenumber": "767", 
@@ -7849,30 +8013,6 @@
       "street": "Bredabaan"
     }, 
     {
-      "hnrlbls": [
-        "771"
-      ], 
-      "housenumber": "771", 
-      "lat": 51.251216280702, 
-      "lon": 4.456833635487, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
-        "771A"
-      ], 
-      "housenumber": "771A", 
-      "lat": 51.251256784485, 
-      "lon": 4.456878112758, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
       "apptnrs": [
         "001", 
         "101", 
@@ -7885,18 +8025,6 @@
       "housenumber": "772", 
       "lat": 51.249455029082, 
       "lon": 4.454153343822, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
-        "773"
-      ], 
-      "housenumber": "773", 
-      "lat": 51.251287399538, 
-      "lon": 4.456924719642, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -7923,18 +8051,6 @@
     }, 
     {
       "hnrlbls": [
-        "775"
-      ], 
-      "housenumber": "775", 
-      "lat": 51.251327101336, 
-      "lon": 4.456959885817, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
         "776"
       ], 
       "housenumber": "776", 
@@ -7946,15 +8062,25 @@
       "street": "Bredabaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "777"
       ], 
       "housenumber": "777", 
-      "lat": 51.251365365861, 
-      "lon": 4.456993903497, 
+      "lat": 51.251322136743, 
+      "lon": 4.456868211483, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -7981,8 +8107,20 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "779"
@@ -8081,15 +8219,15 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "783A"
@@ -8286,14 +8424,14 @@
         "402"
       ], 
       "hnrlbls": [
-        "792-794"
+        "792"
       ], 
       "housenumber": "792", 
-      "lat": 51.25071900906, 
-      "lon": 4.455072172674, 
+      "lat": 51.250540556266, 
+      "lon": 4.45499793589, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -8309,19 +8447,19 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
-        "792-794"
+        "794"
       ], 
       "housenumber": "794", 
       "lat": 51.25071900906, 
@@ -8529,45 +8667,51 @@
       "street": "Bredabaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
-        "809"
-      ], 
-      "housenumber": "809", 
-      "lat": 51.251766953595, 
-      "lon": 4.45878129251, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bredabaan"
-    }, 
-    {
-      "hnrlbls": [
-        "809A-809B"
+        "809A"
       ], 
       "housenumber": "809A", 
-      "lat": 51.251970652319, 
-      "lon": 4.458279387307, 
+      "lat": 51.251850041173, 
+      "lon": 4.458381991462, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
       "hnrlbls": [
-        "809A-809B"
+        "809C"
       ], 
-      "housenumber": "809B", 
-      "lat": 51.251970652319, 
-      "lon": 4.458279387307, 
+      "housenumber": "809C", 
+      "lat": 51.251756855318, 
+      "lon": 4.458470039085, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "809D"
+      ], 
+      "housenumber": "809D", 
+      "lat": 51.251849543431, 
+      "lon": 4.459031672579, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "hnrlbls": [
+        "809E"
+      ], 
+      "housenumber": "809E", 
+      "lat": 51.25188720777, 
+      "lon": 4.459144036935, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -9077,14 +9221,14 @@
     }, 
     {
       "hnrlbls": [
-        "14-839"
+        "839"
       ], 
       "housenumber": "839", 
-      "lat": 51.253440735446, 
-      "lon": 4.459502148102, 
+      "lat": 51.25361184727, 
+      "lon": 4.459068200274, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -10221,11 +10365,11 @@
         "990"
       ], 
       "housenumber": "990", 
-      "lat": 51.266467656764, 
-      "lon": 4.461488984045, 
+      "lat": 51.266386862505, 
+      "lon": 4.462157189036, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Bredabaan"
     }, 
     {

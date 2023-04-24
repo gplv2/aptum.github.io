@@ -26,7 +26,9 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "102"
@@ -357,15 +359,20 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
-        "2"
+        "2-73"
       ], 
       "housenumber": "2", 
-      "lat": 51.062825733556, 
-      "lon": 4.361167656674, 
+      "lat": 51.062777917965, 
+      "lon": 4.361260670913, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -482,12 +489,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "201", 
-        "202", 
-        "301"
-      ], 
       "hnrlbls": [
         "2A"
       ], 
@@ -536,18 +537,6 @@
       "housenumber": "34", 
       "lat": 51.063553580555, 
       "lon": 4.359990389786, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "4-4A"
-      ], 
-      "housenumber": "4", 
-      "lat": 51.06301458164, 
-      "lon": 4.361017418619, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -663,18 +652,6 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "6"
-      ], 
-      "housenumber": "6", 
-      "lat": 51.062959651067, 
-      "lon": 4.3608791994, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -905,11 +882,11 @@
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 51.065016542808, 
-      "lon": 4.359002245346, 
+      "lat": 51.064958480115, 
+      "lon": 4.359075581628, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {

@@ -1,19 +1,22 @@
 {
   "addresses": [
     {
-      "apptnrs": [
-        "2.0", 
-        "3.0"
+      "busnrs": [
+        "bus1", 
+        "bus2", 
+        "bus3", 
+        "bus4", 
+        "bus5"
       ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.227440516142, 
-      "lon": 4.520975765431, 
+      "lat": 51.227412916558, 
+      "lon": 4.520979826345, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Schoolstraat"
     }, 
     {
@@ -396,37 +399,6 @@
     }, 
     {
       "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "1L-396"
-      ], 
-      "housenumber": "1L", 
-      "lat": 51.227444344104, 
-      "lon": 4.521004408625, 
-      "municipality": "Wijnegem", 
-      "pcode": "2110", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Schoolstraat"
-    }, 
-    {
-      "busnrs": [
-        "eL", 
-        "eR"
-      ], 
-      "hnrlbls": [
-        "1L-396"
-      ], 
-      "housenumber": "1_1", 
-      "lat": 51.227444344104, 
-      "lon": 4.521004408625, 
-      "municipality": "Wijnegem", 
-      "pcode": "2110", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Schoolstraat"
-    }, 
-    {
-      "busnrs": [
         "1", 
         "10", 
         "11", 
@@ -522,11 +494,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.227702175071, 
-      "lon": 4.521248043624, 
+      "lat": 51.228050212806, 
+      "lon": 4.521450176921, 
       "municipality": "Wijnegem", 
       "pcode": "2110", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Schoolstraat"
     }, 
     {

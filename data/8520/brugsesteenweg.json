@@ -100,15 +100,18 @@
       "street": "Brugsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "109"
       ], 
       "housenumber": "109", 
-      "lat": 50.850797606707, 
-      "lon": 3.269387467368, 
+      "lat": 50.85082205917, 
+      "lon": 3.269473670826, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brugsesteenweg"
     }, 
     {
@@ -496,11 +499,11 @@
         "147"
       ], 
       "housenumber": "147", 
-      "lat": 50.853150571606, 
-      "lon": 3.269682420227, 
+      "lat": 50.853080905208, 
+      "lon": 3.269357099489, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Brugsesteenweg"
     }, 
     {
@@ -898,8 +901,9 @@
       "street": "Brugsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "00", 
+        "01"
       ], 
       "hnrlbls": [
         "189"
@@ -1816,8 +1820,8 @@
         "287"
       ], 
       "housenumber": "287", 
-      "lat": 50.860671549349, 
-      "lon": 3.270200967509, 
+      "lat": 50.860669691992, 
+      "lon": 3.270223454977, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
       "source": "afgeleidVanGebouw", 
@@ -1876,6 +1880,23 @@
       "street": "Brugsesteenweg"
     }, 
     {
+      "busnrs": [
+        "A", 
+        "B", 
+        "C"
+      ], 
+      "hnrlbls": [
+        "293"
+      ], 
+      "housenumber": "293", 
+      "lat": 50.861467248295, 
+      "lon": 3.270320879119, 
+      "municipality": "Kuurne", 
+      "pcode": "8520", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brugsesteenweg"
+    }, 
+    {
       "hnrlbls": [
         "294"
       ], 
@@ -1892,11 +1913,11 @@
         "295"
       ], 
       "housenumber": "295", 
-      "lat": 50.861629221183, 
-      "lon": 3.270509294271, 
+      "lat": 50.861676456685, 
+      "lon": 3.270340140928, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brugsesteenweg"
     }, 
     {
@@ -2048,8 +2069,8 @@
         "313"
       ], 
       "housenumber": "313", 
-      "lat": 50.863590209712, 
-      "lon": 3.270248836326, 
+      "lat": 50.863597993321, 
+      "lon": 3.270235158775, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
       "source": "afgeleidVanGebouw", 
@@ -2204,8 +2225,8 @@
         "333"
       ], 
       "housenumber": "333", 
-      "lat": 50.864568191315, 
-      "lon": 3.270172002516, 
+      "lat": 50.8645772868, 
+      "lon": 3.270144798037, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
       "source": "afgeleidVanGebouw", 
@@ -2224,6 +2245,10 @@
       "street": "Brugsesteenweg"
     }, 
     {
+      "busnrs": [
+        "A", 
+        "B"
+      ], 
       "hnrlbls": [
         "335"
       ], 
@@ -2372,8 +2397,8 @@
         "349"
       ], 
       "housenumber": "349", 
-      "lat": 50.864762629974, 
-      "lon": 3.269852362443, 
+      "lat": 50.86475366941, 
+      "lon": 3.26985555521, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
       "source": "afgeleidVanGebouw", 
@@ -2981,11 +3006,11 @@
         "436"
       ], 
       "housenumber": "436", 
-      "lat": 50.873903626811, 
-      "lon": 3.271906585061, 
+      "lat": 50.873883506003, 
+      "lon": 3.271946982128, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brugsesteenweg"
     }, 
     {
@@ -3257,95 +3282,23 @@
         "511"
       ], 
       "housenumber": "511", 
-      "lat": 50.87379273436, 
-      "lon": 3.271498104087, 
+      "lat": 50.873712071603, 
+      "lon": 3.270697886008, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brugsesteenweg"
     }, 
     {
       "hnrlbls": [
-        "513-529"
+        "513"
       ], 
       "housenumber": "513", 
-      "lat": 50.874553114552, 
-      "lon": 3.271283271634, 
+      "lat": 50.874025595589, 
+      "lon": 3.271248981676, 
       "municipality": "Kuurne", 
       "pcode": "8520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Brugsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "513-529"
-      ], 
-      "housenumber": "515", 
-      "lat": 50.874553114552, 
-      "lon": 3.271283271634, 
-      "municipality": "Kuurne", 
-      "pcode": "8520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Brugsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "513-529"
-      ], 
-      "housenumber": "517", 
-      "lat": 50.874553114552, 
-      "lon": 3.271283271634, 
-      "municipality": "Kuurne", 
-      "pcode": "8520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Brugsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "519"
-      ], 
-      "housenumber": "519", 
-      "lat": 50.874105222696, 
-      "lon": 3.271534574047, 
-      "municipality": "Kuurne", 
-      "pcode": "8520", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Brugsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "513-529"
-      ], 
-      "housenumber": "521", 
-      "lat": 50.874553114552, 
-      "lon": 3.271283271634, 
-      "municipality": "Kuurne", 
-      "pcode": "8520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Brugsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "513-529"
-      ], 
-      "housenumber": "523", 
-      "lat": 50.874553114552, 
-      "lon": 3.271283271634, 
-      "municipality": "Kuurne", 
-      "pcode": "8520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Brugsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "513-529"
-      ], 
-      "housenumber": "529", 
-      "lat": 50.874553114552, 
-      "lon": 3.271283271634, 
-      "municipality": "Kuurne", 
-      "pcode": "8520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brugsesteenweg"
     }, 
     {

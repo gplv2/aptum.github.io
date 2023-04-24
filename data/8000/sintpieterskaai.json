@@ -147,8 +147,8 @@
         "2-2"
       ], 
       "housenumber": "2", 
-      "lat": 51.2197667299, 
-      "lon": 3.209582368565, 
+      "lat": 51.219652591601, 
+      "lon": 3.209658638591, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -156,14 +156,26 @@
     }, 
     {
       "hnrlbls": [
-        "20"
+        "20-20B"
       ], 
       "housenumber": "20", 
-      "lat": 51.220425182564, 
-      "lon": 3.213982432296, 
+      "lat": 51.22104658605, 
+      "lon": 3.213646966229, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Sint-Pieterskaai"
+    }, 
+    {
+      "hnrlbls": [
+        "20-20B"
+      ], 
+      "housenumber": "20B", 
+      "lat": 51.22104658605, 
+      "lon": 3.213646966229, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Pieterskaai"
     }, 
     {
@@ -171,20 +183,8 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.220521132365, 
-      "lon": 3.213801550572, 
-      "municipality": "Brugge", 
-      "pcode": "8000", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Sint-Pieterskaai"
-    }, 
-    {
-      "hnrlbls": [
-        "14-24"
-      ], 
-      "housenumber": "24", 
-      "lat": 51.22104658605, 
-      "lon": 3.213646966229, 
+      "lat": 51.220574115177, 
+      "lon": 3.213887989316, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -197,18 +197,6 @@
       "housenumber": "25", 
       "lat": 51.22082409613, 
       "lon": 3.2141994507, 
-      "municipality": "Brugge", 
-      "pcode": "8000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Sint-Pieterskaai"
-    }, 
-    {
-      "hnrlbls": [
-        "27"
-      ], 
-      "housenumber": "27", 
-      "lat": 51.220756534003, 
-      "lon": 3.214590346627, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -325,10 +313,11 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0003", 
-        "0004", 
-        "102"
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "43"
@@ -533,8 +522,8 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.219895893366, 
-      "lon": 3.209828521648, 
+      "lat": 51.219880701886, 
+      "lon": 3.209837774143, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -649,12 +638,17 @@
       "street": "Sint-Pieterskaai"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0301"
+      ], 
       "hnrlbls": [
         "72"
       ], 
       "housenumber": "72", 
-      "lat": 51.222999964994, 
-      "lon": 3.224856990358, 
+      "lat": 51.22303198511, 
+      "lon": 3.224905307829, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -665,11 +659,23 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.222781546003, 
-      "lon": 3.224915313625, 
+      "lat": 51.222783384907, 
+      "lon": 3.224910258092, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Sint-Pieterskaai"
+    }, 
+    {
+      "hnrlbls": [
+        "73A-74"
+      ], 
+      "housenumber": "73A", 
+      "lat": 51.22296101157, 
+      "lon": 3.225105032951, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Pieterskaai"
     }, 
     {
@@ -677,7 +683,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "74"
+        "73A-74"
       ], 
       "housenumber": "74", 
       "lat": 51.22296101157, 
@@ -704,8 +710,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.222819051146, 
-      "lon": 3.226080110524, 
+      "lat": 51.222881347119, 
+      "lon": 3.226061405936, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 

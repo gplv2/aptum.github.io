@@ -365,6 +365,10 @@
       "street": "Deken Darraslaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "27"
       ], 
@@ -859,15 +863,23 @@
       "street": "Deken Darraslaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 50.997733121589, 
-      "lon": 3.31771817962, 
+      "lat": 50.997764424381, 
+      "lon": 3.317679866995, 
       "municipality": "Tielt", 
       "pcode": "8700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Deken Darraslaan"
     }, 
     {
@@ -923,26 +935,14 @@
         "0001", 
         "0002", 
         "0101", 
-        "0201"
+        "0102"
       ], 
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 50.998082640474, 
-      "lon": 3.314268212734, 
-      "municipality": "Tielt", 
-      "pcode": "8700", 
-      "source": "manueleAanduidingVanLot", 
-      "street": "Deken Darraslaan"
-    }, 
-    {
-      "hnrlbls": [
-        "69"
-      ], 
-      "housenumber": "69", 
-      "lat": 50.998094882056, 
-      "lon": 3.314229756371, 
+      "lat": 50.998074104236, 
+      "lon": 3.314268689665, 
       "municipality": "Tielt", 
       "pcode": "8700", 
       "source": "afgeleidVanGebouw", 

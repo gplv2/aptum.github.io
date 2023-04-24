@@ -1,17 +1,17 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "1"
@@ -67,14 +67,14 @@
     }, 
     {
       "hnrlbls": [
-        "12-14"
+        "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.209810145939, 
-      "lon": 4.424686229497, 
+      "lat": 51.209821068983, 
+      "lon": 4.424587933857, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van den Nestlei"
     }, 
     {
@@ -95,33 +95,39 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "101", 
         "201", 
         "301", 
         "401"
       ], 
       "hnrlbls": [
-        "12-14"
+        "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.209810145939, 
-      "lon": 4.424686229497, 
+      "lat": 51.209843698723, 
+      "lon": 4.424632035749, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van den Nestlei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
-        "7", 
-        "8"
+        "6"
       ], 
       "hnrlbls": [
         "15"
@@ -135,12 +141,12 @@
       "street": "Van den Nestlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "16"
@@ -378,23 +384,23 @@
       "street": "Van den Nestlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
       ], 
       "hnrlbls": [
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.21010073652, 
-      "lon": 4.425257263912, 
+      "lat": 51.210092784145, 
+      "lon": 4.425159373983, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van den Nestlei"
     }, 
     {
@@ -436,23 +442,23 @@
       "street": "Van den Nestlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
       ], 
       "hnrlbls": [
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.210058791663, 
-      "lon": 4.425192960764, 
+      "lat": 51.210119176213, 
+      "lon": 4.425229525174, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van den Nestlei"
     }, 
     {
@@ -532,9 +538,12 @@
       "street": "Van den Nestlei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -549,34 +558,24 @@
       "street": "Van den Nestlei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
       "hnrlbls": [
-        "7-9"
+        "5A"
       ], 
-      "housenumber": "7", 
-      "lat": 51.210020276295, 
-      "lon": 4.423970987381, 
+      "housenumber": "5A", 
+      "lat": 51.209886181624, 
+      "lon": 4.423944210205, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van den Nestlei"
     }, 
     {
       "hnrlbls": [
-        "7A"
+        "7"
       ], 
-      "housenumber": "7A", 
-      "lat": 51.209955736853, 
-      "lon": 4.423976347782, 
+      "housenumber": "7", 
+      "lat": 51.209927318814, 
+      "lon": 4.42400722313, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -599,19 +598,26 @@
       "street": "Van den Nestlei"
     }, 
     {
-      "busnrs": [
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
-        "7-9"
+        "9"
       ], 
       "housenumber": "9", 
       "lat": 51.210020276295, 

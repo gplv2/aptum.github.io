@@ -60,8 +60,8 @@
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.151031155686, 
-      "lon": 3.131140751714, 
+      "lat": 51.151033477321, 
+      "lon": 3.131164989761, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -204,8 +204,8 @@
         "112"
       ], 
       "housenumber": "112", 
-      "lat": 51.151609440185, 
-      "lon": 3.130940182551, 
+      "lat": 51.151594913697, 
+      "lon": 3.130892253617, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -748,8 +748,8 @@
         "148"
       ], 
       "housenumber": "148", 
-      "lat": 51.154961218936, 
-      "lon": 3.129293784834, 
+      "lat": 51.154958936782, 
+      "lon": 3.129350453812, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -898,21 +898,35 @@
       "street": "Snellegemsestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "102", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.145121480988, 
-      "lon": 3.13548970043, 
+      "lat": 51.144988844308, 
+      "lon": 3.135684284932, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Snellegemsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "21A"
+      ], 
+      "housenumber": "21A", 
+      "lat": 51.145174096414, 
+      "lon": 3.135664246811, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Snellegemsestraat"
     }, 
     {
@@ -1038,8 +1052,8 @@
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.146251838853, 
-      "lon": 3.135082261875, 
+      "lat": 51.146260623995, 
+      "lon": 3.135122906127, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -1182,8 +1196,8 @@
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.147465249005, 
-      "lon": 3.133289214788, 
+      "lat": 51.147465251994, 
+      "lon": 3.133289500564, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -1194,8 +1208,8 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.147552834616, 
-      "lon": 3.133128249065, 
+      "lat": 51.147563964624, 
+      "lon": 3.133169546731, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -1263,13 +1277,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "2", 
-        "201", 
-        "202", 
-        "3", 
-        "4"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "5"
@@ -1415,28 +1424,51 @@
       "street": "Snellegemsestraat"
     }, 
     {
-      "hnrlbls": [
-        "5A-5B"
+      "busnrs": [
+        "0103"
       ], 
-      "housenumber": "5A", 
-      "lat": 51.143787438332, 
-      "lon": 3.136158170129, 
+      "hnrlbls": [
+        "5B"
+      ], 
+      "housenumber": "5B", 
+      "lat": 51.14373903414, 
+      "lon": 3.136180312658, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Snellegemsestraat"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "103"
-      ], 
       "hnrlbls": [
-        "5A-5B"
+        "5C"
       ], 
-      "housenumber": "5B", 
-      "lat": 51.143787438332, 
-      "lon": 3.136158170129, 
+      "housenumber": "5C", 
+      "lat": 51.143792908724, 
+      "lon": 3.136156882503, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Snellegemsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "5D"
+      ], 
+      "housenumber": "5D", 
+      "lat": 51.14383050972, 
+      "lon": 3.136141884875, 
+      "municipality": "Zedelgem", 
+      "pcode": "8210", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Snellegemsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "5E"
+      ], 
+      "housenumber": "5E", 
+      "lat": 51.143873122788, 
+      "lon": 3.136124754182, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1845,8 +1877,8 @@
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 51.149434455965, 
-      "lon": 3.131629141564, 
+      "lat": 51.14941780072, 
+      "lon": 3.131644018849, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 
@@ -2121,8 +2153,8 @@
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.150936639433, 
-      "lon": 3.130588655095, 
+      "lat": 51.150963029387, 
+      "lon": 3.130636268879, 
       "municipality": "Zedelgem", 
       "pcode": "8210", 
       "source": "afgeleidVanGebouw", 

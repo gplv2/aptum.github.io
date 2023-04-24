@@ -2,7 +2,7 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-1A"
+        "1"
       ], 
       "housenumber": "1", 
       "lat": 51.182009617024, 
@@ -58,11 +58,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.182332411977, 
-      "lon": 4.601804906555, 
+      "lat": 51.182319963737, 
+      "lon": 4.601827154572, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lostraat"
     }, 
     {
@@ -144,18 +144,19 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3"
       ], 
       "hnrlbls": [
-        "1-1A"
+        "1A-24"
       ], 
       "housenumber": "1A", 
-      "lat": 51.182009617024, 
-      "lon": 4.601858207222, 
+      "lat": 51.181948689693, 
+      "lon": 4.601805129804, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lostraat"
     }, 
     {
@@ -755,14 +756,14 @@
         "7"
       ], 
       "hnrlbls": [
-        "6"
+        "6-8"
       ], 
       "housenumber": "6", 
-      "lat": 51.182344575735, 
-      "lon": 4.602198688467, 
+      "lat": 51.182374264629, 
+      "lon": 4.602185250965, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lostraat"
     }, 
     {
@@ -779,7 +780,7 @@
     }, 
     {
       "hnrlbls": [
-        "8"
+        "6-8"
       ], 
       "housenumber": "8", 
       "lat": 51.182374264629, 
@@ -794,11 +795,11 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.182197195876, 
-      "lon": 4.601819102829, 
+      "lat": 51.182197896277, 
+      "lon": 4.601828545314, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lostraat"
     }
   ]

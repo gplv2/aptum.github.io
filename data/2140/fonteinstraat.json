@@ -101,9 +101,6 @@
       "street": "Fonteinstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "110"
       ], 
@@ -478,10 +475,14 @@
       "street": "Fonteinstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "30"
@@ -1116,8 +1117,8 @@
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.210558101311, 
-      "lon": 4.441611849446, 
+      "lat": 51.210551317595, 
+      "lon": 4.441679954875, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -1172,11 +1173,11 @@
       "street": "Fonteinstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "68"

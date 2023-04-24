@@ -539,18 +539,18 @@
     }, 
     {
       "apptnrs": [
-        "0.0"
-      ], 
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "001", 
+        "002", 
+        "003", 
+        "011", 
+        "012", 
+        "013", 
+        "021", 
+        "022", 
+        "023", 
+        "031", 
+        "032", 
+        "033"
       ], 
       "hnrlbls": [
         "29"
@@ -812,6 +812,10 @@
       "street": "Stationsstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "46"
       ], 
@@ -824,9 +828,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "48"
       ], 
@@ -864,10 +865,8 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
-      ], 
-      "busnrs": [
-        "1"
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "50"
@@ -887,9 +886,7 @@
         "012", 
         "021", 
         "022", 
-        "X002", 
-        "X031", 
-        "X032"
+        "031"
       ], 
       "hnrlbls": [
         "52"
@@ -1044,11 +1041,11 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.883349012277, 
-      "lon": 4.471738405854, 
+      "lat": 50.883389051326, 
+      "lon": 4.472002524199, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1116,6 +1113,10 @@
       "street": "Stationsstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "71"
       ], 
@@ -1404,8 +1405,7 @@
       "apptnrs": [
         "001", 
         "011", 
-        "021", 
-        "X031"
+        "021"
       ], 
       "hnrlbls": [
         "94"
@@ -1454,7 +1454,8 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "99"

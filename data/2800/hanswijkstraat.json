@@ -115,6 +115,18 @@
     }, 
     {
       "hnrlbls": [
+        "15-17"
+      ], 
+      "housenumber": "17", 
+      "lat": 51.022639687715, 
+      "lon": 4.483237991433, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hanswijkstraat"
+    }, 
+    {
+      "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
@@ -365,21 +377,34 @@
       "street": "Hanswijkstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.02246008121, 
-      "lon": 4.483976264177, 
+      "lat": 51.022409328322, 
+      "lon": 4.483940506983, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Hanswijkstraat"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401", 
+        "0501"
+      ], 
+      "hnrlbls": [
+        "35A"
+      ], 
+      "housenumber": "35A", 
+      "lat": 51.022405517576, 
+      "lon": 4.483976414172, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hanswijkstraat"
     }, 
     {
@@ -739,9 +764,6 @@
       "street": "Hanswijkstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "60"
       ], 
@@ -903,8 +925,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "76"

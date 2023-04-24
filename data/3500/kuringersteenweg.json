@@ -40,8 +40,14 @@
       "street": "Kuringersteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
       ], 
       "hnrlbls": [
         "100"
@@ -170,9 +176,6 @@
       "street": "Kuringersteenweg"
     }, 
     {
-      "apptnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "110"
       ], 
@@ -205,12 +208,10 @@
         "3", 
         "4", 
         "5", 
-        "6", 
-        "8"
+        "6"
       ], 
       "busnrs": [
-        "1", 
-        "7"
+        "1"
       ], 
       "hnrlbls": [
         "112"
@@ -225,11 +226,23 @@
     }, 
     {
       "hnrlbls": [
+        "112A"
+      ], 
+      "housenumber": "112A", 
+      "lat": 50.934152924178, 
+      "lon": 5.322012520197, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Kuringersteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "112B"
       ], 
       "housenumber": "112B", 
-      "lat": 50.934419369074, 
-      "lon": 5.322125636579, 
+      "lat": 50.934255489004, 
+      "lon": 5.322024991337, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -240,8 +253,8 @@
         "112C"
       ], 
       "housenumber": "112C", 
-      "lat": 50.934388391377, 
-      "lon": 5.322220612383, 
+      "lat": 50.934219335059, 
+      "lon": 5.321982428858, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -648,8 +661,8 @@
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 50.934718103478, 
-      "lon": 5.322568911639, 
+      "lat": 50.9347260455, 
+      "lon": 5.322576186792, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -968,8 +981,8 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 50.932976484956, 
-      "lon": 5.327269238536, 
+      "lat": 50.932998274149, 
+      "lon": 5.327287182762, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -988,6 +1001,9 @@
       "street": "Kuringersteenweg"
     }, 
     {
+      "busnrs": [
+        "2.1"
+      ], 
       "hnrlbls": [
         "170A"
       ], 
@@ -1064,8 +1080,8 @@
         "174"
       ], 
       "housenumber": "174", 
-      "lat": 50.934858443947, 
-      "lon": 5.318019921912, 
+      "lat": 50.935000817706, 
+      "lon": 5.318156825113, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -2533,8 +2549,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.933110719779, 
-      "lon": 5.325967255091, 
+      "lat": 50.933134179883, 
+      "lon": 5.325989785411, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -2821,15 +2837,20 @@
       "street": "Kuringersteenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0201", 
+        "9901"
+      ], 
       "hnrlbls": [
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 50.933518372297, 
-      "lon": 5.325829468889, 
+      "lat": 50.933490879018, 
+      "lon": 5.325849536481, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kuringersteenweg"
     }, 
     {
@@ -3348,11 +3369,11 @@
         "93"
       ], 
       "housenumber": "93", 
-      "lat": 50.934048668785, 
-      "lon": 5.324353578179, 
+      "lat": 50.934030805907, 
+      "lon": 5.32435022643, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kuringersteenweg"
     }, 
     {
@@ -3372,11 +3393,11 @@
         "95"
       ], 
       "housenumber": "95", 
-      "lat": 50.934119583124, 
-      "lon": 5.324278340236, 
+      "lat": 50.934119667221, 
+      "lon": 5.324279053299, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kuringersteenweg"
     }, 
     {
@@ -3384,11 +3405,11 @@
         "95B"
       ], 
       "housenumber": "95B", 
-      "lat": 50.934155991257, 
-      "lon": 5.324311662055, 
+      "lat": 50.934126064946, 
+      "lon": 5.32425514011, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kuringersteenweg"
     }, 
     {
@@ -3434,11 +3455,57 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 50.934228266633, 
-      "lon": 5.32278657806, 
+      "lat": 50.934293167971, 
+      "lon": 5.322809523823, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kuringersteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "98A"
+      ], 
+      "housenumber": "98A", 
+      "lat": 50.934260139229, 
+      "lon": 5.322780682221, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kuringersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "98B"
+      ], 
+      "housenumber": "98B", 
+      "lat": 50.934213414646, 
+      "lon": 5.322744590743, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kuringersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "98C"
+      ], 
+      "housenumber": "98C", 
+      "lat": 50.93422233194, 
+      "lon": 5.322687152861, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kuringersteenweg"
     }, 
     {

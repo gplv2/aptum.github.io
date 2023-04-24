@@ -735,10 +735,14 @@
       "street": "Vredestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "31"
@@ -765,19 +769,19 @@
     }, 
     {
       "hnrlbls": [
-        "32A-62"
+        "32A"
       ], 
       "housenumber": "32A", 
-      "lat": 51.195017508457, 
-      "lon": 4.421952691484, 
+      "lat": 51.195006798403, 
+      "lon": 4.421982863378, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vredestraat"
     }, 
     {
       "hnrlbls": [
-        "32A-62"
+        "32B"
       ], 
       "housenumber": "32B", 
       "lat": 51.195017508457, 
@@ -788,9 +792,14 @@
       "street": "Vredestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4"
       ], 
@@ -909,11 +918,11 @@
       "street": "Vredestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "40"
@@ -927,13 +936,6 @@
       "street": "Vredestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "41"
       ], 
@@ -946,12 +948,6 @@
       "street": "Vredestraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -1040,11 +1036,6 @@
       "street": "Vredestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "49"
       ], 
@@ -1099,6 +1090,18 @@
       "housenumber": "52", 
       "lat": 51.195343501402, 
       "lon": 4.422776775466, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Vredestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "53"
+      ], 
+      "housenumber": "53", 
+      "lat": 51.195320298993, 
+      "lon": 4.423382011246, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 

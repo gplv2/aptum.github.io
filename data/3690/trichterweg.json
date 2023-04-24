@@ -173,6 +173,7 @@
     }, 
     {
       "busnrs": [
+        "01", 
         "11"
       ], 
       "hnrlbls": [
@@ -184,30 +185,6 @@
       "municipality": "Zutendaal", 
       "pcode": "3690", 
       "source": "afgeleidVanGebouw", 
-      "street": "Trichterweg"
-    }, 
-    {
-      "hnrlbls": [
-        "113B"
-      ], 
-      "housenumber": "113B", 
-      "lat": 50.922825192013, 
-      "lon": 5.606342936648, 
-      "municipality": "Zutendaal", 
-      "pcode": "3690", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Trichterweg"
-    }, 
-    {
-      "hnrlbls": [
-        "113C"
-      ], 
-      "housenumber": "113C", 
-      "lat": 50.922904026862, 
-      "lon": 5.606267351866, 
-      "municipality": "Zutendaal", 
-      "pcode": "3690", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Trichterweg"
     }, 
     {
@@ -962,27 +939,26 @@
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 50.927561157974, 
-      "lon": 5.600348278421, 
+      "lat": 50.927328935695, 
+      "lon": 5.599867895274, 
       "municipality": "Zutendaal", 
       "pcode": "3690", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Trichterweg"
     }, 
     {
       "busnrs": [
-        "1", 
         "4"
       ], 
       "hnrlbls": [
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 50.92732073863, 
-      "lon": 5.59996370346, 
+      "lat": 50.927259529916, 
+      "lon": 5.599962096481, 
       "municipality": "Zutendaal", 
       "pcode": "3690", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Trichterweg"
     }, 
     {
@@ -1131,6 +1107,18 @@
     }, 
     {
       "hnrlbls": [
+        "74b"
+      ], 
+      "housenumber": "74b", 
+      "lat": 50.925761869485, 
+      "lon": 5.601214712091, 
+      "municipality": "Zutendaal", 
+      "pcode": "3690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Trichterweg"
+    }, 
+    {
+      "hnrlbls": [
         "75"
       ], 
       "housenumber": "75", 
@@ -1154,7 +1142,7 @@
       "street": "Trichterweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "2", 
         "3", 
@@ -1164,20 +1152,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 50.925607604712, 
-      "lon": 5.60152176252, 
-      "municipality": "Zutendaal", 
-      "pcode": "3690", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Trichterweg"
-    }, 
-    {
-      "hnrlbls": [
-        "76A"
-      ], 
-      "housenumber": "76A", 
-      "lat": 50.925152294381, 
-      "lon": 5.600513757487, 
+      "lat": 50.925603256097, 
+      "lon": 5.60152492, 
       "municipality": "Zutendaal", 
       "pcode": "3690", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1188,11 +1164,11 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.925966917793, 
-      "lon": 5.602013444644, 
+      "lat": 50.92596710576, 
+      "lon": 5.601986990564, 
       "municipality": "Zutendaal", 
       "pcode": "3690", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Trichterweg"
     }, 
     {
@@ -1205,18 +1181,6 @@
       "municipality": "Zutendaal", 
       "pcode": "3690", 
       "source": "afgeleidVanPerceelGrb", 
-      "street": "Trichterweg"
-    }, 
-    {
-      "hnrlbls": [
-        "77B-79"
-      ], 
-      "housenumber": "77B", 
-      "lat": 50.925959660295, 
-      "lon": 5.602182250115, 
-      "municipality": "Zutendaal", 
-      "pcode": "3690", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Trichterweg"
     }, 
     {
@@ -1236,7 +1200,7 @@
     }, 
     {
       "hnrlbls": [
-        "77B-79"
+        "79"
       ], 
       "housenumber": "79", 
       "lat": 50.925959660295, 
@@ -1452,18 +1416,6 @@
       "housenumber": "95", 
       "lat": 50.923974540561, 
       "lon": 5.605234152725, 
-      "municipality": "Zutendaal", 
-      "pcode": "3690", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Trichterweg"
-    }, 
-    {
-      "hnrlbls": [
-        "96"
-      ], 
-      "housenumber": "96", 
-      "lat": 50.924140685428, 
-      "lon": 5.604175234021, 
       "municipality": "Zutendaal", 
       "pcode": "3690", 
       "source": "afgeleidVanGebouw", 

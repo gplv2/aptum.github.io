@@ -474,13 +474,13 @@
       "street": "Kloosterstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "143"
@@ -618,15 +618,31 @@
       "street": "Kloosterstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.280213534756, 
-      "lon": 4.419170368657, 
+      "lat": 51.280193710751, 
+      "lon": 4.418868955291, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kloosterstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "17A"
+      ], 
+      "housenumber": "17A", 
+      "lat": 51.280206320007, 
+      "lon": 4.418808776701, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -665,11 +681,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.279704403568, 
-      "lon": 4.418637829869, 
+      "lat": 51.279720229388, 
+      "lon": 4.41883232364, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -702,13 +718,14 @@
       "street": "Kloosterstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "22"
@@ -798,6 +815,18 @@
       "street": "Kloosterstraat"
     }, 
     {
+      "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.279761765065, 
+      "lon": 4.418808292218, 
+      "municipality": "Antwerpen", 
+      "pcode": "2180", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kloosterstraat"
+    }, 
+    {
       "apptnrs": [
         "001", 
         "101", 
@@ -853,14 +882,14 @@
         "301"
       ], 
       "hnrlbls": [
-        "33-35"
+        "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.280667470891, 
-      "lon": 4.418674275105, 
+      "lat": 51.280633972148, 
+      "lon": 4.418610749515, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -886,14 +915,14 @@
     }, 
     {
       "hnrlbls": [
-        "33-35"
+        "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.280667470891, 
-      "lon": 4.418674275105, 
+      "lat": 51.28064060319, 
+      "lon": 4.418658051142, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -1290,7 +1319,7 @@
         "0202"
       ], 
       "hnrlbls": [
-        "69-71"
+        "69"
       ], 
       "housenumber": "69", 
       "lat": 51.281631036604, 
@@ -1325,18 +1354,6 @@
       "street": "Kloosterstraat"
     }, 
     {
-      "hnrlbls": [
-        "69-71"
-      ], 
-      "housenumber": "71", 
-      "lat": 51.281631036604, 
-      "lon": 4.418172271031, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kloosterstraat"
-    }, 
-    {
       "busnrs": [
         "1"
       ], 
@@ -1361,7 +1378,7 @@
         "0202"
       ], 
       "hnrlbls": [
-        "73-75"
+        "73"
       ], 
       "housenumber": "73", 
       "lat": 51.281699611905, 
@@ -1378,18 +1395,6 @@
       "housenumber": "74", 
       "lat": 51.281864854337, 
       "lon": 4.417446175797, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kloosterstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "73-75"
-      ], 
-      "housenumber": "75", 
-      "lat": 51.281699611905, 
-      "lon": 4.4179699774, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 

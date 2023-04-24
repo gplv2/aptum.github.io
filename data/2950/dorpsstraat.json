@@ -116,11 +116,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
       ], 
       "hnrlbls": [
         "112"
@@ -288,8 +288,8 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.315683648323, 
-      "lon": 4.429085677473, 
+      "lat": 51.315605879708, 
+      "lon": 4.4291284593, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -377,7 +377,7 @@
       "lon": 4.429002993462, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -570,6 +570,10 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "4"
       ], 
@@ -795,21 +799,21 @@
       "street": "Dorpsstraat"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006"
       ], 
       "hnrlbls": [
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.316704835464, 
-      "lon": 4.428450485387, 
+      "lat": 51.316635393644, 
+      "lon": 4.428203556822, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -1024,7 +1028,7 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0002"
       ], 
       "hnrlbls": [
         "7"

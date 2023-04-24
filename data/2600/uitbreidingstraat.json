@@ -60,14 +60,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "18-32"
+        "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.193352128861, 
-      "lon": 4.413606330268, 
+      "lat": 51.193217473974, 
+      "lon": 4.41362551028, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Uitbreidingstraat"
     }, 
     {
@@ -132,7 +132,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "20", 
       "lat": 51.193352128861, 
@@ -144,7 +144,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "22", 
       "lat": 51.193352128861, 
@@ -156,7 +156,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "24", 
       "lat": 51.193352128861, 
@@ -171,8 +171,8 @@
         "240"
       ], 
       "housenumber": "240", 
-      "lat": 51.193708403118, 
-      "lon": 4.421409022012, 
+      "lat": 51.193707145764, 
+      "lon": 4.421406731784, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "manueleAanduidingVanGebouw", 
@@ -238,14 +238,14 @@
         "0401"
       ], 
       "hnrlbls": [
-        "86-256"
+        "252"
       ], 
       "housenumber": "252", 
-      "lat": 51.194408689462, 
-      "lon": 4.422604160282, 
+      "lat": 51.194359099888, 
+      "lon": 4.422740573352, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Uitbreidingstraat"
     }, 
     {
@@ -274,7 +274,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "26", 
       "lat": 51.193352128861, 
@@ -358,7 +358,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "28", 
       "lat": 51.193352128861, 
@@ -481,9 +481,12 @@
       "street": "Uitbreidingstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "202", 
+        "301"
       ], 
       "hnrlbls": [
         "298"
@@ -498,7 +501,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "30", 
       "lat": 51.193352128861, 
@@ -623,7 +626,7 @@
     }, 
     {
       "hnrlbls": [
-        "18-32"
+        "19-32"
       ], 
       "housenumber": "32", 
       "lat": 51.193352128861, 
@@ -811,11 +814,11 @@
       "street": "Uitbreidingstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "352"
@@ -865,9 +868,6 @@
       "street": "Uitbreidingstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "360"
       ], 
@@ -1736,12 +1736,12 @@
       "street": "Uitbreidingstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "101", 
-        "102", 
+        "201", 
         "202", 
         "301", 
-        "302"
+        "401"
       ], 
       "hnrlbls": [
         "514-516"
@@ -1797,12 +1797,16 @@
       "street": "Uitbreidingstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "522"
@@ -2100,12 +2104,11 @@
       "street": "Uitbreidingstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "566"

@@ -1,15 +1,19 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.175947323728, 
-      "lon": 4.357211441673, 
+      "lat": 51.175921071127, 
+      "lon": 4.357145670137, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Aartselaarstraat"
     }, 
     {
@@ -397,15 +401,15 @@
       "street": "Aartselaarstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "156-158"
+        "156"
       ], 
       "housenumber": "156", 
       "lat": 51.1767356708, 
@@ -422,22 +426,6 @@
       "housenumber": "157", 
       "lat": 51.176941309875, 
       "lon": 4.363074271199, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Aartselaarstraat"
-    }, 
-    {
-      "busnrs": [
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "156-158"
-      ], 
-      "housenumber": "158", 
-      "lat": 51.1767356708, 
-      "lon": 4.36353889158, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -1131,14 +1119,14 @@
     }, 
     {
       "hnrlbls": [
-        "212-214"
+        "212"
       ], 
       "housenumber": "212", 
-      "lat": 51.177003315242, 
-      "lon": 4.365359661463, 
+      "lat": 51.177286727038, 
+      "lon": 4.36550350211, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvWegverbinding", 
       "street": "Aartselaarstraat"
     }, 
     {
@@ -1916,9 +1904,10 @@
       "street": "Aartselaarstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "275"
@@ -1929,18 +1918,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
-      "street": "Aartselaarstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "275C"
-      ], 
-      "housenumber": "275C", 
-      "lat": 51.177834336316, 
-      "lon": 4.368024431892, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Aartselaarstraat"
     }, 
     {
@@ -2236,8 +2213,8 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.175987872449, 
-      "lon": 4.357325256323, 
+      "lat": 51.17604647627, 
+      "lon": 4.357309084382, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -2615,9 +2592,9 @@
       "street": "Aartselaarstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "82"
@@ -2751,6 +2728,11 @@
       "street": "Aartselaarstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 

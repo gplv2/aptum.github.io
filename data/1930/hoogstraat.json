@@ -579,20 +579,8 @@
         "153"
       ], 
       "housenumber": "153", 
-      "lat": 50.882190898323, 
-      "lon": 4.467591196638, 
-      "municipality": "Zaventem", 
-      "pcode": "1930", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "155"
-      ], 
-      "housenumber": "155", 
-      "lat": 50.882199753243, 
-      "lon": 4.467537785504, 
+      "lat": 50.882196127243, 
+      "lon": 4.467573445121, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -783,7 +771,8 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
+        "X001", 
+        "X011"
       ], 
       "hnrlbls": [
         "173"
@@ -825,8 +814,8 @@
         "180"
       ], 
       "housenumber": "180", 
-      "lat": 50.882697172, 
-      "lon": 4.464371663102, 
+      "lat": 50.882657784612, 
+      "lon": 4.4643883504, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -937,18 +926,6 @@
       "housenumber": "195", 
       "lat": 50.881968142364, 
       "lon": 4.46213877085, 
-      "municipality": "Zaventem", 
-      "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "198"
-      ], 
-      "housenumber": "198", 
-      "lat": 50.882695010809, 
-      "lon": 4.464376205944, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "afgeleidVanGebouw", 
@@ -1074,8 +1051,8 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 50.882778099305, 
-      "lon": 4.47862727247, 
+      "lat": 50.882719425284, 
+      "lon": 4.478694064586, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1709,16 +1686,12 @@
       "street": "Hoogstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 50.882449107474, 
-      "lon": 4.47282179128, 
+      "lat": 50.882451445608, 
+      "lon": 4.472820801783, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1729,11 +1702,11 @@
         "54A"
       ], 
       "housenumber": "54A", 
-      "lat": 50.882413403018, 
-      "lon": 4.472840184838, 
+      "lat": 50.882357465912, 
+      "lon": 4.472865780395, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1868,6 +1841,14 @@
       "street": "Hoogstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "011", 
+        "012", 
+        "013"
+      ], 
       "hnrlbls": [
         "5C"
       ], 
@@ -1973,9 +1954,9 @@
       "street": "Hoogstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "61"
@@ -1990,9 +1971,16 @@
     }, 
     {
       "apptnrs": [
-        "022", 
+        "001", 
+        "003", 
+        "004", 
+        "011", 
         "031", 
-        "X021"
+        "X002", 
+        "X012", 
+        "X013", 
+        "X021", 
+        "X022"
       ], 
       "hnrlbls": [
         "62"
@@ -2020,7 +2008,8 @@
     {
       "apptnrs": [
         "001", 
-        "021"
+        "X011", 
+        "X021"
       ], 
       "hnrlbls": [
         "63"
@@ -2101,17 +2090,19 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
+        "001", 
+        "011", 
+        "012"
       ], 
       "hnrlbls": [
         "7"
       ], 
       "housenumber": "7", 
-      "lat": 50.882368169422, 
-      "lon": 4.475248132819, 
+      "lat": 50.882558570338, 
+      "lon": 4.475144406607, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -2325,30 +2316,6 @@
     }, 
     {
       "hnrlbls": [
-        "7A"
-      ], 
-      "housenumber": "7A", 
-      "lat": 50.882365832175, 
-      "lon": 4.475248127485, 
-      "municipality": "Zaventem", 
-      "pcode": "1930", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "7B"
-      ], 
-      "housenumber": "7B", 
-      "lat": 50.88236934142, 
-      "lon": 4.475244440859, 
-      "municipality": "Zaventem", 
-      "pcode": "1930", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Hoogstraat"
-    }, 
-    {
-      "hnrlbls": [
         "80"
       ], 
       "housenumber": "80", 
@@ -2416,11 +2383,11 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 50.881868961072, 
-      "lon": 4.470236696805, 
+      "lat": 50.88194243434, 
+      "lon": 4.470305917231, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -2515,8 +2482,9 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "011"
+        "011", 
+        "X001", 
+        "X021"
       ], 
       "hnrlbls": [
         "92"

@@ -90,6 +90,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -100,18 +101,6 @@
       "housenumber": "103", 
       "lat": 51.20243455891, 
       "lon": 4.401387480885, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Ballaarstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "103A"
-      ], 
-      "housenumber": "103A", 
-      "lat": 51.202456573267, 
-      "lon": 4.401413536486, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -485,14 +474,14 @@
         "301"
       ], 
       "hnrlbls": [
-        "2-70"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.204633092652, 
-      "lon": 4.404275319979, 
+      "lat": 51.204558114172, 
+      "lon": 4.404323766788, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ballaarstraat"
     }, 
     {
@@ -665,8 +654,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.204282875233, 
-      "lon": 4.403175321166, 
+      "lat": 51.204269115516, 
+      "lon": 4.403200207036, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
@@ -1062,12 +1051,6 @@
       "street": "Ballaarstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "60"
       ], 
@@ -1483,7 +1466,8 @@
         "202", 
         "301", 
         "302", 
-        "401"
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "88-98"

@@ -1,15 +1,58 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
-        "10-12"
+        "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.14402446192, 
-      "lon": 2.728389951449, 
+      "lat": 51.143992346927, 
+      "lon": 2.728660505832, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Louisweg"
+    }, 
+    {
+      "hnrlbls": [
+        "10A"
+      ], 
+      "housenumber": "10A", 
+      "lat": 51.143905483147, 
+      "lon": 2.728510761251, 
+      "municipality": "Nieuwpoort", 
+      "pcode": "8620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Louisweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
+      ], 
+      "hnrlbls": [
+        "10B"
+      ], 
+      "housenumber": "10B", 
+      "lat": 51.143872374487, 
+      "lon": 2.728308531972, 
+      "municipality": "Nieuwpoort", 
+      "pcode": "8620", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -25,15 +68,40 @@
       "street": "Louisweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204"
+      ], 
       "hnrlbls": [
-        "10-12"
+        "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.14402446192, 
-      "lon": 2.728389951449, 
+      "lat": 51.144002325551, 
+      "lon": 2.728175044278, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Louisweg"
+    }, 
+    {
+      "hnrlbls": [
+        "12A"
+      ], 
+      "housenumber": "12A", 
+      "lat": 51.144091747297, 
+      "lon": 2.728308261528, 
+      "municipality": "Nieuwpoort", 
+      "pcode": "8620", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -339,11 +407,11 @@
         "52B"
       ], 
       "housenumber": "52B", 
-      "lat": 51.138394240591, 
-      "lon": 2.714647527644, 
+      "lat": 51.138385470301, 
+      "lon": 2.714663272991, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -375,11 +443,11 @@
         "54A"
       ], 
       "housenumber": "54A", 
-      "lat": 51.138296943665, 
-      "lon": 2.714409016763, 
+      "lat": 51.138291955296, 
+      "lon": 2.714412337518, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -387,11 +455,11 @@
         "54B"
       ], 
       "housenumber": "54B", 
-      "lat": 51.138236381446, 
-      "lon": 2.714244808041, 
+      "lat": 51.138204292067, 
+      "lon": 2.714251803839, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -411,11 +479,11 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.138173576849, 
-      "lon": 2.714093827308, 
+      "lat": 51.138143537026, 
+      "lon": 2.714118757871, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -447,11 +515,11 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.138027865482, 
-      "lon": 2.713794579852, 
+      "lat": 51.138011240846, 
+      "lon": 2.713750293598, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -516,6 +584,18 @@
     }, 
     {
       "hnrlbls": [
+        "64"
+      ], 
+      "housenumber": "64", 
+      "lat": 51.137679465082, 
+      "lon": 2.712986454676, 
+      "municipality": "Nieuwpoort", 
+      "pcode": "8620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Louisweg"
+    }, 
+    {
+      "hnrlbls": [
         "65"
       ], 
       "housenumber": "65", 
@@ -543,11 +623,11 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 51.137577469785, 
-      "lon": 2.712746545259, 
+      "lat": 51.137559549307, 
+      "lon": 2.712757327212, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -555,11 +635,11 @@
         "68A"
       ], 
       "housenumber": "68A", 
-      "lat": 51.137490178947, 
-      "lon": 2.712529410427, 
+      "lat": 51.137485074449, 
+      "lon": 2.712607764635, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -567,11 +647,11 @@
         "68B"
       ], 
       "housenumber": "68B", 
-      "lat": 51.137433898812, 
-      "lon": 2.712388635665, 
+      "lat": 51.137424686472, 
+      "lon": 2.712424118727, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -591,11 +671,11 @@
         "72"
       ], 
       "housenumber": "72", 
-      "lat": 51.137209402779, 
-      "lon": 2.711882968398, 
+      "lat": 51.137199558398, 
+      "lon": 2.711860594486, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -603,11 +683,11 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.137156227022, 
-      "lon": 2.711739226907, 
+      "lat": 51.137138655485, 
+      "lon": 2.711774863417, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {
@@ -615,11 +695,11 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.13709325842, 
-      "lon": 2.711570394787, 
+      "lat": 51.137081909806, 
+      "lon": 2.711645825849, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Louisweg"
     }, 
     {

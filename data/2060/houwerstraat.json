@@ -195,10 +195,10 @@
       "street": "Houwerstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "22"
@@ -212,6 +212,13 @@
       "street": "Houwerstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -289,11 +296,23 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.225582362083, 
-      "lon": 4.416598816382, 
+      "lat": 51.22560584398, 
+      "lon": 4.416544588012, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Houwerstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "28A"
+      ], 
+      "housenumber": "28A", 
+      "lat": 51.225620914834, 
+      "lon": 4.416616749935, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Houwerstraat"
     }, 
     {

@@ -1,6 +1,13 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -13,8 +20,12 @@
       "street": "Steenbergstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -22,11 +33,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.215009159564, 
-      "lon": 4.397444783781, 
+      "lat": 51.21495999259, 
+      "lon": 4.39744632706, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Steenbergstraat"
     }, 
     {
@@ -364,7 +375,10 @@
     {
       "apptnrs": [
         "001", 
+        "002", 
+        "003", 
         "101", 
+        "102", 
         "201", 
         "202", 
         "301", 
@@ -401,11 +415,16 @@
       "street": "Steenbergstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "5"
@@ -461,11 +480,11 @@
       "street": "Steenbergstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "8"
@@ -479,8 +498,12 @@
       "street": "Steenbergstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -488,6 +511,18 @@
         "9"
       ], 
       "housenumber": "9", 
+      "lat": 51.214983919658, 
+      "lon": 4.397374212354, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Steenbergstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "9A"
+      ], 
+      "housenumber": "9A", 
       "lat": 51.215035310025, 
       "lon": 4.397468127974, 
       "municipality": "Antwerpen", 

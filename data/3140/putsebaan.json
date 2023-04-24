@@ -98,8 +98,20 @@
         "105"
       ], 
       "housenumber": "105", 
-      "lat": 51.007573646046, 
-      "lon": 4.638520283553, 
+      "lat": 51.007544798902, 
+      "lon": 4.638399434903, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Putsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "105A"
+      ], 
+      "housenumber": "105A", 
+      "lat": 51.007573218205, 
+      "lon": 4.638510877277, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "manueleAanduidingVanPerceel", 
@@ -600,7 +612,7 @@
       "lon": 4.63724948449, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Putsebaan"
     }, 
     {
@@ -608,8 +620,8 @@
         "132B"
       ], 
       "housenumber": "132B", 
-      "lat": 51.007535904865, 
-      "lon": 4.637338464185, 
+      "lat": 51.007573790492, 
+      "lon": 4.637398951805, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "manueleAanduidingVanPerceel", 
@@ -1409,7 +1421,7 @@
       "lon": 4.649628518656, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Putsebaan"
     }, 
     {
@@ -1457,7 +1469,7 @@
       "lon": 4.649693887287, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Putsebaan"
     }, 
     {
@@ -1600,10 +1612,13 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0.1", 
+        "0.2", 
+        "1.1", 
+        "1.2"
       ], 
       "hnrlbls": [
-        "20-20A"
+        "20"
       ], 
       "housenumber": "20", 
       "lat": 51.005342689975, 
@@ -1766,7 +1781,7 @@
       "lon": 4.647452044379, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Putsebaan"
     }, 
     {
@@ -1776,21 +1791,6 @@
       "housenumber": "209", 
       "lat": 51.014447622051, 
       "lon": 4.6497531483, 
-      "municipality": "Keerbergen", 
-      "pcode": "3140", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Putsebaan"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "20-20A"
-      ], 
-      "housenumber": "20A", 
-      "lat": 51.005342689975, 
-      "lon": 4.628653684194, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
@@ -1954,10 +1954,13 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0.1", 
+        "0.2", 
+        "1.1", 
+        "1.2"
       ], 
       "hnrlbls": [
-        "22-22A"
+        "22"
       ], 
       "housenumber": "22", 
       "lat": 51.005459639601, 
@@ -2034,21 +2037,6 @@
       "housenumber": "229", 
       "lat": 51.016607793442, 
       "lon": 4.64949138233, 
-      "municipality": "Keerbergen", 
-      "pcode": "3140", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Putsebaan"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "22-22A"
-      ], 
-      "housenumber": "22A", 
-      "lat": 51.005459639601, 
-      "lon": 4.628775011413, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
@@ -2191,8 +2179,8 @@
         "238D"
       ], 
       "housenumber": "238D", 
-      "lat": 51.013274798207, 
-      "lon": 4.649081763029, 
+      "lat": 51.013265305935, 
+      "lon": 4.649066601153, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2227,8 +2215,8 @@
         "238G"
       ], 
       "housenumber": "238G", 
-      "lat": 51.013811237493, 
-      "lon": 4.64909495661, 
+      "lat": 51.013815877746, 
+      "lon": 4.649109234549, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
@@ -3043,8 +3031,8 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.005858620746, 
-      "lon": 4.630171935567, 
+      "lat": 51.005795505645, 
+      "lon": 4.630136675706, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
@@ -3536,8 +3524,8 @@
         "81"
       ], 
       "housenumber": "81", 
-      "lat": 51.007004751146, 
-      "lon": 4.635241807515, 
+      "lat": 51.006980214684, 
+      "lon": 4.635240100292, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 

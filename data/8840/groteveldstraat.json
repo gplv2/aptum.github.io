@@ -17,11 +17,11 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 50.964446783533, 
-      "lon": 3.02186860004, 
+      "lat": 50.964431065861, 
+      "lon": 3.02208987231, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Grote Veldstraat"
     }, 
     {
@@ -53,11 +53,11 @@
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 50.963378628732, 
-      "lon": 3.022420771356, 
+      "lat": 50.963512022872, 
+      "lon": 3.022850460877, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Grote Veldstraat"
     }, 
     {
@@ -77,11 +77,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.962986236908, 
-      "lon": 3.02249595693, 
+      "lat": 50.963074974599, 
+      "lon": 3.022810181567, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Grote Veldstraat"
     }, 
     {
@@ -149,11 +149,11 @@
         "112"
       ], 
       "housenumber": "112", 
-      "lat": 50.96259384336, 
-      "lon": 3.022570998925, 
+      "lat": 50.962637834747, 
+      "lon": 3.022769763267, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Grote Veldstraat"
     }, 
     {
@@ -173,8 +173,8 @@
         "114"
       ], 
       "housenumber": "114", 
-      "lat": 50.963294598038, 
-      "lon": 3.024160663986, 
+      "lat": 50.963313284693, 
+      "lon": 3.024938321676, 
       "municipality": "Staden", 
       "pcode": "8840", 
       "source": "afgeleidVanGebouw", 
@@ -317,8 +317,8 @@
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 50.957852751733, 
-      "lon": 3.025831979823, 
+      "lat": 50.957847022503, 
+      "lon": 3.025881398014, 
       "municipality": "Staden", 
       "pcode": "8840", 
       "source": "afgeleidVanGebouw", 
@@ -662,26 +662,26 @@
     }, 
     {
       "hnrlbls": [
-        "143-143A"
+        "143"
       ], 
       "housenumber": "143", 
-      "lat": 50.955275654728, 
-      "lon": 3.026327656273, 
+      "lat": 50.955305353843, 
+      "lon": 3.026369652475, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Grote Veldstraat"
     }, 
     {
       "hnrlbls": [
-        "143-143A"
+        "143A"
       ], 
       "housenumber": "143A", 
-      "lat": 50.955275654728, 
-      "lon": 3.026327656273, 
+      "lat": 50.955254515067, 
+      "lon": 3.026381782956, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Grote Veldstraat"
     }, 
     {
@@ -734,6 +734,18 @@
     }, 
     {
       "hnrlbls": [
+        "145A"
+      ], 
+      "housenumber": "145A", 
+      "lat": 50.955031999224, 
+      "lon": 3.026437258319, 
+      "municipality": "Staden", 
+      "pcode": "8840", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Grote Veldstraat"
+    }, 
+    {
+      "hnrlbls": [
         "146"
       ], 
       "housenumber": "146", 
@@ -749,8 +761,8 @@
         "147"
       ], 
       "housenumber": "147", 
-      "lat": 50.953357171706, 
-      "lon": 3.024764858013, 
+      "lat": 50.953362259263, 
+      "lon": 3.024785209181, 
       "municipality": "Staden", 
       "pcode": "8840", 
       "source": "afgeleidVanGebouw", 
@@ -1205,15 +1217,21 @@
       "street": "Grote Veldstraat"
     }, 
     {
+      "busnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 50.971893450507, 
-      "lon": 3.016231023124, 
+      "lat": 50.971862453412, 
+      "lon": 3.016373601098, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Grote Veldstraat"
     }, 
     {
@@ -1970,8 +1988,8 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 50.966014671278, 
-      "lon": 3.021209502274, 
+      "lat": 50.966000015597, 
+      "lon": 3.021240819351, 
       "municipality": "Staden", 
       "pcode": "8840", 
       "source": "afgeleidVanGebouw", 
@@ -1994,11 +2012,11 @@
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 50.964126668111, 
-      "lon": 3.016965942173, 
+      "lat": 50.964006096149, 
+      "lon": 3.017035762217, 
       "municipality": "Staden", 
       "pcode": "8840", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Grote Veldstraat"
     }, 
     {

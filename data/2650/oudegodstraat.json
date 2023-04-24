@@ -353,9 +353,10 @@
       "street": "Oude-Godstraat"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "168"
@@ -616,11 +617,11 @@
         "204"
       ], 
       "housenumber": "204", 
-      "lat": 51.165680913025, 
-      "lon": 4.44376579945, 
+      "lat": 51.165676687571, 
+      "lon": 4.44376707927, 
       "municipality": "Edegem", 
       "pcode": "2650", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oude-Godstraat"
     }, 
     {
@@ -758,8 +759,8 @@
         "228"
       ], 
       "housenumber": "228", 
-      "lat": 51.166328425089, 
-      "lon": 4.444084947868, 
+      "lat": 51.1663277842, 
+      "lon": 4.44410310345, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
@@ -1121,6 +1122,18 @@
     }, 
     {
       "hnrlbls": [
+        "44"
+      ], 
+      "housenumber": "44", 
+      "lat": 51.159659219256, 
+      "lon": 4.444273068098, 
+      "municipality": "Edegem", 
+      "pcode": "2650", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oude-Godstraat"
+    }, 
+    {
+      "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
@@ -1378,10 +1391,6 @@
       "street": "Oude-Godstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "hnrlbls": [
         "67"
       ], 

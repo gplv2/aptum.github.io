@@ -523,10 +523,10 @@
       "street": "Greinstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "48"
@@ -589,20 +589,14 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "102", 
-        "103", 
         "201", 
         "202", 
-        "203", 
         "301", 
         "302", 
-        "303", 
         "401", 
-        "402", 
-        "403", 
-        "404"
+        "402"
       ], 
       "hnrlbls": [
         "53"
@@ -616,6 +610,12 @@
       "street": "Greinstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -640,8 +640,18 @@
       "street": "Greinstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "hnrlbls": [
-        "56-58"
+        "56"
       ], 
       "housenumber": "56", 
       "lat": 51.220687942608, 
@@ -658,21 +668,6 @@
       "housenumber": "57", 
       "lat": 51.221277211304, 
       "lon": 4.42521658319, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Greinstraat"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "56-58"
-      ], 
-      "housenumber": "58", 
-      "lat": 51.220687942608, 
-      "lon": 4.425009464238, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -766,6 +761,12 @@
       "street": "Greinstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -790,13 +791,13 @@
       "street": "Greinstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "3"
       ], 
       "hnrlbls": [
         "66"
@@ -826,6 +827,10 @@
       "street": "Greinstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "68"
       ], 
@@ -835,6 +840,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Greinstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "68A"
+      ], 
+      "housenumber": "68A", 
+      "lat": 51.220471784588, 
+      "lon": 4.425169364406, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Greinstraat"
     }, 
     {

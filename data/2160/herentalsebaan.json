@@ -612,9 +612,6 @@
       "street": "Herentalsebaan"
     }, 
     {
-      "apptnrs": [
-        "GVL"
-      ], 
       "hnrlbls": [
         "200"
       ], 
@@ -1287,11 +1284,11 @@
         "316"
       ], 
       "housenumber": "316", 
-      "lat": 51.197048355061, 
-      "lon": 4.497102312365, 
+      "lat": 51.196909376909, 
+      "lon": 4.496952430864, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -1359,8 +1356,8 @@
         "354"
       ], 
       "housenumber": "354", 
-      "lat": 51.196351786912, 
-      "lon": 4.499513196842, 
+      "lat": 51.196330391837, 
+      "lon": 4.49951542548, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 
@@ -1721,15 +1718,19 @@
       "street": "Herentalsebaan"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "424"
       ], 
       "housenumber": "424", 
-      "lat": 51.196372259086, 
-      "lon": 4.506536676269, 
+      "lat": 51.196408923273, 
+      "lon": 4.506620903146, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -1745,18 +1746,6 @@
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Herentalsebaan"
-    }, 
-    {
-      "hnrlbls": [
-        "426"
-      ], 
-      "housenumber": "426", 
-      "lat": 51.196356637219, 
-      "lon": 4.506827752412, 
-      "municipality": "Wommelgem", 
-      "pcode": "2160", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -2640,7 +2629,8 @@
         "GVLL", 
         "GVLR", 
         "V1L", 
-        "V1R"
+        "V1R", 
+        "V2"
       ], 
       "hnrlbls": [
         "575"
@@ -3019,8 +3009,8 @@
         "638"
       ], 
       "housenumber": "638", 
-      "lat": 51.197890545471, 
-      "lon": 4.519894920467, 
+      "lat": 51.197906033537, 
+      "lon": 4.519873225368, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3054,8 +3044,8 @@
         "640"
       ], 
       "housenumber": "640", 
-      "lat": 51.197920087951, 
-      "lon": 4.520057821845, 
+      "lat": 51.197945115943, 
+      "lon": 4.52002671573, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3141,8 +3131,7 @@
     }, 
     {
       "apptnrs": [
-        "GVL", 
-        "V1"
+        "GVL"
       ], 
       "hnrlbls": [
         "648"
@@ -4584,6 +4573,18 @@
     }, 
     {
       "hnrlbls": [
+        "816"
+      ], 
+      "housenumber": "816", 
+      "lat": 51.195392052481, 
+      "lon": 4.532688625765, 
+      "municipality": "Wommelgem", 
+      "pcode": "2160", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "hnrlbls": [
         "817"
       ], 
       "housenumber": "817", 
@@ -4635,8 +4636,8 @@
         "821"
       ], 
       "housenumber": "821", 
-      "lat": 51.194987446259, 
-      "lon": 4.532454735852, 
+      "lat": 51.194976322665, 
+      "lon": 4.532438817705, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 
@@ -5384,9 +5385,6 @@
       "street": "Herentalsebaan"
     }, 
     {
-      "apptnrs": [
-        "V1"
-      ], 
       "hnrlbls": [
         "92"
       ], 

@@ -29,11 +29,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.154687902796, 
-      "lon": 5.602768402747, 
+      "lat": 51.154685691825, 
+      "lon": 5.60276491349, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -41,11 +41,11 @@
         "11A"
       ], 
       "housenumber": "11A", 
-      "lat": 51.154738283785, 
-      "lon": 5.602739000836, 
+      "lat": 51.154738767727, 
+      "lon": 5.602744302773, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -53,11 +53,11 @@
         "11B"
       ], 
       "housenumber": "11B", 
-      "lat": 51.154805700813, 
-      "lon": 5.602731062985, 
+      "lat": 51.154801742085, 
+      "lon": 5.602739964149, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -280,23 +280,23 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.156490979045, 
-      "lon": 5.604376583577, 
+      "lat": 51.156506866483, 
+      "lon": 5.604464778767, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kerkstraat"
     }, 
     {
       "hnrlbls": [
-        "1-27"
+        "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.155971685525, 
-      "lon": 5.60359031204, 
+      "lat": 51.15652897109, 
+      "lon": 5.603349312435, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kerkstraat"
     }, 
     {
@@ -400,11 +400,11 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.157441930675, 
-      "lon": 5.604951152812, 
+      "lat": 51.157254097467, 
+      "lon": 5.6052977092, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kerkstraat"
     }, 
     {
@@ -476,7 +476,7 @@
       "lon": 5.604755446826, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -484,8 +484,8 @@
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.158480252837, 
-      "lon": 5.604900175408, 
+      "lat": 51.158467263097, 
+      "lon": 5.60489582837, 
       "municipality": "Bree", 
       "pcode": "3960", 
       "source": "afgeleidVanGebouw", 
@@ -493,11 +493,11 @@
     }, 
     {
       "hnrlbls": [
-        "44"
+        "44A"
       ], 
-      "housenumber": "44", 
-      "lat": 51.158589517938, 
-      "lon": 5.605497075543, 
+      "housenumber": "44A", 
+      "lat": 51.158444830562, 
+      "lon": 5.605423761512, 
       "municipality": "Bree", 
       "pcode": "3960", 
       "source": "manueleAanduidingVanGebouw", 
@@ -508,8 +508,8 @@
         "44B"
       ], 
       "housenumber": "44B", 
-      "lat": 51.158499472171, 
-      "lon": 5.605468241052, 
+      "lat": 51.158492141488, 
+      "lon": 5.605481485123, 
       "municipality": "Bree", 
       "pcode": "3960", 
       "source": "manueleAanduidingVanGebouw", 
@@ -520,8 +520,8 @@
         "44C"
       ], 
       "housenumber": "44C", 
-      "lat": 51.158432762044, 
-      "lon": 5.605417294329, 
+      "lat": 51.158595194937, 
+      "lon": 5.605530107187, 
       "municipality": "Bree", 
       "pcode": "3960", 
       "source": "manueleAanduidingVanGebouw", 
@@ -568,11 +568,23 @@
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 51.159345730031, 
-      "lon": 5.605489813027, 
+      "lat": 51.1591332091, 
+      "lon": 5.605326920556, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kerkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "49A"
+      ], 
+      "housenumber": "49A", 
+      "lat": 51.159252854735, 
+      "lon": 5.605379270846, 
+      "municipality": "Bree", 
+      "pcode": "3960", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -712,11 +724,11 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.154634664179, 
-      "lon": 5.603792657119, 
+      "lat": 51.154779428861, 
+      "lon": 5.603738450819, 
       "municipality": "Bree", 
       "pcode": "3960", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }
   ]

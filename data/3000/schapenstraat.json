@@ -60,7 +60,6 @@
     {
       "apptnrs": [
         "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -84,6 +83,18 @@
       "housenumber": "103", 
       "lat": 50.871291518638, 
       "lon": 4.698133907104, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Schapenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "103C"
+      ], 
+      "housenumber": "103C", 
+      "lat": 50.871168060346, 
+      "lon": 4.698145257679, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -461,8 +472,8 @@
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 50.869488893026, 
-      "lon": 4.69757344626, 
+      "lat": 50.869490574539, 
+      "lon": 4.697550869937, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -676,9 +687,11 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0102", 
-        "0201"
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "141"
@@ -855,7 +868,7 @@
     }, 
     {
       "hnrlbls": [
-        "2"
+        "1-2"
       ], 
       "housenumber": "2", 
       "lat": 50.875890038634, 
@@ -870,8 +883,8 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 50.875333992545, 
-      "lon": 4.697504472881, 
+      "lat": 50.875299729063, 
+      "lon": 4.697413158568, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -915,8 +928,8 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 50.874590687055, 
-      "lon": 4.698258388834, 
+      "lat": 50.874591092948, 
+      "lon": 4.698273878303, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -935,12 +948,17 @@
       "street": "Schapenstraat"
     }, 
     {
+      "busnrs": [
+        "00K1", 
+        "01K2", 
+        "02K3"
+      ], 
       "hnrlbls": [
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 50.87455332293, 
-      "lon": 4.698246901986, 
+      "lat": 50.874555455071, 
+      "lon": 4.698319803468, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -971,9 +989,13 @@
     {
       "busnrs": [
         "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
         "0201", 
         "0202", 
-        "0301"
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "27"
@@ -1342,7 +1364,7 @@
         "0201"
       ], 
       "hnrlbls": [
-        "4"
+        "4-4A"
       ], 
       "housenumber": "4", 
       "lat": 50.87578878331, 
@@ -1459,14 +1481,14 @@
     }, 
     {
       "hnrlbls": [
-        "4A"
+        "4-4A"
       ], 
       "housenumber": "4A", 
-      "lat": 50.875790096294, 
-      "lon": 4.697449275382, 
+      "lat": 50.87578878331, 
+      "lon": 4.6975007001, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schapenstraat"
     }, 
     {
@@ -1996,11 +2018,11 @@
         "0401"
       ], 
       "hnrlbls": [
-        "7A"
+        "7A-7B"
       ], 
       "housenumber": "7A", 
-      "lat": 50.87565671377, 
-      "lon": 4.697857537107, 
+      "lat": 50.875657451284, 
+      "lon": 4.6978510065, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2008,7 +2030,7 @@
     }, 
     {
       "hnrlbls": [
-        "7B"
+        "7A-7B"
       ], 
       "housenumber": "7B", 
       "lat": 50.875657451284, 

@@ -445,7 +445,7 @@
       "street": "Jakob Smitslaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "2", 
         "201", 
@@ -629,6 +629,22 @@
       "street": "Jakob Smitslaan"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "101"
+      ], 
+      "hnrlbls": [
+        "52"
+      ], 
+      "housenumber": "52", 
+      "lat": 51.185037589305, 
+      "lon": 5.108396753128, 
+      "municipality": "Mol", 
+      "pcode": "2400", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Jakob Smitslaan"
+    }, 
+    {
       "busnrs": [
         "1", 
         "101", 
@@ -686,14 +702,16 @@
       "street": "Jakob Smitslaan"
     }, 
     {
-      "busnrs": [
-        "1", 
+      "apptnrs": [
         "101", 
         "102", 
-        "2", 
         "201", 
         "202", 
         "301"
+      ], 
+      "busnrs": [
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "57"
@@ -707,14 +725,16 @@
       "street": "Jakob Smitslaan"
     }, 
     {
-      "busnrs": [
-        "1", 
+      "apptnrs": [
         "101", 
         "102", 
         "2", 
         "201", 
         "202", 
         "301"
+      ], 
+      "busnrs": [
+        "1"
       ], 
       "hnrlbls": [
         "59"
@@ -843,8 +863,8 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 51.184597220349, 
-      "lon": 5.107650451964, 
+      "lat": 51.184555313416, 
+      "lon": 5.107610311924, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanPerceelGrb", 

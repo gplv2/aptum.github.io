@@ -544,6 +544,26 @@
       "street": "Grote Baan"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
+      ], 
+      "hnrlbls": [
+        "165"
+      ], 
+      "housenumber": "165", 
+      "lat": 50.783059748398, 
+      "lon": 4.320250438386, 
+      "municipality": "Drogenbos", 
+      "pcode": "1620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Grote Baan"
+    }, 
+    {
       "hnrlbls": [
         "166"
       ], 
@@ -940,13 +960,12 @@
     }, 
     {
       "apptnrs": [
-        "0", 
-        "1a", 
-        "1b", 
-        "2"
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
-        "223-223_1"
+        "223"
       ], 
       "housenumber": "223", 
       "lat": 50.784602784481, 
@@ -954,22 +973,6 @@
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
-      "street": "Grote Baan"
-    }, 
-    {
-      "busnrs": [
-        "a", 
-        "b"
-      ], 
-      "hnrlbls": [
-        "223-223_1"
-      ], 
-      "housenumber": "223_1", 
-      "lat": 50.784602784481, 
-      "lon": 4.319281470078, 
-      "municipality": "Drogenbos", 
-      "pcode": "1620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Grote Baan"
     }, 
     {
@@ -1157,8 +1160,8 @@
         "240"
       ], 
       "housenumber": "240", 
-      "lat": 50.787865683469, 
-      "lon": 4.313791231406, 
+      "lat": 50.787874851402, 
+      "lon": 4.313787959068, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
@@ -1197,11 +1200,11 @@
         "247"
       ], 
       "housenumber": "247", 
-      "lat": 50.78619037394, 
-      "lon": 4.318461434336, 
+      "lat": 50.786156011042, 
+      "lon": 4.318408575143, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Grote Baan"
     }, 
     {
@@ -1302,18 +1305,6 @@
     }, 
     {
       "hnrlbls": [
-        "26H"
-      ], 
-      "housenumber": "26H", 
-      "lat": 50.779941656989, 
-      "lon": 4.319972006407, 
-      "municipality": "Drogenbos", 
-      "pcode": "1620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
-      "street": "Grote Baan"
-    }, 
-    {
-      "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
@@ -1322,42 +1313,6 @@
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
-      "street": "Grote Baan"
-    }, 
-    {
-      "hnrlbls": [
-        "277"
-      ], 
-      "housenumber": "277", 
-      "lat": 50.786670872196, 
-      "lon": 4.317830855965, 
-      "municipality": "Drogenbos", 
-      "pcode": "1620", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Grote Baan"
-    }, 
-    {
-      "hnrlbls": [
-        "279"
-      ], 
-      "housenumber": "279", 
-      "lat": 50.786714994365, 
-      "lon": 4.317791101398, 
-      "municipality": "Drogenbos", 
-      "pcode": "1620", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Grote Baan"
-    }, 
-    {
-      "hnrlbls": [
-        "281"
-      ], 
-      "housenumber": "281", 
-      "lat": 50.786780608981, 
-      "lon": 4.317768057672, 
-      "municipality": "Drogenbos", 
-      "pcode": "1620", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Grote Baan"
     }, 
     {
@@ -1501,7 +1456,8 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "305"
@@ -1783,8 +1739,8 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "333"
@@ -2042,8 +1998,8 @@
         "373"
       ], 
       "housenumber": "373", 
-      "lat": 50.78859699873, 
-      "lon": 4.314000278917, 
+      "lat": 50.788716575928, 
+      "lon": 4.314032334354, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
@@ -2054,8 +2010,8 @@
         "375"
       ], 
       "housenumber": "375", 
-      "lat": 50.788615212808, 
-      "lon": 4.313924668919, 
+      "lat": 50.788725084675, 
+      "lon": 4.313964251713, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
@@ -2066,8 +2022,8 @@
         "377"
       ], 
       "housenumber": "377", 
-      "lat": 50.788611665647, 
-      "lon": 4.313835611204, 
+      "lat": 50.788627317025, 
+      "lon": 4.313855873173, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 
@@ -2183,8 +2139,9 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "2.0"
+        "0001", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "42"
@@ -2760,8 +2717,8 @@
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 50.78164709333, 
-      "lon": 4.321770662541, 
+      "lat": 50.781636389011, 
+      "lon": 4.321753941008, 
       "municipality": "Drogenbos", 
       "pcode": "1620", 
       "source": "afgeleidVanGebouw", 

@@ -5,11 +5,11 @@
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 50.979013119324, 
-      "lon": 4.865282619293, 
+      "lat": 50.979038781122, 
+      "lon": 4.865400226977, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -29,8 +29,8 @@
         "127A"
       ], 
       "housenumber": "127A", 
-      "lat": 50.977725182469, 
-      "lon": 4.866521734975, 
+      "lat": 50.977706275483, 
+      "lon": 4.866528653589, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -113,11 +113,11 @@
         "137"
       ], 
       "housenumber": "137", 
-      "lat": 50.977354592274, 
-      "lon": 4.868924224565, 
+      "lat": 50.977356702179, 
+      "lon": 4.868914279645, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -660,8 +660,8 @@
         "202"
       ], 
       "housenumber": "202", 
-      "lat": 50.976956829539, 
-      "lon": 4.875942565218, 
+      "lat": 50.976946039721, 
+      "lon": 4.875943160269, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -672,8 +672,8 @@
         "204"
       ], 
       "housenumber": "204", 
-      "lat": 50.976941629642, 
-      "lon": 4.876069271075, 
+      "lat": 50.976929788209, 
+      "lon": 4.87606358949, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -1857,8 +1857,8 @@
         "348"
       ], 
       "housenumber": "348", 
-      "lat": 50.97481143313, 
-      "lon": 4.893738925387, 
+      "lat": 50.974820663583, 
+      "lon": 4.893725217553, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -1884,11 +1884,11 @@
         "350"
       ], 
       "housenumber": "350", 
-      "lat": 50.974913933295, 
-      "lon": 4.893834761008, 
+      "lat": 50.974788574001, 
+      "lon": 4.893764867866, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -1919,12 +1919,17 @@
       "street": "Diestsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
         "353"
       ], 
       "housenumber": "353", 
-      "lat": 50.973939537816, 
-      "lon": 4.896949978798, 
+      "lat": 50.97398312754, 
+      "lon": 4.896931960862, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -2244,8 +2249,8 @@
         "381"
       ], 
       "housenumber": "381", 
-      "lat": 50.974238978225, 
-      "lon": 4.898565847621, 
+      "lat": 50.974222420589, 
+      "lon": 4.898569646974, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -2523,11 +2528,11 @@
         "404A"
       ], 
       "housenumber": "404A", 
-      "lat": 50.974224634578, 
-      "lon": 4.896560502428, 
+      "lat": 50.974208288137, 
+      "lon": 4.896557328094, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -2535,11 +2540,11 @@
         "405"
       ], 
       "housenumber": "405", 
-      "lat": 50.974430102574, 
-      "lon": 4.900195315746, 
+      "lat": 50.974416150088, 
+      "lon": 4.900219362617, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -3000,8 +3005,8 @@
         "441A"
       ], 
       "housenumber": "441A", 
-      "lat": 50.97422090344, 
-      "lon": 4.906106261216, 
+      "lat": 50.974231058324, 
+      "lon": 4.906146245109, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -3095,6 +3100,9 @@
       "street": "Diestsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "449-449A"
       ], 
@@ -3136,6 +3144,9 @@
       "street": "Diestsesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "451"
       ], 
@@ -3511,8 +3522,8 @@
         "488"
       ], 
       "housenumber": "488", 
-      "lat": 50.975788590618, 
-      "lon": 4.904132245841, 
+      "lat": 50.975874802481, 
+      "lon": 4.904486354788, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -3894,8 +3905,8 @@
         "526"
       ], 
       "housenumber": "526", 
-      "lat": 50.975631113409, 
-      "lon": 4.90801933532, 
+      "lat": 50.975574636784, 
+      "lon": 4.908024380283, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -3942,8 +3953,8 @@
         "531"
       ], 
       "housenumber": "531", 
-      "lat": 50.975610896635, 
-      "lon": 4.913995253056, 
+      "lat": 50.975614578129, 
+      "lon": 4.914034879703, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
       "source": "afgeleidVanGebouw", 
@@ -4146,11 +4157,11 @@
         "549"
       ], 
       "housenumber": "549", 
-      "lat": 50.975661754262, 
-      "lon": 4.915682286737, 
+      "lat": 50.975639773557, 
+      "lon": 4.915692281874, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Diestsesteenweg"
     }, 
     {
@@ -4386,11 +4397,11 @@
         "579"
       ], 
       "housenumber": "579", 
-      "lat": 50.97573634659, 
-      "lon": 4.918593997715, 
+      "lat": 50.97588689908, 
+      "lon": 4.918579106394, 
       "municipality": "Aarschot", 
       "pcode": "3202", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Diestsesteenweg"
     }, 
     {

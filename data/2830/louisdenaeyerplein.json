@@ -37,6 +37,13 @@
       "street": "Louis De Naeyerplein"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0201"
+      ], 
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -98,11 +105,27 @@
     }, 
     {
       "hnrlbls": [
-        "16"
+        "16-16A"
       ], 
       "housenumber": "16", 
-      "lat": 51.061173595334, 
-      "lon": 4.361585276935, 
+      "lat": 51.061173685153, 
+      "lon": 4.361583993125, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Louis De Naeyerplein"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
+      "hnrlbls": [
+        "16-16A"
+      ], 
+      "housenumber": "16A", 
+      "lat": 51.061173685153, 
+      "lon": 4.361583993125, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -126,7 +149,8 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "19"
@@ -268,12 +292,28 @@
       "street": "Louis De Naeyerplein"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "16-30"
+        "16-30A"
       ], 
       "housenumber": "30", 
-      "lat": 51.061297774773, 
-      "lon": 4.360774468072, 
+      "lat": 51.061303348578, 
+      "lon": 4.360785450837, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Louis De Naeyerplein"
+    }, 
+    {
+      "hnrlbls": [
+        "16-30A"
+      ], 
+      "housenumber": "30A", 
+      "lat": 51.061303348578, 
+      "lon": 4.360785450837, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 

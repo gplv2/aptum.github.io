@@ -55,11 +55,11 @@
         "101"
       ], 
       "housenumber": "101", 
-      "lat": 50.977365555648, 
-      "lon": 4.583834434466, 
+      "lat": 50.977309385122, 
+      "lon": 4.583974856808, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Wespelaarsebaan"
     }, 
     {
@@ -115,11 +115,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.977225957605, 
-      "lon": 4.583390676324, 
+      "lat": 50.977202295611, 
+      "lon": 4.58340181638, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wespelaarsebaan"
     }, 
     {
@@ -339,11 +339,11 @@
         "124"
       ], 
       "housenumber": "124", 
-      "lat": 50.976144454537, 
-      "lon": 4.586177898695, 
+      "lat": 50.976082694668, 
+      "lon": 4.585500424183, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Wespelaarsebaan"
     }, 
     {
@@ -709,8 +709,8 @@
         "152A"
       ], 
       "housenumber": "152A", 
-      "lat": 50.97426844977, 
-      "lon": 4.590379642146, 
+      "lat": 50.974305207226, 
+      "lon": 4.590431642962, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
       "source": "afgeleidVanGebouw", 
@@ -949,11 +949,11 @@
         "170"
       ], 
       "housenumber": "170", 
-      "lat": 50.972986501064, 
-      "lon": 4.593588423945, 
+      "lat": 50.972838078056, 
+      "lon": 4.593406607593, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wespelaarsebaan"
     }, 
     {
@@ -1095,6 +1095,18 @@
       "housenumber": "182", 
       "lat": 50.971370167236, 
       "lon": 4.595910986798, 
+      "municipality": "Boortmeerbeek", 
+      "pcode": "3190", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wespelaarsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "182A"
+      ], 
+      "housenumber": "182A", 
+      "lat": 50.971274249371, 
+      "lon": 4.596051610601, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
       "source": "afgeleidVanGebouw", 
@@ -1405,11 +1417,11 @@
         "217A"
       ], 
       "housenumber": "217A", 
-      "lat": 50.965398174094, 
-      "lon": 4.604738631268, 
+      "lat": 50.965191869051, 
+      "lon": 4.606341907107, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wespelaarsebaan"
     }, 
     {
@@ -2161,6 +2173,7 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
         "0101", 
         "0102"
       ], 
@@ -2399,8 +2412,8 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 50.978267608117, 
-      "lon": 4.579486076062, 
+      "lat": 50.978243637944, 
+      "lon": 4.579568840317, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
       "source": "afgeleidVanGebouw", 
@@ -2420,26 +2433,26 @@
     }, 
     {
       "hnrlbls": [
-        "57"
+        "57-59"
       ], 
       "housenumber": "57", 
-      "lat": 50.978248808865, 
-      "lon": 4.579642622914, 
+      "lat": 50.97887234769, 
+      "lon": 4.579115445878, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wespelaarsebaan"
     }, 
     {
       "hnrlbls": [
-        "59"
+        "57-59"
       ], 
       "housenumber": "59", 
-      "lat": 50.978266513263, 
-      "lon": 4.579744940613, 
+      "lat": 50.97887234769, 
+      "lon": 4.579115445878, 
       "municipality": "Boortmeerbeek", 
       "pcode": "3190", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wespelaarsebaan"
     }, 
     {

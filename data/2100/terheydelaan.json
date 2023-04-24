@@ -248,6 +248,11 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "2", 
         "3"
@@ -730,16 +735,16 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
         "153"
@@ -994,12 +999,18 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
-        "5", 
         "6"
       ], 
       "hnrlbls": [
@@ -1105,17 +1116,26 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
-        "179", 
-        "2", 
         "3", 
         "4", 
         "5", 
         "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "177-179"
@@ -1153,8 +1173,12 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -1170,16 +1194,16 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "180-182"
+        "180"
       ], 
       "housenumber": "180", 
       "lat": 51.226853200934, 
@@ -1190,51 +1214,35 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "183"
-      ], 
       "hnrlbls": [
         "181-183"
       ], 
       "housenumber": "181", 
-      "lat": 51.227310650801, 
-      "lon": 4.463976236007, 
+      "lat": 51.227310740104, 
+      "lon": 4.463976951954, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
       "street": "Ter Heydelaan"
     }, 
     {
-      "hnrlbls": [
-        "180-182"
-      ], 
-      "housenumber": "182", 
-      "lat": 51.226853200934, 
-      "lon": 4.464457284945, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
       ], 
       "hnrlbls": [
         "181-183"
       ], 
       "housenumber": "183", 
-      "lat": 51.227310650801, 
-      "lon": 4.463976236007, 
+      "lat": 51.227310740104, 
+      "lon": 4.463976951954, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1253,21 +1261,20 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "187", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
       ], 
       "hnrlbls": [
-        "185-187"
+        "185"
       ], 
       "housenumber": "185", 
       "lat": 51.227332178283, 
@@ -1292,18 +1299,6 @@
       "housenumber": "186", 
       "lat": 51.226887175142, 
       "lon": 4.46467981231, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "hnrlbls": [
-        "185-187"
-      ], 
-      "housenumber": "187", 
-      "lat": 51.227332178283, 
-      "lon": 4.464141907929, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1475,6 +1470,16 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1488,21 +1493,21 @@
         "9"
       ], 
       "hnrlbls": [
-        "199-201"
+        "199"
       ], 
       "housenumber": "199", 
-      "lat": 51.227444421067, 
-      "lon": 4.464720334258, 
+      "lat": 51.227356204568, 
+      "lon": 4.46476996851, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "2"
@@ -1546,18 +1551,6 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "hnrlbls": [
-        "199-201"
-      ], 
-      "housenumber": "201", 
-      "lat": 51.227444421067, 
-      "lon": 4.464720334258, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
       "apptnrs": [
         "101", 
         "201", 
@@ -1575,26 +1568,25 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "205", 
-        "3", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
       ], 
       "hnrlbls": [
-        "203-205"
+        "203"
       ], 
       "housenumber": "203", 
-      "lat": 51.227497144247, 
-      "lon": 4.464877339448, 
+      "lat": 51.227374162563, 
+      "lon": 4.464902708403, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ter Heydelaan"
     }, 
     {
@@ -1609,18 +1601,6 @@
       "housenumber": "204", 
       "lat": 51.22701230208, 
       "lon": 4.465654218841, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "hnrlbls": [
-        "203-205"
-      ], 
-      "housenumber": "205", 
-      "lat": 51.227497144247, 
-      "lon": 4.464877339448, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1739,12 +1719,23 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "11", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -1806,8 +1797,8 @@
         "217"
       ], 
       "housenumber": "217", 
-      "lat": 51.227632841499, 
-      "lon": 4.465457679597, 
+      "lat": 51.227674998768, 
+      "lon": 4.465455477211, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -2270,6 +2261,15 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2433,14 +2433,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "274-337"
+        "274"
       ], 
       "housenumber": "274", 
-      "lat": 51.22808653023, 
-      "lon": 4.469885122857, 
+      "lat": 51.228135676496, 
+      "lon": 4.469804061232, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ter Heydelaan"
     }, 
     {
@@ -2479,6 +2479,7 @@
     {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
         "102", 
         "103", 
@@ -2705,32 +2706,17 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
+      "hnrlbls": [
         "306"
-      ], 
-      "hnrlbls": [
-        "304-310"
-      ], 
-      "housenumber": "304", 
-      "lat": 51.22888425596, 
-      "lon": 4.471737891024, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
-      ], 
-      "hnrlbls": [
-        "304-310"
       ], 
       "housenumber": "306", 
       "lat": 51.22888425596, 
@@ -2741,40 +2727,25 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
+      "hnrlbls": [
         "310"
       ], 
-      "hnrlbls": [
-        "304-310"
-      ], 
-      "housenumber": "308", 
-      "lat": 51.22888425596, 
-      "lon": 4.471737891024, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
-      "hnrlbls": [
-        "304-310"
-      ], 
       "housenumber": "310", 
-      "lat": 51.22888425596, 
-      "lon": 4.471737891024, 
+      "lat": 51.228933418688, 
+      "lon": 4.471844509613, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ter Heydelaan"
     }, 
     {
@@ -2967,11 +2938,16 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "328"
@@ -3178,6 +3154,20 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -3241,33 +3231,29 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "358", 
         "4", 
         "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
-        "356-358"
+        "356"
       ], 
       "housenumber": "356", 
-      "lat": 51.229993764128, 
-      "lon": 4.474287476566, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "hnrlbls": [
-        "356-358"
-      ], 
-      "housenumber": "358", 
       "lat": 51.229993764128, 
       "lon": 4.474287476566, 
       "municipality": "Antwerpen", 
@@ -3494,6 +3480,12 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -3601,8 +3593,8 @@
         "3A"
       ], 
       "housenumber": "3A", 
-      "lat": 51.224761946505, 
-      "lon": 4.45690765747, 
+      "lat": 51.224761228834, 
+      "lon": 4.45690579522, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -3654,9 +3646,18 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5", 
@@ -3731,11 +3732,11 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "414"
@@ -4002,10 +4003,13 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "446"
@@ -4120,18 +4124,24 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
-        "57", 
-        "6", 
-        "7"
+        "5"
       ], 
       "hnrlbls": [
-        "55-57"
+        "55"
       ], 
       "housenumber": "55", 
       "lat": 51.226091061113, 
@@ -4162,21 +4172,6 @@
     }, 
     {
       "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "55-57"
-      ], 
-      "housenumber": "57", 
-      "lat": 51.226091061113, 
-      "lon": 4.458797178343, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "busnrs": [
         "1", 
         "2", 
         "3", 
@@ -4189,8 +4184,8 @@
         "58-60"
       ], 
       "housenumber": "58", 
-      "lat": 51.225897604225, 
-      "lon": 4.459532297529, 
+      "lat": 51.225888893819, 
+      "lon": 4.459521544323, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -4239,8 +4234,8 @@
         "58-60"
       ], 
       "housenumber": "60", 
-      "lat": 51.225897604225, 
-      "lon": 4.459532297529, 
+      "lat": 51.225888893819, 
+      "lon": 4.459521544323, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -4383,11 +4378,14 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+        "2"
       ], 
       "hnrlbls": [
         "84"
@@ -4643,8 +4641,8 @@
         "9A"
       ], 
       "housenumber": "9A", 
-      "lat": 51.224895824366, 
-      "lon": 4.457092283568, 
+      "lat": 51.224896726435, 
+      "lon": 4.457087990935, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -4652,11 +4650,11 @@
     }, 
     {
       "hnrlbls": [
-        "9B"
+        "9C"
       ], 
-      "housenumber": "9B", 
-      "lat": 51.224916564098, 
-      "lon": 4.457123385688, 
+      "housenumber": "9C", 
+      "lat": 51.224927178024, 
+      "lon": 4.45711324265, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

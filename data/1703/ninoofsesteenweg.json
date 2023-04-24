@@ -544,32 +544,14 @@
         "102"
       ], 
       "hnrlbls": [
-        "1028"
-      ], 
-      "housenumber": "1028", 
-      "lat": 50.837643107863, 
-      "lon": 4.191112892095, 
-      "municipality": "Dilbeek", 
-      "pcode": "1703", 
-      "source": "manueleAanduidingVanLigplaats", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "apptnrs": [
-        "001", 
-        "002", 
-        "101", 
-        "102"
-      ], 
-      "hnrlbls": [
         "1030"
       ], 
       "housenumber": "1030", 
-      "lat": 50.837630680297, 
-      "lon": 4.190919722642, 
+      "lat": 50.837587249601, 
+      "lon": 4.190912362062, 
       "municipality": "Dilbeek", 
       "pcode": "1703", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -587,7 +569,7 @@
       "lon": 4.190750981531, 
       "municipality": "Dilbeek", 
       "pcode": "1703", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ninoofsesteenweg"
     }, 
     {
@@ -1437,26 +1419,6 @@
       "housenumber": "1149", 
       "lat": 50.836706373347, 
       "lon": 4.172912138763, 
-      "municipality": "Dilbeek", 
-      "pcode": "1703", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ninoofsesteenweg"
-    }, 
-    {
-      "apptnrs": [
-        "101", 
-        "201", 
-        "301"
-      ], 
-      "busnrs": [
-        "001"
-      ], 
-      "hnrlbls": [
-        "215"
-      ], 
-      "housenumber": "215", 
-      "lat": 50.84461999327, 
-      "lon": 4.269265701158, 
       "municipality": "Dilbeek", 
       "pcode": "1703", 
       "source": "afgeleidVanGebouw", 
@@ -2781,12 +2743,6 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "926"
       ], 
@@ -2953,8 +2909,11 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101"
+      ], 
       "busnrs": [
-        "2"
+        "001"
       ], 
       "hnrlbls": [
         "943"
@@ -3227,9 +3186,6 @@
       "street": "Ninoofsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "hnrlbls": [
         "966"
       ], 
@@ -3327,11 +3283,11 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
-      ], 
-      "busnrs": [
         "101", 
         "201"
+      ], 
+      "busnrs": [
+        "001"
       ], 
       "hnrlbls": [
         "974"

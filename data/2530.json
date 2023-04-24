@@ -11,9 +11,9 @@
     }, 
     {
       "b": 51.158307664088, 
-      "l": 4.493194180708, 
+      "l": 4.493196536936, 
       "name": "Alexander Franckstraat", 
-      "numOfAddr": 118, 
+      "numOfAddr": 116, 
       "r": 4.510231571485, 
       "sanName": "alexanderfranckstraat", 
       "t": 51.159876187483
@@ -95,12 +95,12 @@
     }, 
     {
       "b": 51.157543333784, 
-      "l": 4.493286007722, 
+      "l": 4.493162405207, 
       "name": "Bistweg", 
-      "numOfAddr": 4, 
+      "numOfAddr": 5, 
       "r": 4.494174093811, 
       "sanName": "bistweg", 
-      "t": 51.158979580905
+      "t": 51.159049104006
     }, 
     {
       "b": 51.163443685302, 
@@ -116,7 +116,7 @@
     }, 
     {
       "b": 51.170405582217, 
-      "l": 4.511382282053, 
+      "l": 4.51143661241, 
       "name": "Boningrode", 
       "numOfAddr": 9, 
       "r": 4.512079117327, 
@@ -199,7 +199,7 @@
       "b": 51.160869386263, 
       "l": 4.491184375923, 
       "name": "Dr. Theo Tutsstraat", 
-      "numOfAddr": 38, 
+      "numOfAddr": 39, 
       "r": 4.493946960711, 
       "sanName": "drtheotutsstraat", 
       "t": 51.161992874749
@@ -238,10 +238,19 @@
       "b": 51.157485673565, 
       "l": 4.49488577235, 
       "name": "Elfbunderweg", 
-      "numOfAddr": 5, 
+      "numOfAddr": 6, 
       "r": 4.49664382397, 
       "sanName": "elfbunderweg", 
       "t": 51.158697504891
+    }, 
+    {
+      "b": 51.164540763108, 
+      "l": 4.489449262308, 
+      "name": "Emiel Vanderstraetenlei", 
+      "numOfAddr": 13, 
+      "r": 4.490872325341, 
+      "sanName": "emielvanderstraetenlei", 
+      "t": 51.164922536128
     }, 
     {
       "b": 51.158971337648, 
@@ -364,10 +373,10 @@
       "b": 51.164452792414, 
       "l": 4.507003819597, 
       "name": "Het Veld", 
-      "numOfAddr": 3, 
+      "numOfAddr": 4, 
       "r": 4.507682438578, 
       "sanName": "hetveld", 
-      "t": 51.164545440897
+      "t": 51.164779676824
     }, 
     {
       "b": 51.160676437823, 
@@ -433,6 +442,15 @@
       "t": 51.164408074881
     }, 
     {
+      "b": 51.165202017037, 
+      "l": 4.489686326199, 
+      "name": "Jan Cockxplein", 
+      "numOfAddr": 7, 
+      "r": 4.490202906829, 
+      "sanName": "jancockxplein", 
+      "t": 51.165278875643
+    }, 
+    {
       "b": 51.159509468743, 
       "l": 4.493486257656, 
       "name": "Jan Frans Willemsstraat", 
@@ -469,10 +487,19 @@
       "t": 51.159297464042
     }, 
     {
+      "b": 51.162836130161, 
+      "l": 4.4909398449, 
+      "name": "Julia Schuytenlei", 
+      "numOfAddr": 7, 
+      "r": 4.491413705586, 
+      "sanName": "juliaschuytenlei", 
+      "t": 51.16309361319
+    }, 
+    {
       "b": 51.157238469014, 
       "l": 4.505978075095, 
       "name": "Kapelleveldstraat", 
-      "numOfAddr": 108, 
+      "numOfAddr": 111, 
       "r": 4.514397155916, 
       "sanName": "kapelleveldstraat", 
       "t": 51.158169933655
@@ -490,7 +517,7 @@
       "b": 51.17044065959, 
       "l": 4.502055730245, 
       "name": "Kievitstraat", 
-      "numOfAddr": 8, 
+      "numOfAddr": 9, 
       "r": 4.503704437473, 
       "sanName": "kievitstraat", 
       "t": 51.170809644849
@@ -521,6 +548,15 @@
       "r": 4.492344489338, 
       "sanName": "konijnenbergstraat", 
       "t": 51.156982278987
+    }, 
+    {
+      "b": 51.170621718188, 
+      "l": 4.501420522062, 
+      "name": "Koolmeesstraat", 
+      "numOfAddr": 23, 
+      "r": 4.501951160525, 
+      "sanName": "koolmeesstraat", 
+      "t": 51.171757395457
     }, 
     {
       "b": 51.169762016457, 
@@ -619,7 +655,7 @@
       "b": 51.162899560205, 
       "l": 4.486364996911, 
       "name": "Molenlei", 
-      "numOfAddr": 70, 
+      "numOfAddr": 71, 
       "r": 4.493546731464, 
       "sanName": "molenlei", 
       "t": 51.166098605701
@@ -683,6 +719,9 @@
       "l": 4.501725049341, 
       "name": "Olieslagerijstraat", 
       "numOfAddr": 11, 
+      "otherPCs": [
+        "2531"
+      ], 
       "r": 4.506414465776, 
       "sanName": "olieslagerijstraat", 
       "t": 51.181553177447
@@ -718,10 +757,19 @@
       "b": 51.15964437474, 
       "l": 4.49334125884, 
       "name": "Pastoorsleike", 
-      "numOfAddr": 9, 
-      "r": 4.495078334839, 
+      "numOfAddr": 11, 
+      "r": 4.49521557502, 
       "sanName": "pastoorsleike", 
-      "t": 51.161435421597
+      "t": 51.161700617471
+    }, 
+    {
+      "b": 51.170720341522, 
+      "l": 4.50185126021, 
+      "name": "Pimpelmeesstraat", 
+      "numOfAddr": 14, 
+      "r": 4.502804171136, 
+      "sanName": "pimpelmeesstraat", 
+      "t": 51.171577408834
     }, 
     {
       "b": 51.154094940508, 
@@ -736,7 +784,7 @@
       "b": 51.153269913863, 
       "l": 4.496187246388, 
       "name": "Provinciesteenweg", 
-      "numOfAddr": 252, 
+      "numOfAddr": 253, 
       "r": 4.524080629534, 
       "sanName": "provinciesteenweg", 
       "t": 51.166886425055
@@ -898,11 +946,11 @@
       "t": 51.160325729856
     }, 
     {
-      "b": 51.154417739765, 
+      "b": 51.157054358807, 
       "l": 4.523556239965, 
       "name": "Stoofstraat", 
       "numOfAddr": 3, 
-      "r": 4.523893796958, 
+      "r": 4.524109855676, 
       "sanName": "stoofstraat", 
       "t": 51.158700612738
     }, 
@@ -976,7 +1024,7 @@
       "b": 51.167573029048, 
       "l": 4.48315799262, 
       "name": "Victor Heylenlei", 
-      "numOfAddr": 25, 
+      "numOfAddr": 26, 
       "r": 4.48514764705, 
       "sanName": "victorheylenlei", 
       "t": 51.169101605006
@@ -985,7 +1033,7 @@
       "b": 51.134688250685, 
       "l": 4.51358705439, 
       "name": "Vinkenstraat", 
-      "numOfAddr": 84, 
+      "numOfAddr": 85, 
       "r": 4.530031639933, 
       "sanName": "vinkenstraat", 
       "t": 51.157496128489
@@ -1042,8 +1090,8 @@
       "b": 51.161089553362, 
       "l": 4.480501953244, 
       "name": "Welvaartstraat", 
-      "numOfAddr": 44, 
-      "r": 4.487524593674, 
+      "numOfAddr": 45, 
+      "r": 4.487567664393, 
       "sanName": "welvaartstraat", 
       "t": 51.163318520504
     }, 
@@ -1081,10 +1129,10 @@
       "b": 51.16832311867, 
       "l": 4.501711609382, 
       "name": "Zwaluwstraat", 
-      "numOfAddr": 37, 
+      "numOfAddr": 36, 
       "r": 4.502398903081, 
       "sanName": "zwaluwstraat", 
-      "t": 51.170443862348
+      "t": 51.170154347788
     }
   ]
 }

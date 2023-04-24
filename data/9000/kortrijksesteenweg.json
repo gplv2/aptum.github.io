@@ -419,7 +419,7 @@
       "lon": 3.718712553457, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -738,7 +738,7 @@
       "lon": 3.718712553457, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -1071,7 +1071,7 @@
       "lon": 3.718712553457, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -1796,14 +1796,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-4"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.041872485307, 
-      "lon": 3.718658817214, 
+      "lat": 51.041912011409, 
+      "lon": 3.718719155185, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -4645,14 +4645,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-4"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.041872485307, 
-      "lon": 3.718658817214, 
+      "lat": 51.041842271981, 
+      "lon": 3.718640842171, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -6998,6 +6998,11 @@
       "street": "Kortrijksesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
         "563"
       ], 
@@ -7246,19 +7251,31 @@
     }, 
     {
       "hnrlbls": [
-        "580-582"
+        "580"
       ], 
       "housenumber": "580", 
-      "lat": 51.031896860098, 
-      "lon": 3.71357989748, 
+      "lat": 51.031923140681, 
+      "lon": 3.713601769561, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
       "hnrlbls": [
-        "580-582"
+        "580A"
+      ], 
+      "housenumber": "580A", 
+      "lat": 51.031962244797, 
+      "lon": 3.713440129318, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kortrijksesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "582"
       ], 
       "housenumber": "582", 
       "lat": 51.031896860098, 
@@ -7526,11 +7543,11 @@
     }, 
     {
       "hnrlbls": [
-        "602-604"
+        "602"
       ], 
       "housenumber": "602", 
-      "lat": 51.031014197691, 
-      "lon": 3.712998339909, 
+      "lat": 51.031034480293, 
+      "lon": 3.713040823509, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanGebouw", 
@@ -7550,14 +7567,14 @@
     }, 
     {
       "hnrlbls": [
-        "602-604"
+        "604"
       ], 
       "housenumber": "604", 
-      "lat": 51.031014197691, 
-      "lon": 3.712998339909, 
+      "lat": 51.03100197177, 
+      "lon": 3.713030586472, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksesteenweg"
     }, 
     {
@@ -8348,12 +8365,20 @@
       "street": "Kortrijksesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
         "676"
       ], 
       "housenumber": "676", 
-      "lat": 51.030147770093, 
-      "lon": 3.712007443372, 
+      "lat": 51.030089380685, 
+      "lon": 3.712499078564, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
@@ -11189,6 +11214,23 @@
       "street": "Kortrijksesteenweg"
     }, 
     {
+      "busnrs": [
+        "0201", 
+        "0301", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "92"
+      ], 
+      "housenumber": "92", 
+      "lat": 51.040964255041, 
+      "lon": 3.717609136122, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kortrijksesteenweg"
+    }, 
+    {
       "hnrlbls": [
         "915-931"
       ], 
@@ -11429,18 +11471,6 @@
       "housenumber": "939", 
       "lat": 51.024794590974, 
       "lon": 3.708209374484, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Kortrijksesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "94"
-      ], 
-      "housenumber": "94", 
-      "lat": 51.04097880977, 
-      "lon": 3.71757514049, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 

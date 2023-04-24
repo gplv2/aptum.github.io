@@ -226,6 +226,10 @@
       "street": "Dorp"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -385,14 +389,27 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
-        "39"
+        "39A"
       ], 
-      "housenumber": "39", 
+      "housenumber": "39A", 
       "lat": 51.348404840081, 
       "lon": 4.761338650387, 
+      "municipality": "Rijkevorsel", 
+      "pcode": "2310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Dorp"
+    }, 
+    {
+      "hnrlbls": [
+        "39B"
+      ], 
+      "housenumber": "39B", 
+      "lat": 51.348449649571, 
+      "lon": 4.761215452277, 
       "municipality": "Rijkevorsel", 
       "pcode": "2310", 
       "source": "afgeleidVanGebouw", 

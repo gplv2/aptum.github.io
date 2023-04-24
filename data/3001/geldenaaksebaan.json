@@ -295,6 +295,11 @@
       "street": "Geldenaaksebaan"
     }, 
     {
+      "busnrs": [
+        "00K1", 
+        "01K2", 
+        "02K3"
+      ], 
       "hnrlbls": [
         "120"
       ], 
@@ -634,7 +639,7 @@
     }, 
     {
       "hnrlbls": [
-        "149"
+        "149-149A"
       ], 
       "housenumber": "149", 
       "lat": 50.862036863868, 
@@ -646,14 +651,14 @@
     }, 
     {
       "hnrlbls": [
-        "149A"
+        "149-149A"
       ], 
       "housenumber": "149A", 
-      "lat": 50.862036769691, 
-      "lon": 4.712276142329, 
+      "lat": 50.862036863868, 
+      "lon": 4.712244041705, 
       "municipality": "Leuven", 
       "pcode": "3001", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Geldenaaksebaan"
     }, 
     {
@@ -1560,6 +1565,9 @@
       "street": "Geldenaaksebaan"
     }, 
     {
+      "busnrs": [
+        "01K1"
+      ], 
       "hnrlbls": [
         "226"
       ], 
@@ -1607,20 +1615,26 @@
       "busnrs": [
         "0001", 
         "0002", 
+        "0003", 
+        "0004", 
         "0101", 
         "0102", 
         "0103", 
+        "0104", 
         "0201", 
         "0202", 
         "0203", 
-        "0204"
+        "0204", 
+        "0205", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 50.865873918387, 
-      "lon": 4.711340991177, 
+      "lat": 50.865904986137, 
+      "lon": 4.711230416885, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1681,6 +1695,18 @@
       "housenumber": "236", 
       "lat": 50.862842492815, 
       "lon": 4.711666853223, 
+      "municipality": "Leuven", 
+      "pcode": "3001", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Geldenaaksebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "237"
+      ], 
+      "housenumber": "237", 
+      "lat": 50.858642634958, 
+      "lon": 4.71802924481, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1782,8 +1808,8 @@
         "248-250"
       ], 
       "housenumber": "248", 
-      "lat": 50.862258374112, 
-      "lon": 4.711842975365, 
+      "lat": 50.862287883406, 
+      "lon": 4.711834952812, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1815,8 +1841,8 @@
         "248-250"
       ], 
       "housenumber": "250", 
-      "lat": 50.862258374112, 
-      "lon": 4.711842975365, 
+      "lat": 50.862287883406, 
+      "lon": 4.711834952812, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1900,8 +1926,8 @@
         "264-266"
       ], 
       "housenumber": "264", 
-      "lat": 50.861008850371, 
-      "lon": 4.713089451349, 
+      "lat": 50.860984434766, 
+      "lon": 4.712954904105, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -1918,8 +1944,8 @@
         "264-266"
       ], 
       "housenumber": "266", 
-      "lat": 50.861008850371, 
-      "lon": 4.713089451349, 
+      "lat": 50.860984434766, 
+      "lon": 4.712954904105, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -2671,6 +2697,9 @@
       "street": "Geldenaaksebaan"
     }, 
     {
+      "busnrs": [
+        "00K1"
+      ], 
       "hnrlbls": [
         "394"
       ], 
@@ -3427,8 +3456,8 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 50.864886304383, 
-      "lon": 4.711348123271, 
+      "lat": 50.864890496778, 
+      "lon": 4.711420741362, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 

@@ -156,8 +156,12 @@
       "street": "Selderstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -539,7 +543,7 @@
     }, 
     {
       "hnrlbls": [
-        "51"
+        "51-53"
       ], 
       "housenumber": "51", 
       "lat": 51.226199244219, 
@@ -569,11 +573,11 @@
         "202"
       ], 
       "hnrlbls": [
-        "53"
+        "51-53"
       ], 
       "housenumber": "53", 
-      "lat": 51.226200994418, 
-      "lon": 4.431486395563, 
+      "lat": 51.226199244219, 
+      "lon": 4.431565411495, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -659,10 +663,6 @@
       "street": "Selderstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "60"
       ], 

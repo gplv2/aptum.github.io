@@ -114,7 +114,8 @@
       "street": "Tremelobaan"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
+        "0", 
         "1", 
         "2"
       ], 
@@ -382,9 +383,9 @@
       "street": "Tremelobaan"
     }, 
     {
-      "apptnrs": [
-        "1", 
-        "A"
+      "busnrs": [
+        "0", 
+        "1"
       ], 
       "hnrlbls": [
         "13"
@@ -450,11 +451,11 @@
         "132A"
       ], 
       "housenumber": "132A", 
-      "lat": 50.995980184038, 
-      "lon": 4.673548548577, 
+      "lat": 50.995914609216, 
+      "lon": 4.673530742556, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -563,6 +564,18 @@
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Tremelobaan"
+    }, 
+    {
+      "hnrlbls": [
+        "13A"
+      ], 
+      "housenumber": "13A", 
+      "lat": 51.003860208017, 
+      "lon": 4.633756142029, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -810,11 +823,11 @@
         "166"
       ], 
       "housenumber": "166", 
-      "lat": 50.995116005117, 
-      "lon": 4.681833458856, 
+      "lat": 50.995373470798, 
+      "lon": 4.681895152337, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -822,11 +835,11 @@
         "168"
       ], 
       "housenumber": "168", 
-      "lat": 50.995138153611, 
-      "lon": 4.68195511226, 
+      "lat": 50.995259379914, 
+      "lon": 4.681969314156, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -1588,8 +1601,8 @@
         "262"
       ], 
       "housenumber": "262", 
-      "lat": 50.994812372316, 
-      "lon": 4.69083100387, 
+      "lat": 50.994774097425, 
+      "lon": 4.690824045382, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
@@ -1600,11 +1613,11 @@
         "264"
       ], 
       "housenumber": "264", 
-      "lat": 50.994876700154, 
-      "lon": 4.690876459188, 
+      "lat": 50.994785308716, 
+      "lon": 4.69089876296, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Tremelobaan"
     }, 
     {
@@ -1680,15 +1693,23 @@
       "street": "Tremelobaan"
     }, 
     {
+      "apptnrs": [
+        "0.1", 
+        "0.2", 
+        "1.1", 
+        "1.2", 
+        "1.3", 
+        "2.1"
+      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.003865577805, 
-      "lon": 4.632849347155, 
+      "lat": 51.003932909475, 
+      "lon": 4.632848018063, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -1800,6 +1821,22 @@
       "street": "Tremelobaan"
     }, 
     {
+      "busnrs": [
+        "0.1", 
+        "0.2"
+      ], 
+      "hnrlbls": [
+        "44"
+      ], 
+      "housenumber": "44", 
+      "lat": 51.002091631505, 
+      "lon": 4.642859898142, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Tremelobaan"
+    }, 
+    {
       "hnrlbls": [
         "45"
       ], 
@@ -1863,12 +1900,6 @@
       "street": "Tremelobaan"
     }, 
     {
-      "apptnrs": [
-        "A1"
-      ], 
-      "busnrs": [
-        "A"
-      ], 
       "hnrlbls": [
         "5"
       ], 
@@ -1990,6 +2021,22 @@
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Tremelobaan"
+    }, 
+    {
+      "busnrs": [
+        "0", 
+        "1"
+      ], 
+      "hnrlbls": [
+        "5A"
+      ], 
+      "housenumber": "5A", 
+      "lat": 51.00390397347, 
+      "lon": 4.633163427137, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -2139,12 +2186,10 @@
       "street": "Tremelobaan"
     }, 
     {
-      "apptnrs": [
-        "A1"
-      ], 
       "busnrs": [
+        "0", 
         "1", 
-        "A"
+        "2"
       ], 
       "hnrlbls": [
         "7"
@@ -2192,7 +2237,7 @@
       "lon": 4.645298672667, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -2200,11 +2245,11 @@
         "72"
       ], 
       "housenumber": "72", 
-      "lat": 50.999134227527, 
-      "lon": 4.659800839734, 
+      "lat": 50.999327344936, 
+      "lon": 4.660006183071, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -2277,6 +2322,22 @@
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Tremelobaan"
+    }, 
+    {
+      "busnrs": [
+        "0", 
+        "1"
+      ], 
+      "hnrlbls": [
+        "7A"
+      ], 
+      "housenumber": "7A", 
+      "lat": 51.003903375725, 
+      "lon": 4.63326913702, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Tremelobaan"
     }, 
     {
@@ -2370,15 +2431,18 @@
       "street": "Tremelobaan"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 50.999579204753, 
-      "lon": 4.652748819082, 
+      "lat": 50.99951296953, 
+      "lon": 4.652556811294, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Tremelobaan"
     }, 
     {
@@ -2394,7 +2458,23 @@
       "street": "Tremelobaan"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
+        "1"
+      ], 
+      "hnrlbls": [
+        "89"
+      ], 
+      "housenumber": "89", 
+      "lat": 50.999413265749, 
+      "lon": 4.653231025614, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Tremelobaan"
+    }, 
+    {
+      "busnrs": [
+        "0", 
         "1", 
         "2"
       ], 
@@ -2402,8 +2482,8 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.003849964794, 
-      "lon": 4.633355741697, 
+      "lat": 51.003884554568, 
+      "lon": 4.633363915928, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "manueleAanduidingVanGebouw", 

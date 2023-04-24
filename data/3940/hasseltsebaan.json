@@ -14,14 +14,14 @@
     }, 
     {
       "hnrlbls": [
-        "100-102"
+        "100"
       ], 
       "housenumber": "100", 
-      "lat": 51.116367223485, 
-      "lon": 5.369492447566, 
+      "lat": 51.116346901256, 
+      "lon": 5.369503723768, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hasseltsebaan"
     }, 
     {
@@ -42,14 +42,14 @@
     }, 
     {
       "hnrlbls": [
-        "100-102"
+        "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.116367223485, 
-      "lon": 5.369492447566, 
+      "lat": 51.116146271623, 
+      "lon": 5.369512278611, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Hasseltsebaan"
     }, 
     {
@@ -170,8 +170,8 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.124274922383, 
-      "lon": 5.368257577655, 
+      "lat": 51.12427489732, 
+      "lon": 5.368228721468, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
@@ -533,8 +533,8 @@
         "13-13B"
       ], 
       "housenumber": "13A", 
-      "lat": 51.124199500967, 
-      "lon": 5.368225679037, 
+      "lat": 51.124200961673, 
+      "lon": 5.368254851609, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
@@ -545,8 +545,8 @@
         "13-13B"
       ], 
       "housenumber": "13B", 
-      "lat": 51.124199500967, 
-      "lon": 5.368225679037, 
+      "lat": 51.124200961673, 
+      "lon": 5.368254851609, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
@@ -932,11 +932,11 @@
         "169"
       ], 
       "housenumber": "169", 
-      "lat": 51.103236397993, 
-      "lon": 5.373667621296, 
+      "lat": 51.103255556334, 
+      "lon": 5.373698018432, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Hasseltsebaan"
     }, 
     {
@@ -1079,6 +1079,18 @@
     }, 
     {
       "hnrlbls": [
+        "18"
+      ], 
+      "housenumber": "18", 
+      "lat": 51.123315587318, 
+      "lon": 5.367670939991, 
+      "municipality": "Hechtel-Eksel", 
+      "pcode": "3940", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Hasseltsebaan"
+    }, 
+    {
+      "hnrlbls": [
         "180"
       ], 
       "housenumber": "180", 
@@ -1169,8 +1181,8 @@
         "187"
       ], 
       "housenumber": "187", 
-      "lat": 51.0956994686, 
-      "lon": 5.375535592983, 
+      "lat": 51.095687704728, 
+      "lon": 5.375481517982, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
@@ -1285,6 +1297,9 @@
       "street": "Hasseltsebaan"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -1917,23 +1932,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.120062252995, 
-      "lon": 5.368553637589, 
+      "lat": 51.120157273749, 
+      "lon": 5.368373269015, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
-      "street": "Hasseltsebaan"
-    }, 
-    {
-      "hnrlbls": [
-        "64A"
-      ], 
-      "housenumber": "64A", 
-      "lat": 51.120298755024, 
-      "lon": 5.368353729404, 
-      "municipality": "Hechtel-Eksel", 
-      "pcode": "3940", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Hasseltsebaan"
     }, 
     {
@@ -2005,11 +2008,11 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.119539098004, 
-      "lon": 5.36863413668, 
+      "lat": 51.119532755118, 
+      "lon": 5.368724844095, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Hasseltsebaan"
     }, 
     {
@@ -2336,6 +2339,18 @@
       "housenumber": "91", 
       "lat": 51.117124110506, 
       "lon": 5.37012097084, 
+      "municipality": "Hechtel-Eksel", 
+      "pcode": "3940", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hasseltsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "91A"
+      ], 
+      "housenumber": "91A", 
+      "lat": 51.116984106761, 
+      "lon": 5.370125252922, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 

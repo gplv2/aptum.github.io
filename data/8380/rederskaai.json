@@ -190,8 +190,8 @@
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.334340947508, 
-      "lon": 3.203202178125, 
+      "lat": 51.334324650635, 
+      "lon": 3.203208613274, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 
@@ -243,8 +243,8 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.333725157364, 
-      "lon": 3.200831808328, 
+      "lat": 51.333831762785, 
+      "lon": 3.200785652979, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 
@@ -253,8 +253,7 @@
     {
       "busnrs": [
         "1", 
-        "101", 
-        "2"
+        "101"
       ], 
       "hnrlbls": [
         "20"
@@ -373,14 +372,14 @@
     }, 
     {
       "hnrlbls": [
-        "27"
+        "27-28"
       ], 
       "housenumber": "27", 
-      "lat": 51.334546339684, 
-      "lon": 3.204400139304, 
+      "lat": 51.334633974535, 
+      "lon": 3.204454198816, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rederskaai"
     }, 
     {
@@ -392,7 +391,7 @@
         "4"
       ], 
       "hnrlbls": [
-        "28"
+        "27-28"
       ], 
       "housenumber": "28", 
       "lat": 51.334633974535, 
@@ -454,14 +453,17 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "101", 
         "102", 
         "103", 
+        "201", 
         "202", 
         "203", 
         "301", 
         "302", 
-        "4", 
+        "401", 
+        "402", 
         "501"
       ], 
       "hnrlbls": [
@@ -906,6 +908,7 @@
     }, 
     {
       "busnrs": [
+        "0401", 
         "1", 
         "101", 
         "102", 
@@ -1051,11 +1054,11 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.334896102115, 
-      "lon": 3.207994559174, 
+      "lat": 51.334963246671, 
+      "lon": 3.208012544054, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rederskaai"
     }, 
     {
@@ -1076,6 +1079,42 @@
       "housenumber": "6", 
       "lat": 51.333897243934, 
       "lon": 3.2015019313, 
+      "municipality": "Brugge", 
+      "pcode": "8380", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rederskaai"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0701"
+      ], 
+      "hnrlbls": [
+        "60-61"
+      ], 
+      "housenumber": "60", 
+      "lat": 51.335303871076, 
+      "lon": 3.208631009718, 
+      "municipality": "Brugge", 
+      "pcode": "8380", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Rederskaai"
+    }, 
+    {
+      "busnrs": [
+        "0201", 
+        "0301", 
+        "0401", 
+        "0501", 
+        "0601"
+      ], 
+      "hnrlbls": [
+        "60-61"
+      ], 
+      "housenumber": "61", 
+      "lat": 51.335303871076, 
+      "lon": 3.208631009718, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 

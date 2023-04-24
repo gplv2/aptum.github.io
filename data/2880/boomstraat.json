@@ -125,6 +125,7 @@
         "0001", 
         "A001", 
         "A002", 
+        "A003", 
         "A004", 
         "B001", 
         "B002", 
@@ -205,8 +206,8 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.099007723486, 
-      "lon": 4.234330467854, 
+      "lat": 51.099002991646, 
+      "lon": 4.234358890596, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -416,19 +417,21 @@
       "street": "Boomstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "101"
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.098495792732, 
-      "lon": 4.234156196716, 
+      "lat": 51.098514277561, 
+      "lon": 4.2340487895, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Boomstraat"
     }, 
     {
@@ -557,7 +560,7 @@
     }, 
     {
       "hnrlbls": [
-        "35"
+        "1-35"
       ], 
       "housenumber": "35", 
       "lat": 51.098161947885, 
@@ -572,8 +575,8 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.097970218813, 
-      "lon": 4.233841638701, 
+      "lat": 51.097970129575, 
+      "lon": 4.233842209984, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -592,6 +595,10 @@
       "street": "Boomstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "39"
       ], 
@@ -1243,16 +1250,21 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
         "101", 
         "102", 
+        "201", 
+        "202", 
         "301"
       ], 
       "hnrlbls": [
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.097287747772, 
-      "lon": 4.232470726916, 
+      "lat": 51.097256894311, 
+      "lon": 4.233000007352, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -1290,11 +1302,11 @@
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 51.097232569546, 
-      "lon": 4.232873597193, 
+      "lat": 51.097211187654, 
+      "lon": 4.233040538872, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Boomstraat"
     }, 
     {
@@ -1319,8 +1331,8 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.097238752168, 
-      "lon": 4.233013335924, 
+      "lat": 51.097163769517, 
+      "lon": 4.233077934662, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 

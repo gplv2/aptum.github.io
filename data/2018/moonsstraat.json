@@ -188,11 +188,11 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.201701309188, 
-      "lon": 4.397199040829, 
+      "lat": 51.201537943843, 
+      "lon": 4.397016949414, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Moonsstraat"
     }, 
     {
@@ -200,16 +200,30 @@
         "21A"
       ], 
       "housenumber": "21A", 
-      "lat": 51.201878150243, 
-      "lon": 4.397408039985, 
+      "lat": 51.201521575527, 
+      "lon": 4.397054996764, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Moonsstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "hnrlbls": [
+        "21C"
+      ], 
+      "housenumber": "21C", 
+      "lat": 51.201779488873, 
+      "lon": 4.397279497333, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Moonsstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "22"
@@ -715,14 +729,13 @@
       "street": "Moonsstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "8"

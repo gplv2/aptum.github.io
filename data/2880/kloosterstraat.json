@@ -121,8 +121,8 @@
         "108"
       ], 
       "housenumber": "108", 
-      "lat": 51.093311975717, 
-      "lon": 4.222577640613, 
+      "lat": 51.093335515972, 
+      "lon": 4.222569145558, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -231,6 +231,10 @@
       "street": "Kloosterstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "117"
       ], 
@@ -379,8 +383,8 @@
         "130"
       ], 
       "housenumber": "130", 
-      "lat": 51.093229551449, 
-      "lon": 4.221347030637, 
+      "lat": 51.093219041839, 
+      "lon": 4.221352916045, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -409,8 +413,8 @@
         "132"
       ], 
       "housenumber": "132", 
-      "lat": 51.093238226147, 
-      "lon": 4.221239090255, 
+      "lat": 51.093218452928, 
+      "lon": 4.22124086525, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -725,8 +729,8 @@
         "165"
       ], 
       "housenumber": "165", 
-      "lat": 51.092894123603, 
-      "lon": 4.219865858152, 
+      "lat": 51.092921571723, 
+      "lon": 4.219891464596, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -864,11 +868,8 @@
     {
       "busnrs": [
         "1", 
-        "1A", 
         "2", 
-        "2A", 
-        "3", 
-        "3A"
+        "3"
       ], 
       "hnrlbls": [
         "175"
@@ -900,15 +901,24 @@
       "street": "Kloosterstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.096109681211, 
-      "lon": 4.231620349533, 
+      "lat": 51.096205236541, 
+      "lon": 4.231236069685, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -1120,6 +1130,27 @@
       "street": "Kloosterstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "20"
+      ], 
+      "housenumber": "20", 
+      "lat": 51.09623080446, 
+      "lon": 4.231037998699, 
+      "municipality": "Bornem", 
+      "pcode": "2880", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Kloosterstraat"
+    }, 
+    {
       "hnrlbls": [
         "21"
       ], 
@@ -1325,9 +1356,15 @@
     }, 
     {
       "busnrs": [
+        "A001", 
+        "A002", 
         "AGVL", 
+        "B001", 
         "BGVL", 
+        "C001", 
+        "C002", 
         "CGVL", 
+        "D001", 
         "DGVL"
       ], 
       "hnrlbls": [
@@ -1473,11 +1510,11 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.095746955639, 
-      "lon": 4.232220101105, 
+      "lat": 51.095746866244, 
+      "lon": 4.232220529615, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kloosterstraat"
     }, 
     {
@@ -1691,9 +1728,6 @@
       "street": "Kloosterstraat"
     }, 
     {
-      "busnrs": [
-        "65A"
-      ], 
       "hnrlbls": [
         "65A"
       ], 
@@ -1731,8 +1765,8 @@
         "67-73"
       ], 
       "housenumber": "67", 
-      "lat": 51.093666737198, 
-      "lon": 4.225870915814, 
+      "lat": 51.093668471748, 
+      "lon": 4.225893035793, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -1764,8 +1798,8 @@
         "67-73"
       ], 
       "housenumber": "69", 
-      "lat": 51.093666737198, 
-      "lon": 4.225870915814, 
+      "lat": 51.093668471748, 
+      "lon": 4.225893035793, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -1802,8 +1836,8 @@
         "67-73"
       ], 
       "housenumber": "71", 
-      "lat": 51.093666737198, 
-      "lon": 4.225870915814, 
+      "lat": 51.093668471748, 
+      "lon": 4.225893035793, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -1833,8 +1867,8 @@
         "67-73"
       ], 
       "housenumber": "73", 
-      "lat": 51.093666737198, 
-      "lon": 4.225870915814, 
+      "lat": 51.093668471748, 
+      "lon": 4.225893035793, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 

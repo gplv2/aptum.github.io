@@ -161,6 +161,9 @@
       "street": "Hoogboomsteenweg"
     }, 
     {
+      "apptnrs": [
+        "0002"
+      ], 
       "hnrlbls": [
         "108"
       ], 
@@ -169,7 +172,7 @@
       "lon": 4.448834738765, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -253,11 +256,11 @@
         "113A"
       ], 
       "housenumber": "113A", 
-      "lat": 51.311924573212, 
-      "lon": 4.451242476019, 
+      "lat": 51.311885699413, 
+      "lon": 4.451307085672, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -269,11 +272,11 @@
         "113B"
       ], 
       "housenumber": "113B", 
-      "lat": 51.311953536499, 
-      "lon": 4.451339474942, 
+      "lat": 51.311978844676, 
+      "lon": 4.451393730356, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -289,11 +292,11 @@
         "113C"
       ], 
       "housenumber": "113C", 
-      "lat": 51.311996772331, 
-      "lon": 4.451462600738, 
+      "lat": 51.312010144125, 
+      "lon": 4.451491594154, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -952,11 +955,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.304686742931, 
-      "lon": 4.438497320511, 
+      "lat": 51.304662031171, 
+      "lon": 4.438185122102, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -1514,16 +1517,12 @@
     }, 
     {
       "apptnrs": [
-        "0001-blok A", 
-        "0002-blok A", 
-        "0003-blok A", 
-        "0004-blok A", 
-        "0005-blok A", 
-        "0006-blok A"
-      ], 
-      "busnrs": [
-        "3", 
-        "4"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006"
       ], 
       "hnrlbls": [
         "226"
@@ -1550,12 +1549,9 @@
     }, 
     {
       "apptnrs": [
-        "0001 - blok", 
-        "0002-blok A", 
-        "0003-blok A"
-      ], 
-      "busnrs": [
-        "3"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "228"
@@ -1613,9 +1609,6 @@
       "street": "Hoogboomsteenweg"
     }, 
     {
-      "busnrs": [
-        "21 servicef"
-      ], 
       "hnrlbls": [
         "231"
       ], 
@@ -1625,21 +1618,6 @@
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Hoogboomsteenweg"
-    }, 
-    {
-      "busnrs": [
-        "A"
-      ], 
-      "hnrlbls": [
-        "231_3"
-      ], 
-      "housenumber": "231_3", 
-      "lat": 51.314996447602, 
-      "lon": 4.460195369676, 
-      "municipality": "Kapellen", 
-      "pcode": "2950", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -2520,6 +2498,18 @@
     }, 
     {
       "hnrlbls": [
+        "56"
+      ], 
+      "housenumber": "56", 
+      "lat": 51.30808904455, 
+      "lon": 4.441965604511, 
+      "municipality": "Kapellen", 
+      "pcode": "2950", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Hoogboomsteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "57-57A"
       ], 
       "housenumber": "57", 
@@ -2770,9 +2760,6 @@
       "street": "Hoogboomsteenweg"
     }, 
     {
-      "busnrs": [
-        "ingang prak"
-      ], 
       "hnrlbls": [
         "74"
       ], 
@@ -3014,18 +3001,20 @@
     }, 
     {
       "apptnrs": [
-        "0001", 
         "0002"
+      ], 
+      "busnrs": [
+        "0001"
       ], 
       "hnrlbls": [
         "90"
       ], 
       "housenumber": "90", 
-      "lat": 51.309577070229, 
-      "lon": 4.445543643018, 
+      "lat": 51.309472967407, 
+      "lon": 4.445575735875, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {
@@ -3182,6 +3171,23 @@
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
+      "street": "Hoogboomsteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003"
+      ], 
+      "hnrlbls": [
+        "96A"
+      ], 
+      "housenumber": "96A", 
+      "lat": 51.310090342952, 
+      "lon": 4.447094442551, 
+      "municipality": "Kapellen", 
+      "pcode": "2950", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Hoogboomsteenweg"
     }, 
     {

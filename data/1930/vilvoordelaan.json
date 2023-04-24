@@ -100,9 +100,9 @@
       "street": "Vilvoordelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "106"
@@ -589,6 +589,11 @@
       "street": "Vilvoordelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011", 
+        "X021"
+      ], 
       "hnrlbls": [
         "141"
       ], 
@@ -1242,6 +1247,12 @@
       "street": "Vilvoordelaan"
     }, 
     {
+      "apptnrs": [
+        "011", 
+        "012", 
+        "021", 
+        "022"
+      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -1401,11 +1412,8 @@
     }, 
     {
       "apptnrs": [
-        "2.0"
-      ], 
-      "busnrs": [
-        "2", 
-        "4"
+        "001", 
+        "011"
       ], 
       "hnrlbls": [
         "40"
@@ -1437,7 +1445,9 @@
     }, 
     {
       "apptnrs": [
-        "2.0"
+        "001", 
+        "011", 
+        "021"
       ], 
       "hnrlbls": [
         "42"
@@ -1463,18 +1473,12 @@
       "street": "Vilvoordelaan"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 50.887208005658, 
-      "lon": 4.471007352804, 
+      "lat": 50.887206915089, 
+      "lon": 4.471020851428, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1762,31 +1766,15 @@
       "street": "Vilvoordelaan"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "011"
-      ], 
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 50.889102233235, 
-      "lon": 4.470724419022, 
+      "lat": 50.889026734473, 
+      "lon": 4.470504534224, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Vilvoordelaan"
-    }, 
-    {
-      "hnrlbls": [
-        "69"
-      ], 
-      "housenumber": "69", 
-      "lat": 50.88902629232, 
-      "lon": 4.470496148094, 
-      "municipality": "Zaventem", 
-      "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
       "street": "Vilvoordelaan"
     }, 
     {
@@ -2184,15 +2172,19 @@
       "street": "Vilvoordelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "011"
+      ], 
       "hnrlbls": [
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 50.889096171188, 
-      "lon": 4.471485893644, 
+      "lat": 50.8891964803, 
+      "lon": 4.471296097466, 
       "municipality": "Zaventem", 
       "pcode": "1930", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vilvoordelaan"
     }, 
     {
@@ -2341,9 +2333,6 @@
       "street": "Vilvoordelaan"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "98"
       ], 

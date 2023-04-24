@@ -153,11 +153,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 50.883848115459, 
-      "lon": 3.89187097171, 
+      "lat": 50.883791047088, 
+      "lon": 3.891874818775, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenlaan"
     }, 
     {
@@ -173,15 +173,22 @@
       "street": "Groenlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 50.883736932219, 
-      "lon": 3.891764665077, 
+      "lat": 50.88376473887, 
+      "lon": 3.891749603838, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenlaan"
     }, 
     {
@@ -456,11 +463,23 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 50.88427426634, 
-      "lon": 3.89092986297, 
+      "lat": 50.884225334742, 
+      "lon": 3.890967166455, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Groenlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "34A"
+      ], 
+      "housenumber": "34A", 
+      "lat": 50.88433586812, 
+      "lon": 3.890891293809, 
+      "municipality": "Herzele", 
+      "pcode": "9550", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenlaan"
     }, 
     {
@@ -556,19 +575,15 @@
       "street": "Groenlaan"
     }, 
     {
-      "apptnrs": [
-        "0001", 
-        "0002"
-      ], 
       "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 50.884125185526, 
-      "lon": 3.890656395635, 
+      "lat": 50.884124467544, 
+      "lon": 3.890656687151, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenlaan"
     }, 
     {
@@ -753,20 +768,28 @@
       "lon": 3.889531624702, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Groenlaan"
     }, 
     {
-      "apptnrs": [
-        "0001", 
-        "0002"
-      ], 
       "hnrlbls": [
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 50.884138318186, 
-      "lon": 3.889554487369, 
+      "lat": 50.883997987291, 
+      "lon": 3.889619866078, 
+      "municipality": "Herzele", 
+      "pcode": "9550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Groenlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "58A"
+      ], 
+      "housenumber": "58A", 
+      "lat": 50.884267333124, 
+      "lon": 3.889469754514, 
       "municipality": "Herzele", 
       "pcode": "9550", 
       "source": "manueleAanduidingVanGebouw", 
@@ -781,7 +804,7 @@
       "lon": 3.889469658182, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Groenlaan"
     }, 
     {
@@ -821,7 +844,7 @@
       "lon": 3.889415985802, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Groenlaan"
     }, 
     {
@@ -845,7 +868,7 @@
       "lon": 3.889369591888, 
       "municipality": "Herzele", 
       "pcode": "9550", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Groenlaan"
     }, 
     {
@@ -940,7 +963,8 @@
         "0004", 
         "0005", 
         "0006", 
-        "0007"
+        "0007", 
+        "0008"
       ], 
       "hnrlbls": [
         "70"
@@ -1359,7 +1383,9 @@
     {
       "apptnrs": [
         "0001", 
-        "0002"
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "90"

@@ -86,6 +86,7 @@
       "apptnrs": [
         "001", 
         "002", 
+        "003", 
         "101", 
         "102", 
         "201"
@@ -304,17 +305,20 @@
       "street": "Ravelsbergstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "2"
       ], 
       "hnrlbls": [
-        "32-36"
+        "32"
       ], 
       "housenumber": "32", 
       "lat": 51.202371582938, 
@@ -338,35 +342,11 @@
     }, 
     {
       "hnrlbls": [
-        "32-36"
-      ], 
-      "housenumber": "34", 
-      "lat": 51.202371582938, 
-      "lon": 4.459078396691, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ravelsbergstraat"
-    }, 
-    {
-      "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
       "lat": 51.202150791765, 
       "lon": 4.459356390555, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ravelsbergstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "32-36"
-      ], 
-      "housenumber": "36", 
-      "lat": 51.202371582938, 
-      "lon": 4.459078396691, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -485,6 +465,11 @@
       "street": "Ravelsbergstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -531,18 +516,20 @@
       "street": "Ravelsbergstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.202172631531, 
-      "lon": 4.458541046363, 
+      "lat": 51.202172001355, 
+      "lon": 4.45854233282, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ravelsbergstraat"
     }, 
     {
@@ -582,10 +569,10 @@
       "street": "Ravelsbergstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "54"
@@ -709,8 +696,8 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.202045501886, 
-      "lon": 4.458113291522, 
+      "lat": 51.202024273346, 
+      "lon": 4.458133996412, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

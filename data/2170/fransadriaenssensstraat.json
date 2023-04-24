@@ -297,6 +297,11 @@
       "street": "Frans Adriaenssensstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1"
       ], 
@@ -472,11 +477,11 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.251410688762, 
-      "lon": 4.442939736266, 
+      "lat": 51.251338076288, 
+      "lon": 4.44306136199, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Frans Adriaenssensstraat"
     }, 
     {
@@ -619,15 +624,23 @@
       "street": "Frans Adriaenssensstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
         "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
         "34"
@@ -1302,10 +1315,10 @@
       "street": "Frans Adriaenssensstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "89"

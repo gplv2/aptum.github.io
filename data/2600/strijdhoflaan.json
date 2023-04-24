@@ -130,11 +130,19 @@
       "street": "Strijdhoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
         "5", 
         "6"
       ], 
@@ -150,11 +158,6 @@
       "street": "Strijdhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "11"
       ], 
@@ -184,8 +187,19 @@
       "street": "Strijdhoflaan"
     }, 
     {
+      "hnrlbls": [
+        "112"
+      ], 
+      "housenumber": "112", 
+      "lat": 51.183297938126, 
+      "lon": 4.428291994596, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Strijdhoflaan"
+    }, 
+    {
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
@@ -505,35 +519,25 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
       ], 
       "hnrlbls": [
-        "15-15A"
+        "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.186392819377, 
-      "lon": 4.425492231256, 
+      "lat": 51.18642890647, 
+      "lon": 4.425588246859, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Strijdhoflaan"
-    }, 
-    {
-      "hnrlbls": [
-        "15-15A"
-      ], 
-      "housenumber": "15A", 
-      "lat": 51.186392819377, 
-      "lon": 4.425492231256, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Strijdhoflaan"
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -542,11 +546,11 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.186348400383, 
-      "lon": 4.425524643682, 
+      "lat": 51.186373875162, 
+      "lon": 4.42563266039, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Strijdhoflaan"
     }, 
     {
@@ -563,6 +567,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -571,11 +576,11 @@
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.186301824416, 
-      "lon": 4.425556481281, 
+      "lat": 51.186331167919, 
+      "lon": 4.425656922255, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Strijdhoflaan"
     }, 
     {
@@ -870,10 +875,10 @@
       "street": "Strijdhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "4"
@@ -1337,6 +1342,11 @@
       "street": "Strijdhoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1366,8 +1376,12 @@
       "street": "Strijdhoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 

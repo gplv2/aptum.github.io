@@ -1947,14 +1947,14 @@
         "0108"
       ], 
       "hnrlbls": [
-        "245"
+        "245-247"
       ], 
       "housenumber": "245", 
-      "lat": 51.014637936859, 
-      "lon": 4.474809805497, 
+      "lat": 51.014381613148, 
+      "lon": 4.474958990726, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -1971,14 +1971,14 @@
     }, 
     {
       "hnrlbls": [
-        "247"
+        "245-247"
       ], 
       "housenumber": "247", 
-      "lat": 51.014509446564, 
-      "lon": 4.474949164821, 
+      "lat": 51.014381613148, 
+      "lon": 4.474958990726, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2163,7 +2163,9 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "263"
@@ -4268,11 +4270,23 @@
         "437"
       ], 
       "housenumber": "437", 
-      "lat": 50.99552414986, 
-      "lon": 4.475020666907, 
+      "lat": 50.995515172314, 
+      "lon": 4.474710829746, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "437A"
+      ], 
+      "housenumber": "437A", 
+      "lat": 50.995455891985, 
+      "lon": 4.47485627286, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -5618,11 +5632,11 @@
     }, 
     {
       "hnrlbls": [
-        "78"
+        "78-80"
       ], 
       "housenumber": "78", 
-      "lat": 51.018523268588, 
-      "lon": 4.472413445463, 
+      "lat": 51.018506541657, 
+      "lon": 4.472421674026, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5654,11 +5668,11 @@
     }, 
     {
       "hnrlbls": [
-        "80"
+        "78-80"
       ], 
       "housenumber": "80", 
-      "lat": 51.018483429227, 
-      "lon": 4.472433593725, 
+      "lat": 51.018506541657, 
+      "lon": 4.472421674026, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 

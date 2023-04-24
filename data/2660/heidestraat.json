@@ -145,11 +145,17 @@
       "street": "Heidestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
         "5"
       ], 
       "hnrlbls": [
@@ -471,11 +477,6 @@
       "street": "Heidestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "138"
       ], 
@@ -1495,13 +1496,13 @@
       "street": "Heidestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "267"
@@ -1964,6 +1965,13 @@
       "street": "Heidestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2091,39 +2099,12 @@
       "street": "Heidestraat"
     }, 
     {
-      "busnrs": [
-        "5"
-      ], 
-      "hnrlbls": [
-        "56"
-      ], 
-      "housenumber": "56", 
-      "lat": 51.173950757488, 
-      "lon": 4.358980534499, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Heidestraat"
-    }, 
-    {
       "hnrlbls": [
         "57"
       ], 
       "housenumber": "57", 
       "lat": 51.174142315178, 
       "lon": 4.356086105509, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Heidestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2-58"
-      ], 
-      "housenumber": "58", 
-      "lat": 51.173932331117, 
-      "lon": 4.358982539926, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 

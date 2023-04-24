@@ -1,18 +1,12 @@
 {
   "addresses": [
     {
-      "apptnrs": [
-        "001", 
-        "201", 
-        "301", 
-        "401"
-      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.214534696453, 
-      "lon": 4.396567772902, 
+      "lat": 51.214592125577, 
+      "lon": 4.396596001359, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -84,15 +78,21 @@
       "street": "Pachtstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
         "1A"
       ], 
       "housenumber": "1A", 
-      "lat": 51.214572441966, 
-      "lon": 4.396591839026, 
+      "lat": 51.214549161437, 
+      "lon": 4.396594114595, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Pachtstraat"
     }, 
     {
@@ -114,9 +114,14 @@
       "street": "Pachtstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4"
       ], 

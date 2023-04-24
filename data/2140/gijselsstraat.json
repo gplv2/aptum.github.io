@@ -312,8 +312,9 @@
       "street": "Gijselsstraat"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "121"
@@ -451,11 +452,11 @@
         "133"
       ], 
       "housenumber": "133", 
-      "lat": 51.216082293967, 
-      "lon": 4.44332352465, 
+      "lat": 51.216100121417, 
+      "lon": 4.443275751965, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gijselsstraat"
     }, 
     {
@@ -465,6 +466,18 @@
       "housenumber": "134", 
       "lat": 51.216197598007, 
       "lon": 4.442498919198, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gijselsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "135"
+      ], 
+      "housenumber": "135", 
+      "lat": 51.21606484317, 
+      "lon": 4.443344391717, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -655,15 +668,19 @@
       "street": "Gijselsstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.218179822159, 
-      "lon": 4.439567744715, 
+      "lat": 51.218117173809, 
+      "lon": 4.439417654354, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gijselsstraat"
     }, 
     {
@@ -1029,9 +1046,9 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
-        "201", 
-        "301"
+        "201"
       ], 
       "hnrlbls": [
         "2"
@@ -1772,8 +1789,8 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.217089368237, 
-      "lon": 4.441443679148, 
+      "lat": 51.21709951153, 
+      "lon": 4.441465592654, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 

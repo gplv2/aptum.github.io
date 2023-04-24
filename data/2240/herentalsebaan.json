@@ -154,11 +154,11 @@
     }, 
     {
       "busnrs": [
-        "Bus 1", 
-        "Bus 2"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
-        "111A"
+        "111A-111B"
       ], 
       "housenumber": "111A", 
       "lat": 51.188644023118, 
@@ -170,18 +170,18 @@
     }, 
     {
       "busnrs": [
-        "Bus 1", 
-        "Bus 2", 
-        "Bus 3", 
-        "Bus 4", 
-        "Bus 5"
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
       ], 
       "hnrlbls": [
-        "111B"
+        "111A-111B"
       ], 
       "housenumber": "111B", 
-      "lat": 51.188665543963, 
-      "lon": 4.648609718617, 
+      "lat": 51.188644023118, 
+      "lon": 4.648322804311, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -203,23 +203,19 @@
       "busnrs": [
         "1", 
         "2", 
+        "3", 
         "4", 
-        "5", 
-        "bus 1", 
-        "bus 2", 
-        "bus 3", 
-        "bus 4", 
-        "bus 5"
+        "5"
       ], 
       "hnrlbls": [
         "113"
       ], 
       "housenumber": "113", 
-      "lat": 51.188633565829, 
-      "lon": 4.648979128369, 
+      "lat": 51.188665543963, 
+      "lon": 4.648609718617, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -344,8 +340,8 @@
         "125"
       ], 
       "housenumber": "125", 
-      "lat": 51.189080376403, 
-      "lon": 4.650228522047, 
+      "lat": 51.188941718821, 
+      "lon": 4.650326378242, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -509,8 +505,8 @@
         "144"
       ], 
       "housenumber": "144", 
-      "lat": 51.189209390451, 
-      "lon": 4.653435468204, 
+      "lat": 51.18919614844, 
+      "lon": 4.653447402289, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "afgeleidVanGebouw", 
@@ -1092,11 +1088,11 @@
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 51.188892764956, 
-      "lon": 4.639258988296, 
+      "lat": 51.189073653733, 
+      "lon": 4.639202825212, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -1344,11 +1340,11 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.188389232916, 
-      "lon": 4.641012519562, 
+      "lat": 51.18853264675, 
+      "lon": 4.641070286213, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -1356,11 +1352,11 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.188393336786, 
-      "lon": 4.641181466777, 
+      "lat": 51.188530138167, 
+      "lon": 4.641183411799, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {
@@ -1455,11 +1451,23 @@
         "89"
       ], 
       "housenumber": "89", 
-      "lat": 51.188330937719, 
-      "lon": 4.642663075374, 
+      "lat": 51.188538435283, 
+      "lon": 4.643726041659, 
       "municipality": "Zandhoven", 
       "pcode": "2240", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "street": "Herentalsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "89A"
+      ], 
+      "housenumber": "89A", 
+      "lat": 51.188732654657, 
+      "lon": 4.645004492623, 
+      "municipality": "Zandhoven", 
+      "pcode": "2240", 
+      "source": "afgeleidVanGebouw", 
       "street": "Herentalsebaan"
     }, 
     {

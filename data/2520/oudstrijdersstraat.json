@@ -50,34 +50,20 @@
     }, 
     {
       "busnrs": [
-        "2", 
-        "3", 
-        "4"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012"
       ], 
       "hnrlbls": [
-        "104-108"
+        "104"
       ], 
       "housenumber": "104", 
-      "lat": 51.213277310012, 
-      "lon": 4.589157665601, 
+      "lat": 51.213330265928, 
+      "lon": 4.589198273739, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "apptnrs": [
-        "0.1"
-      ], 
-      "hnrlbls": [
-        "104B"
-      ], 
-      "housenumber": "104B", 
-      "lat": 51.213271383089, 
-      "lon": 4.58905860537, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -94,14 +80,15 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001", 
+        "0011"
       ], 
       "hnrlbls": [
-        "104-108"
+        "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.213277310012, 
-      "lon": 4.589157665601, 
+      "lat": 51.213271383089, 
+      "lon": 4.58905860537, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -114,18 +101,6 @@
       "housenumber": "107", 
       "lat": 51.213536165475, 
       "lon": 4.587910966439, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "104-108"
-      ], 
-      "housenumber": "108", 
-      "lat": 51.213277310012, 
-      "lon": 4.589157665601, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -424,23 +399,35 @@
     }, 
     {
       "hnrlbls": [
-        "131-131B"
-      ], 
-      "housenumber": "131B", 
-      "lat": 51.213550114106, 
-      "lon": 4.585813742569, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
         "132"
       ], 
       "housenumber": "132", 
       "lat": 51.213201105466, 
       "lon": 4.586683365321, 
+      "municipality": "Ranst", 
+      "pcode": "2520", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Oudstrijdersstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133"
+      ], 
+      "housenumber": "133", 
+      "lat": 51.213523463601, 
+      "lon": 4.58564274387, 
+      "municipality": "Ranst", 
+      "pcode": "2520", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Oudstrijdersstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133A"
+      ], 
+      "housenumber": "133A", 
+      "lat": 51.21352198869, 
+      "lon": 4.585565027844, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -911,11 +898,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.211403456013, 
-      "lon": 4.594914168147, 
+      "lat": 51.211402928698, 
+      "lon": 4.59486107388, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -1023,18 +1010,6 @@
     }, 
     {
       "hnrlbls": [
-        "25A"
-      ], 
-      "housenumber": "25A", 
-      "lat": 51.211815120038, 
-      "lon": 4.594777501276, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
         "26"
       ], 
       "housenumber": "26", 
@@ -1134,18 +1109,6 @@
     }, 
     {
       "hnrlbls": [
-        "33"
-      ], 
-      "housenumber": "33", 
-      "lat": 51.212054998522, 
-      "lon": 4.594132685506, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
@@ -1197,18 +1160,6 @@
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "38"
-      ], 
-      "housenumber": "38", 
-      "lat": 51.211792776783, 
-      "lon": 4.59381829954, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -1402,18 +1353,6 @@
       "street": "Oudstrijdersstraat"
     }, 
     {
-      "hnrlbls": [
-        "55"
-      ], 
-      "housenumber": "55", 
-      "lat": 51.212507263029, 
-      "lon": 4.592831023668, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
       "busnrs": [
         "1", 
         "2", 
@@ -1529,31 +1468,19 @@
       "lon": 4.592522635712, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "63-65"
-      ], 
-      "housenumber": "63", 
-      "lat": 51.212790839361, 
-      "lon": 4.592220601319, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
       "hnrlbls": [
-        "63-65"
+        "63"
       ], 
-      "housenumber": "63A", 
-      "lat": 51.212790839361, 
-      "lon": 4.592220601319, 
+      "housenumber": "63", 
+      "lat": 51.212760428265, 
+      "lon": 4.592236483293, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -1570,14 +1497,14 @@
     }, 
     {
       "hnrlbls": [
-        "63-65"
+        "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.212790839361, 
-      "lon": 4.592220601319, 
+      "lat": 51.212774422303, 
+      "lon": 4.592156409797, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {
@@ -1962,18 +1889,6 @@
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
-      "street": "Oudstrijdersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "92-94"
-      ], 
-      "housenumber": "92b", 
-      "lat": 51.213245602571, 
-      "lon": 4.590105189297, 
-      "municipality": "Ranst", 
-      "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Oudstrijdersstraat"
     }, 
     {

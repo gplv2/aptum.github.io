@@ -1,12 +1,16 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "1-2"
       ], 
       "housenumber": "1", 
-      "lat": 51.060839240994, 
-      "lon": 4.360626190586, 
+      "lat": 51.060840859179, 
+      "lon": 4.360629043193, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -88,20 +92,8 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.060585264352, 
-      "lon": 4.361467963669, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "15-19"
-      ], 
-      "housenumber": "15", 
-      "lat": 51.060972246094, 
-      "lon": 4.361629809592, 
+      "lat": 51.060575556403, 
+      "lon": 4.36146939146, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -121,35 +113,11 @@
     }, 
     {
       "hnrlbls": [
-        "15-19"
-      ], 
-      "housenumber": "17", 
-      "lat": 51.060972246094, 
-      "lon": 4.361629809592, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
       "lat": 51.060582484518, 
       "lon": 4.361589352725, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nieuwstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "15-19"
-      ], 
-      "housenumber": "19", 
-      "lat": 51.060972246094, 
-      "lon": 4.361629809592, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -172,20 +140,37 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.060643075952, 
-      "lon": 4.361702174613, 
+      "lat": 51.060680562016, 
+      "lon": 4.361744677037, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
       "hnrlbls": [
+        "20A"
+      ], 
+      "housenumber": "20A", 
+      "lat": 51.060703121822, 
+      "lon": 4.361700597383, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Nieuwstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0201", 
+        "0202"
+      ], 
+      "hnrlbls": [
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.060961823977, 
-      "lon": 4.361722529323, 
+      "lat": 51.060956971418, 
+      "lon": 4.361749632249, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -301,6 +286,12 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "2A"
       ], 
@@ -384,15 +375,22 @@
       "street": "Nieuwstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.060815614682, 
-      "lon": 4.36252320479, 
+      "lat": 51.060813547286, 
+      "lon": 4.362524346179, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -508,7 +506,8 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "46"
@@ -535,14 +534,14 @@
     }, 
     {
       "hnrlbls": [
-        "48-50A"
+        "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.060489063371, 
-      "lon": 4.362874570913, 
+      "lat": 51.06054119759, 
+      "lon": 4.36284075892, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
@@ -561,7 +560,7 @@
       "busnrs": [
         "0001", 
         "0002", 
-        "0102", 
+        "0101", 
         "0201"
       ], 
       "hnrlbls": [
@@ -577,19 +576,19 @@
     }, 
     {
       "hnrlbls": [
-        "48-50A"
+        "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.060489063371, 
-      "lon": 4.362874570913, 
+      "lat": 51.060533648079, 
+      "lon": 4.36286743386, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nieuwstraat"
     }, 
     {
       "hnrlbls": [
-        "48-50A"
+        "50A"
       ], 
       "housenumber": "50A", 
       "lat": 51.060489063371, 

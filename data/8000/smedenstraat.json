@@ -306,14 +306,14 @@
     }, 
     {
       "hnrlbls": [
-        "30"
+        "1-30"
       ], 
       "housenumber": "30", 
-      "lat": 51.205618293577, 
-      "lon": 3.215307611744, 
+      "lat": 51.205733452582, 
+      "lon": 3.215326374104, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Smedenstraat"
     }, 
     {
@@ -527,6 +527,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "101", 
         "201", 
         "301"
@@ -666,6 +667,7 @@
     }, 
     {
       "busnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -697,14 +699,22 @@
       "street": "Smedenstraat"
     }, 
     {
-      "busnrs": [
-        "101", 
-        "2"
-      ], 
       "hnrlbls": [
-        "55"
+        "55-55A"
       ], 
       "housenumber": "55", 
+      "lat": 51.204935595799, 
+      "lon": 3.214032997676, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Smedenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "55-55A"
+      ], 
+      "housenumber": "55A", 
       "lat": 51.204935595799, 
       "lon": 3.214032997676, 
       "municipality": "Brugge", 
@@ -837,14 +847,14 @@
     }, 
     {
       "hnrlbls": [
-        "61A"
+        "61A-63"
       ], 
       "housenumber": "61A", 
-      "lat": 51.204905173051, 
-      "lon": 3.21370690769, 
+      "lat": 51.204843305608, 
+      "lon": 3.213723321387, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Smedenstraat"
     }, 
     {
@@ -867,7 +877,7 @@
     }, 
     {
       "hnrlbls": [
-        "63"
+        "61A-63"
       ], 
       "housenumber": "63", 
       "lat": 51.204843305608, 

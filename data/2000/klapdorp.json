@@ -300,6 +300,11 @@
       "street": "Klapdorp"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -423,8 +428,7 @@
         "301", 
         "302", 
         "401", 
-        "601", 
-        "602"
+        "601"
       ], 
       "hnrlbls": [
         "26"
@@ -486,6 +490,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Klapdorp"
+    }, 
+    {
+      "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.223740011314, 
+      "lon": 4.403437037824, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Klapdorp"
     }, 
     {
@@ -568,14 +584,14 @@
         "402"
       ], 
       "hnrlbls": [
-        "34"
+        "34-40"
       ], 
       "housenumber": "34", 
-      "lat": 51.224488758901, 
-      "lon": 4.40485759278, 
+      "lat": 51.224467345887, 
+      "lon": 4.404923994587, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Klapdorp"
     }, 
     {
@@ -592,7 +608,7 @@
     }, 
     {
       "hnrlbls": [
-        "36-40"
+        "34-40"
       ], 
       "housenumber": "36", 
       "lat": 51.224467345887, 
@@ -616,7 +632,7 @@
     }, 
     {
       "hnrlbls": [
-        "36-40"
+        "34-40"
       ], 
       "housenumber": "38", 
       "lat": 51.224467345887, 
@@ -652,7 +668,7 @@
     }, 
     {
       "hnrlbls": [
-        "36-40"
+        "34-40"
       ], 
       "housenumber": "40", 
       "lat": 51.224467345887, 
@@ -890,11 +906,11 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 51.224689630673, 
-      "lon": 4.404627145614, 
+      "lat": 51.22466713608, 
+      "lon": 4.40470356707, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Klapdorp"
     }, 
     {
@@ -986,18 +1002,6 @@
       "housenumber": "60B", 
       "lat": 51.224754128806, 
       "lon": 4.405892022307, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Klapdorp"
-    }, 
-    {
-      "hnrlbls": [
-        "61"
-      ], 
-      "housenumber": "61", 
-      "lat": 51.224751226533, 
-      "lon": 4.40483475365, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1131,31 +1135,42 @@
       "street": "Klapdorp"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "401", 
+        "402", 
+        "403", 
+        "404"
       ], 
       "hnrlbls": [
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.22482567036, 
-      "lon": 4.406467952164, 
+      "lat": 51.224931557832, 
+      "lon": 4.406454297457, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Klapdorp"
+    }, 
+    {
+      "hnrlbls": [
+        "70A"
+      ], 
+      "housenumber": "70A", 
+      "lat": 51.224915229543, 
+      "lon": 4.406360094506, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Klapdorp"
     }, 
     {
@@ -1304,14 +1319,48 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
         "301"
       ], 
       "hnrlbls": [
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.22492891487, 
-      "lon": 4.406841073571, 
+      "lat": 51.224929095999, 
+      "lon": 4.406836922512, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Klapdorp"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "82A"
+      ], 
+      "housenumber": "82A", 
+      "lat": 51.22483471679, 
+      "lon": 4.406840852072, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Klapdorp"
+    }, 
+    {
+      "hnrlbls": [
+        "82C"
+      ], 
+      "housenumber": "82C", 
+      "lat": 51.224833228836, 
+      "lon": 4.406992441275, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -1331,10 +1380,6 @@
     }, 
     {
       "apptnrs": [
-        "1001", 
-        "1101", 
-        "1201", 
-        "2001", 
         "7001", 
         "8001", 
         "9001"
@@ -1343,8 +1388,20 @@
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 51.224780933613, 
-      "lon": 4.406940436068, 
+      "lat": 51.22478436152, 
+      "lon": 4.406902935004, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Klapdorp"
+    }, 
+    {
+      "hnrlbls": [
+        "84A"
+      ], 
+      "housenumber": "84A", 
+      "lat": 51.224785617446, 
+      "lon": 4.406910379577, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

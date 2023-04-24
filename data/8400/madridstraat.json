@@ -55,8 +55,8 @@
     {
       "busnrs": [
         "0001", 
-        "0101", 
-        "0201"
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "13"
@@ -70,11 +70,6 @@
       "street": "Madridstraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0201", 
-        "0301"
-      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -104,15 +99,19 @@
       "street": "Madridstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.231517778616, 
-      "lon": 2.913949419032, 
+      "lat": 51.231517319774, 
+      "lon": 2.913999837238, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Madridstraat"
     }, 
     {
@@ -181,9 +180,10 @@
     }, 
     {
       "busnrs": [
-        "0401", 
-        "3", 
-        "4"
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
       ], 
       "hnrlbls": [
         "5"
@@ -242,15 +242,18 @@
       "street": "Madridstraat"
     }, 
     {
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
-        "9-23"
+        "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.231454845227, 
-      "lon": 2.914227028233, 
+      "lat": 51.231419135914, 
+      "lon": 2.914159695975, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Madridstraat"
     }
   ]

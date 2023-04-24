@@ -44,8 +44,8 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 50.923485169267, 
-      "lon": 5.332887632085, 
+      "lat": 50.92349071541, 
+      "lon": 5.332869112976, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -68,8 +68,8 @@
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 50.92344509683, 
-      "lon": 5.332851960007, 
+      "lat": 50.923454691368, 
+      "lon": 5.332822145134, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -107,11 +107,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.923347637883, 
-      "lon": 5.332776135221, 
+      "lat": 50.923375788644, 
+      "lon": 5.332709008958, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Truidersteenweg"
     }, 
     {
@@ -312,6 +312,9 @@
       "street": "Sint-Truidersteenweg"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "122"
       ], 
@@ -397,7 +400,8 @@
         "1.09", 
         "2.04", 
         "2.06", 
-        "2.07"
+        "2.07", 
+        "2.09"
       ], 
       "hnrlbls": [
         "125"
@@ -611,11 +615,11 @@
         "151"
       ], 
       "housenumber": "151", 
-      "lat": 50.922322515318, 
-      "lon": 5.331054084093, 
+      "lat": 50.922337464992, 
+      "lon": 5.331007026895, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Truidersteenweg"
     }, 
     {
@@ -1116,8 +1120,8 @@
         "192"
       ], 
       "housenumber": "192", 
-      "lat": 50.920762460257, 
-      "lon": 5.330188324037, 
+      "lat": 50.92077494328, 
+      "lon": 5.33015700503, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -1159,8 +1163,8 @@
         "195"
       ], 
       "housenumber": "195", 
-      "lat": 50.920926554901, 
-      "lon": 5.329658184053, 
+      "lat": 50.92093570877, 
+      "lon": 5.329638174975, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -1422,6 +1426,26 @@
       "street": "Sint-Truidersteenweg"
     }, 
     {
+      "busnrs": [
+        "0.01", 
+        "0.02", 
+        "1.01", 
+        "1.02", 
+        "2.01", 
+        "3.01"
+      ], 
+      "hnrlbls": [
+        "215"
+      ], 
+      "housenumber": "215", 
+      "lat": 50.920501521682, 
+      "lon": 5.329304571071, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Sint-Truidersteenweg"
+    }, 
+    {
       "hnrlbls": [
         "216"
       ], 
@@ -1446,15 +1470,6 @@
       "street": "Sint-Truidersteenweg"
     }, 
     {
-      "apptnrs": [
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "217B"
       ], 
@@ -1935,8 +1950,8 @@
         "269"
       ], 
       "housenumber": "269", 
-      "lat": 50.919355335073, 
-      "lon": 5.328089533913, 
+      "lat": 50.919339587654, 
+      "lon": 5.328124341359, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -2237,18 +2252,6 @@
     }, 
     {
       "hnrlbls": [
-        "291"
-      ], 
-      "housenumber": "291", 
-      "lat": 50.918665671876, 
-      "lon": 5.327433574485, 
-      "municipality": "Hasselt", 
-      "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Sint-Truidersteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "293"
       ], 
       "housenumber": "293", 
@@ -2272,6 +2275,13 @@
       "street": "Sint-Truidersteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
+      ], 
       "hnrlbls": [
         "296"
       ], 
@@ -2440,11 +2450,11 @@
         "325"
       ], 
       "housenumber": "325", 
-      "lat": 50.916654811974, 
-      "lon": 5.323093258298, 
+      "lat": 50.916496069544, 
+      "lon": 5.323698429319, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Sint-Truidersteenweg"
     }, 
     {
@@ -2754,8 +2764,8 @@
         "355A"
       ], 
       "housenumber": "355A", 
-      "lat": 50.912540443099, 
-      "lon": 5.32137433978, 
+      "lat": 50.912547571925, 
+      "lon": 5.321359979732, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -2873,14 +2883,26 @@
     }, 
     {
       "hnrlbls": [
+        "361A"
+      ], 
+      "housenumber": "361A", 
+      "lat": 50.91216685824, 
+      "lon": 5.320781871224, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Sint-Truidersteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "361B"
       ], 
       "housenumber": "361B", 
-      "lat": 50.912098479647, 
-      "lon": 5.320710946158, 
+      "lat": 50.912049800777, 
+      "lon": 5.320849174664, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Truidersteenweg"
     }, 
     {
@@ -3442,11 +3464,23 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.926547339691, 
-      "lon": 5.335819999942, 
+      "lat": 50.926537603294, 
+      "lon": 5.335845119106, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Truidersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "40"
+      ], 
+      "housenumber": "40", 
+      "lat": 50.925392704932, 
+      "lon": 5.334580005801, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Truidersteenweg"
     }, 
     {
@@ -3514,8 +3548,8 @@
         "405"
       ], 
       "housenumber": "405", 
-      "lat": 50.908968757145, 
-      "lon": 5.317803422737, 
+      "lat": 50.908977816636, 
+      "lon": 5.317772607882, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -3974,18 +4008,6 @@
     }, 
     {
       "hnrlbls": [
-        "437"
-      ], 
-      "housenumber": "437", 
-      "lat": 50.907432347376, 
-      "lon": 5.316168451365, 
-      "municipality": "Hasselt", 
-      "pcode": "3500", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Sint-Truidersteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "438"
       ], 
       "housenumber": "438", 
@@ -4088,8 +4110,8 @@
         "448"
       ], 
       "housenumber": "448", 
-      "lat": 50.905651312689, 
-      "lon": 5.315668253925, 
+      "lat": 50.905590554958, 
+      "lon": 5.315532664573, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -4111,6 +4133,11 @@
       "apptnrs": [
         "1", 
         "2"
+      ], 
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "453"
@@ -4219,8 +4246,8 @@
         "460"
       ], 
       "housenumber": "460", 
-      "lat": 50.904779682045, 
-      "lon": 5.314391367201, 
+      "lat": 50.904774618526, 
+      "lon": 5.314417284169, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -4571,8 +4598,8 @@
         "484"
       ], 
       "housenumber": "484", 
-      "lat": 50.90243395348, 
-      "lon": 5.312441378915, 
+      "lat": 50.902446619041, 
+      "lon": 5.312364433513, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -4607,8 +4634,8 @@
         "489"
       ], 
       "housenumber": "489", 
-      "lat": 50.90421135294, 
-      "lon": 5.313059923295, 
+      "lat": 50.904203707373, 
+      "lon": 5.31304924817, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -4674,8 +4701,8 @@
         "492B"
       ], 
       "housenumber": "492B", 
-      "lat": 50.901844597535, 
-      "lon": 5.311699046588, 
+      "lat": 50.901917769019, 
+      "lon": 5.311576969954, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -4941,15 +4968,40 @@
       "street": "Sint-Truidersteenweg"
     }, 
     {
-      "apptnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "506"
       ], 
       "housenumber": "506", 
-      "lat": 50.90110461498, 
-      "lon": 5.310748699841, 
+      "lat": 50.901125987768, 
+      "lon": 5.31083002335, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Sint-Truidersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "506A"
+      ], 
+      "housenumber": "506A", 
+      "lat": 50.901106492407, 
+      "lon": 5.310884367075, 
+      "municipality": "Hasselt", 
+      "pcode": "3500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Sint-Truidersteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
+      "hnrlbls": [
+        "506B"
+      ], 
+      "housenumber": "506B", 
+      "lat": 50.901099885967, 
+      "lon": 5.310665862356, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5867,8 +5919,8 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 50.926510526315, 
-      "lon": 5.335781687533, 
+      "lat": 50.92649881479, 
+      "lon": 5.335806481458, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 
@@ -6059,8 +6111,8 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.926473847328, 
-      "lon": 5.335737972578, 
+      "lat": 50.926461833354, 
+      "lon": 5.335766743166, 
       "municipality": "Hasselt", 
       "pcode": "3500", 
       "source": "afgeleidVanGebouw", 

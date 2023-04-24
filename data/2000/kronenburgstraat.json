@@ -118,7 +118,8 @@
         "302", 
         "303", 
         "401", 
-        "402"
+        "402", 
+        "501"
       ], 
       "hnrlbls": [
         "11"
@@ -299,14 +300,14 @@
         "301"
       ], 
       "hnrlbls": [
-        "1-4"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.212241908008, 
-      "lon": 4.394344217711, 
+      "lat": 51.212285474077, 
+      "lon": 4.394468744806, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kronenburgstraat"
     }, 
     {
@@ -322,20 +323,19 @@
       "street": "Kronenburgstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "23"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
-        "21-23"
+        "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.21254586794, 
-      "lon": 4.395263995687, 
+      "lat": 51.212392546683, 
+      "lon": 4.395172031749, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kronenburgstraat"
     }, 
     {
@@ -357,14 +357,14 @@
     }, 
     {
       "hnrlbls": [
-        "21-23"
+        "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.21254586794, 
-      "lon": 4.395263995687, 
+      "lat": 51.212386232697, 
+      "lon": 4.395268195766, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kronenburgstraat"
     }, 
     {
@@ -393,7 +393,6 @@
     }, 
     {
       "busnrs": [
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -455,6 +454,7 @@
       "apptnrs": [
         "001", 
         "002", 
+        "101", 
         "201", 
         "202", 
         "301", 
@@ -563,10 +563,11 @@
       "street": "Kronenburgstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "35"
@@ -633,7 +634,7 @@
     }, 
     {
       "hnrlbls": [
-        "1-4"
+        "3-4"
       ], 
       "housenumber": "4", 
       "lat": 51.212241908008, 
@@ -810,21 +811,9 @@
         "401"
       ], 
       "hnrlbls": [
-        "51-51A"
+        "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.211894216262, 
-      "lon": 4.400239811632, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kronenburgstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "51-51A"
-      ], 
-      "housenumber": "51A", 
       "lat": 51.211894216262, 
       "lon": 4.400239811632, 
       "municipality": "Antwerpen", 
@@ -907,20 +896,8 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.21183149299, 
-      "lon": 4.397775786832, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kronenburgstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "57"
-      ], 
-      "housenumber": "57", 
-      "lat": 51.211898924513, 
-      "lon": 4.400443453562, 
+      "lat": 51.211789249298, 
+      "lon": 4.397768318463, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -958,11 +935,11 @@
       "street": "Kronenburgstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "6"
@@ -1102,6 +1079,12 @@
       "street": "Kronenburgstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "74"
       ], 
@@ -1144,14 +1127,20 @@
       "street": "Kronenburgstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
-        "7", 
         "8"
       ], 
       "hnrlbls": [
@@ -1251,36 +1240,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kronenburgstraat"
-    }, 
-    {
-      "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "8A-8l"
-      ], 
-      "housenumber": "8A", 
-      "lat": 51.212199522526, 
-      "lon": 4.394568297982, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kronenburgstraat"
-    }, 
-    {
-      "busnrs": [
-        "4"
-      ], 
-      "hnrlbls": [
-        "8A-8l"
-      ], 
-      "housenumber": "8l", 
-      "lat": 51.212199522526, 
-      "lon": 4.394568297982, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Kronenburgstraat"
     }, 
     {

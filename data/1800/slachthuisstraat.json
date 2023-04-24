@@ -688,8 +688,12 @@
       "street": "Slachthuisstraat"
     }, 
     {
-      "apptnrs": [
-        "2"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2"
       ], 
       "hnrlbls": [
         "84"
@@ -700,6 +704,18 @@
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Slachthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "86"
+      ], 
+      "housenumber": "86", 
+      "lat": 50.931135149774, 
+      "lon": 4.418526242781, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
       "street": "Slachthuisstraat"
     }, 
     {

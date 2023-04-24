@@ -37,11 +37,10 @@
       "street": "Leopoldstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "12"
@@ -52,6 +51,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "12A"
+      ], 
+      "housenumber": "12A", 
+      "lat": 51.215445045241, 
+      "lon": 4.406687637369, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
@@ -67,11 +78,15 @@
       "street": "Leopoldstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "15"
@@ -205,14 +220,14 @@
     }, 
     {
       "hnrlbls": [
-        "3-27A"
+        "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.214782590728, 
-      "lon": 4.407260689714, 
+      "lat": 51.214866709071, 
+      "lon": 4.407028629031, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
@@ -229,14 +244,14 @@
     }, 
     {
       "hnrlbls": [
-        "3-27A"
+        "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.214782590728, 
-      "lon": 4.407260689714, 
+      "lat": 51.214743377895, 
+      "lon": 4.407059581691, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
@@ -253,26 +268,26 @@
     }, 
     {
       "hnrlbls": [
-        "3-27A"
+        "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.214782590728, 
-      "lon": 4.407260689714, 
+      "lat": 51.214665982424, 
+      "lon": 4.407075545697, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
       "hnrlbls": [
-        "3-27A"
+        "27A"
       ], 
       "housenumber": "27A", 
-      "lat": 51.214782590728, 
-      "lon": 4.407260689714, 
+      "lat": 51.21472009693, 
+      "lon": 4.407062567612, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
@@ -350,13 +365,19 @@
       "street": "Leopoldstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
-        "6"
+        "4"
       ], 
       "hnrlbls": [
         "33"
@@ -367,6 +388,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "33A"
+      ], 
+      "housenumber": "33A", 
+      "lat": 51.21446384472, 
+      "lon": 4.407311942473, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
@@ -634,7 +667,6 @@
     {
       "busnrs": [
         "11", 
-        "12", 
         "21", 
         "31", 
         "41", 
@@ -652,6 +684,18 @@
       "street": "Leopoldstraat"
     }, 
     {
+      "hnrlbls": [
+        "57A"
+      ], 
+      "housenumber": "57A", 
+      "lat": 51.213488587338, 
+      "lon": 4.407356201274, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
       "busnrs": [
         "1", 
         "2", 
@@ -663,8 +707,8 @@
         "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.213437904239, 
-      "lon": 4.407591145048, 
+      "lat": 51.213440325797, 
+      "lon": 4.407607032302, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -683,13 +727,16 @@
       "street": "Leopoldstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "4"
       ], 
       "hnrlbls": [
         "61"
@@ -703,31 +750,28 @@
       "street": "Leopoldstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "20", 
-        "21", 
-        "22", 
-        "23", 
-        "24", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "501", 
+        "502", 
+        "503", 
+        "504", 
+        "601"
       ], 
       "hnrlbls": [
         "63"
@@ -741,18 +785,30 @@
       "street": "Leopoldstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "hnrlbls": [
+        "63A"
+      ], 
+      "housenumber": "63A", 
+      "lat": 51.213338021123, 
+      "lon": 4.407387129186, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601"
       ], 
       "hnrlbls": [
         "65"
@@ -763,6 +819,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "65A"
+      ], 
+      "housenumber": "65A", 
+      "lat": 51.213272578819, 
+      "lon": 4.407407109315, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
@@ -822,16 +890,23 @@
       "street": "Leopoldstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "busnrs": [
-        "1", 
         "10", 
-        "11", 
-        "12", 
         "2", 
-        "3", 
         "4", 
         "5", 
-        "6", 
         "7", 
         "8", 
         "9"
@@ -848,6 +923,18 @@
       "street": "Leopoldstraat"
     }, 
     {
+      "hnrlbls": [
+        "73A"
+      ], 
+      "housenumber": "73A", 
+      "lat": 51.212967662071, 
+      "lon": 4.407496294844, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
       "apptnrs": [
         "001", 
         "101", 
@@ -859,8 +946,8 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 51.212886576701, 
-      "lon": 4.407525849677, 
+      "lat": 51.212891063739, 
+      "lon": 4.40754731971, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -868,22 +955,21 @@
     }, 
     {
       "hnrlbls": [
-        "77-122"
+        "77"
       ], 
       "housenumber": "77", 
-      "lat": 51.212879873959, 
-      "lon": 4.407679255999, 
+      "lat": 51.212802808989, 
+      "lon": 4.40751289907, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "8"
@@ -894,6 +980,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Leopoldstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "8A"
+      ], 
+      "housenumber": "8A", 
+      "lat": 51.215634800355, 
+      "lon": 4.406657453821, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leopoldstraat"
     }, 
     {

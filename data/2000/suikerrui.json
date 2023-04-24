@@ -5,11 +5,11 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.22131219645, 
-      "lon": 4.397389641743, 
+      "lat": 51.221310130045, 
+      "lon": 4.397385918957, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Suikerrui"
     }, 
     {
@@ -29,11 +29,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.221242858718, 
-      "lon": 4.397897866469, 
+      "lat": 51.22124330839, 
+      "lon": 4.39789686482, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Suikerrui"
     }, 
     {
@@ -136,12 +136,19 @@
       "street": "Suikerrui"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "2"
@@ -269,14 +276,26 @@
     }, 
     {
       "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.221078898142, 
+      "lon": 4.39722718176, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Suikerrui"
+    }, 
+    {
+      "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.221340121152, 
-      "lon": 4.39750702932, 
+      "lat": 51.221287446939, 
+      "lon": 4.397516156629, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Suikerrui"
     }, 
     {
@@ -351,27 +370,38 @@
       "street": "Suikerrui"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "hnrlbls": [
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.221305835553, 
-      "lon": 4.397666602138, 
+      "lat": 51.221258476332, 
+      "lon": 4.397628355311, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Suikerrui"
     }, 
     {
       "hnrlbls": [
-        "7-9"
+        "7"
       ], 
       "housenumber": "7", 
-      "lat": 51.221249724271, 
-      "lon": 4.397761321138, 
+      "lat": 51.2212483772, 
+      "lon": 4.397756596862, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Suikerrui"
     }, 
     {
@@ -381,18 +411,6 @@
       "housenumber": "8", 
       "lat": 51.220963697792, 
       "lon": 4.397465855548, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Suikerrui"
-    }, 
-    {
-      "hnrlbls": [
-        "7-9"
-      ], 
-      "housenumber": "9", 
-      "lat": 51.221249724271, 
-      "lon": 4.397761321138, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 

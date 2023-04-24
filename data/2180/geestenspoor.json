@@ -28,8 +28,7 @@
       "busnrs": [
         "0001", 
         "0101", 
-        "0201", 
-        "2"
+        "0201"
       ], 
       "hnrlbls": [
         "101"
@@ -43,16 +42,16 @@
       "street": "Geestenspoor"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "0001", 
+        "0002", 
         "0101", 
+        "0102", 
         "0201", 
-        "1", 
-        "2", 
-        "3"
+        "0202"
       ], 
       "hnrlbls": [
-        "103-105"
+        "103"
       ], 
       "housenumber": "103", 
       "lat": 51.282413387833, 
@@ -63,49 +62,18 @@
       "street": "Geestenspoor"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "103-105"
-      ], 
-      "housenumber": "105", 
-      "lat": 51.282413387833, 
-      "lon": 4.426734447493, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Geestenspoor"
-    }, 
-    {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
-        "201"
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "107-109"
+        "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.282470386843, 
-      "lon": 4.42688730067, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Geestenspoor"
-    }, 
-    {
-      "apptnrs": [
-        "001", 
-        "101", 
-        "201"
-      ], 
-      "hnrlbls": [
-        "107-109"
-      ], 
-      "housenumber": "109", 
       "lat": 51.282470386843, 
       "lon": 4.42688730067, 
       "municipality": "Antwerpen", 
@@ -128,11 +96,14 @@
     {
       "apptnrs": [
         "0001", 
+        "0002", 
         "0101", 
-        "0201"
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
-        "111-113"
+        "111"
       ], 
       "housenumber": "111", 
       "lat": 51.282520282079, 
@@ -145,28 +116,11 @@
     {
       "apptnrs": [
         "0001", 
+        "0002", 
         "0101", 
-        "0201"
-      ], 
-      "hnrlbls": [
-        "111-113"
-      ], 
-      "housenumber": "113", 
-      "lat": 51.282520282079, 
-      "lon": 4.427046021435, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Geestenspoor"
-    }, 
-    {
-      "apptnrs": [
-        "001", 
-        "002", 
-        "101", 
-        "102", 
-        "201", 
-        "202"
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "115"
@@ -184,8 +138,8 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.28162019316, 
-      "lon": 4.4213903547, 
+      "lat": 51.28161083927, 
+      "lon": 4.421404102654, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -235,23 +189,25 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.281667322981, 
-      "lon": 4.421519109693, 
+      "lat": 51.28167640478, 
+      "lon": 4.42151080758, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
       "street": "Geestenspoor"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "A", 
+        "C101", 
+        "C201"
       ], 
       "hnrlbls": [
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.281251027049, 
-      "lon": 4.421439090087, 
+      "lat": 51.281259747186, 
+      "lon": 4.421435517124, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -386,8 +342,8 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.280918420844, 
-      "lon": 4.420935951686, 
+      "lat": 51.280950635835, 
+      "lon": 4.4208522909, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -663,8 +619,8 @@
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.281582841405, 
-      "lon": 4.423266075662, 
+      "lat": 51.281572054271, 
+      "lon": 4.42326892926, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -1098,8 +1054,8 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 51.282087224217, 
-      "lon": 4.425785682008, 
+      "lat": 51.282064832648, 
+      "lon": 4.425808298943, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 

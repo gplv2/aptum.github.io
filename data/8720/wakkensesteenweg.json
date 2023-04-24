@@ -17,8 +17,8 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.934440824387, 
-      "lon": 3.430625900008, 
+      "lat": 50.934426702123, 
+      "lon": 3.430624901751, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
@@ -170,7 +170,7 @@
     }, 
     {
       "hnrlbls": [
-        "13A"
+        "13A-13B"
       ], 
       "housenumber": "13A", 
       "lat": 50.934215270087, 
@@ -182,14 +182,14 @@
     }, 
     {
       "hnrlbls": [
-        "13B"
+        "13A-13B"
       ], 
       "housenumber": "13B", 
-      "lat": 50.934080963319, 
-      "lon": 3.430886187069, 
+      "lat": 50.934215270087, 
+      "lon": 3.430705382799, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Wakkensesteenweg"
     }, 
     {
@@ -326,14 +326,14 @@
     }, 
     {
       "hnrlbls": [
-        "25"
+        "25-27"
       ], 
       "housenumber": "25", 
-      "lat": 50.933356998791, 
-      "lon": 3.428949599009, 
+      "lat": 50.933321045295, 
+      "lon": 3.42900665634, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wakkensesteenweg"
     }, 
     {
@@ -350,14 +350,14 @@
     }, 
     {
       "hnrlbls": [
-        "27"
+        "25-27"
       ], 
       "housenumber": "27", 
-      "lat": 50.933361973727, 
-      "lon": 3.428863427894, 
+      "lat": 50.933321045295, 
+      "lon": 3.42900665634, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Wakkensesteenweg"
     }, 
     {
@@ -473,8 +473,8 @@
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 50.933493183474, 
-      "lon": 3.428104650056, 
+      "lat": 50.93349736826, 
+      "lon": 3.42808834773, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
@@ -677,8 +677,8 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 50.933126866716, 
-      "lon": 3.4263003694, 
+      "lat": 50.933134525602, 
+      "lon": 3.426324970017, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
@@ -749,11 +749,11 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 50.932860806873, 
-      "lon": 3.425106553442, 
+      "lat": 50.932793277135, 
+      "lon": 3.425171930055, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Wakkensesteenweg"
     }, 
     {
@@ -773,8 +773,8 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 50.932803158463, 
-      "lon": 3.425070153981, 
+      "lat": 50.93280606099, 
+      "lon": 3.425028554145, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
@@ -785,8 +785,8 @@
         "57-57A"
       ], 
       "housenumber": "57", 
-      "lat": 50.932240913467, 
-      "lon": 3.423804068289, 
+      "lat": 50.932233659141, 
+      "lon": 3.423841060584, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
@@ -797,8 +797,8 @@
         "57-57A"
       ], 
       "housenumber": "57A", 
-      "lat": 50.932240913467, 
-      "lon": 3.423804068289, 
+      "lat": 50.932233659141, 
+      "lon": 3.423841060584, 
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
@@ -1198,6 +1198,18 @@
       "municipality": "Dentergem", 
       "pcode": "8720", 
       "source": "afgeleidVanGebouw", 
+      "street": "Wakkensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "84A"
+      ], 
+      "housenumber": "84A", 
+      "lat": 50.931960810221, 
+      "lon": 3.421148677687, 
+      "municipality": "Dentergem", 
+      "pcode": "8720", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Wakkensesteenweg"
     }, 
     {

@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "190"
+        "180"
       ], 
-      "housenumber": "190", 
-      "lat": 51.214817554594, 
-      "lon": 5.097786519638, 
+      "housenumber": "180", 
+      "lat": 51.213708416612, 
+      "lon": 5.098805908017, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Boeretang"
     }, 
     {
@@ -30,11 +30,15 @@
         "106", 
         "110", 
         "112", 
+        "116", 
         "117", 
         "118", 
+        "120", 
         "121", 
+        "122", 
         "123", 
         "201", 
+        "202", 
         "203", 
         "214", 
         "215", 
@@ -68,7 +72,15 @@
     }, 
     {
       "apptnrs": [
-        "101"
+        "101", 
+        "113", 
+        "116", 
+        "120", 
+        "202", 
+        "203", 
+        "206", 
+        "208", 
+        "224"
       ], 
       "busnrs": [
         "1"
@@ -79,6 +91,57 @@
       "housenumber": "203", 
       "lat": 51.22174187249, 
       "lon": 5.09048985697, 
+      "municipality": "Mol", 
+      "pcode": "2400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Boeretang"
+    }, 
+    {
+      "apptnrs": [
+        "102", 
+        "103", 
+        "104", 
+        "105", 
+        "106", 
+        "108", 
+        "109", 
+        "110", 
+        "111", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "206", 
+        "207", 
+        "210", 
+        "211", 
+        "212", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "305", 
+        "307", 
+        "308", 
+        "312", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "405", 
+        "406", 
+        "407", 
+        "408", 
+        "409", 
+        "410", 
+        "412"
+      ], 
+      "hnrlbls": [
+        "204"
+      ], 
+      "housenumber": "204", 
+      "lat": 51.2211716948, 
+      "lon": 5.090007084781, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -97,6 +160,18 @@
       "street": "Boeretang"
     }, 
     {
+      "hnrlbls": [
+        "220"
+      ], 
+      "housenumber": "220", 
+      "lat": 51.220700126814, 
+      "lon": 5.087295746018, 
+      "municipality": "Mol", 
+      "pcode": "2400", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Boeretang"
+    }, 
+    {
       "apptnrs": [
         "1"
       ], 
@@ -104,8 +179,8 @@
         "222"
       ], 
       "housenumber": "222", 
-      "lat": 51.220458307167, 
-      "lon": 5.087845674253, 
+      "lat": 51.220395076859, 
+      "lon": 5.088442442319, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -150,6 +225,7 @@
     {
       "apptnrs": [
         "101", 
+        "102", 
         "103", 
         "104", 
         "201", 
@@ -163,112 +239,32 @@
         "234"
       ], 
       "housenumber": "234", 
-      "lat": 51.21987743915, 
-      "lon": 5.086162298343, 
+      "lat": 51.219855714106, 
+      "lon": 5.086261300337, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Boeretang"
     }, 
     {
       "apptnrs": [
+        "101", 
         "102", 
         "103", 
+        "104", 
         "201", 
         "202", 
+        "203", 
         "204", 
+        "301", 
         "302"
       ], 
       "hnrlbls": [
         "235"
       ], 
       "housenumber": "235", 
-      "lat": 51.219752289315, 
-      "lon": 5.085752004066, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "241"
-      ], 
-      "housenumber": "241", 
-      "lat": 51.220119970932, 
-      "lon": 5.084960246814, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "243"
-      ], 
-      "housenumber": "243", 
-      "lat": 51.220113659585, 
-      "lon": 5.084741006963, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "258"
-      ], 
-      "housenumber": "258", 
-      "lat": 51.21959404136, 
-      "lon": 5.083564462635, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "260"
-      ], 
-      "housenumber": "260", 
-      "lat": 51.219151430106, 
-      "lon": 5.084752124715, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "262"
-      ], 
-      "housenumber": "262", 
-      "lat": 51.21903041837, 
-      "lon": 5.083806154801, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "264"
-      ], 
-      "housenumber": "264", 
-      "lat": 51.218714489497, 
-      "lon": 5.082746560332, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "hnrlbls": [
-        "272"
-      ], 
-      "housenumber": "272", 
-      "lat": 51.219343027444, 
-      "lon": 5.083245285221, 
+      "lat": 51.219659053489, 
+      "lon": 5.085814836902, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanGebouw", 
@@ -284,46 +280,6 @@
       "housenumber": "275", 
       "lat": 51.219503251028, 
       "lon": 5.08258402513, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boeretang"
-    }, 
-    {
-      "apptnrs": [
-        "A1", 
-        "A10", 
-        "A11", 
-        "A12", 
-        "A13", 
-        "A2", 
-        "A3", 
-        "A4", 
-        "A5", 
-        "A6", 
-        "A7", 
-        "A8", 
-        "A9", 
-        "B1", 
-        "B10", 
-        "B11", 
-        "B12", 
-        "B13", 
-        "B2", 
-        "B3", 
-        "B4", 
-        "B5", 
-        "B6", 
-        "B7", 
-        "B8", 
-        "B9"
-      ], 
-      "hnrlbls": [
-        "278"
-      ], 
-      "housenumber": "278", 
-      "lat": 51.218765631798, 
-      "lon": 5.081362963239, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanGebouw", 

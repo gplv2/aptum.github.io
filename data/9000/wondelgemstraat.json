@@ -1333,12 +1333,19 @@
       "street": "Wondelgemstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "177"
       ], 
       "housenumber": "177", 
-      "lat": 51.064416620879, 
-      "lon": 3.709298998696, 
+      "lat": 51.064425152825, 
+      "lon": 3.709297594627, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1880,11 +1887,11 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.061107821415, 
-      "lon": 3.710097775533, 
+      "lat": 51.061074735341, 
+      "lon": 3.710306081098, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wondelgemstraat"
     }, 
     {
@@ -1924,27 +1931,31 @@
       "street": "Wondelgemstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "23-23A"
+        "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.061104885853, 
-      "lon": 3.710280408275, 
+      "lat": 51.061095393905, 
+      "lon": 3.710303080344, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wondelgemstraat"
     }, 
     {
       "hnrlbls": [
-        "23-23A"
+        "23A"
       ], 
       "housenumber": "23A", 
-      "lat": 51.061104885853, 
-      "lon": 3.710280408275, 
+      "lat": 51.061121796389, 
+      "lon": 3.710298429694, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wondelgemstraat"
     }, 
     {
@@ -3032,7 +3043,7 @@
     }, 
     {
       "hnrlbls": [
-        "81-81B"
+        "81-81A"
       ], 
       "housenumber": "81", 
       "lat": 51.062206834072, 
@@ -3044,21 +3055,9 @@
     }, 
     {
       "hnrlbls": [
-        "81-81B"
+        "81-81A"
       ], 
       "housenumber": "81A", 
-      "lat": 51.062206834072, 
-      "lon": 3.709950224007, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Wondelgemstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "81-81B"
-      ], 
-      "housenumber": "81B", 
       "lat": 51.062206834072, 
       "lon": 3.709950224007, 
       "municipality": "Gent", 

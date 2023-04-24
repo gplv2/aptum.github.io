@@ -165,7 +165,7 @@
       "lon": 4.961628639661, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -197,7 +197,7 @@
       "lon": 4.974519865609, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -245,16 +245,28 @@
       "lon": 4.962096000469, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
       "hnrlbls": [
-        "113A"
+        "114"
       ], 
-      "housenumber": "113A", 
-      "lat": 51.102752872871, 
-      "lon": 4.962065599197, 
+      "housenumber": "114", 
+      "lat": 51.101685287232, 
+      "lon": 4.960609033977, 
+      "municipality": "Geel", 
+      "pcode": "2440", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zammelseweg"
+    }, 
+    {
+      "hnrlbls": [
+        "114A"
+      ], 
+      "housenumber": "114A", 
+      "lat": 51.101657681364, 
+      "lon": 4.960521450225, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "manueleAanduidingVanGebouw", 
@@ -341,8 +353,8 @@
         "11A"
       ], 
       "housenumber": "11A", 
-      "lat": 51.10768130067, 
-      "lon": 4.974484485682, 
+      "lat": 51.107712182175, 
+      "lon": 4.97445747047, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "manueleAanduidingVanGebouw", 
@@ -394,6 +406,18 @@
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "afgeleidVanGebouw", 
+      "street": "Zammelseweg"
+    }, 
+    {
+      "hnrlbls": [
+        "121C"
+      ], 
+      "housenumber": "121C", 
+      "lat": 51.101873700116, 
+      "lon": 4.959767206029, 
+      "municipality": "Geel", 
+      "pcode": "2440", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -1173,7 +1197,7 @@
       "lon": 4.952380733094, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -1217,11 +1241,11 @@
         "17A"
       ], 
       "housenumber": "17A", 
-      "lat": 51.10741744276, 
-      "lon": 4.973825370577, 
+      "lat": 51.107446927137, 
+      "lon": 4.973825324313, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -1573,14 +1597,14 @@
     }, 
     {
       "hnrlbls": [
-        "19"
+        "19-19F"
       ], 
       "housenumber": "19", 
-      "lat": 51.107365410593, 
-      "lon": 4.973735024217, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -1825,23 +1849,23 @@
     }, 
     {
       "hnrlbls": [
-        "19A"
+        "19-19F"
       ], 
       "housenumber": "19A", 
-      "lat": 51.107365043722, 
-      "lon": 4.973736447362, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
       "hnrlbls": [
-        "19B-19F"
+        "19-19F"
       ], 
       "housenumber": "19B", 
-      "lat": 51.107395680334, 
-      "lon": 4.973704573807, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "afgeleidVanGebouw", 
@@ -1849,11 +1873,11 @@
     }, 
     {
       "hnrlbls": [
-        "19B-19F"
+        "19-19F"
       ], 
       "housenumber": "19C", 
-      "lat": 51.107395680334, 
-      "lon": 4.973704573807, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "afgeleidVanGebouw", 
@@ -1861,11 +1885,11 @@
     }, 
     {
       "hnrlbls": [
-        "19B-19F"
+        "19-19F"
       ], 
       "housenumber": "19D", 
-      "lat": 51.107395680334, 
-      "lon": 4.973704573807, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "afgeleidVanGebouw", 
@@ -1873,11 +1897,11 @@
     }, 
     {
       "hnrlbls": [
-        "19B-19F"
+        "19-19F"
       ], 
       "housenumber": "19E", 
-      "lat": 51.107395680334, 
-      "lon": 4.973704573807, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "afgeleidVanGebouw", 
@@ -1885,11 +1909,11 @@
     }, 
     {
       "hnrlbls": [
-        "19B-19F"
+        "19-19F"
       ], 
       "housenumber": "19F", 
-      "lat": 51.107395680334, 
-      "lon": 4.973704573807, 
+      "lat": 51.107388929745, 
+      "lon": 4.973688779445, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "afgeleidVanGebouw", 
@@ -2104,11 +2128,11 @@
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.10732841166, 
-      "lon": 4.973605462849, 
+      "lat": 51.107299330686, 
+      "lon": 4.973649493698, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -2152,6 +2176,10 @@
       "street": "Zammelseweg"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "212A"
       ], 
@@ -2160,7 +2188,7 @@
       "lon": 4.946231967939, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -2485,11 +2513,11 @@
         "225A"
       ], 
       "housenumber": "225A", 
-      "lat": 51.097842687082, 
-      "lon": 4.945688544598, 
+      "lat": 51.097827229292, 
+      "lon": 4.945706198656, 
       "municipality": "Geel", 
       "pcode": "2440", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zammelseweg"
     }, 
     {
@@ -3686,6 +3714,18 @@
     }, 
     {
       "hnrlbls": [
+        "95A"
+      ], 
+      "housenumber": "95A", 
+      "lat": 51.103918943321, 
+      "lon": 4.964646158574, 
+      "municipality": "Geel", 
+      "pcode": "2440", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Zammelseweg"
+    }, 
+    {
+      "hnrlbls": [
         "95B"
       ], 
       "housenumber": "95B", 
@@ -3706,8 +3746,8 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.103113181546, 
-      "lon": 4.963842322281, 
+      "lat": 51.103067777128, 
+      "lon": 4.963862017887, 
       "municipality": "Geel", 
       "pcode": "2440", 
       "source": "manueleAanduidingVanGebouw", 

@@ -1105,7 +1105,8 @@
     {
       "busnrs": [
         "001", 
-        "002"
+        "002", 
+        "003"
       ], 
       "hnrlbls": [
         "4"
@@ -1228,9 +1229,21 @@
     }, 
     {
       "hnrlbls": [
-        "4A"
+        "4A-4B"
       ], 
       "housenumber": "4A", 
+      "lat": 51.070124973802, 
+      "lon": 5.087971576483, 
+      "municipality": "Tessenderlo", 
+      "pcode": "3980", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Geelsebaan"
+    }, 
+    {
+      "hnrlbls": [
+        "4A-4B"
+      ], 
+      "housenumber": "4B", 
       "lat": 51.070124973802, 
       "lon": 5.087971576483, 
       "municipality": "Tessenderlo", 
@@ -1369,11 +1382,11 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 51.071487234548, 
-      "lon": 5.084575443054, 
+      "lat": 51.071918403091, 
+      "lon": 5.084923346498, 
       "municipality": "Tessenderlo", 
       "pcode": "3980", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Geelsebaan"
     }, 
     {
@@ -1674,6 +1687,7 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "101"
       ], 

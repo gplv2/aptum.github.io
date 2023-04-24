@@ -69,25 +69,26 @@
       "street": "Helmstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "101"
       ], 
       "housenumber": "101", 
-      "lat": 51.217981584883, 
-      "lon": 4.435036996738, 
+      "lat": 51.218333087164, 
+      "lon": 4.434938316011, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
@@ -115,10 +116,11 @@
       "street": "Helmstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "101", 
         "102", 
         "103", 
+        "201", 
         "202", 
         "203", 
         "301", 
@@ -1054,61 +1056,60 @@
       "street": "Helmstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503"
       ], 
       "hnrlbls": [
-        "176-178"
+        "176"
       ], 
       "housenumber": "176", 
-      "lat": 51.218191221408, 
-      "lon": 4.438395715272, 
+      "lat": 51.218129825187, 
+      "lon": 4.4382536433, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503", 
+        "504"
       ], 
       "hnrlbls": [
-        "176-178"
+        "178"
       ], 
       "housenumber": "178", 
-      "lat": 51.218191221408, 
-      "lon": 4.438395715272, 
+      "lat": 51.218250464679, 
+      "lon": 4.438530341879, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
@@ -1197,6 +1198,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -1249,27 +1251,33 @@
       "street": "Helmstraat"
     }, 
     {
-      "hnrlbls": [
-        "26"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503", 
+        "601", 
+        "602", 
+        "603"
       ], 
-      "housenumber": "26", 
-      "lat": 51.216613786381, 
-      "lon": 4.431679734001, 
-      "municipality": "Antwerpen", 
-      "pcode": "2140", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Helmstraat"
-    }, 
-    {
       "busnrs": [
-        "1", 
         "10", 
         "11", 
         "12", 
         "13", 
         "14", 
         "15", 
-        "16", 
         "17", 
         "18", 
         "2", 
@@ -1293,6 +1301,18 @@
       "street": "Helmstraat"
     }, 
     {
+      "hnrlbls": [
+        "32"
+      ], 
+      "housenumber": "32", 
+      "lat": 51.216717647178, 
+      "lon": 4.431930192602, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Helmstraat"
+    }, 
+    {
       "busnrs": [
         "1", 
         "2", 
@@ -1310,6 +1330,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Helmstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "34"
+      ], 
+      "housenumber": "34", 
+      "lat": 51.216793416578, 
+      "lon": 4.432101611316, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
@@ -1337,11 +1369,11 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.216831899811, 
-      "lon": 4.432243639568, 
+      "lat": 51.216835870863, 
+      "lon": 4.432213875996, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
@@ -1399,11 +1431,11 @@
     }, 
     {
       "hnrlbls": [
-        "48"
+        "49"
       ], 
-      "housenumber": "48", 
-      "lat": 51.216860887161, 
-      "lon": 4.43232683245, 
+      "housenumber": "49", 
+      "lat": 51.217295666716, 
+      "lon": 4.43296575484, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -1411,11 +1443,23 @@
     }, 
     {
       "hnrlbls": [
-        "49"
+        "5"
       ], 
-      "housenumber": "49", 
-      "lat": 51.217295666716, 
-      "lon": 4.43296575484, 
+      "housenumber": "5", 
+      "lat": 51.216604475754, 
+      "lon": 4.430937932077, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Helmstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "50"
+      ], 
+      "housenumber": "50", 
+      "lat": 51.216841500298, 
+      "lon": 4.432275139269, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -1572,62 +1616,67 @@
       "street": "Helmstraat"
     }, 
     {
-      "busnrs": [
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
       ], 
       "hnrlbls": [
-        "68-70"
+        "68"
       ], 
       "housenumber": "68", 
-      "lat": 51.217141655455, 
-      "lon": 4.433364705823, 
+      "lat": 51.217141940055, 
+      "lon": 4.433174641112, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "2", 
-        "20", 
-        "21", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503", 
+        "601", 
+        "602", 
+        "603", 
+        "701"
       ], 
       "hnrlbls": [
-        "68-70"
+        "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.217141655455, 
-      "lon": 4.433364705823, 
+      "lat": 51.217209775161, 
+      "lon": 4.43338712818, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {
@@ -1793,19 +1842,15 @@
       "street": "Helmstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.217374546955, 
-      "lon": 4.433847496348, 
+      "lat": 51.217403040406, 
+      "lon": 4.433847107181, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Helmstraat"
     }, 
     {

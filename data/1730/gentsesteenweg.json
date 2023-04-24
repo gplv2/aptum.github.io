@@ -12,11 +12,11 @@
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.919221842621, 
-      "lon": 4.185504194488, 
+      "lat": 50.919172834075, 
+      "lon": 4.185435696217, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -108,11 +108,11 @@
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 50.920370445585, 
-      "lon": 4.176107879019, 
+      "lat": 50.920344900229, 
+      "lon": 4.176153350603, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -343,6 +343,18 @@
       "housenumber": "129", 
       "lat": 50.920458593019, 
       "lon": 4.174823583613, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gentsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "131"
+      ], 
+      "housenumber": "131", 
+      "lat": 50.920486632881, 
+      "lon": 4.174710121162, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -617,7 +629,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0101"
       ], 
       "hnrlbls": [
         "16"
@@ -679,9 +691,6 @@
       "street": "Gentsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "hnrlbls": [
         "167"
       ], 
@@ -719,23 +728,11 @@
     }, 
     {
       "hnrlbls": [
-        "16A"
-      ], 
-      "housenumber": "16A", 
-      "lat": 50.919673234243, 
-      "lon": 4.18454675693, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Gentsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 50.919464689041, 
-      "lon": 4.183290116815, 
+      "lat": 50.919450038502, 
+      "lon": 4.183291454417, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -808,21 +805,6 @@
       "housenumber": "174", 
       "lat": 50.921073248578, 
       "lon": 4.170960237611, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gentsesteenweg"
-    }, 
-    {
-      "busnrs": [
-        "A"
-      ], 
-      "hnrlbls": [
-        "175"
-      ], 
-      "housenumber": "175", 
-      "lat": 50.920604325937, 
-      "lon": 4.170402581268, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -982,8 +964,8 @@
         "189"
       ], 
       "housenumber": "189", 
-      "lat": 50.920593816116, 
-      "lon": 4.168070259834, 
+      "lat": 50.920593725981, 
+      "lon": 4.168070118001, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -1165,9 +1147,21 @@
       "street": "Gentsesteenweg"
     }, 
     {
+      "hnrlbls": [
+        "200"
+      ], 
+      "housenumber": "200", 
+      "lat": 50.921050575401, 
+      "lon": 4.167812461828, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "afgeleidVanPerceelKadaster", 
+      "street": "Gentsesteenweg"
+    }, 
+    {
       "busnrs": [
-        "1", 
-        "1VL"
+        "1VL", 
+        "1VR"
       ], 
       "hnrlbls": [
         "201"
@@ -1209,8 +1203,8 @@
         "203A"
       ], 
       "housenumber": "203A", 
-      "lat": 50.920590342069, 
-      "lon": 4.166301516579, 
+      "lat": 50.920580002679, 
+      "lon": 4.166300565505, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -1377,8 +1371,8 @@
         "221"
       ], 
       "housenumber": "221", 
-      "lat": 50.920464199875, 
-      "lon": 4.163895746377, 
+      "lat": 50.920440773428, 
+      "lon": 4.163916327531, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -1386,7 +1380,7 @@
     }, 
     {
       "hnrlbls": [
-        "222-224"
+        "222"
       ], 
       "housenumber": "222", 
       "lat": 50.920858167135, 
@@ -1410,11 +1404,11 @@
     }, 
     {
       "hnrlbls": [
-        "222-224"
+        "224"
       ], 
       "housenumber": "224", 
-      "lat": 50.920858167135, 
-      "lon": 4.165119953831, 
+      "lat": 50.920791200199, 
+      "lon": 4.164966079046, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -2067,6 +2061,7 @@
         "4", 
         "5", 
         "6", 
+        "7", 
         "8"
       ], 
       "hnrlbls": [
@@ -2094,11 +2089,11 @@
     }, 
     {
       "hnrlbls": [
-        "277"
+        "277-279"
       ], 
       "housenumber": "277", 
-      "lat": 50.91967216553, 
-      "lon": 4.159707841124, 
+      "lat": 50.91954552901, 
+      "lon": 4.159316034059, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -2123,11 +2118,11 @@
     }, 
     {
       "hnrlbls": [
-        "279"
+        "277-279"
       ], 
       "housenumber": "279", 
-      "lat": 50.919549639315, 
-      "lon": 4.159302078776, 
+      "lat": 50.91954552901, 
+      "lon": 4.159316034059, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -2138,11 +2133,11 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 50.920002358562, 
-      "lon": 4.184102468574, 
+      "lat": 50.919942245347, 
+      "lon": 4.184118774528, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -2314,8 +2309,8 @@
     }, 
     {
       "busnrs": [
-        "001", 
-        "101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "291A"
@@ -2444,12 +2439,9 @@
       "street": "Gentsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "busnrs": [
-        "2"
+        "2", 
+        "GV"
       ], 
       "hnrlbls": [
         "3"
@@ -2551,8 +2543,8 @@
         "306"
       ], 
       "housenumber": "306", 
-      "lat": 50.91979264412, 
-      "lon": 4.15906193441, 
+      "lat": 50.91980449834, 
+      "lon": 4.159055339728, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -2575,20 +2567,17 @@
         "308"
       ], 
       "housenumber": "308", 
-      "lat": 50.919804050239, 
-      "lon": 4.158904593737, 
+      "lat": 50.919761514706, 
+      "lon": 4.158895681537, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Gentsesteenweg"
     }, 
     {
       "apptnrs": [
         "1.0", 
         "2.0"
-      ], 
-      "busnrs": [
-        "2"
       ], 
       "hnrlbls": [
         "31"
@@ -2602,11 +2591,6 @@
       "street": "Gentsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1V", 
-        "A", 
-        "B"
-      ], 
       "hnrlbls": [
         "310"
       ], 
@@ -2835,12 +2819,6 @@
       "street": "Gentsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "328"
       ], 
@@ -2870,13 +2848,9 @@
       "street": "Gentsesteenweg"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
-        "2"
+        "1V", 
+        "2V"
       ], 
       "hnrlbls": [
         "33"
@@ -2995,8 +2969,8 @@
         "337"
       ], 
       "housenumber": "337", 
-      "lat": 50.916597591766, 
-      "lon": 4.155873553993, 
+      "lat": 50.916580359293, 
+      "lon": 4.155888563455, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3098,6 +3072,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3", 
         "4", 
@@ -3108,11 +3083,11 @@
         "348"
       ], 
       "housenumber": "348", 
-      "lat": 50.917989138866, 
-      "lon": 4.157217685367, 
+      "lat": 50.917987695729, 
+      "lon": 4.157214989868, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -3486,8 +3461,8 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 50.919898134795, 
-      "lon": 4.183048493285, 
+      "lat": 50.919962132522, 
+      "lon": 4.183044401188, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3510,8 +3485,8 @@
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 50.919903427335, 
-      "lon": 4.182984333339, 
+      "lat": 50.919929957404, 
+      "lon": 4.182991623919, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3587,8 +3562,8 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.919850881051, 
-      "lon": 4.180911186519, 
+      "lat": 50.919825434552, 
+      "lon": 4.180907021537, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3704,9 +3679,7 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
+        "0.0"
       ], 
       "busnrs": [
         "2", 
@@ -3792,8 +3765,8 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 50.920105522773, 
-      "lon": 4.181572754908, 
+      "lat": 50.920055699694, 
+      "lon": 4.181615475381, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3804,8 +3777,8 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 50.920095227117, 
-      "lon": 4.18148604415, 
+      "lat": 50.920105522773, 
+      "lon": 4.181572754908, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3828,8 +3801,8 @@
         "72"
       ], 
       "housenumber": "72", 
-      "lat": 50.920117869948, 
-      "lon": 4.181422952486, 
+      "lat": 50.920095227117, 
+      "lon": 4.18148604415, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3852,8 +3825,8 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 50.920112637572, 
-      "lon": 4.181354709661, 
+      "lat": 50.920126949812, 
+      "lon": 4.181423343027, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3876,8 +3849,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 50.920101443278, 
-      "lon": 4.181268286945, 
+      "lat": 50.920112547001, 
+      "lon": 4.181354283374, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -3900,11 +3873,11 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 50.920208690067, 
-      "lon": 4.181270704431, 
+      "lat": 50.920101443278, 
+      "lon": 4.181268286945, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gentsesteenweg"
     }, 
     {
@@ -4008,8 +3981,8 @@
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 50.920194819962, 
-      "lon": 4.180745982029, 
+      "lat": 50.920183141138, 
+      "lon": 4.180750579556, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -4095,8 +4068,8 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 50.920360002341, 
-      "lon": 4.179539752164, 
+      "lat": 50.920343001851, 
+      "lon": 4.179533136271, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 

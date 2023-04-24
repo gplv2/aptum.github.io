@@ -226,11 +226,11 @@
         "129"
       ], 
       "housenumber": "129", 
-      "lat": 51.155934065713, 
-      "lon": 4.457122734597, 
+      "lat": 51.155834105332, 
+      "lon": 4.457131977544, 
       "municipality": "Edegem", 
       "pcode": "2650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Hovestraat"
     }, 
     {
@@ -250,8 +250,8 @@
         "130"
       ], 
       "housenumber": "130", 
-      "lat": 51.156178878059, 
-      "lon": 4.454512645792, 
+      "lat": 51.156169711883, 
+      "lon": 4.454509627197, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
@@ -748,6 +748,10 @@
       "street": "Hovestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -883,8 +887,8 @@
         "188"
       ], 
       "housenumber": "188", 
-      "lat": 51.156090971561, 
-      "lon": 4.459868085947, 
+      "lat": 51.156081353868, 
+      "lon": 4.459867924103, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
@@ -1274,8 +1278,8 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 51.155913174563, 
-      "lon": 4.447607885428, 
+      "lat": 51.155869320381, 
+      "lon": 4.447592659763, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
@@ -1333,14 +1337,16 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.155542121275, 
-      "lon": 4.448804456237, 
+      "lat": 51.155542031292, 
+      "lon": 4.448804599014, 
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
@@ -1397,11 +1403,11 @@
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.155554064648, 
-      "lon": 4.448952555037, 
+      "lat": 51.155623037598, 
+      "lon": 4.448908365361, 
       "municipality": "Edegem", 
       "pcode": "2650", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hovestraat"
     }, 
     {
@@ -1417,6 +1423,18 @@
       "municipality": "Edegem", 
       "pcode": "2650", 
       "source": "afgeleidVanGebouw", 
+      "street": "Hovestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "53"
+      ], 
+      "housenumber": "53", 
+      "lat": 51.155626752979, 
+      "lon": 4.448995703733, 
+      "municipality": "Edegem", 
+      "pcode": "2650", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hovestraat"
     }, 
     {

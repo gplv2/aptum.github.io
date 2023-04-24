@@ -79,8 +79,15 @@
       "street": "Koninklijkelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
@@ -362,11 +369,15 @@
       "street": "Koninklijkelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
-        "4", 
         "5"
       ], 
       "hnrlbls": [
@@ -393,6 +404,14 @@
       "street": "Koninklijkelaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -687,14 +706,14 @@
     }, 
     {
       "hnrlbls": [
-        "43-59"
+        "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.188124072799, 
-      "lon": 4.422502412544, 
+      "lat": 51.188080643521, 
+      "lon": 4.422534544108, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Koninklijkelaan"
     }, 
     {

@@ -670,9 +670,6 @@
       "street": "Mortselsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "156"
       ], 
@@ -682,6 +679,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Mortselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "156A"
+      ], 
+      "housenumber": "156A", 
+      "lat": 51.195358803091, 
+      "lon": 4.467310379702, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mortselsesteenweg"
     }, 
     {
@@ -750,6 +759,11 @@
       "street": "Mortselsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "165"
       ], 
@@ -762,6 +776,11 @@
       "street": "Mortselsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "3"
       ], 
@@ -1311,17 +1330,25 @@
       "street": "Mortselsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
         "7"
       ], 
       "hnrlbls": [
-        "221-223"
+        "221"
       ], 
       "housenumber": "221", 
       "lat": 51.193621481338, 
@@ -1338,18 +1365,6 @@
       "housenumber": "222", 
       "lat": 51.193114461325, 
       "lon": 4.467851618365, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Mortselsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "221-223"
-      ], 
-      "housenumber": "223", 
-      "lat": 51.193621481338, 
-      "lon": 4.468194876615, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -2464,13 +2479,13 @@
       "street": "Mortselsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "91"

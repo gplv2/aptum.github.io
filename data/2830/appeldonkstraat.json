@@ -192,11 +192,11 @@
         "118"
       ], 
       "housenumber": "118", 
-      "lat": 51.069462821011, 
-      "lon": 4.35610219839, 
+      "lat": 51.069465344382, 
+      "lon": 4.356166256335, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Appeldonkstraat"
     }, 
     {
@@ -1135,6 +1135,21 @@
       "street": "Appeldonkstraat"
     }, 
     {
+      "busnrs": [
+        "0001"
+      ], 
+      "hnrlbls": [
+        "201"
+      ], 
+      "housenumber": "201", 
+      "lat": 51.070472036603, 
+      "lon": 4.353231226325, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Appeldonkstraat"
+    }, 
+    {
       "hnrlbls": [
         "202"
       ], 
@@ -1144,6 +1159,23 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
+      "street": "Appeldonkstraat"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
+      "hnrlbls": [
+        "203"
+      ], 
+      "housenumber": "203", 
+      "lat": 51.070498805224, 
+      "lon": 4.353086833151, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Appeldonkstraat"
     }, 
     {
@@ -1259,8 +1291,8 @@
         "216"
       ], 
       "housenumber": "216", 
-      "lat": 51.070868629521, 
-      "lon": 4.35255853657, 
+      "lat": 51.070886249177, 
+      "lon": 4.352569516614, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1826,6 +1858,10 @@
       "street": "Appeldonkstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "31"
       ], 
@@ -2055,10 +2091,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "201", 
-        "301"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "5"

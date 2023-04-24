@@ -1291,6 +1291,10 @@
       "street": "Antwerpsestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -1327,30 +1331,6 @@
       "street": "Antwerpsestraat"
     }, 
     {
-      "hnrlbls": [
-        "253"
-      ], 
-      "housenumber": "253", 
-      "lat": 51.098307087514, 
-      "lon": 4.366566081614, 
-      "municipality": "Boom", 
-      "pcode": "2850", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "255"
-      ], 
-      "housenumber": "255", 
-      "lat": 51.098346638451, 
-      "lon": 4.366584210565, 
-      "municipality": "Boom", 
-      "pcode": "2850", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsestraat"
-    }, 
-    {
       "apptnrs": [
         "00.1", 
         "01.1", 
@@ -1364,18 +1344,6 @@
       "housenumber": "256", 
       "lat": 51.095893509815, 
       "lon": 4.367074634621, 
-      "municipality": "Boom", 
-      "pcode": "2850", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "257"
-      ], 
-      "housenumber": "257", 
-      "lat": 51.098388256562, 
-      "lon": 4.366582496158, 
       "municipality": "Boom", 
       "pcode": "2850", 
       "source": "afgeleidVanGebouw", 
@@ -2379,6 +2347,21 @@
     }, 
     {
       "busnrs": [
+        "01.1"
+      ], 
+      "hnrlbls": [
+        "377"
+      ], 
+      "housenumber": "377", 
+      "lat": 51.10192373684, 
+      "lon": 4.367719963961, 
+      "municipality": "Boom", 
+      "pcode": "2850", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Antwerpsestraat"
+    }, 
+    {
+      "busnrs": [
         "01.1", 
         "02.1"
       ], 
@@ -2706,7 +2689,7 @@
     }, 
     {
       "hnrlbls": [
-        "51-420"
+        "420"
       ], 
       "housenumber": "420", 
       "lat": 51.101616048825, 
@@ -2989,7 +2972,9 @@
       "street": "Antwerpsestraat"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
+        "00.1", 
+        "00.2", 
         "01.1", 
         "01.2", 
         "01.3", 
@@ -3012,15 +2997,6 @@
         "07.1", 
         "07.2", 
         "07.3"
-      ], 
-      "busnrs": [
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "8", 
-        "9"
       ], 
       "hnrlbls": [
         "447"
@@ -3068,11 +3044,11 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.087865569821, 
-      "lon": 4.3653635239, 
+      "lat": 51.087854872795, 
+      "lon": 4.365349680136, 
       "municipality": "Boom", 
       "pcode": "2850", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Antwerpsestraat"
     }, 
     {
@@ -3371,15 +3347,16 @@
     }, 
     {
       "busnrs": [
-        "10", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
+        "0007", 
+        "0008", 
+        "0009", 
+        "0010"
       ], 
       "hnrlbls": [
         "480-482"
@@ -3410,10 +3387,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
         "A", 
         "B"
       ], 

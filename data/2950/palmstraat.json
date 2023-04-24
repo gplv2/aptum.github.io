@@ -150,6 +150,22 @@
       "street": "Palmstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
+      "hnrlbls": [
+        "11"
+      ], 
+      "housenumber": "11", 
+      "lat": 51.307505287285, 
+      "lon": 4.419507789548, 
+      "municipality": "Kapellen", 
+      "pcode": "2950", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Palmstraat"
+    }, 
+    {
       "hnrlbls": [
         "110"
       ], 
@@ -279,8 +295,8 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.307218795349, 
-      "lon": 4.419189702204, 
+      "lat": 51.307218166679, 
+      "lon": 4.419188554327, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "manueleAanduidingVanGebouw", 
@@ -329,14 +345,14 @@
         "0003"
       ], 
       "hnrlbls": [
-        "14"
+        "14-16"
       ], 
       "housenumber": "14", 
-      "lat": 51.307111547737, 
-      "lon": 4.41923575852, 
+      "lat": 51.307087452274, 
+      "lon": 4.419252939771, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -358,11 +374,11 @@
         "0003"
       ], 
       "hnrlbls": [
-        "16"
+        "14-16"
       ], 
       "housenumber": "16", 
-      "lat": 51.307054907154, 
-      "lon": 4.419272119275, 
+      "lat": 51.307087452274, 
+      "lon": 4.419252939771, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -387,11 +403,11 @@
         "0003"
       ], 
       "hnrlbls": [
-        "18"
+        "18-20"
       ], 
       "housenumber": "18", 
-      "lat": 51.306999077036, 
-      "lon": 4.419304895893, 
+      "lat": 51.306972465647, 
+      "lon": 4.419320353524, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -440,11 +456,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.307493094992, 
-      "lon": 4.419019071791, 
+      "lat": 51.307492017349, 
+      "lon": 4.419016919624, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -454,11 +470,11 @@
         "0003"
       ], 
       "hnrlbls": [
-        "20"
+        "18-20"
       ], 
       "housenumber": "20", 
-      "lat": 51.306943067147, 
-      "lon": 4.419337672234, 
+      "lat": 51.306972465647, 
+      "lon": 4.419320353524, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -471,14 +487,14 @@
         "0003"
       ], 
       "hnrlbls": [
-        "22"
+        "22-24"
       ], 
       "housenumber": "22", 
-      "lat": 51.306887414782, 
-      "lon": 4.419375037604, 
+      "lat": 51.30685720921, 
+      "lon": 4.419388053441, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -488,11 +504,11 @@
         "0003"
       ], 
       "hnrlbls": [
-        "24"
+        "22-24"
       ], 
       "housenumber": "24", 
-      "lat": 51.306830148156, 
-      "lon": 4.419404084071, 
+      "lat": 51.30685720921, 
+      "lon": 4.419388053441, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -624,9 +640,9 @@
       "street": "Palmstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
         "32"
@@ -656,9 +672,12 @@
       "street": "Palmstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "5"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
       ], 
       "hnrlbls": [
         "34"
@@ -721,11 +740,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.307438523778, 
-      "lon": 4.419050703209, 
+      "lat": 51.307437445765, 
+      "lon": 4.419049411437, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -818,8 +837,8 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 51.306096557508, 
-      "lon": 4.419780116381, 
+      "lat": 51.306068058927, 
+      "lon": 4.419794710975, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -847,11 +866,11 @@
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.306040999125, 
-      "lon": 4.419807729809, 
+      "lat": 51.306040190762, 
+      "lon": 4.419806438359, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -917,11 +936,11 @@
         "52"
       ], 
       "housenumber": "52", 
-      "lat": 51.305889680293, 
-      "lon": 4.419920842977, 
+      "lat": 51.305889321335, 
+      "lon": 4.419919552029, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -946,8 +965,8 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.305830343991, 
-      "lon": 4.419955048027, 
+      "lat": 51.305857854472, 
+      "lon": 4.419939161957, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
@@ -1038,11 +1057,11 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.307383682788, 
-      "lon": 4.419082621054, 
+      "lat": 51.30738332376, 
+      "lon": 4.41908147347, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Palmstraat"
     }, 
     {
@@ -1330,8 +1349,8 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.307328662028, 
-      "lon": 4.419114538627, 
+      "lat": 51.307354823983, 
+      "lon": 4.419099080267, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 

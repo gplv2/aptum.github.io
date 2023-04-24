@@ -59,6 +59,9 @@
       "street": "Goudsbloemstraat"
     }, 
     {
+      "busnrs": [
+        "02K1"
+      ], 
       "hnrlbls": [
         "13"
       ], 
@@ -113,6 +116,8 @@
       "busnrs": [
         "0101", 
         "0102", 
+        "0103", 
+        "0104", 
         "0201", 
         "0202", 
         "0203", 
@@ -181,6 +186,18 @@
     }, 
     {
       "hnrlbls": [
+        "21"
+      ], 
+      "housenumber": "21", 
+      "lat": 50.880413426607, 
+      "lon": 4.689465598258, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Goudsbloemstraat"
+    }, 
+    {
+      "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
@@ -193,11 +210,11 @@
     }, 
     {
       "hnrlbls": [
-        "23"
+        "24"
       ], 
-      "housenumber": "23", 
-      "lat": 50.880373631449, 
-      "lon": 4.689455237124, 
+      "housenumber": "24", 
+      "lat": 50.880877998032, 
+      "lon": 4.689369450473, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -205,11 +222,11 @@
     }, 
     {
       "hnrlbls": [
-        "24"
+        "24C-26"
       ], 
-      "housenumber": "24", 
-      "lat": 50.880877998032, 
-      "lon": 4.689369450473, 
+      "housenumber": "24C", 
+      "lat": 50.88077756102, 
+      "lon": 4.689049754165, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -242,7 +259,7 @@
         "0201"
       ], 
       "hnrlbls": [
-        "26"
+        "24C-26"
       ], 
       "housenumber": "26", 
       "lat": 50.88077756102, 
@@ -718,6 +735,11 @@
       "street": "Goudsbloemstraat"
     }, 
     {
+      "busnrs": [
+        "02K1", 
+        "02K2", 
+        "03K3"
+      ], 
       "hnrlbls": [
         "9"
       ], 

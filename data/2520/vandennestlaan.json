@@ -452,8 +452,8 @@
         "141"
       ], 
       "housenumber": "141", 
-      "lat": 51.176511519379, 
-      "lon": 4.578614480648, 
+      "lat": 51.176461726892, 
+      "lon": 4.578612111065, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -927,8 +927,8 @@
         "26-30"
       ], 
       "housenumber": "26", 
-      "lat": 51.180227703725, 
-      "lon": 4.590796993686, 
+      "lat": 51.180270118522, 
+      "lon": 4.5909459253, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -939,8 +939,8 @@
         "26-30"
       ], 
       "housenumber": "28", 
-      "lat": 51.180227703725, 
-      "lon": 4.590796993686, 
+      "lat": 51.180270118522, 
+      "lon": 4.5909459253, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -951,8 +951,8 @@
         "26-30"
       ], 
       "housenumber": "28A", 
-      "lat": 51.180227703725, 
-      "lon": 4.590796993686, 
+      "lat": 51.180270118522, 
+      "lon": 4.5909459253, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -963,8 +963,8 @@
         "26-30"
       ], 
       "housenumber": "28B", 
-      "lat": 51.180227703725, 
-      "lon": 4.590796993686, 
+      "lat": 51.180270118522, 
+      "lon": 4.5909459253, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1011,8 +1011,8 @@
         "26-30"
       ], 
       "housenumber": "30", 
-      "lat": 51.180227703725, 
-      "lon": 4.590796993686, 
+      "lat": 51.180270118522, 
+      "lon": 4.5909459253, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1037,11 +1037,11 @@
         "21"
       ], 
       "hnrlbls": [
-        "32-34"
+        "32-32A"
       ], 
       "housenumber": "32", 
-      "lat": 51.180078981313, 
-      "lon": 4.590251565497, 
+      "lat": 51.1801213968, 
+      "lon": 4.59040049614, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -1049,11 +1049,11 @@
     }, 
     {
       "hnrlbls": [
-        "32A"
+        "32-32A"
       ], 
       "housenumber": "32A", 
-      "lat": 51.180036565638, 
-      "lon": 4.590102635125, 
+      "lat": 51.1801213968, 
+      "lon": 4.59040049614, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
@@ -1074,17 +1074,18 @@
     {
       "busnrs": [
         "1", 
+        "11", 
         "12", 
         "2", 
         "21", 
         "22"
       ], 
       "hnrlbls": [
-        "32-34"
+        "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.180078981313, 
-      "lon": 4.590251565497, 
+      "lat": 51.180036565638, 
+      "lon": 4.590102635125, 
       "municipality": "Ranst", 
       "pcode": "2520", 
       "source": "afgeleidVanGebouw", 
@@ -1239,11 +1240,11 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.180270433082, 
-      "lon": 4.5889119123, 
+      "lat": 51.180183897021, 
+      "lon": 4.5889953058, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van den Nestlaan"
     }, 
     {
@@ -1263,11 +1264,11 @@
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.180218795362, 
-      "lon": 4.588790825619, 
+      "lat": 51.180166942707, 
+      "lon": 4.588929012601, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van den Nestlaan"
     }, 
     {
@@ -1275,11 +1276,23 @@
         "47A"
       ], 
       "housenumber": "47A", 
-      "lat": 51.180220314319, 
-      "lon": 4.588795695098, 
+      "lat": 51.180142618063, 
+      "lon": 4.588862541572, 
       "municipality": "Ranst", 
       "pcode": "2520", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Van den Nestlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "47B"
+      ], 
+      "housenumber": "47B", 
+      "lat": 51.18011804644, 
+      "lon": 4.588783913734, 
+      "municipality": "Ranst", 
+      "pcode": "2520", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van den Nestlaan"
     }, 
     {

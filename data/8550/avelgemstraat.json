@@ -2,23 +2,11 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
-      ], 
-      "housenumber": "1", 
-      "lat": 50.812473634225, 
-      "lon": 3.333441240655, 
-      "municipality": "Zwevegem", 
-      "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Avelgemstraat"
-    }, 
-    {
-      "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.812565144256, 
-      "lon": 3.332991804254, 
+      "lat": 50.812563354946, 
+      "lon": 3.332982619859, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -677,11 +665,11 @@
         "131"
       ], 
       "housenumber": "131", 
-      "lat": 50.799369510176, 
-      "lon": 3.355342505303, 
+      "lat": 50.799346715879, 
+      "lon": 3.355368105771, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
@@ -761,8 +749,8 @@
         "138"
       ], 
       "housenumber": "138", 
-      "lat": 50.805820729691, 
-      "lon": 3.340486073743, 
+      "lat": 50.805820038276, 
+      "lon": 3.340478994666, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -1462,6 +1450,30 @@
     }, 
     {
       "hnrlbls": [
+        "183A"
+      ], 
+      "housenumber": "183A", 
+      "lat": 50.798833730776, 
+      "lon": 3.363724462899, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "183B"
+      ], 
+      "housenumber": "183B", 
+      "lat": 50.798627158645, 
+      "lon": 3.363937549994, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
         "185"
       ], 
       "housenumber": "185", 
@@ -1582,21 +1594,45 @@
     }, 
     {
       "hnrlbls": [
-        "190"
+        "190-190A"
       ], 
       "housenumber": "190", 
       "lat": 50.797792133007, 
       "lon": 3.357497670792, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
       "hnrlbls": [
-        "191"
+        "190-190A"
+      ], 
+      "housenumber": "190A", 
+      "lat": 50.797792133007, 
+      "lon": 3.357497670792, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "191-191A"
       ], 
       "housenumber": "191", 
+      "lat": 50.798761313086, 
+      "lon": 3.364569092549, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "191-191A"
+      ], 
+      "housenumber": "191A", 
       "lat": 50.798761313086, 
       "lon": 3.364569092549, 
       "municipality": "Zwevegem", 
@@ -1707,6 +1743,75 @@
       "street": "Avelgemstraat"
     }, 
     {
+      "busnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 50.81254458883, 
+      "lon": 3.333392567892, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "busnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
+      "hnrlbls": [
+        "1B"
+      ], 
+      "housenumber": "1B", 
+      "lat": 50.812493144861, 
+      "lon": 3.333359926308, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "busnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
+      "hnrlbls": [
+        "1C"
+      ], 
+      "housenumber": "1C", 
+      "lat": 50.812391555602, 
+      "lon": 3.333431551748, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
       "hnrlbls": [
         "2"
       ], 
@@ -1764,6 +1869,18 @@
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "202B"
+      ], 
+      "housenumber": "202B", 
+      "lat": 50.79695444188, 
+      "lon": 3.358388645231, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
@@ -2035,7 +2152,7 @@
     }, 
     {
       "hnrlbls": [
-        "230-232"
+        "230"
       ], 
       "housenumber": "230", 
       "lat": 50.79749153065, 
@@ -2047,14 +2164,14 @@
     }, 
     {
       "hnrlbls": [
-        "230-232"
+        "232"
       ], 
       "housenumber": "232", 
-      "lat": 50.79749153065, 
-      "lon": 3.360163396377, 
+      "lat": 50.79752741712, 
+      "lon": 3.360238238049, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
@@ -2062,28 +2179,29 @@
         "234"
       ], 
       "housenumber": "234", 
-      "lat": 50.7975076299, 
-      "lon": 3.360310441997, 
+      "lat": 50.797548949909, 
+      "lon": 3.360327147476, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
       "hnrlbls": [
-        "2-236"
+        "236"
       ], 
       "housenumber": "236", 
-      "lat": 50.797426565614, 
-      "lon": 3.3606170304, 
+      "lat": 50.797554807816, 
+      "lon": 3.360475121915, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
       "busnrs": [
         "1", 
+        "2", 
         "3", 
         "4", 
         "5", 
@@ -2093,11 +2211,11 @@
         "238"
       ], 
       "housenumber": "238", 
-      "lat": 50.797756309503, 
-      "lon": 3.360802189159, 
+      "lat": 50.797756822003, 
+      "lon": 3.360799057296, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
@@ -2321,6 +2439,18 @@
     }, 
     {
       "hnrlbls": [
+        "3"
+      ], 
+      "housenumber": "3", 
+      "lat": 50.812421963906, 
+      "lon": 3.333311683835, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
         "30"
       ], 
       "housenumber": "30", 
@@ -2473,6 +2603,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "101", 
         "201"
       ], 
@@ -2480,11 +2611,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.812789157969, 
-      "lon": 3.332723925397, 
+      "lat": 50.81279298749, 
+      "lon": 3.332740160162, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
@@ -2581,6 +2712,18 @@
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
+      "street": "Avelgemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "5"
+      ], 
+      "housenumber": "5", 
+      "lat": 50.812355804673, 
+      "lon": 3.333363798701, 
+      "municipality": "Zwevegem", 
+      "pcode": "8550", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {
@@ -2702,8 +2845,8 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 50.809652292934, 
-      "lon": 3.336781923433, 
+      "lat": 50.809652282946, 
+      "lon": 3.33678078849, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -2814,8 +2957,8 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 50.812664446922, 
-      "lon": 3.332518922195, 
+      "lat": 50.812664448175, 
+      "lon": 3.332519064072, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
       "source": "afgeleidVanGebouw", 
@@ -3121,11 +3264,11 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.812596125172, 
-      "lon": 3.332946990333, 
+      "lat": 50.812621518586, 
+      "lon": 3.332880304147, 
       "municipality": "Zwevegem", 
       "pcode": "8550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Avelgemstraat"
     }, 
     {

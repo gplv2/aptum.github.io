@@ -331,10 +331,6 @@
       "street": "Sint-Damiaanstraat"
     }, 
     {
-      "busnrs": [
-        "GVL", 
-        "V1"
-      ], 
       "hnrlbls": [
         "141"
       ], 
@@ -412,15 +408,19 @@
       "street": "Sint-Damiaanstraat"
     }, 
     {
+      "apptnrs": [
+        "GVL", 
+        "V2"
+      ], 
       "hnrlbls": [
         "148"
       ], 
       "housenumber": "148", 
-      "lat": 51.19923822591, 
-      "lon": 4.517609954694, 
+      "lat": 51.199211442702, 
+      "lon": 4.517608008968, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Damiaanstraat"
     }, 
     {
@@ -485,8 +485,8 @@
         "153"
       ], 
       "housenumber": "153", 
-      "lat": 51.198917763147, 
-      "lon": 4.517770448471, 
+      "lat": 51.198905069866, 
+      "lon": 4.51778585882, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 
@@ -765,11 +765,11 @@
         "177"
       ], 
       "housenumber": "177", 
-      "lat": 51.198312712574, 
-      "lon": 4.516873642792, 
+      "lat": 51.198354622849, 
+      "lon": 4.516783217028, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Damiaanstraat"
     }, 
     {
@@ -844,11 +844,11 @@
         "181"
       ], 
       "housenumber": "181", 
-      "lat": 51.198247237911, 
-      "lon": 4.516761415147, 
+      "lat": 51.198267961091, 
+      "lon": 4.516650463815, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Sint-Damiaanstraat"
     }, 
     {
@@ -1067,6 +1067,7 @@
     }, 
     {
       "apptnrs": [
+        "GVL", 
         "V1", 
         "V2"
       ], 
@@ -1350,8 +1351,8 @@
         "229"
       ], 
       "housenumber": "229", 
-      "lat": 51.197277596568, 
-      "lon": 4.51601626908, 
+      "lat": 51.197280966708, 
+      "lon": 4.515980800736, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 
@@ -1564,6 +1565,13 @@
       "street": "Sint-Damiaanstraat"
     }, 
     {
+      "apptnrs": [
+        "V1", 
+        "V2"
+      ], 
+      "busnrs": [
+        "GVL"
+      ], 
       "hnrlbls": [
         "40"
       ], 
@@ -1906,8 +1914,8 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 51.201161430613, 
-      "lon": 4.520888761356, 
+      "lat": 51.201170711642, 
+      "lon": 4.520871050765, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 
@@ -1969,8 +1977,8 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.201084770726, 
-      "lon": 4.520810106582, 
+      "lat": 51.201098917886, 
+      "lon": 4.52078282609, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 
@@ -1993,8 +2001,8 @@
         "74"
       ], 
       "housenumber": "74", 
-      "lat": 51.201019721945, 
-      "lon": 4.520719042795, 
+      "lat": 51.201010085837, 
+      "lon": 4.520733318467, 
       "municipality": "Wommelgem", 
       "pcode": "2160", 
       "source": "afgeleidVanGebouw", 

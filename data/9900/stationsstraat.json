@@ -837,6 +837,10 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "57"
       ], 
@@ -902,6 +906,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301"
@@ -1671,15 +1676,22 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
+      ], 
       "hnrlbls": [
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 51.181910560248, 
-      "lon": 3.572861156167, 
+      "lat": 51.181921970203, 
+      "lon": 3.572860246632, 
       "municipality": "Eeklo", 
       "pcode": "9900", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {

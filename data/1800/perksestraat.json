@@ -1,10 +1,11 @@
 {
   "addresses": [
     {
-      "apptnrs": [
-        "1", 
-        "2", 
-        "3"
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1", 
+        "03/1"
       ], 
       "hnrlbls": [
         "1"
@@ -96,18 +97,6 @@
       "housenumber": "11", 
       "lat": 50.928602992041, 
       "lon": 4.436409073678, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Perksestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "110"
-      ], 
-      "housenumber": "110", 
-      "lat": 50.928217407448, 
-      "lon": 4.44051540977, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 
@@ -514,6 +503,10 @@
       "street": "Perksestraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1"
+      ], 
       "hnrlbls": [
         "149A"
       ], 
@@ -846,6 +839,18 @@
     }, 
     {
       "hnrlbls": [
+        "18"
+      ], 
+      "housenumber": "18", 
+      "lat": 50.928177809659, 
+      "lon": 4.437004582043, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Perksestraat"
+    }, 
+    {
+      "hnrlbls": [
         "180"
       ], 
       "housenumber": "180", 
@@ -917,10 +922,6 @@
       "street": "Perksestraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "186"
       ], 
@@ -1041,6 +1042,10 @@
       "street": "Perksestraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1"
+      ], 
       "hnrlbls": [
         "229"
       ], 
@@ -1710,8 +1715,8 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.928115179075, 
-      "lon": 4.436191447548, 
+      "lat": 50.928101425122, 
+      "lon": 4.436191996538, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -2438,9 +2443,6 @@
       "street": "Perksestraat"
     }, 
     {
-      "apptnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "93"
       ], 

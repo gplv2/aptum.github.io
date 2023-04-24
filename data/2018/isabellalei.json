@@ -95,9 +95,15 @@
       "street": "Isabellalei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5"
@@ -240,10 +246,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "112"
@@ -840,20 +843,28 @@
       "street": "Isabellalei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501"
+      ], 
       "busnrs": [
-        "1", 
-        "10", 
         "11", 
-        "12", 
         "13", 
         "2", 
         "3", 
-        "4", 
         "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "16"
@@ -881,6 +892,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Isabellalei"
+    }, 
+    {
+      "hnrlbls": [
+        "16A"
+      ], 
+      "housenumber": "16A", 
+      "lat": 51.206306745369, 
+      "lon": 4.415219992657, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Isabellalei"
     }, 
     {
@@ -981,36 +1004,34 @@
       "street": "Isabellalei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "401", 
+        "501", 
+        "502", 
+        "503", 
+        "504"
       ], 
       "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.205855931989, 
-      "lon": 4.415102635039, 
+      "lat": 51.206069547868, 
+      "lon": 4.415426227824, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Isabellalei"
     }, 
     {
@@ -1067,27 +1088,33 @@
       "street": "Isabellalei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403"
+      ], 
       "busnrs": [
         "1", 
-        "10", 
         "2", 
         "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+        "5"
       ], 
       "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.205841406557, 
-      "lon": 4.416130554646, 
+      "lat": 51.205874352941, 
+      "lon": 4.416010681931, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Isabellalei"
     }, 
     {
@@ -1224,6 +1251,11 @@
       "street": "Isabellalei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "36"
       ], 
@@ -1539,16 +1571,6 @@
       "street": "Isabellalei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
       "hnrlbls": [
         "52"
       ], 
@@ -1708,18 +1730,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
-      "street": "Isabellalei"
-    }, 
-    {
-      "hnrlbls": [
-        "61"
-      ], 
-      "housenumber": "61", 
-      "lat": 51.20469073415, 
-      "lon": 4.417155703767, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Isabellalei"
     }, 
     {
@@ -1929,8 +1939,8 @@
         "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.203861857999, 
-      "lon": 4.417494933792, 
+      "lat": 51.203829924564, 
+      "lon": 4.417338226857, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 

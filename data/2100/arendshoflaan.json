@@ -106,10 +106,19 @@
       "street": "Arendshoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -329,8 +338,12 @@
       "street": "Arendshoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -396,10 +409,10 @@
       "street": "Arendshoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "36"
@@ -471,10 +484,10 @@
       "street": "Arendshoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "40"
@@ -485,18 +498,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
-      "street": "Arendshoflaan"
-    }, 
-    {
-      "hnrlbls": [
-        "40A"
-      ], 
-      "housenumber": "40A", 
-      "lat": 51.222791886606, 
-      "lon": 4.48688230968, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Arendshoflaan"
     }, 
     {
@@ -632,6 +633,18 @@
       "housenumber": "48", 
       "lat": 51.223006405943, 
       "lon": 4.486736710996, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Arendshoflaan"
+    }, 
+    {
+      "hnrlbls": [
+        "49"
+      ], 
+      "housenumber": "49", 
+      "lat": 51.222916620808, 
+      "lon": 4.486189261421, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -958,10 +971,10 @@
       "street": "Arendshoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "74"
@@ -1032,10 +1045,10 @@
       "street": "Arendshoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "79"
@@ -1050,6 +1063,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 

@@ -118,8 +118,8 @@
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 50.825524136969, 
-      "lon": 5.628187823047, 
+      "lat": 50.825382658164, 
+      "lon": 5.628309799057, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -265,6 +265,8 @@
         "1", 
         "2", 
         "3", 
+        "4", 
+        "5", 
         "6"
       ], 
       "hnrlbls": [
@@ -581,8 +583,8 @@
         "143"
       ], 
       "housenumber": "143", 
-      "lat": 50.826912854125, 
-      "lon": 5.63189682182, 
+      "lat": 50.826927493522, 
+      "lon": 5.631881600315, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -1024,8 +1026,8 @@
         "169"
       ], 
       "housenumber": "169", 
-      "lat": 50.828390567703, 
-      "lon": 5.635612984505, 
+      "lat": 50.82840676604, 
+      "lon": 5.635578357336, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -1797,11 +1799,11 @@
         "214"
       ], 
       "housenumber": "214", 
-      "lat": 50.831321703729, 
-      "lon": 5.644625889512, 
+      "lat": 50.831381047173, 
+      "lon": 5.644559497981, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2439,7 +2441,7 @@
         "6"
       ], 
       "hnrlbls": [
-        "256-256B"
+        "256"
       ], 
       "housenumber": "256", 
       "lat": 50.832676238318, 
@@ -2454,14 +2456,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "256-256B"
+        "256B"
       ], 
       "housenumber": "256B", 
-      "lat": 50.832676238318, 
-      "lon": 5.647622498507, 
+      "lat": 50.83271207797, 
+      "lon": 5.647609134672, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -2781,6 +2783,8 @@
     }, 
     {
       "busnrs": [
+        "1", 
+        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -2980,9 +2984,9 @@
     }, 
     {
       "hnrlbls": [
-        "39A"
+        "39B"
       ], 
-      "housenumber": "39A", 
+      "housenumber": "39B", 
       "lat": 50.815516749794, 
       "lon": 5.603650815052, 
       "municipality": "Riemst", 
@@ -2992,9 +2996,9 @@
     }, 
     {
       "hnrlbls": [
-        "39B"
+        "39C"
       ], 
-      "housenumber": "39B", 
+      "housenumber": "39C", 
       "lat": 50.815655272126, 
       "lon": 5.603857966177, 
       "municipality": "Riemst", 
@@ -3103,8 +3107,8 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 50.817602224045, 
-      "lon": 5.609957692205, 
+      "lat": 50.817593263634, 
+      "lon": 5.609971790066, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -3162,17 +3166,18 @@
       "busnrs": [
         "1", 
         "2", 
+        "3", 
         "4"
       ], 
       "hnrlbls": [
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 50.812278082227, 
-      "lon": 5.595822623351, 
+      "lat": 50.81230220829, 
+      "lon": 5.595802534365, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {
@@ -3616,11 +3621,53 @@
     }, 
     {
       "hnrlbls": [
-        "78-78A"
+        "78"
       ], 
       "housenumber": "78", 
       "lat": 50.823837847739, 
       "lon": 5.625421557574, 
+      "municipality": "Riemst", 
+      "pcode": "3770", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Maastrichtersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
+      "hnrlbls": [
+        "78A"
+      ], 
+      "housenumber": "78A", 
+      "lat": 50.823834962215, 
+      "lon": 5.625841352717, 
+      "municipality": "Riemst", 
+      "pcode": "3770", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Maastrichtersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "78B"
+      ], 
+      "housenumber": "78B", 
+      "lat": 50.823891552425, 
+      "lon": 5.625980268877, 
+      "municipality": "Riemst", 
+      "pcode": "3770", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Maastrichtersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "78C"
+      ], 
+      "housenumber": "78C", 
+      "lat": 50.823141710715, 
+      "lon": 5.626918608115, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -3834,8 +3881,8 @@
         "89"
       ], 
       "housenumber": "89", 
-      "lat": 50.82427470476, 
-      "lon": 5.625355309589, 
+      "lat": 50.824283965652, 
+      "lon": 5.625346898481, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -3851,6 +3898,22 @@
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
+      "street": "Maastrichtersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
+      "hnrlbls": [
+        "9"
+      ], 
+      "housenumber": "9", 
+      "lat": 50.812378135135, 
+      "lon": 5.596107208293, 
+      "municipality": "Riemst", 
+      "pcode": "3770", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Maastrichtersteenweg"
     }, 
     {

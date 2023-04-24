@@ -799,22 +799,17 @@
       "street": "Hendrik I-lei"
     }, 
     {
-      "apptnrs": [
-        "0/1", 
-        "02/1", 
-        "03/1", 
-        "04/1", 
-        "04/2", 
-        "1/2", 
-        "1/9", 
-        "10", 
-        "3", 
-        "4", 
-        "6"
-      ], 
       "busnrs": [
-        "O/01", 
-        "O/02"
+        "00/1", 
+        "00/2", 
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2", 
+        "03/1", 
+        "03/2", 
+        "04/1", 
+        "04/2"
       ], 
       "hnrlbls": [
         "161"
@@ -1827,19 +1822,47 @@
       "street": "Hendrik I-lei"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "00/1", 
-        "01/1"
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2"
       ], 
       "hnrlbls": [
         "275"
       ], 
       "housenumber": "275", 
-      "lat": 50.938115473293, 
-      "lon": 4.433540397429, 
+      "lat": 50.938122324791, 
+      "lon": 4.433505124007, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hendrik I-lei"
+    }, 
+    {
+      "busnrs": [
+        "00/1", 
+        "00/2", 
+        "00/3", 
+        "01/1", 
+        "01/2", 
+        "01/3", 
+        "02/1", 
+        "02/2", 
+        "02/3", 
+        "03/1", 
+        "03/2"
+      ], 
+      "hnrlbls": [
+        "277"
+      ], 
+      "housenumber": "277", 
+      "lat": 50.938287388584, 
+      "lon": 4.433629271947, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hendrik I-lei"
     }, 
     {
@@ -2024,8 +2047,9 @@
       "street": "Hendrik I-lei"
     }, 
     {
-      "apptnrs": [
-        "01/1"
+      "busnrs": [
+        "01/1", 
+        "02/1"
       ], 
       "hnrlbls": [
         "303"
@@ -2399,6 +2423,27 @@
       "street": "Hendrik I-lei"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "00/2", 
+        "01/1", 
+        "01/2", 
+        "02/1", 
+        "02/2", 
+        "03/1"
+      ], 
+      "hnrlbls": [
+        "326"
+      ], 
+      "housenumber": "326", 
+      "lat": 50.940141125533, 
+      "lon": 4.435901026208, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Hendrik I-lei"
+    }, 
+    {
       "hnrlbls": [
         "327"
       ], 
@@ -2445,35 +2490,11 @@
     }, 
     {
       "hnrlbls": [
-        "338"
-      ], 
-      "housenumber": "338", 
-      "lat": 50.940113903995, 
-      "lon": 4.435873385273, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hendrik I-lei"
-    }, 
-    {
-      "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
       "lat": 50.93114940882, 
       "lon": 4.429024798858, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Hendrik I-lei"
-    }, 
-    {
-      "hnrlbls": [
-        "340"
-      ], 
-      "housenumber": "340", 
-      "lat": 50.940164395978, 
-      "lon": 4.435921405368, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 
@@ -3074,9 +3095,9 @@
     }, 
     {
       "busnrs": [
+        "00/1", 
         "01/1", 
-        "02/1", 
-        "O000"
+        "02/1"
       ], 
       "hnrlbls": [
         "69A"

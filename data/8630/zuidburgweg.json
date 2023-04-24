@@ -119,6 +119,11 @@
       "street": "Zuidburgweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0302"
+      ], 
       "hnrlbls": [
         "107"
       ], 
@@ -407,24 +412,21 @@
       "street": "Zuidburgweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "201", 
-        "3", 
-        "301", 
-        "4", 
-        "401"
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401"
       ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.067031950052, 
-      "lon": 2.666818273779, 
+      "lat": 51.067032039918, 
+      "lon": 2.666818270511, 
       "municipality": "Veurne", 
       "pcode": "8630", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zuidburgweg"
     }, 
     {
@@ -501,10 +503,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "2"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "3"
@@ -1479,6 +1481,13 @@
       "street": "Zuidburgweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "98"
       ], 

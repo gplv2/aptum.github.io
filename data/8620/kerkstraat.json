@@ -62,8 +62,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "15"
@@ -90,10 +90,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "201", 
-        "301"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "19"
@@ -119,6 +119,13 @@
       "street": "Kerkstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -144,12 +151,12 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "203"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0203"
       ], 
       "hnrlbls": [
         "22"
@@ -167,11 +174,11 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.129346829059, 
-      "lon": 2.749221635277, 
+      "lat": 51.129294118766, 
+      "lon": 2.749265756209, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -191,11 +198,11 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.129334932958, 
-      "lon": 2.749160606435, 
+      "lat": 51.12929047774, 
+      "lon": 2.749183865747, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -291,14 +298,20 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.129340475538, 
-      "lon": 2.748313241489, 
+      "lat": 51.129275358917, 
+      "lon": 2.748331216795, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "afgeleidVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -312,10 +325,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "201", 
-        "301"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "30"
@@ -438,7 +451,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "7A"

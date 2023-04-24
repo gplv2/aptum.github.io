@@ -1,17 +1,21 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "12", 
-        "13", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
       ], 
       "hnrlbls": [
         "1-3"
@@ -44,8 +48,8 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.220606169276, 
-      "lon": 4.469314580123, 
+      "lat": 51.220605449961, 
+      "lon": 4.469314864825, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -211,23 +215,23 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
       ], 
       "hnrlbls": [
-        "9-11"
+        "11"
       ], 
       "housenumber": "11", 
       "lat": 51.220571459548, 
@@ -318,6 +322,11 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "119"
       ], 
@@ -343,8 +352,8 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.220686701717, 
-      "lon": 4.469318762707, 
+      "lat": 51.220685982402, 
+      "lon": 4.469319047409, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -419,6 +428,11 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "125"
       ], 
@@ -616,8 +630,8 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.220778557796, 
-      "lon": 4.469324973753, 
+      "lat": 51.220775321734, 
+      "lon": 4.46932525299, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -726,6 +740,10 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "149"
       ], 
@@ -906,8 +924,8 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.220852805231, 
-      "lon": 4.469321127284, 
+      "lat": 51.22084956917, 
+      "lon": 4.469321406522, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1008,6 +1026,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Ter Rivierenlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "17"
+      ], 
+      "housenumber": "17", 
+      "lat": 51.220784568889, 
+      "lon": 4.46860073598, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ter Rivierenlaan"
     }, 
     {
@@ -1116,8 +1146,8 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.220930812336, 
-      "lon": 4.469335323729, 
+      "lat": 51.220930094737, 
+      "lon": 4.469333604574, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1252,7 +1282,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
         "102", 
         "201", 
@@ -1264,7 +1293,8 @@
         "501", 
         "502", 
         "601", 
-        "602"
+        "602", 
+        "701"
       ], 
       "hnrlbls": [
         "19"
@@ -1376,8 +1406,8 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.220284402453, 
-      "lon": 4.46929384305, 
+      "lat": 51.220282063513, 
+      "lon": 4.469296128069, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1388,8 +1418,8 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.221002539589, 
-      "lon": 4.469335479521, 
+      "lat": 51.22100182199, 
+      "lon": 4.469333760364, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1457,12 +1487,12 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "208"
@@ -1476,20 +1506,20 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "23", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
       ], 
       "hnrlbls": [
         "21-23"
@@ -1527,9 +1557,17 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5", 
@@ -1537,7 +1575,7 @@
         "7"
       ], 
       "hnrlbls": [
-        "212-214"
+        "212"
       ], 
       "housenumber": "212", 
       "lat": 51.227225610093, 
@@ -1554,18 +1592,6 @@
       "housenumber": "213", 
       "lat": 51.227001864784, 
       "lon": 4.468881264813, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Rivierenlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "212-214"
-      ], 
-      "housenumber": "214", 
-      "lat": 51.227225610093, 
-      "lon": 4.469587776067, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1668,9 +1694,13 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -2072,6 +2102,11 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2141,8 +2176,8 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.220344446546, 
-      "lon": 4.469291969574, 
+      "lat": 51.220338693738, 
+      "lon": 4.469292243347, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2264,19 +2299,20 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
       ], 
       "hnrlbls": [
         "5-7"
@@ -2414,6 +2450,18 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "hnrlbls": [
+        "5-7"
+      ], 
+      "housenumber": "5A", 
+      "lat": 51.22044526866, 
+      "lon": 4.468481205199, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Ter Rivierenlaan"
+    }, 
+    {
       "apptnrs": [
         "101", 
         "102", 
@@ -2433,8 +2481,8 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.220402682667, 
-      "lon": 4.469302115206, 
+      "lat": 51.22040286219, 
+      "lon": 4.469302401859, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2606,9 +2654,6 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "12"
-      ], 
       "hnrlbls": [
         "5-7"
       ], 
@@ -2777,17 +2822,14 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.220508024757, 
-      "lon": 4.469304347777, 
+      "lat": 51.220506048785, 
+      "lon": 4.469302625906, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "80"
       ], 
@@ -2917,23 +2959,6 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "11", 
-        "5", 
-        "7"
-      ], 
-      "hnrlbls": [
-        "9-11"
-      ], 
-      "housenumber": "9", 
-      "lat": 51.220571459548, 
-      "lon": 4.468488490437, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Rivierenlaan"
-    }, 
-    {
       "hnrlbls": [
         "91"
       ], 
@@ -2958,6 +2983,11 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "93"
       ], 
@@ -2970,10 +3000,6 @@
       "street": "Ter Rivierenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "94"
       ], 

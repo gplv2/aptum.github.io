@@ -61,9 +61,9 @@
       "street": "Van Duyststraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "104"
@@ -89,15 +89,20 @@
       "street": "Van Duyststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 51.231646950793, 
-      "lon": 4.447821728684, 
+      "lat": 51.231710110237, 
+      "lon": 4.447730926296, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Duyststraat"
     }, 
     {
@@ -811,12 +816,16 @@
       "street": "Van Duyststraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "162"
       ], 
       "housenumber": "162", 
-      "lat": 51.232108191301, 
-      "lon": 4.449986634727, 
+      "lat": 51.2321804529, 
+      "lon": 4.449993490599, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -824,14 +833,26 @@
     }, 
     {
       "hnrlbls": [
+        "162A"
+      ], 
+      "housenumber": "162A", 
+      "lat": 51.232240500867, 
+      "lon": 4.449985149247, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Van Duyststraat"
+    }, 
+    {
+      "hnrlbls": [
         "162B"
       ], 
       "housenumber": "162B", 
-      "lat": 51.232179822824, 
-      "lon": 4.449994777999, 
+      "lat": 51.232153662387, 
+      "lon": 4.450001031385, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Duyststraat"
     }, 
     {
@@ -1353,21 +1374,21 @@
       "street": "Van Duyststraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.231473368523, 
-      "lon": 4.444164988895, 
+      "lat": 51.231420728877, 
+      "lon": 4.444115081476, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Duyststraat"
     }, 
     {
@@ -1808,6 +1829,10 @@
       "street": "Van Duyststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002"
+      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -2305,6 +2330,10 @@
       "street": "Van Duyststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "busnrs": [
         "1", 
         "2"

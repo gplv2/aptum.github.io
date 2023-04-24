@@ -256,9 +256,12 @@
       "street": "Pluimstraat"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
-        "11", 
-        "21"
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "118"
@@ -950,6 +953,18 @@
     }, 
     {
       "hnrlbls": [
+        "43A"
+      ], 
+      "housenumber": "43A", 
+      "lat": 50.825235439969, 
+      "lon": 3.274496650066, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Pluimstraat"
+    }, 
+    {
+      "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
@@ -965,11 +980,23 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 50.825256849121, 
-      "lon": 3.274526812121, 
+      "lat": 50.825249723797, 
+      "lon": 3.274582194024, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
+      "street": "Pluimstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "45A"
+      ], 
+      "housenumber": "45A", 
+      "lat": 50.825258303588, 
+      "lon": 3.274653818197, 
+      "municipality": "Kortrijk", 
+      "pcode": "8500", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Pluimstraat"
     }, 
     {
@@ -1146,16 +1173,16 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "11", 
-        "21"
+        "0001", 
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "59"
       ], 
       "housenumber": "59", 
-      "lat": 50.825414484136, 
-      "lon": 3.275098873358, 
+      "lat": 50.82540150105, 
+      "lon": 3.275114221215, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1434,8 +1461,8 @@
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 50.825137873313, 
-      "lon": 3.27509224336, 
+      "lat": 50.825124226622, 
+      "lon": 3.275103916018, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 

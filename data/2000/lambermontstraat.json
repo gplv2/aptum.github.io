@@ -1,6 +1,15 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -144,19 +153,53 @@
     {
       "apptnrs": [
         "001", 
-        "002", 
         "101", 
-        "102", 
         "201", 
-        "202", 
-        "301"
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.211330017254, 
-      "lon": 4.398177587963, 
+      "lat": 51.211249258107, 
+      "lon": 4.398346397575, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lambermontstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "18A"
+      ], 
+      "housenumber": "18A", 
+      "lat": 51.211346667856, 
+      "lon": 4.398091021105, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lambermontstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "18C"
+      ], 
+      "housenumber": "18C", 
+      "lat": 51.211371669136, 
+      "lon": 4.398037945781, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Lambermontstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "18D"
+      ], 
+      "housenumber": "18D", 
+      "lat": 51.211419140752, 
+      "lon": 4.397987603789, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -233,8 +276,8 @@
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.210977791275, 
-      "lon": 4.398410760444, 
+      "lat": 51.210968269133, 
+      "lon": 4.398389002693, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -257,8 +300,8 @@
         "26A"
       ], 
       "housenumber": "26A", 
-      "lat": 51.211114951019, 
-      "lon": 4.39807269784, 
+      "lat": 51.211100021917, 
+      "lon": 4.398105458758, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -404,6 +447,11 @@
       "street": "Lambermontstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "35"
       ], 

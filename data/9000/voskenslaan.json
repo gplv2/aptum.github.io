@@ -737,7 +737,7 @@
       "street": "Voskenslaan"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
         "0001", 
         "0002", 
         "0003", 
@@ -950,11 +950,23 @@
     }, 
     {
       "hnrlbls": [
+        "203"
+      ], 
+      "housenumber": "203", 
+      "lat": 51.030001076306, 
+      "lon": 3.706258979318, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Voskenslaan"
+    }, 
+    {
+      "hnrlbls": [
         "205"
       ], 
       "housenumber": "205", 
-      "lat": 51.029998867256, 
-      "lon": 3.706585746316, 
+      "lat": 51.029905453712, 
+      "lon": 3.706279290674, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
@@ -965,8 +977,8 @@
         "207"
       ], 
       "housenumber": "207", 
-      "lat": 51.029814000691, 
-      "lon": 3.70662570728, 
+      "lat": 51.029760718458, 
+      "lon": 3.70631013233, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
@@ -1699,6 +1711,18 @@
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Voskenslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "271-281"
+      ], 
+      "housenumber": "273A", 
+      "lat": 51.028727162877, 
+      "lon": 3.706781615768, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Voskenslaan"
     }, 
     {
@@ -2834,6 +2858,18 @@
       "housenumber": "364A", 
       "lat": 51.027843281083, 
       "lon": 3.706597239519, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Voskenslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "364B"
+      ], 
+      "housenumber": "364B", 
+      "lat": 51.026743565172, 
+      "lon": 3.705454026572, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanGebouw", 
@@ -5321,14 +5357,14 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "93"
       ], 
       "housenumber": "93", 
-      "lat": 51.032955662508, 
-      "lon": 3.70811032001, 
+      "lat": 51.033027035939, 
+      "lon": 3.70812599392, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Voskenslaan"
     }, 
     {
@@ -5345,14 +5381,14 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "95"
       ], 
       "housenumber": "95", 
-      "lat": 51.032955662508, 
-      "lon": 3.70811032001, 
+      "lat": 51.032898329735, 
+      "lon": 3.708097727191, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Voskenslaan"
     }, 
     {
@@ -5381,7 +5417,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97A", 
       "lat": 51.032955662508, 
@@ -5393,7 +5429,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97B", 
       "lat": 51.032955662508, 
@@ -5405,7 +5441,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97C", 
       "lat": 51.032955662508, 
@@ -5417,7 +5453,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97D", 
       "lat": 51.032955662508, 
@@ -5429,7 +5465,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97E", 
       "lat": 51.032955662508, 
@@ -5441,7 +5477,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97F", 
       "lat": 51.032955662508, 
@@ -5453,7 +5489,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97G", 
       "lat": 51.032955662508, 
@@ -5465,7 +5501,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97H", 
       "lat": 51.032955662508, 
@@ -5477,7 +5513,7 @@
     }, 
     {
       "hnrlbls": [
-        "93-97K"
+        "97A-97K"
       ], 
       "housenumber": "97K", 
       "lat": 51.032955662508, 

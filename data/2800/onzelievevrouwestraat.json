@@ -22,11 +22,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.024597292856, 
-      "lon": 4.477034642303, 
+      "lat": 51.024623055835, 
+      "lon": 4.477073043632, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -342,7 +342,7 @@
     {
       "busnrs": [
         "1", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "127"
@@ -388,18 +388,6 @@
         "131-133"
       ], 
       "housenumber": "131", 
-      "lat": 51.022784055756, 
-      "lon": 4.48147456979, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Onze-Lieve-Vrouwestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "131-133"
-      ], 
-      "housenumber": "132", 
       "lat": 51.022784055756, 
       "lon": 4.48147456979, 
       "municipality": "Mechelen", 
@@ -513,11 +501,11 @@
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.023626943367, 
-      "lon": 4.479132705791, 
+      "lat": 51.022667826147, 
+      "lon": 4.48184856435, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanStraat", 
+      "source": "afgeleidVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -546,8 +534,8 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.024468026659, 
-      "lon": 4.477232889289, 
+      "lat": 51.024455469656, 
+      "lon": 4.477203070726, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -594,15 +582,31 @@
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.024632941116, 
-      "lon": 4.47756024452, 
+      "lat": 51.02458256552, 
+      "lon": 4.477406618823, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Onze-Lieve-Vrouwestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "19A"
+      ], 
+      "housenumber": "19A", 
+      "lat": 51.02457068228, 
+      "lon": 4.477425690475, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -819,14 +823,14 @@
     }, 
     {
       "hnrlbls": [
-        "36-38"
+        "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.024012630736, 
-      "lon": 4.477632197579, 
+      "lat": 51.024186917681, 
+      "lon": 4.47783642567, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -845,15 +849,20 @@
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "36-38"
+        "38"
       ], 
       "housenumber": "38", 
-      "lat": 51.024012630736, 
-      "lon": 4.477632197579, 
+      "lat": 51.024150379473, 
+      "lon": 4.477882235178, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -950,17 +959,30 @@
     }, 
     {
       "busnrs": [
-        "4"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.024200311961, 
-      "lon": 4.478220722557, 
+      "lat": 51.024160792486, 
+      "lon": 4.478090070655, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Onze-Lieve-Vrouwestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "45A"
+      ], 
+      "housenumber": "45A", 
+      "lat": 51.024144411961, 
+      "lon": 4.478111982024, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -1368,18 +1390,6 @@
     }, 
     {
       "hnrlbls": [
-        "75-77"
-      ], 
-      "housenumber": "75", 
-      "lat": 51.023694652584, 
-      "lon": 4.479109633971, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Onze-Lieve-Vrouwestraat"
-    }, 
-    {
-      "hnrlbls": [
         "76-78"
       ], 
       "housenumber": "76", 
@@ -1468,15 +1478,30 @@
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.022750545137, 
-      "lon": 4.480424062394, 
+      "lat": 51.022797890334, 
+      "lon": 4.480452396429, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Onze-Lieve-Vrouwestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "82A"
+      ], 
+      "housenumber": "82A", 
+      "lat": 51.022788250311, 
+      "lon": 4.48047517768, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
@@ -1510,9 +1535,6 @@
       "street": "Onze-Lieve-Vrouwestraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "85"
       ], 

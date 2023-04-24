@@ -60,8 +60,10 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "14"
@@ -490,15 +492,14 @@
       "street": "Van Maerlantstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
       ], 
       "hnrlbls": [
         "40"
@@ -609,23 +610,23 @@
       "street": "Van Maerlantstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503", 
+        "601"
       ], 
       "hnrlbls": [
         "47"
@@ -636,6 +637,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
+      "street": "Van Maerlantstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "47A"
+      ], 
+      "housenumber": "47A", 
+      "lat": 51.223089249559, 
+      "lon": 4.417911100817, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Van Maerlantstraat"
     }, 
     {
@@ -998,9 +1011,15 @@
       "street": "Van Maerlantstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4"
       ], 
@@ -1049,18 +1068,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
-      "street": "Van Maerlantstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "73"
-      ], 
-      "housenumber": "73", 
-      "lat": 51.222284469867, 
-      "lon": 4.418241459565, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Van Maerlantstraat"
     }, 
     {
@@ -1119,7 +1126,11 @@
         "403", 
         "404", 
         "501", 
-        "502"
+        "502", 
+        "503", 
+        "504", 
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
         "78"

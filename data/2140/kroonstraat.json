@@ -853,7 +853,7 @@
     }, 
     {
       "apptnrs": [
-        "002", 
+        "001", 
         "101", 
         "102", 
         "201", 
@@ -972,18 +972,6 @@
     }, 
     {
       "hnrlbls": [
-        "174-176"
-      ], 
-      "housenumber": "174", 
-      "lat": 51.211741493013, 
-      "lon": 4.429189218443, 
-      "municipality": "Antwerpen", 
-      "pcode": "2140", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Kroonstraat"
-    }, 
-    {
-      "hnrlbls": [
         "175"
       ], 
       "housenumber": "175", 
@@ -996,7 +984,7 @@
     }, 
     {
       "hnrlbls": [
-        "174-176"
+        "176"
       ], 
       "housenumber": "176", 
       "lat": 51.211741493013, 
@@ -1141,15 +1129,11 @@
       "street": "Kroonstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "184"
@@ -1175,6 +1159,12 @@
       "street": "Kroonstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201"
+      ], 
       "hnrlbls": [
         "186"
       ], 
@@ -1486,6 +1476,16 @@
       "street": "Kroonstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -1516,11 +1516,23 @@
         "205A"
       ], 
       "housenumber": "205A", 
-      "lat": 51.210090128738, 
-      "lon": 4.428686920635, 
+      "lat": 51.210162386467, 
+      "lon": 4.428704902052, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kroonstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "205C"
+      ], 
+      "housenumber": "205C", 
+      "lat": 51.21005042464, 
+      "lon": 4.428638644475, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kroonstraat"
     }, 
     {
@@ -1620,14 +1632,14 @@
         "401"
       ], 
       "hnrlbls": [
-        "135A-214"
+        "214"
       ], 
       "housenumber": "214", 
-      "lat": 51.210183017195, 
-      "lon": 4.428437045763, 
+      "lat": 51.210258754478, 
+      "lon": 4.428505831902, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kroonstraat"
     }, 
     {
@@ -1794,12 +1806,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "3"
       ], 
       "hnrlbls": [
         "2-4"
@@ -1904,32 +1912,46 @@
       "street": "Kroonstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
-      ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.214870217001, 
-      "lon": 4.430154618737, 
+      "lat": 51.214857672587, 
+      "lon": 4.430421367092, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kroonstraat"
     }, 
     {
+      "apptnrs": [
+        "A001", 
+        "A101", 
+        "A102", 
+        "A201", 
+        "A202", 
+        "A301", 
+        "A302", 
+        "A401"
+      ], 
       "hnrlbls": [
         "47A"
       ], 
       "housenumber": "47A", 
-      "lat": 51.21486165774, 
-      "lon": 4.43002194037, 
+      "lat": 51.214911987178, 
+      "lon": 4.430032740829, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kroonstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "47C"
+      ], 
+      "housenumber": "47C", 
+      "lat": 51.214860400039, 
+      "lon": 4.430020650671, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2451,9 +2473,6 @@
       "street": "Kroonstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "81"
       ], 
@@ -2612,15 +2631,15 @@
       "street": "Kroonstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "91"

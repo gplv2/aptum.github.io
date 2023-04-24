@@ -89,11 +89,12 @@
       "street": "Tolstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
       ], 
       "hnrlbls": [
         "16"
@@ -315,6 +316,11 @@
       "street": "Tolstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -429,17 +435,18 @@
       "apptnrs": [
         "101", 
         "201", 
-        "301"
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "37-39"
+        "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.209953136024, 
-      "lon": 4.399348967569, 
+      "lat": 51.209900940697, 
+      "lon": 4.399245185736, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tolstraat"
     }, 
     {
@@ -456,14 +463,14 @@
     }, 
     {
       "hnrlbls": [
-        "37-39"
+        "39"
       ], 
       "housenumber": "39", 
-      "lat": 51.209953136024, 
-      "lon": 4.399348967569, 
+      "lat": 51.209880791021, 
+      "lon": 4.399304272147, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tolstraat"
     }, 
     {
@@ -865,11 +872,12 @@
       "street": "Tolstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "65"
@@ -1061,12 +1069,12 @@
       "street": "Tolstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "79"
@@ -1080,10 +1088,14 @@
       "street": "Tolstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4"
       ], 
       "hnrlbls": [

@@ -67,11 +67,19 @@
       "street": "Jozef Wautersstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "14"
@@ -114,9 +122,13 @@
       "street": "Jozef Wautersstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2"
+        "1"
       ], 
       "hnrlbls": [
         "17"
@@ -171,22 +183,21 @@
       "street": "Jozef Wautersstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "2-331"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.186712043195, 
-      "lon": 4.427942550327, 
+      "lat": 51.186713668591, 
+      "lon": 4.427927820531, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -301,7 +312,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-331"
+        "2A"
       ], 
       "housenumber": "2A", 
       "lat": 51.186712043195, 
@@ -331,11 +342,11 @@
         "301"
       ], 
       "hnrlbls": [
-        "2-331"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.186712043195, 
-      "lon": 4.427942550327, 
+      "lat": 51.186641893984, 
+      "lon": 4.42784176876, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 

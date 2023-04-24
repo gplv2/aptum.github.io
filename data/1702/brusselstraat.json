@@ -341,11 +341,11 @@
         "134"
       ], 
       "housenumber": "134", 
-      "lat": 50.869058238104, 
-      "lon": 4.271684756027, 
+      "lat": 50.877629600172, 
+      "lon": 4.212892295507, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselstraat"
     }, 
     {
@@ -362,18 +362,6 @@
     }, 
     {
       "hnrlbls": [
-        "138"
-      ], 
-      "housenumber": "138", 
-      "lat": 50.869288858195, 
-      "lon": 4.271624474978, 
-      "municipality": "Dilbeek", 
-      "pcode": "1702", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Brusselstraat"
-    }, 
-    {
-      "hnrlbls": [
         "147"
       ], 
       "housenumber": "147", 
@@ -382,18 +370,6 @@
       "municipality": "Dilbeek", 
       "pcode": "1702", 
       "source": "afgeleidVanGebouw", 
-      "street": "Brusselstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "148"
-      ], 
-      "housenumber": "148", 
-      "lat": 50.869668579039, 
-      "lon": 4.271522404748, 
-      "municipality": "Dilbeek", 
-      "pcode": "1702", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Brusselstraat"
     }, 
     {
@@ -776,9 +752,6 @@
       "street": "Brusselstraat"
     }, 
     {
-      "busnrs": [
-        "102"
-      ], 
       "hnrlbls": [
         "187"
       ], 
@@ -791,6 +764,15 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
+      "busnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "189"
       ], 
@@ -818,7 +800,11 @@
       "apptnrs": [
         "101", 
         "102", 
-        "201"
+        "201", 
+        "202"
+      ], 
+      "busnrs": [
+        "001"
       ], 
       "hnrlbls": [
         "191"
@@ -1208,10 +1194,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "201", 
-        "202", 
-        "4"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "216"
@@ -1318,11 +1303,11 @@
         "222"
       ], 
       "housenumber": "222", 
-      "lat": 50.87100829496, 
-      "lon": 4.266535943623, 
+      "lat": 50.871008472291, 
+      "lon": 4.2665331019, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -1348,8 +1333,8 @@
         "224"
       ], 
       "housenumber": "224", 
-      "lat": 50.871004341355, 
-      "lon": 4.266330381309, 
+      "lat": 50.871003261636, 
+      "lon": 4.266329247111, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1372,8 +1357,8 @@
         "226"
       ], 
       "housenumber": "226", 
-      "lat": 50.870995738425, 
-      "lon": 4.266257803745, 
+      "lat": 50.870995645819, 
+      "lon": 4.266254678474, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1469,6 +1454,18 @@
       "municipality": "Dilbeek", 
       "pcode": "1702", 
       "source": "afgeleidVanGebouw", 
+      "street": "Brusselstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "230A"
+      ], 
+      "housenumber": "230A", 
+      "lat": 50.871286504198, 
+      "lon": 4.263650940031, 
+      "municipality": "Dilbeek", 
+      "pcode": "1702", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -2005,6 +2002,9 @@
         "001", 
         "101"
       ], 
+      "busnrs": [
+        "201"
+      ], 
       "hnrlbls": [
         "267"
       ], 
@@ -2075,11 +2075,11 @@
         "273"
       ], 
       "housenumber": "273", 
-      "lat": 50.870997358249, 
-      "lon": 4.260515597257, 
+      "lat": 50.870986121317, 
+      "lon": 4.260515480912, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -2096,11 +2096,23 @@
         "275"
       ], 
       "housenumber": "275", 
-      "lat": 50.870976040121, 
-      "lon": 4.260403271163, 
+      "lat": 50.870959522687, 
+      "lon": 4.260330570801, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Brusselstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "277"
+      ], 
+      "housenumber": "277", 
+      "lat": 50.870864396889, 
+      "lon": 4.260213868168, 
+      "municipality": "Dilbeek", 
+      "pcode": "1702", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -2971,6 +2983,9 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "101"
+      ], 
       "hnrlbls": [
         "333"
       ], 
@@ -3834,11 +3849,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.868187894422, 
-      "lon": 4.281143084559, 
+      "lat": 50.867892829376, 
+      "lon": 4.280859231295, 
       "municipality": "Dilbeek", 
       "pcode": "1702", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -3926,9 +3941,6 @@
       "street": "Brusselstraat"
     }, 
     {
-      "busnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "408"
       ], 
@@ -4461,6 +4473,12 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "47"
       ], 
@@ -4497,6 +4515,12 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "474"
       ], 
@@ -5119,6 +5143,11 @@
       "street": "Brusselstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "83"
       ], 

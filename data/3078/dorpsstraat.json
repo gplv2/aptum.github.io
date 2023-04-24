@@ -714,18 +714,6 @@
     }, 
     {
       "hnrlbls": [
-        "162"
-      ], 
-      "housenumber": "162", 
-      "lat": 50.882468666703, 
-      "lon": 4.590206332358, 
-      "municipality": "Kortenberg", 
-      "pcode": "3078", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Dorpsstraat"
-    }, 
-    {
-      "hnrlbls": [
         "162A"
       ], 
       "housenumber": "162A", 
@@ -1034,26 +1022,11 @@
     }, 
     {
       "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "186"
-      ], 
-      "housenumber": "186", 
-      "lat": 50.88152208903, 
-      "lon": 4.588243586196, 
-      "municipality": "Kortenberg", 
-      "pcode": "3078", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Dorpsstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103"
       ], 
       "hnrlbls": [
         "186A"
@@ -1067,6 +1040,13 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102"
+      ], 
+      "busnrs": [
+        "001"
+      ], 
       "hnrlbls": [
         "186B"
       ], 
@@ -1159,8 +1139,8 @@
         "193"
       ], 
       "housenumber": "193", 
-      "lat": 50.881100630825, 
-      "lon": 4.58816487777, 
+      "lat": 50.881068013375, 
+      "lon": 4.58810930677, 
       "municipality": "Kortenberg", 
       "pcode": "3078", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1180,9 +1160,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "195A"
@@ -1197,9 +1177,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002", 
+        "0101"
       ], 
       "hnrlbls": [
         "195B"
@@ -1304,14 +1284,14 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105"
       ], 
       "hnrlbls": [
         "200"
@@ -1395,21 +1375,9 @@
     }, 
     {
       "hnrlbls": [
-        "205-205A"
+        "205"
       ], 
       "housenumber": "205", 
-      "lat": 50.880369985828, 
-      "lon": 4.587097725503, 
-      "municipality": "Kortenberg", 
-      "pcode": "3078", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dorpsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "205-205A"
-      ], 
-      "housenumber": "205A", 
       "lat": 50.880369985828, 
       "lon": 4.587097725503, 
       "municipality": "Kortenberg", 
@@ -1659,7 +1627,7 @@
       "lon": 4.585245775701, 
       "municipality": "Kortenberg", 
       "pcode": "3078", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -2173,6 +2141,18 @@
     }, 
     {
       "hnrlbls": [
+        "271A"
+      ], 
+      "housenumber": "271A", 
+      "lat": 50.877106241325, 
+      "lon": 4.58169958546, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
         "273"
       ], 
       "housenumber": "273", 
@@ -2477,6 +2457,30 @@
     }, 
     {
       "hnrlbls": [
+        "62"
+      ], 
+      "housenumber": "62", 
+      "lat": 50.886572682745, 
+      "lon": 4.59843030028, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "62A"
+      ], 
+      "housenumber": "62A", 
+      "lat": 50.886500309354, 
+      "lon": 4.598297068382, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
         "63"
       ], 
       "housenumber": "63", 
@@ -2504,11 +2508,23 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 50.886422147235, 
-      "lon": 4.598181857029, 
+      "lat": 50.886393933615, 
+      "lon": 4.598220942269, 
       "municipality": "Kortenberg", 
       "pcode": "3078", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "64A"
+      ], 
+      "housenumber": "64A", 
+      "lat": 50.886329562961, 
+      "lon": 4.59813237414, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -2552,8 +2568,8 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 50.886047960471, 
-      "lon": 4.597700250286, 
+      "lat": 50.886070546395, 
+      "lon": 4.597734752072, 
       "municipality": "Kortenberg", 
       "pcode": "3078", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2597,6 +2613,18 @@
     }, 
     {
       "hnrlbls": [
+        "72"
+      ], 
+      "housenumber": "72", 
+      "lat": 50.885947018781, 
+      "lon": 4.597511315355, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
         "73"
       ], 
       "housenumber": "73", 
@@ -2605,6 +2633,18 @@
       "municipality": "Kortenberg", 
       "pcode": "3078", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "74"
+      ], 
+      "housenumber": "74", 
+      "lat": 50.88589685523, 
+      "lon": 4.597420544621, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -2932,6 +2972,18 @@
       "municipality": "Kortenberg", 
       "pcode": "3078", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dorpsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "98"
+      ], 
+      "housenumber": "98", 
+      "lat": 50.884417066677, 
+      "lon": 4.595172701254, 
+      "municipality": "Kortenberg", 
+      "pcode": "3078", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {

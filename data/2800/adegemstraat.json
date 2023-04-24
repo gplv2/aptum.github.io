@@ -37,18 +37,6 @@
       "street": "Adegemstraat"
     }, 
     {
-      "hnrlbls": [
-        "101-103"
-      ], 
-      "housenumber": "101", 
-      "lat": 51.026684312336, 
-      "lon": 4.472430777321, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Adegemstraat"
-    }, 
-    {
       "busnrs": [
         "1"
       ], 
@@ -65,14 +53,14 @@
     }, 
     {
       "hnrlbls": [
-        "101-103"
+        "103"
       ], 
       "housenumber": "103", 
-      "lat": 51.026684312336, 
-      "lon": 4.472430777321, 
+      "lat": 51.026683057286, 
+      "lon": 4.472426925964, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Adegemstraat"
     }, 
     {
@@ -281,8 +269,8 @@
         "119"
       ], 
       "housenumber": "119", 
-      "lat": 51.027060508048, 
-      "lon": 4.471610725673, 
+      "lat": 51.02705271318, 
+      "lon": 4.471581630199, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -426,11 +414,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.025466432437, 
-      "lon": 4.475873859839, 
+      "lat": 51.025492218895, 
+      "lon": 4.475887032488, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Adegemstraat"
     }, 
     {
@@ -519,6 +507,18 @@
     }, 
     {
       "hnrlbls": [
+        "13A"
+      ], 
+      "housenumber": "13A", 
+      "lat": 51.025498796537, 
+      "lon": 4.475869943355, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Adegemstraat"
+    }, 
+    {
+      "hnrlbls": [
         "14"
       ], 
       "housenumber": "14", 
@@ -579,38 +579,11 @@
     }, 
     {
       "hnrlbls": [
-        "146-148"
-      ], 
-      "housenumber": "146", 
-      "lat": 51.027864698531, 
-      "lon": 4.470855744131, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Adegemstraat"
-    }, 
-    {
-      "hnrlbls": [
         "147"
       ], 
       "housenumber": "147", 
       "lat": 51.027409746332, 
       "lon": 4.471081671378, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Adegemstraat"
-    }, 
-    {
-      "busnrs": [
-        "148"
-      ], 
-      "hnrlbls": [
-        "146-148"
-      ], 
-      "housenumber": "148", 
-      "lat": 51.027864698531, 
-      "lon": 4.470855744131, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -754,11 +727,11 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.025550058414, 
-      "lon": 4.475745057468, 
+      "lat": 51.025548352718, 
+      "lon": 4.475742630437, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Adegemstraat"
     }, 
     {
@@ -885,9 +858,6 @@
       "street": "Adegemstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "33"
       ], 
@@ -1500,18 +1470,6 @@
     }, 
     {
       "hnrlbls": [
-        "84"
-      ], 
-      "housenumber": "84", 
-      "lat": 51.026577037223, 
-      "lon": 4.473580542303, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Adegemstraat"
-    }, 
-    {
-      "hnrlbls": [
         "85-87"
       ], 
       "housenumber": "85", 
@@ -1599,11 +1557,11 @@
         "90"
       ], 
       "housenumber": "90", 
-      "lat": 51.026596592105, 
-      "lon": 4.473325299037, 
+      "lat": 51.026584258353, 
+      "lon": 4.473245734575, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Adegemstraat"
     }, 
     {
@@ -1627,11 +1585,11 @@
         "2"
       ], 
       "hnrlbls": [
-        "92"
+        "92-94"
       ], 
       "housenumber": "92", 
-      "lat": 51.026766462065, 
-      "lon": 4.473451115672, 
+      "lat": 51.026737795857, 
+      "lon": 4.473240235351, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -1654,7 +1612,7 @@
         "1"
       ], 
       "hnrlbls": [
-        "94"
+        "92-94"
       ], 
       "housenumber": "94", 
       "lat": 51.026737795857, 

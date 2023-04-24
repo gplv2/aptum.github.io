@@ -267,12 +267,17 @@
       "street": "Jules Moretuslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "141"
       ], 
       "housenumber": "141", 
-      "lat": 51.172409764239, 
-      "lon": 4.388582976853, 
+      "lat": 51.172434835514, 
+      "lon": 4.38862202256, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -280,26 +285,14 @@
     }, 
     {
       "hnrlbls": [
-        "143-145"
-      ], 
-      "housenumber": "143", 
-      "lat": 51.172420357415, 
-      "lon": 4.388659478027, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Jules Moretuslei"
-    }, 
-    {
-      "hnrlbls": [
-        "143-145"
+        "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.172420357415, 
-      "lon": 4.388659478027, 
+      "lat": 51.172384748852, 
+      "lon": 4.388738961435, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
@@ -522,6 +515,10 @@
       "street": "Jules Moretuslei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "175"
       ], 
@@ -564,6 +561,11 @@
       "street": "Jules Moretuslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "181"
       ], 
@@ -665,10 +667,10 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "002", 
-        "101", 
-        "201"
+        "101"
+      ], 
+      "busnrs": [
+        "3"
       ], 
       "hnrlbls": [
         "197"
@@ -874,24 +876,25 @@
     }, 
     {
       "hnrlbls": [
-        "215-217"
+        "215"
       ], 
       "housenumber": "215", 
-      "lat": 51.172651271923, 
-      "lon": 4.391556310041, 
+      "lat": 51.172522649657, 
+      "lon": 4.391536513438, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
       "apptnrs": [
         "101", 
         "102", 
-        "201"
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "215-217"
+        "217"
       ], 
       "housenumber": "217", 
       "lat": 51.172651271923, 
@@ -1143,6 +1146,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201"
       ], 
@@ -1481,10 +1485,10 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "101", 
-        "201", 
-        "301"
+        "01", 
+        "11", 
+        "21", 
+        "31"
       ], 
       "hnrlbls": [
         "271"
@@ -1892,18 +1896,6 @@
     }, 
     {
       "hnrlbls": [
-        "305"
-      ], 
-      "housenumber": "305", 
-      "lat": 51.172814007183, 
-      "lon": 4.395909866975, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Jules Moretuslei"
-    }, 
-    {
-      "hnrlbls": [
         "306"
       ], 
       "housenumber": "306", 
@@ -1998,6 +1990,11 @@
       "street": "Jules Moretuslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2626,12 +2623,6 @@
       "street": "Jules Moretuslei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "363"
       ], 
@@ -2692,26 +2683,33 @@
     }, 
     {
       "hnrlbls": [
-        "368-370"
+        "368"
       ], 
       "housenumber": "368", 
-      "lat": 51.172233263626, 
-      "lon": 4.392638771228, 
+      "lat": 51.172348260534, 
+      "lon": 4.392478260836, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
-        "368-370"
+        "370"
       ], 
       "housenumber": "370", 
-      "lat": 51.172233263626, 
-      "lon": 4.392638771228, 
+      "lat": 51.172354894415, 
+      "lon": 4.392563482738, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
@@ -2719,11 +2717,11 @@
         "372"
       ], 
       "housenumber": "372", 
-      "lat": 51.172226597824, 
-      "lon": 4.39270725684, 
+      "lat": 51.172357392488, 
+      "lon": 4.392653563939, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
@@ -2731,23 +2729,11 @@
         "374"
       ], 
       "housenumber": "374", 
-      "lat": 51.172302606862, 
-      "lon": 4.392870298491, 
+      "lat": 51.172367066072, 
+      "lon": 4.392816570776, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Jules Moretuslei"
-    }, 
-    {
-      "hnrlbls": [
-        "376"
-      ], 
-      "housenumber": "376", 
-      "lat": 51.172322549875, 
-      "lon": 4.392925357872, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
@@ -3849,6 +3835,11 @@
       "street": "Jules Moretuslei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "508"
       ], 
@@ -3891,14 +3882,14 @@
     }, 
     {
       "hnrlbls": [
-        "518-518B"
+        "518"
       ], 
       "housenumber": "518", 
-      "lat": 51.172519449739, 
-      "lon": 4.399501174704, 
+      "lat": 51.172559312191, 
+      "lon": 4.399338628092, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
@@ -3906,11 +3897,11 @@
         "518A"
       ], 
       "housenumber": "518A", 
-      "lat": 51.172643417373, 
-      "lon": 4.402660937092, 
+      "lat": 51.172563051257, 
+      "lon": 4.399474751925, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {
@@ -3924,14 +3915,14 @@
         "16"
       ], 
       "hnrlbls": [
-        "518-518B"
+        "518C"
       ], 
-      "housenumber": "518B", 
-      "lat": 51.172519449739, 
-      "lon": 4.399501174704, 
+      "housenumber": "518C", 
+      "lat": 51.172559237643, 
+      "lon": 4.399618877811, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Jules Moretuslei"
     }, 
     {

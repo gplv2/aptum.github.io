@@ -2,18 +2,6 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
-      ], 
-      "housenumber": "1", 
-      "lat": 51.209727420217, 
-      "lon": 3.22659189012, 
-      "municipality": "Brugge", 
-      "pcode": "8000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Wapenmakersstraat"
-    }, 
-    {
-      "hnrlbls": [
         "8-10"
       ], 
       "housenumber": "10", 
@@ -89,14 +77,26 @@
     }, 
     {
       "hnrlbls": [
-        "1A"
+        "1A-33"
       ], 
       "housenumber": "1A", 
-      "lat": 51.209701985726, 
-      "lon": 3.226629722652, 
+      "lat": 51.209670077945, 
+      "lon": 3.226611612391, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "manueleAanduidingVanLigplaats", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wapenmakersstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "1B"
+      ], 
+      "housenumber": "1B", 
+      "lat": 51.209727420217, 
+      "lon": 3.22659189012, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
       "street": "Wapenmakersstraat"
     }, 
     {
@@ -124,6 +124,10 @@
       "street": "Wapenmakersstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "4"
       ], 

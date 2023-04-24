@@ -71,10 +71,10 @@
       "street": "Constitutiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "107"
@@ -198,17 +198,17 @@
       "street": "Constitutiestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "16-18"
+        "16"
       ], 
       "housenumber": "16", 
       "lat": 51.220239006317, 
@@ -225,18 +225,6 @@
       "housenumber": "17", 
       "lat": 51.220488706015, 
       "lon": 4.426954235916, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Constitutiestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "16-18"
-      ], 
-      "housenumber": "18", 
-      "lat": 51.220239006317, 
-      "lon": 4.426596666018, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -658,11 +646,11 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.219905073789, 
-      "lon": 4.42752487287, 
+      "lat": 51.21979434701, 
+      "lon": 4.427504550408, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Constitutiestraat"
     }, 
     {
@@ -694,18 +682,6 @@
       "housenumber": "47", 
       "lat": 51.219665233729, 
       "lon": 4.427583965561, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Constitutiestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "48"
-      ], 
-      "housenumber": "48", 
-      "lat": 51.219236308556, 
-      "lon": 4.42758198674, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -1240,11 +1216,11 @@
         "82"
       ], 
       "housenumber": "82", 
-      "lat": 51.218448735659, 
-      "lon": 4.428310777422, 
+      "lat": 51.218460864299, 
+      "lon": 4.428321956871, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Constitutiestraat"
     }, 
     {

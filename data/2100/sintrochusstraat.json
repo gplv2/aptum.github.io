@@ -33,6 +33,10 @@
       "street": "Sint-Rochusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "104"
       ], 
@@ -265,8 +269,10 @@
       "street": "Sint-Rochusstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "123"
@@ -293,7 +299,9 @@
     }, 
     {
       "apptnrs": [
-        "2.0"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "125"
@@ -358,6 +366,11 @@
       "street": "Sint-Rochusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -375,6 +388,22 @@
       "street": "Sint-Rochusstraat"
     }, 
     {
+      "hnrlbls": [
+        "131A"
+      ], 
+      "housenumber": "131A", 
+      "lat": 51.203521386459, 
+      "lon": 4.463744033155, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Sint-Rochusstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2"
@@ -478,9 +507,13 @@
       "street": "Sint-Rochusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -852,14 +885,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-181"
+        "181"
       ], 
       "housenumber": "181", 
-      "lat": 51.202429194083, 
-      "lon": 4.46452427674, 
+      "lat": 51.202331317058, 
+      "lon": 4.464515346699, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Rochusstraat"
     }, 
     {
@@ -928,6 +961,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Rochusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "189A"
+      ], 
+      "housenumber": "189A", 
+      "lat": 51.202111739374, 
+      "lon": 4.465161306722, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Rochusstraat"
     }, 
     {
@@ -1248,12 +1293,10 @@
       "street": "Sint-Rochusstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "213"
@@ -1308,7 +1351,7 @@
     }, 
     {
       "hnrlbls": [
-        "22-25"
+        "22"
       ], 
       "housenumber": "22", 
       "lat": 51.207259058963, 
@@ -2216,14 +2259,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "2A-86"
+        "86"
       ], 
       "housenumber": "86", 
-      "lat": 51.205257908702, 
-      "lon": 4.464244386266, 
+      "lat": 51.205222543279, 
+      "lon": 4.464294536107, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Rochusstraat"
     }, 
     {

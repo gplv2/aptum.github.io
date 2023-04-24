@@ -137,8 +137,8 @@
         "112"
       ], 
       "housenumber": "112", 
-      "lat": 51.052802482391, 
-      "lon": 4.349127696289, 
+      "lat": 51.052813984954, 
+      "lon": 4.349107297161, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -173,11 +173,11 @@
         "115"
       ], 
       "housenumber": "115", 
-      "lat": 51.052032698304, 
-      "lon": 4.348751500613, 
+      "lat": 51.052028393858, 
+      "lon": 4.34881411095, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Breendonkstraat"
     }, 
     {
@@ -197,11 +197,11 @@
         "117"
       ], 
       "housenumber": "117", 
-      "lat": 51.052002124779, 
-      "lon": 4.348683770518, 
+      "lat": 51.05197444657, 
+      "lon": 4.348730845306, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Breendonkstraat"
     }, 
     {
@@ -221,11 +221,11 @@
         "119"
       ], 
       "housenumber": "119", 
-      "lat": 51.05195762226, 
-      "lon": 4.34863972057, 
+      "lat": 51.051943693395, 
+      "lon": 4.348663971079, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Breendonkstraat"
     }, 
     {
@@ -367,11 +367,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.055090796564, 
-      "lon": 4.354317773372, 
+      "lat": 51.055111290464, 
+      "lon": 4.354310350817, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Breendonkstraat"
     }, 
     {
@@ -1312,8 +1312,8 @@
         "235"
       ], 
       "housenumber": "235", 
-      "lat": 51.045793242197, 
-      "lon": 4.340409564924, 
+      "lat": 51.045793333192, 
+      "lon": 4.340414270581, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1348,8 +1348,8 @@
         "239"
       ], 
       "housenumber": "239", 
-      "lat": 51.045343552419, 
-      "lon": 4.34130932582, 
+      "lat": 51.045472267804, 
+      "lon": 4.341280447794, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1417,11 +1417,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "11", 
-        "201", 
-        "21"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "245"
@@ -1527,8 +1525,8 @@
         "253"
       ], 
       "housenumber": "253", 
-      "lat": 51.045182199763, 
-      "lon": 4.339767248175, 
+      "lat": 51.04517087069, 
+      "lon": 4.339754849222, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1551,8 +1549,8 @@
         "255"
       ], 
       "housenumber": "255", 
-      "lat": 51.045109465961, 
-      "lon": 4.339712820761, 
+      "lat": 51.045097419653, 
+      "lon": 4.33970826501, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -2089,6 +2087,30 @@
     }, 
     {
       "hnrlbls": [
+        "316"
+      ], 
+      "housenumber": "316", 
+      "lat": 51.044512530696, 
+      "lon": 4.33834285954, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Breendonkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "316A"
+      ], 
+      "housenumber": "316A", 
+      "lat": 51.044427010197, 
+      "lon": 4.338202744763, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Breendonkstraat"
+    }, 
+    {
+      "hnrlbls": [
         "316B"
       ], 
       "housenumber": "316B", 
@@ -2110,8 +2132,8 @@
         "317"
       ], 
       "housenumber": "317", 
-      "lat": 51.042156710348, 
-      "lon": 4.33374537847, 
+      "lat": 51.042158246031, 
+      "lon": 4.333771328042, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -2647,8 +2669,8 @@
         "370"
       ], 
       "housenumber": "370", 
-      "lat": 51.041885278871, 
-      "lon": 4.332057651253, 
+      "lat": 51.042025792129, 
+      "lon": 4.331815432408, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -2683,8 +2705,20 @@
         "376"
       ], 
       "housenumber": "376", 
-      "lat": 51.041463791302, 
-      "lon": 4.330917302333, 
+      "lat": 51.041652883011, 
+      "lon": 4.331087541024, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Breendonkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "378"
+      ], 
+      "housenumber": "378", 
+      "lat": 51.041463521453, 
+      "lon": 4.330916732211, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -2991,6 +3025,10 @@
       "street": "Breendonkstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "66"
       ], 
@@ -3055,11 +3093,11 @@
         "71"
       ], 
       "housenumber": "71", 
-      "lat": 51.053284346311, 
-      "lon": 4.350661808789, 
+      "lat": 51.05328757427, 
+      "lon": 4.350607326693, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Breendonkstraat"
     }, 
     {

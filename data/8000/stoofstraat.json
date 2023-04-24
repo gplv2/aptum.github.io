@@ -53,12 +53,17 @@
       "street": "Stoofstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
-        "2-6"
+        "2-28"
       ], 
       "housenumber": "2", 
-      "lat": 51.203287772155, 
-      "lon": 3.224478986419, 
+      "lat": 51.203344056595, 
+      "lon": 3.224740187432, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -74,6 +79,18 @@
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanPerceelGrb", 
+      "street": "Stoofstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2B-6"
+      ], 
+      "housenumber": "2B", 
+      "lat": 51.203287772155, 
+      "lon": 3.224478986419, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stoofstraat"
     }, 
     {
@@ -94,13 +111,12 @@
         "101", 
         "102", 
         "2", 
-        "201", 
         "202", 
         "3", 
         "4"
       ], 
       "hnrlbls": [
-        "2-6"
+        "2B-6"
       ], 
       "housenumber": "4", 
       "lat": 51.203287772155, 
@@ -124,7 +140,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-6"
+        "2B-6"
       ], 
       "housenumber": "6", 
       "lat": 51.203287772155, 

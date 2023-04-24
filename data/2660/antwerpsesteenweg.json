@@ -209,14 +209,14 @@
     }, 
     {
       "hnrlbls": [
-        "114-116"
+        "114"
       ], 
       "housenumber": "114", 
-      "lat": 51.178256895667, 
-      "lon": 4.356858833886, 
+      "lat": 51.178376526249, 
+      "lon": 4.356787303983, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -232,15 +232,22 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "301", 
+        "302"
+      ], 
       "hnrlbls": [
-        "114-116"
+        "116"
       ], 
       "housenumber": "116", 
-      "lat": 51.178256895667, 
-      "lon": 4.356858833886, 
+      "lat": 51.178386598743, 
+      "lon": 4.356843358498, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -256,6 +263,11 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "118"
       ], 
@@ -348,14 +360,14 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "126"
@@ -398,6 +410,13 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -670,18 +689,6 @@
     }, 
     {
       "hnrlbls": [
-        "15-17"
-      ], 
-      "housenumber": "15", 
-      "lat": 51.17778675172, 
-      "lon": 4.350576931172, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "150"
       ], 
       "housenumber": "150", 
@@ -769,8 +776,8 @@
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 51.178356307648, 
-      "lon": 4.358934488777, 
+      "lat": 51.178302195802, 
+      "lon": 4.358923202186, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -901,18 +908,6 @@
     }, 
     {
       "hnrlbls": [
-        "15-17"
-      ], 
-      "housenumber": "17", 
-      "lat": 51.17778675172, 
-      "lon": 4.350576931172, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "172"
       ], 
       "housenumber": "172", 
@@ -962,9 +957,9 @@
     {
       "busnrs": [
         "11", 
+        "12", 
         "21", 
         "22", 
-        "3", 
         "31", 
         "41"
       ], 
@@ -1098,21 +1093,6 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
-      "busnrs": [
-        "B"
-      ], 
-      "hnrlbls": [
-        "18_2"
-      ], 
-      "housenumber": "18_2", 
-      "lat": 51.177667000384, 
-      "lon": 4.352323866659, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Antwerpsesteenweg"
-    }, 
-    {
       "hnrlbls": [
         "19"
       ], 
@@ -1160,11 +1140,11 @@
         "42"
       ], 
       "hnrlbls": [
-        "192"
+        "192-194"
       ], 
       "housenumber": "192", 
-      "lat": 51.178351831401, 
-      "lon": 4.360458751284, 
+      "lat": 51.178362710014, 
+      "lon": 4.360497503148, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -1194,11 +1174,11 @@
         "42"
       ], 
       "hnrlbls": [
-        "194"
+        "192-194"
       ], 
       "housenumber": "194", 
-      "lat": 51.178385995524, 
-      "lon": 4.360579296757, 
+      "lat": 51.178362710014, 
+      "lon": 4.360497503148, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -1233,11 +1213,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.177570999894, 
-      "lon": 4.351641932402, 
+      "lat": 51.177618992487, 
+      "lon": 4.351597442499, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -1253,11 +1233,16 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
         "5", 
         "6"
       ], 
@@ -1679,8 +1664,9 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "234"
@@ -2008,14 +1994,14 @@
     }, 
     {
       "hnrlbls": [
-        "268-270"
+        "268"
       ], 
       "housenumber": "268", 
-      "lat": 51.179181075909, 
-      "lon": 4.363144962371, 
+      "lat": 51.179168938637, 
+      "lon": 4.363079181435, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -2043,6 +2029,17 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2052,7 +2049,7 @@
         "7"
       ], 
       "hnrlbls": [
-        "268-270"
+        "270"
       ], 
       "housenumber": "270", 
       "lat": 51.179181075909, 
@@ -2116,16 +2113,25 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
         "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "275"
@@ -2726,12 +2732,18 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
         "4", 
-        "5", 
         "6", 
         "7"
       ], 
@@ -2947,16 +2959,14 @@
         "101", 
         "102", 
         "201", 
-        "202", 
-        "301", 
-        "302"
+        "202"
       ], 
       "hnrlbls": [
         "341"
       ], 
       "housenumber": "341", 
-      "lat": 51.180964588501, 
-      "lon": 4.367159646177, 
+      "lat": 51.18092180348, 
+      "lon": 4.367207841434, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -2980,8 +2990,7 @@
         "2", 
         "3", 
         "4", 
-        "5", 
-        "6"
+        "5"
       ], 
       "hnrlbls": [
         "342A"
@@ -2995,14 +3004,18 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
-        "8", 
-        "9"
+        "4"
       ], 
       "hnrlbls": [
         "344"
@@ -3016,6 +3029,10 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1"
       ], 
@@ -3350,7 +3367,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-374"
+        "372"
       ], 
       "housenumber": "372", 
       "lat": 51.180346170786, 
@@ -3373,9 +3390,6 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "382"
       ], 
@@ -3569,13 +3583,6 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "397"
       ], 
@@ -4043,7 +4050,7 @@
     }, 
     {
       "hnrlbls": [
-        "1A-430"
+        "428"
       ], 
       "housenumber": "428", 
       "lat": 51.180957850147, 
@@ -4086,14 +4093,14 @@
     }, 
     {
       "hnrlbls": [
-        "1A-430"
+        "430"
       ], 
       "housenumber": "430", 
-      "lat": 51.180957850147, 
-      "lon": 4.368361218808, 
+      "lat": 51.181011511773, 
+      "lon": 4.368303442929, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Antwerpsesteenweg"
     }, 
     {
@@ -4301,11 +4308,15 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "447"
@@ -5642,6 +5653,11 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -5659,15 +5675,15 @@
       "street": "Antwerpsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "94-96"
+        "94"
       ], 
       "housenumber": "94", 
       "lat": 51.178225974088, 
@@ -5684,18 +5700,6 @@
       "housenumber": "95", 
       "lat": 51.178597310846, 
       "lon": 4.356138731765, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Antwerpsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "94-96"
-      ], 
-      "housenumber": "96", 
-      "lat": 51.178225974088, 
-      "lon": 4.355937908902, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 

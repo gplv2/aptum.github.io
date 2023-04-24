@@ -83,7 +83,7 @@
     }, 
     {
       "hnrlbls": [
-        "105"
+        "105-107"
       ], 
       "housenumber": "105", 
       "lat": 50.883808277854, 
@@ -107,14 +107,14 @@
     }, 
     {
       "hnrlbls": [
-        "107"
+        "105-107"
       ], 
       "housenumber": "107", 
-      "lat": 50.883809642324, 
-      "lon": 4.691795231925, 
+      "lat": 50.883808277854, 
+      "lon": 4.691801048902, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Riddersstraat"
     }, 
     {
@@ -745,6 +745,9 @@
       "street": "Riddersstraat"
     }, 
     {
+      "busnrs": [
+        "01K1"
+      ], 
       "hnrlbls": [
         "149"
       ], 
@@ -793,7 +796,7 @@
     }, 
     {
       "hnrlbls": [
-        "152"
+        "82-152"
       ], 
       "housenumber": "152", 
       "lat": 50.885126753348, 
@@ -1011,11 +1014,11 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0201", 
-        "0202"
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "167"
@@ -1175,7 +1178,8 @@
         "0101", 
         "0102", 
         "0201", 
-        "0202"
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "177"
@@ -1839,7 +1843,8 @@
     {
       "busnrs": [
         "0101", 
-        "0102"
+        "0102", 
+        "01K1"
       ], 
       "hnrlbls": [
         "215"
@@ -2028,8 +2033,8 @@
         "226"
       ], 
       "housenumber": "226", 
-      "lat": 50.886337367512, 
-      "lon": 4.69417758264, 
+      "lat": 50.88632753243, 
+      "lon": 4.694190731001, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2368,6 +2373,11 @@
       "street": "Riddersstraat"
     }, 
     {
+      "busnrs": [
+        "01K1", 
+        "01K2", 
+        "02K3"
+      ], 
       "hnrlbls": [
         "248"
       ], 
@@ -2655,8 +2665,8 @@
         "262-266"
       ], 
       "housenumber": "262", 
-      "lat": 50.886886112367, 
-      "lon": 4.695588911794, 
+      "lat": 50.886867389993, 
+      "lon": 4.695597592435, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2742,8 +2752,8 @@
         "262-266"
       ], 
       "housenumber": "266", 
-      "lat": 50.886886112367, 
-      "lon": 4.695588911794, 
+      "lat": 50.886867389993, 
+      "lon": 4.695597592435, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3727,8 +3737,8 @@
         "81"
       ], 
       "housenumber": "81", 
-      "lat": 50.882920497136, 
-      "lon": 4.691499353372, 
+      "lat": 50.882930433957, 
+      "lon": 4.691481800873, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3740,10 +3750,8 @@
         "0002", 
         "0101", 
         "0102", 
-        "0103", 
         "0201", 
-        "0202", 
-        "0203"
+        "0202"
       ], 
       "hnrlbls": [
         "82"
@@ -3804,8 +3812,8 @@
         "87"
       ], 
       "housenumber": "87", 
-      "lat": 50.883023392334, 
-      "lon": 4.691544540601, 
+      "lat": 50.883039334567, 
+      "lon": 4.691500740088, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 

@@ -345,8 +345,12 @@
       "street": "Golfstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201"
+      ], 
       "hnrlbls": [
-        "61-63"
+        "61"
       ], 
       "housenumber": "61", 
       "lat": 51.183783819906, 
@@ -363,18 +367,6 @@
       "housenumber": "62", 
       "lat": 51.183524136491, 
       "lon": 4.376424456254, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Golfstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "61-63"
-      ], 
-      "housenumber": "63", 
-      "lat": 51.183783819906, 
-      "lon": 4.376350705023, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -446,15 +438,25 @@
       "street": "Golfstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
+      ], 
       "hnrlbls": [
-        "69-71"
+        "69"
       ], 
       "housenumber": "69", 
-      "lat": 51.183820381244, 
-      "lon": 4.376657344402, 
+      "lat": 51.183758991516, 
+      "lon": 4.376632161768, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Golfstraat"
     }, 
     {
@@ -470,18 +472,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
-      "street": "Golfstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "69-71"
-      ], 
-      "housenumber": "71", 
-      "lat": 51.183820381244, 
-      "lon": 4.376657344402, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Golfstraat"
     }, 
     {
@@ -570,11 +560,6 @@
       "street": "Golfstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "79"
       ], 

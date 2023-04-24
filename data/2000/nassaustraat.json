@@ -55,6 +55,10 @@
       "street": "Nassaustraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "13"
       ], 
@@ -64,6 +68,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Nassaustraat"
+    }, 
+    {
+      "hnrlbls": [
+        "13A"
+      ], 
+      "housenumber": "13A", 
+      "lat": 51.230667726235, 
+      "lon": 4.405693530344, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nassaustraat"
     }, 
     {
@@ -190,7 +206,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-6"
+        "2-24"
       ], 
       "housenumber": "2", 
       "lat": 51.230947214978, 
@@ -305,8 +321,8 @@
         "24-24A"
       ], 
       "housenumber": "24", 
-      "lat": 51.230306220046, 
-      "lon": 4.40510713452, 
+      "lat": 51.230306431522, 
+      "lon": 4.405005776207, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -317,8 +333,8 @@
         "24-24A"
       ], 
       "housenumber": "24A", 
-      "lat": 51.230306220046, 
-      "lon": 4.40510713452, 
+      "lat": 51.230306431522, 
+      "lon": 4.405005776207, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -341,8 +357,14 @@
       "street": "Nassaustraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4"
@@ -587,11 +609,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.230895438909, 
-      "lon": 4.405003809246, 
+      "lat": 51.230953484759, 
+      "lon": 4.405064270322, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nassaustraat"
     }, 
     {
@@ -647,7 +669,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-6"
+        "2-24"
       ], 
       "housenumber": "6", 
       "lat": 51.230947214978, 

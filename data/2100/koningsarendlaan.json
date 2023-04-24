@@ -126,10 +126,13 @@
       "street": "Koningsarendlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "22"
@@ -140,18 +143,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
-      "street": "Koningsarendlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "22A"
-      ], 
-      "housenumber": "22A", 
-      "lat": 51.223273550234, 
-      "lon": 4.48253336155, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Koningsarendlaan"
     }, 
     {
@@ -506,9 +497,12 @@
       "street": "Koningsarendlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2"
+        "1"
       ], 
       "hnrlbls": [
         "50"

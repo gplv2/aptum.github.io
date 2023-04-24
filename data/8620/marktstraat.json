@@ -2,8 +2,8 @@
   "addresses": [
     {
       "busnrs": [
-        "1", 
-        "101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "1"
@@ -18,7 +18,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "10"
@@ -86,7 +86,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "15"
@@ -168,17 +168,18 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.131951559387, 
-      "lon": 2.752396211779, 
+      "lat": 51.131970334338, 
+      "lon": 2.752322829243, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Marktstraat"
     }, 
     {
@@ -243,17 +244,17 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "103", 
-        "201", 
-        "202", 
-        "203", 
-        "301", 
-        "302", 
-        "401", 
-        "402"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402"
       ], 
       "hnrlbls": [
         "25"
@@ -276,18 +277,6 @@
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "afgeleidVanGebouw", 
-      "street": "Marktstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "27"
-      ], 
-      "housenumber": "27", 
-      "lat": 51.131114276422, 
-      "lon": 2.751906189212, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Marktstraat"
     }, 
     {
@@ -315,15 +304,19 @@
       "street": "Marktstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "2A"
       ], 
       "housenumber": "2A", 
-      "lat": 51.131905918892, 
-      "lon": 2.752365782149, 
+      "lat": 51.131907907769, 
+      "lon": 2.752373143844, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Marktstraat"
     }, 
     {
@@ -376,7 +369,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "32"
@@ -391,7 +384,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "33"
@@ -572,14 +565,13 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "2", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "45"
@@ -618,9 +610,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "201"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "48"
@@ -679,7 +671,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "51"
@@ -706,9 +698,9 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "201"
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "52"
@@ -783,7 +775,7 @@
     }, 
     {
       "busnrs": [
-        "6"
+        "0006"
       ], 
       "hnrlbls": [
         "59"
@@ -810,7 +802,7 @@
     }, 
     {
       "busnrs": [
-        "201"
+        "0201"
       ], 
       "hnrlbls": [
         "61"

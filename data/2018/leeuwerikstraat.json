@@ -425,12 +425,16 @@
       "street": "Leeuwerikstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "2"
       ], 
       "hnrlbls": [
         "38"
@@ -440,7 +444,7 @@
       "lon": 4.424212550463, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leeuwerikstraat"
     }, 
     {
@@ -602,7 +606,7 @@
     }, 
     {
       "hnrlbls": [
-        "29-50"
+        "31-50"
       ], 
       "housenumber": "50", 
       "lat": 51.212214920098, 
@@ -673,11 +677,10 @@
       "street": "Leeuwerikstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "60"

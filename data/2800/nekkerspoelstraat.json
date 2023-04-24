@@ -17,8 +17,8 @@
         "6-12"
       ], 
       "housenumber": "10", 
-      "lat": 51.030283133019, 
-      "lon": 4.491419220959, 
+      "lat": 51.030272786116, 
+      "lon": 4.491428316914, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -267,8 +267,8 @@
         "6-12"
       ], 
       "housenumber": "12", 
-      "lat": 51.030283133019, 
-      "lon": 4.491419220959, 
+      "lat": 51.030272786116, 
+      "lon": 4.491428316914, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -358,11 +358,11 @@
         "126"
       ], 
       "housenumber": "126", 
-      "lat": 51.030953835338, 
-      "lon": 4.49602243423, 
+      "lat": 51.031022278278, 
+      "lon": 4.495988836333, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {
@@ -1678,8 +1678,8 @@
         "232"
       ], 
       "housenumber": "232", 
-      "lat": 51.031843516189, 
-      "lon": 4.499336276717, 
+      "lat": 51.031852298429, 
+      "lon": 4.499279849533, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -1702,8 +1702,8 @@
         "234"
       ], 
       "housenumber": "234", 
-      "lat": 51.031852298429, 
-      "lon": 4.499279849533, 
+      "lat": 51.031843516189, 
+      "lon": 4.499336276717, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -1813,11 +1813,11 @@
         "243"
       ], 
       "housenumber": "243", 
-      "lat": 51.032197254338, 
-      "lon": 4.499318023461, 
+      "lat": 51.032167391066, 
+      "lon": 4.499255072532, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {
@@ -1840,11 +1840,11 @@
         "245"
       ], 
       "housenumber": "245", 
-      "lat": 51.032170813365, 
-      "lon": 4.499329924043, 
+      "lat": 51.03216402728, 
+      "lon": 4.499369678146, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {
@@ -4368,22 +4368,19 @@
       "street": "Nekkerspoelstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "428-436"
+        "428"
       ], 
       "housenumber": "428", 
-      "lat": 51.033539605998, 
-      "lon": 4.50879477107, 
+      "lat": 51.033558271425, 
+      "lon": 4.508595527882, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {
@@ -4399,9 +4396,6 @@
       "street": "Nekkerspoelstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
@@ -4410,11 +4404,11 @@
         "430"
       ], 
       "housenumber": "430", 
-      "lat": 51.03353064037, 
-      "lon": 4.508624669786, 
+      "lat": 51.033604665152, 
+      "lon": 4.508737372217, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {
@@ -4433,9 +4427,6 @@
       "street": "Nekkerspoelstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
@@ -4444,11 +4435,11 @@
         "432"
       ], 
       "housenumber": "432", 
-      "lat": 51.033563359429, 
-      "lon": 4.508700752665, 
+      "lat": 51.033636009718, 
+      "lon": 4.508835262925, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {
@@ -4477,35 +4468,11 @@
     }, 
     {
       "hnrlbls": [
-        "428-436"
-      ], 
-      "housenumber": "436", 
-      "lat": 51.033539605998, 
-      "lon": 4.50879477107, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Nekkerspoelstraat"
-    }, 
-    {
-      "hnrlbls": [
         "437"
       ], 
       "housenumber": "437", 
       "lat": 51.033486046894, 
       "lon": 4.506812312249, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nekkerspoelstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "438-440"
-      ], 
-      "housenumber": "438", 
-      "lat": 51.033643312516, 
-      "lon": 4.508967438519, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -4547,7 +4514,7 @@
     }, 
     {
       "hnrlbls": [
-        "438-440"
+        "440"
       ], 
       "housenumber": "440", 
       "lat": 51.033643312516, 
@@ -4570,18 +4537,6 @@
       "street": "Nekkerspoelstraat"
     }, 
     {
-      "hnrlbls": [
-        "442-444"
-      ], 
-      "housenumber": "442", 
-      "lat": 51.033687470058, 
-      "lon": 4.509024595693, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Nekkerspoelstraat"
-    }, 
-    {
       "busnrs": [
         "1"
       ], 
@@ -4598,7 +4553,7 @@
     }, 
     {
       "hnrlbls": [
-        "442-444"
+        "444"
       ], 
       "housenumber": "444", 
       "lat": 51.033687470058, 
@@ -4902,8 +4857,8 @@
         "6-12"
       ], 
       "housenumber": "6", 
-      "lat": 51.030283133019, 
-      "lon": 4.491419220959, 
+      "lat": 51.030272786116, 
+      "lon": 4.491428316914, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5178,8 +5133,8 @@
         "6-12"
       ], 
       "housenumber": "8", 
-      "lat": 51.030283133019, 
-      "lon": 4.491419220959, 
+      "lat": 51.030272786116, 
+      "lon": 4.491428316914, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5190,8 +5145,8 @@
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 51.030865212086, 
-      "lon": 4.49401363364, 
+      "lat": 51.030831668656, 
+      "lon": 4.49402708584, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -5353,14 +5308,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-92"
+        "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.030850980973, 
-      "lon": 4.494459640578, 
+      "lat": 51.030898333377, 
+      "lon": 4.494478015085, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Nekkerspoelstraat"
     }, 
     {

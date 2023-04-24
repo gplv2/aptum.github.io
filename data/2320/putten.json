@@ -2,23 +2,11 @@
   "addresses": [
     {
       "hnrlbls": [
-        "8-10"
-      ], 
-      "housenumber": "10", 
-      "lat": 51.39241547513, 
-      "lon": 4.73029270403, 
-      "municipality": "Hoogstraten", 
-      "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Putten"
-    }, 
-    {
-      "hnrlbls": [
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.392520866022, 
-      "lon": 4.731891349009, 
+      "lat": 51.392379653495, 
+      "lon": 4.730250187819, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -29,11 +17,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.393284374797, 
-      "lon": 4.732860463806, 
+      "lat": 51.393243513997, 
+      "lon": 4.732878675768, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Putten"
     }, 
     {
@@ -50,14 +38,14 @@
     }, 
     {
       "hnrlbls": [
-        "15-21"
+        "15-17"
       ], 
       "housenumber": "15", 
-      "lat": 51.393777945117, 
-      "lon": 4.736047574464, 
+      "lat": 51.393866774318, 
+      "lon": 4.733507374931, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Putten"
     }, 
     {
@@ -74,6 +62,18 @@
     }, 
     {
       "hnrlbls": [
+        "15-17"
+      ], 
+      "housenumber": "17", 
+      "lat": 51.393866774318, 
+      "lon": 4.733507374931, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "afgeleidVanPerceelKadaster", 
+      "street": "Putten"
+    }, 
+    {
+      "hnrlbls": [
         "18"
       ], 
       "housenumber": "18", 
@@ -86,14 +86,14 @@
     }, 
     {
       "hnrlbls": [
-        "15-21"
+        "19-21"
       ], 
       "housenumber": "19", 
-      "lat": 51.393777945117, 
-      "lon": 4.736047574464, 
+      "lat": 51.393891908034, 
+      "lon": 4.735177851771, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Putten"
     }, 
     {
@@ -113,8 +113,20 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.39261118247, 
-      "lon": 4.734873363309, 
+      "lat": 51.392484717183, 
+      "lon": 4.734875381598, 
+      "municipality": "Hoogstraten", 
+      "pcode": "2320", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Putten"
+    }, 
+    {
+      "hnrlbls": [
+        "19-21"
+      ], 
+      "housenumber": "21", 
+      "lat": 51.393891908034, 
+      "lon": 4.735177851771, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -125,8 +137,8 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.392813495533, 
-      "lon": 4.735542712269, 
+      "lat": 51.392670759869, 
+      "lon": 4.73545840175, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -170,18 +182,6 @@
     }, 
     {
       "hnrlbls": [
-        "26"
-      ], 
-      "housenumber": "26", 
-      "lat": 51.392738572599, 
-      "lon": 4.73749982913, 
-      "municipality": "Hoogstraten", 
-      "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Putten"
-    }, 
-    {
-      "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
@@ -209,8 +209,8 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.393573371766, 
-      "lon": 4.74088895555, 
+      "lat": 51.393617287007, 
+      "lon": 4.740928816388, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -230,11 +230,11 @@
     }, 
     {
       "hnrlbls": [
-        "30-32"
+        "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.3925940613, 
-      "lon": 4.739396332175, 
+      "lat": 51.392412645586, 
+      "lon": 4.739380659316, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -281,8 +281,8 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.393104685296, 
-      "lon": 4.742990751014, 
+      "lat": 51.393105285389, 
+      "lon": 4.743113733282, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -293,8 +293,8 @@
         "38"
       ], 
       "housenumber": "38", 
-      "lat": 51.392931163746, 
-      "lon": 4.741383323128, 
+      "lat": 51.392895183544, 
+      "lon": 4.741306748089, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -353,8 +353,8 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 51.392429550718, 
-      "lon": 4.74141219068, 
+      "lat": 51.392430704372, 
+      "lon": 4.741302584998, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -377,8 +377,8 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.392237343828, 
-      "lon": 4.741369845709, 
+      "lat": 51.39223658333, 
+      "lon": 4.741325878869, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -437,8 +437,8 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.392287536938, 
-      "lon": 4.728860396322, 
+      "lat": 51.392342198153, 
+      "lon": 4.728766721799, 
       "municipality": "Hoogstraten", 
       "pcode": "2320", 
       "source": "afgeleidVanGebouw", 
@@ -446,19 +446,7 @@
     }, 
     {
       "hnrlbls": [
-        "8-10"
-      ], 
-      "housenumber": "8", 
-      "lat": 51.39241547513, 
-      "lon": 4.73029270403, 
-      "municipality": "Hoogstraten", 
-      "pcode": "2320", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Putten"
-    }, 
-    {
-      "hnrlbls": [
-        "9-11"
+        "9"
       ], 
       "housenumber": "9", 
       "lat": 51.393806970953, 

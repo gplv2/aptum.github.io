@@ -370,6 +370,11 @@
       "street": "Ivan Maquinaylei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -399,10 +404,10 @@
       "street": "Ivan Maquinaylei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "38"
@@ -592,10 +597,14 @@
       "street": "Ivan Maquinaylei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "50"
@@ -650,16 +659,19 @@
       "street": "Ivan Maquinaylei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "2"
       ], 
       "hnrlbls": [
-        "54-56"
+        "54"
       ], 
       "housenumber": "54", 
       "lat": 51.222306807193, 
@@ -676,18 +688,6 @@
       "housenumber": "55", 
       "lat": 51.221701587117, 
       "lon": 4.481677417032, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ivan Maquinaylei"
-    }, 
-    {
-      "hnrlbls": [
-        "54-56"
-      ], 
-      "housenumber": "56", 
-      "lat": 51.222306807193, 
-      "lon": 4.481550927086, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

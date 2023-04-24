@@ -1,15 +1,38 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.910340726108, 
-      "lon": 3.986606579621, 
+      "lat": 50.910276688157, 
+      "lon": 3.98659643592, 
       "municipality": "Haaltert", 
       "pcode": "9450", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Huytstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "10"
+      ], 
+      "housenumber": "10", 
+      "lat": 50.911299079776, 
+      "lon": 3.987655694907, 
+      "municipality": "Haaltert", 
+      "pcode": "9450", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Huytstraat"
     }, 
     {
@@ -22,6 +45,18 @@
       "municipality": "Haaltert", 
       "pcode": "9450", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Huytstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "12"
+      ], 
+      "housenumber": "12", 
+      "lat": 50.911426705658, 
+      "lon": 3.987398432465, 
+      "municipality": "Haaltert", 
+      "pcode": "9450", 
+      "source": "afgeleidVanGebouw", 
       "street": "Huytstraat"
     }, 
     {
@@ -200,11 +235,11 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 50.910435223922, 
-      "lon": 3.986501587926, 
+      "lat": 50.910394643695, 
+      "lon": 3.986489973985, 
       "municipality": "Haaltert", 
       "pcode": "9450", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Huytstraat"
     }, 
     {
@@ -470,15 +505,22 @@
       "street": "Huytstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
+      ], 
       "hnrlbls": [
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 50.91051357734, 
-      "lon": 3.986324922, 
+      "lat": 50.910426834054, 
+      "lon": 3.986326480516, 
       "municipality": "Haaltert", 
       "pcode": "9450", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Huytstraat"
     }, 
     {
@@ -603,6 +645,18 @@
     }, 
     {
       "hnrlbls": [
+        "5A"
+      ], 
+      "housenumber": "5A", 
+      "lat": 50.910507170484, 
+      "lon": 3.986262126901, 
+      "municipality": "Haaltert", 
+      "pcode": "9450", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Huytstraat"
+    }, 
+    {
+      "hnrlbls": [
         "6"
       ], 
       "housenumber": "6", 
@@ -710,36 +764,27 @@
       "street": "Huytstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "hnrlbls": [
+        "8"
       ], 
+      "housenumber": "8", 
+      "lat": 50.911204568453, 
+      "lon": 3.987645796522, 
+      "municipality": "Haaltert", 
+      "pcode": "9450", 
+      "source": "afgeleidVanPerceelKadaster", 
+      "street": "Huytstraat"
+    }, 
+    {
       "hnrlbls": [
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 50.910598114979, 
-      "lon": 3.986004452584, 
+      "lat": 50.910537763252, 
+      "lon": 3.985745876631, 
       "municipality": "Haaltert", 
       "pcode": "9450", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Huytstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
-      "hnrlbls": [
-        "9A"
-      ], 
-      "housenumber": "9A", 
-      "lat": 50.91063938262, 
-      "lon": 3.9857852884, 
-      "municipality": "Haaltert", 
-      "pcode": "9450", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Huytstraat"
     }
   ]

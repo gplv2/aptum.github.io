@@ -454,8 +454,8 @@
         "122"
       ], 
       "housenumber": "122", 
-      "lat": 51.25533136345, 
-      "lon": 4.547321278462, 
+      "lat": 51.255338478478, 
+      "lon": 4.547311852062, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "afgeleidVanGebouw", 
@@ -466,8 +466,8 @@
         "124"
       ], 
       "housenumber": "124", 
-      "lat": 51.255228684314, 
-      "lon": 4.547283641359, 
+      "lat": 51.255239812848, 
+      "lon": 4.547354157608, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "afgeleidVanGebouw", 
@@ -1476,6 +1476,9 @@
       "street": "Wijnegemsteenweg"
     }, 
     {
+      "apptnrs": [
+        "2"
+      ], 
       "busnrs": [
         "1"
       ], 
@@ -1905,18 +1908,6 @@
       "street": "Wijnegemsteenweg"
     }, 
     {
-      "hnrlbls": [
-        "59"
-      ], 
-      "housenumber": "59", 
-      "lat": 51.259701137325, 
-      "lon": 4.548895962529, 
-      "municipality": "Schilde", 
-      "pcode": "2970", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Wijnegemsteenweg"
-    }, 
-    {
       "apptnrs": [
         "1", 
         "10", 
@@ -1945,20 +1936,31 @@
       "street": "Wijnegemsteenweg"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
-        "59B"
+        "59C"
       ], 
-      "housenumber": "59B", 
-      "lat": 51.259642313728, 
-      "lon": 4.548863502445, 
+      "housenumber": "59C", 
+      "lat": 51.259654671186, 
+      "lon": 4.548952653323, 
       "municipality": "Schilde", 
       "pcode": "2970", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Wijnegemsteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "5A"
+      ], 
+      "housenumber": "5A", 
+      "lat": 51.262908058732, 
+      "lon": 4.550653919128, 
+      "municipality": "Schilde", 
+      "pcode": "2970", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wijnegemsteenweg"
     }, 
     {
@@ -1986,15 +1988,21 @@
       "street": "Wijnegemsteenweg"
     }, 
     {
-      "hnrlbls": [
-        "61"
+      "apptnrs": [
+        "2"
       ], 
-      "housenumber": "61", 
-      "lat": 51.259554557392, 
-      "lon": 4.548883646905, 
+      "busnrs": [
+        "1"
+      ], 
+      "hnrlbls": [
+        "61A"
+      ], 
+      "housenumber": "61A", 
+      "lat": 51.259536631728, 
+      "lon": 4.548850342884, 
       "municipality": "Schilde", 
       "pcode": "2970", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Wijnegemsteenweg"
     }, 
     {
@@ -2013,12 +2021,20 @@
       "street": "Wijnegemsteenweg"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
+      ], 
       "hnrlbls": [
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.259437530817, 
-      "lon": 4.548824316275, 
+      "lat": 51.259402473908, 
+      "lon": 4.548826042523, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2034,18 +2050,6 @@
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "afgeleidVanGebouw", 
-      "street": "Wijnegemsteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "65"
-      ], 
-      "housenumber": "65", 
-      "lat": 51.259354351251, 
-      "lon": 4.548849205776, 
-      "municipality": "Schilde", 
-      "pcode": "2970", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Wijnegemsteenweg"
     }, 
     {
@@ -2282,8 +2286,8 @@
         "77A"
       ], 
       "housenumber": "77A", 
-      "lat": 51.256783029031, 
-      "lon": 4.547283461045, 
+      "lat": 51.256823940965, 
+      "lon": 4.547392053808, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2294,8 +2298,8 @@
         "77B"
       ], 
       "housenumber": "77B", 
-      "lat": 51.256805761699, 
-      "lon": 4.547169813139, 
+      "lat": 51.256877696169, 
+      "lon": 4.547151181504, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2354,8 +2358,8 @@
         "77G"
       ], 
       "housenumber": "77G", 
-      "lat": 51.257228531902, 
-      "lon": 4.546779234103, 
+      "lat": 51.257182027341, 
+      "lon": 4.546861994379, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2366,8 +2370,8 @@
         "77H"
       ], 
       "housenumber": "77H", 
-      "lat": 51.257206988214, 
-      "lon": 4.546879566031, 
+      "lat": 51.25713347095, 
+      "lon": 4.547112772438, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2378,8 +2382,8 @@
         "77I"
       ], 
       "housenumber": "77I", 
-      "lat": 51.257187764054, 
-      "lon": 4.54699136635, 
+      "lat": 51.257110667192, 
+      "lon": 4.547273405079, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2418,8 +2422,8 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.260260521963, 
-      "lon": 4.549864239841, 
+      "lat": 51.260258221997, 
+      "lon": 4.54984016417, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "afgeleidVanGebouw", 
@@ -2775,16 +2779,14 @@
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
-        "6"
+        "4"
       ], 
       "hnrlbls": [
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.259729589811, 
-      "lon": 4.549743841363, 
+      "lat": 51.259714008628, 
+      "lon": 4.549588638174, 
       "municipality": "Schilde", 
       "pcode": "2970", 
       "source": "afgeleidVanGebouw", 

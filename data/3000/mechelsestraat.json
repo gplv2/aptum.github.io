@@ -58,18 +58,15 @@
       "street": "Mechelsestraat"
     }, 
     {
-      "apptnrs": [
-        "0203"
-      ], 
       "busnrs": [
         "0001", 
         "0101", 
         "0102", 
         "0201", 
         "0202", 
-        "0204", 
-        "0205", 
-        "0206"
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
         "102-102C"
@@ -465,9 +462,10 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
-        "7777"
+        "0301", 
+        "0302", 
+        "0303"
       ], 
       "hnrlbls": [
         "121-123"
@@ -620,7 +618,7 @@
     }, 
     {
       "hnrlbls": [
-        "130"
+        "1-130"
       ], 
       "housenumber": "130", 
       "lat": 50.884204860866, 
@@ -1357,7 +1355,9 @@
         "0001", 
         "0101", 
         "0201", 
-        "0202"
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "166"
@@ -1390,10 +1390,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "17"
@@ -1494,11 +1495,11 @@
     }, 
     {
       "hnrlbls": [
-        "174"
+        "174-174A"
       ], 
       "housenumber": "174", 
-      "lat": 50.886234924128, 
-      "lon": 4.697256060774, 
+      "lat": 50.886234921737, 
+      "lon": 4.697256913443, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -1513,7 +1514,7 @@
         "0301"
       ], 
       "hnrlbls": [
-        "174A"
+        "174-174A"
       ], 
       "housenumber": "174A", 
       "lat": 50.886234921737, 
@@ -1703,6 +1704,8 @@
     {
       "busnrs": [
         "0001", 
+        "0002", 
+        "0003", 
         "0101", 
         "0102", 
         "0103", 
@@ -1975,11 +1978,11 @@
         "0202"
       ], 
       "hnrlbls": [
-        "200"
+        "200-200C"
       ], 
       "housenumber": "200", 
-      "lat": 50.887122999669, 
-      "lon": 4.696709592522, 
+      "lat": 50.887123000067, 
+      "lon": 4.696709450408, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -1987,7 +1990,7 @@
     }, 
     {
       "hnrlbls": [
-        "200C"
+        "200-200C"
       ], 
       "housenumber": "200C", 
       "lat": 50.887123000067, 
@@ -2509,7 +2512,7 @@
     }, 
     {
       "hnrlbls": [
-        "32"
+        "32-34A"
       ], 
       "housenumber": "32", 
       "lat": 50.880783130957, 
@@ -2557,11 +2560,11 @@
         "0301"
       ], 
       "hnrlbls": [
-        "34A"
+        "32-34A"
       ], 
       "housenumber": "34A", 
-      "lat": 50.880759671718, 
-      "lon": 4.699942271228, 
+      "lat": 50.880783130957, 
+      "lon": 4.699975261564, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2706,14 +2709,14 @@
     }, 
     {
       "hnrlbls": [
-        "41"
+        "2A-41"
       ], 
       "housenumber": "41", 
-      "lat": 50.8810375347, 
-      "lon": 4.699211290054, 
+      "lat": 50.881037444406, 
+      "lon": 4.699211431516, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelsestraat"
     }, 
     {
@@ -2938,12 +2941,12 @@
       "lon": 4.699696266502, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Mechelsestraat"
     }, 
     {
       "hnrlbls": [
-        "51"
+        "2-51"
       ], 
       "housenumber": "51", 
       "lat": 50.881497927596, 
@@ -2997,11 +3000,11 @@
     }, 
     {
       "hnrlbls": [
-        "56-60"
+        "56-64"
       ], 
       "housenumber": "56", 
-      "lat": 50.882143870188, 
-      "lon": 4.699276356685, 
+      "lat": 50.88214153256, 
+      "lon": 4.699276482303, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3026,11 +3029,11 @@
         "0401"
       ], 
       "hnrlbls": [
-        "56-60"
+        "56-64"
       ], 
       "housenumber": "58", 
-      "lat": 50.882143870188, 
-      "lon": 4.699276356685, 
+      "lat": 50.88214153256, 
+      "lon": 4.699276482303, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3041,17 +3044,23 @@
         "0001", 
         "0002", 
         "0003", 
+        "0004", 
         "0101", 
         "0102", 
         "0103", 
         "0104", 
         "0105", 
+        "0106", 
         "0201", 
         "0202", 
         "0203", 
         "0204", 
         "0205", 
-        "0301"
+        "0206", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304"
       ], 
       "hnrlbls": [
         "59"
@@ -3088,11 +3097,11 @@
         "0210"
       ], 
       "hnrlbls": [
-        "56-60"
+        "56-64"
       ], 
       "housenumber": "60", 
-      "lat": 50.882143870188, 
-      "lon": 4.699276356685, 
+      "lat": 50.88214153256, 
+      "lon": 4.699276482303, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3107,7 +3116,7 @@
         "0401"
       ], 
       "hnrlbls": [
-        "62"
+        "56-64"
       ], 
       "housenumber": "62", 
       "lat": 50.88214153256, 
@@ -3142,6 +3151,18 @@
       "housenumber": "63A", 
       "lat": 50.881710523924, 
       "lon": 4.699071660323, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Mechelsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "56-64"
+      ], 
+      "housenumber": "64", 
+      "lat": 50.88214153256, 
+      "lon": 4.699276482303, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 

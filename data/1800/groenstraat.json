@@ -499,8 +499,8 @@
         "142"
       ], 
       "housenumber": "142", 
-      "lat": 50.933487848345, 
-      "lon": 4.432296027393, 
+      "lat": 50.933482444199, 
+      "lon": 4.432315366814, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -1237,8 +1237,8 @@
         "204"
       ], 
       "housenumber": "204", 
-      "lat": 50.934957083314, 
-      "lon": 4.434033901436, 
+      "lat": 50.93497048732, 
+      "lon": 4.434016137716, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "afgeleidVanGebouw", 
@@ -1257,6 +1257,10 @@
       "street": "Groenstraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1"
+      ], 
       "hnrlbls": [
         "206"
       ], 
@@ -2619,19 +2623,19 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "0003"
+        "01/1", 
+        "02/1", 
+        "03/1"
       ], 
       "hnrlbls": [
         "86"
       ], 
       "housenumber": "86", 
-      "lat": 50.931735130338, 
-      "lon": 4.431775124112, 
+      "lat": 50.931732714336, 
+      "lon": 4.431754636728, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenstraat"
     }, 
     {
@@ -2720,14 +2724,14 @@
     }, 
     {
       "hnrlbls": [
-        "93-95"
+        "93"
       ], 
       "housenumber": "93", 
-      "lat": 50.932292726665, 
-      "lon": 4.432452149248, 
+      "lat": 50.932292008458, 
+      "lon": 4.432450441233, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Groenstraat"
     }, 
     {
@@ -2737,18 +2741,6 @@
       "housenumber": "94", 
       "lat": 50.932096806875, 
       "lon": 4.431872061953, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Groenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "93-95"
-      ], 
-      "housenumber": "95", 
-      "lat": 50.932292726665, 
-      "lon": 4.432452149248, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 
@@ -2767,10 +2759,6 @@
       "street": "Groenstraat"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "97"
       ], 

@@ -2,18 +2,6 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
-      ], 
-      "housenumber": "1", 
-      "lat": 51.198567110022, 
-      "lon": 4.41531603306, 
-      "municipality": "Antwerpen", 
-      "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Theophiel Roucourtstraat"
-    }, 
-    {
-      "hnrlbls": [
         "10"
       ], 
       "housenumber": "10", 
@@ -133,6 +121,18 @@
       "street": "Theophiel Roucourtstraat"
     }, 
     {
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 51.198540656636, 
+      "lon": 4.415384247898, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Theophiel Roucourtstraat"
+    }, 
+    {
       "apptnrs": [
         "001", 
         "101", 
@@ -208,26 +208,22 @@
       "street": "Theophiel Roucourtstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "17", 
-        "18", 
-        "19", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "401", 
+        "402", 
+        "403"
       ], 
       "hnrlbls": [
         "25"
@@ -257,14 +253,20 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.198343649661, 
-      "lon": 4.414426237112, 
+      "lat": 51.198278235188, 
+      "lon": 4.414371235743, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Theophiel Roucourtstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -283,12 +285,15 @@
       "street": "Theophiel Roucourtstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "3"

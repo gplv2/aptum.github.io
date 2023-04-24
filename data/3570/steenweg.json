@@ -43,6 +43,7 @@
         "3", 
         "4", 
         "5", 
+        "6", 
         "7", 
         "8", 
         "9"
@@ -248,11 +249,11 @@
         "119-119A"
       ], 
       "housenumber": "119", 
-      "lat": 50.889399615469, 
-      "lon": 5.291277090382, 
+      "lat": 50.889336911186, 
+      "lon": 5.291191146306, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Steenweg"
     }, 
     {
@@ -260,35 +261,11 @@
         "119-119A"
       ], 
       "housenumber": "119A", 
-      "lat": 50.889399615469, 
-      "lon": 5.291277090382, 
+      "lat": 50.889336911186, 
+      "lon": 5.291191146306, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "119B"
-      ], 
-      "housenumber": "119B", 
-      "lat": 50.88921442423, 
-      "lon": 5.290681892882, 
-      "municipality": "Alken", 
-      "pcode": "3570", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "119C"
-      ], 
-      "housenumber": "119C", 
-      "lat": 50.889171051933, 
-      "lon": 5.290595476908, 
-      "municipality": "Alken", 
-      "pcode": "3570", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Steenweg"
     }, 
     {
@@ -1055,11 +1032,11 @@
         "184"
       ], 
       "housenumber": "184", 
-      "lat": 50.883366835981, 
-      "lon": 5.278579341986, 
+      "lat": 50.883318689244, 
+      "lon": 5.278678457396, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -1306,11 +1283,11 @@
         "207"
       ], 
       "housenumber": "207", 
-      "lat": 50.883402720928, 
-      "lon": 5.280024920735, 
+      "lat": 50.883447466268, 
+      "lon": 5.280005040719, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -1632,6 +1609,12 @@
       "street": "Steenweg"
     }, 
     {
+      "apptnrs": [
+        "1"
+      ], 
+      "busnrs": [
+        "Z"
+      ], 
       "hnrlbls": [
         "235"
       ], 
@@ -1660,11 +1643,11 @@
         "239"
       ], 
       "housenumber": "239", 
-      "lat": 50.88030768726, 
-      "lon": 5.274537534123, 
+      "lat": 50.880444599759, 
+      "lon": 5.274596592357, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -1741,6 +1724,18 @@
     }, 
     {
       "hnrlbls": [
+        "247"
+      ], 
+      "housenumber": "247", 
+      "lat": 50.879651224322, 
+      "lon": 5.273105535838, 
+      "municipality": "Alken", 
+      "pcode": "3570", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
         "248"
       ], 
       "housenumber": "248", 
@@ -1762,8 +1757,8 @@
         "249"
       ], 
       "housenumber": "249", 
-      "lat": 50.879630499141, 
-      "lon": 5.272960191017, 
+      "lat": 50.879632117118, 
+      "lon": 5.272960222186, 
       "municipality": "Alken", 
       "pcode": "3570", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1873,30 +1868,9 @@
       "street": "Steenweg"
     }, 
     {
-      "hnrlbls": [
-        "257"
+      "apptnrs": [
+        "A"
       ], 
-      "housenumber": "257", 
-      "lat": 50.879101350469, 
-      "lon": 5.272247588111, 
-      "municipality": "Alken", 
-      "pcode": "3570", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "257A"
-      ], 
-      "housenumber": "257A", 
-      "lat": 50.879191558111, 
-      "lon": 5.272056065689, 
-      "municipality": "Alken", 
-      "pcode": "3570", 
-      "source": "geinterpoleerdObvWegverbinding", 
-      "street": "Steenweg"
-    }, 
-    {
       "hnrlbls": [
         "259"
       ], 
@@ -1937,11 +1911,11 @@
         "263"
       ], 
       "housenumber": "263", 
-      "lat": 50.878659089833, 
-      "lon": 5.271388603843, 
+      "lat": 50.878688483453, 
+      "lon": 5.272054625975, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -2317,6 +2291,18 @@
     }, 
     {
       "hnrlbls": [
+        "293A"
+      ], 
+      "housenumber": "293A", 
+      "lat": 50.8764912843, 
+      "lon": 5.268127213008, 
+      "municipality": "Alken", 
+      "pcode": "3570", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
         "294"
       ], 
       "housenumber": "294", 
@@ -2334,6 +2320,18 @@
       "housenumber": "295", 
       "lat": 50.876277883095, 
       "lon": 5.267514397086, 
+      "municipality": "Alken", 
+      "pcode": "3570", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "295z"
+      ], 
+      "housenumber": "295z", 
+      "lat": 50.876250823217, 
+      "lon": 5.267549544333, 
       "municipality": "Alken", 
       "pcode": "3570", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2493,8 +2491,8 @@
         "307"
       ], 
       "housenumber": "307", 
-      "lat": 50.875380777978, 
-      "lon": 5.266068359122, 
+      "lat": 50.875450878662, 
+      "lon": 5.265953753212, 
       "municipality": "Alken", 
       "pcode": "3570", 
       "source": "afgeleidVanGebouw", 
@@ -2634,6 +2632,18 @@
     }, 
     {
       "hnrlbls": [
+        "328A"
+      ], 
+      "housenumber": "328A", 
+      "lat": 50.872879437477, 
+      "lon": 5.261419337073, 
+      "municipality": "Alken", 
+      "pcode": "3570", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
         "329"
       ], 
       "housenumber": "329", 
@@ -2721,11 +2731,11 @@
         "340"
       ], 
       "housenumber": "340", 
-      "lat": 50.871944685108, 
-      "lon": 5.259913417423, 
+      "lat": 50.871884723276, 
+      "lon": 5.26005506924, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -2877,11 +2887,11 @@
         "358"
       ], 
       "housenumber": "358", 
-      "lat": 50.870747758317, 
-      "lon": 5.257886568788, 
+      "lat": 50.870700291171, 
+      "lon": 5.257945767947, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -3089,6 +3099,18 @@
       "municipality": "Alken", 
       "pcode": "3570", 
       "source": "afgeleidVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "378"
+      ], 
+      "housenumber": "378", 
+      "lat": 50.86940484805, 
+      "lon": 5.25600751993, 
+      "municipality": "Alken", 
+      "pcode": "3570", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Steenweg"
     }, 
     {
@@ -3471,11 +3493,11 @@
         "414"
       ], 
       "housenumber": "414", 
-      "lat": 50.866917260448, 
-      "lon": 5.25210615568, 
+      "lat": 50.86681698363, 
+      "lon": 5.252158821605, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -3519,11 +3541,11 @@
         "418"
       ], 
       "housenumber": "418", 
-      "lat": 50.866622563523, 
-      "lon": 5.251605093078, 
+      "lat": 50.866617147992, 
+      "lon": 5.251691507964, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -4075,11 +4097,11 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 50.892435984861, 
-      "lon": 5.295979306412, 
+      "lat": 50.892445542082, 
+      "lon": 5.29597579955, 
       "municipality": "Alken", 
       "pcode": "3570", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {

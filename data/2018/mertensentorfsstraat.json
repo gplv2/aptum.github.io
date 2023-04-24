@@ -12,14 +12,14 @@
         "8"
       ], 
       "hnrlbls": [
-        "1-35A"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.209559449672, 
-      "lon": 4.405791405159, 
+      "lat": 51.209504267045, 
+      "lon": 4.405771613013, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mertens en Torfsstraat"
     }, 
     {
@@ -206,6 +206,11 @@
       "street": "Mertens en Torfsstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -217,18 +222,6 @@
       "housenumber": "30", 
       "lat": 51.208439345265, 
       "lon": 4.406523715605, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Mertens en Torfsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "30A"
-      ], 
-      "housenumber": "30A", 
-      "lat": 51.20841794237, 
-      "lon": 4.406555751124, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -392,9 +385,11 @@
       "street": "Mertens en Torfsstraat"
     }, 
     {
-      "busnrs": [
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "5"

@@ -119,18 +119,24 @@
       "street": "Verbondstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
-        "4", 
-        "5", 
         "6", 
-        "7", 
         "8"
       ], 
       "hnrlbls": [
-        "108-110"
+        "108"
       ], 
       "housenumber": "108", 
       "lat": 51.208270978422, 
@@ -147,18 +153,6 @@
       "housenumber": "11", 
       "lat": 51.210712648679, 
       "lon": 4.401036071956, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Verbondstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "108-110"
-      ], 
-      "housenumber": "110", 
-      "lat": 51.208270978422, 
-      "lon": 4.398208381107, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -352,7 +346,7 @@
       "lon": 4.400880628553, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Verbondstraat"
     }, 
     {
@@ -381,7 +375,7 @@
       "lon": 4.400880628553, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Verbondstraat"
     }, 
     {
@@ -662,13 +656,6 @@
       "street": "Verbondstraat"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "101"
-      ], 
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "44"
       ], 
@@ -681,15 +668,24 @@
       "street": "Verbondstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
-        "4", 
         "5", 
-        "6", 
         "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
@@ -1285,10 +1281,15 @@
       "street": "Verbondstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4", 
         "5"
       ], 

@@ -468,6 +468,11 @@
       "street": "Oogststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -485,6 +490,11 @@
       "street": "Oogststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "2"
       ], 
@@ -501,6 +511,18 @@
     }, 
     {
       "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.182295209512, 
+      "lon": 4.438023405608, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oogststraat"
+    }, 
+    {
+      "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
@@ -512,8 +534,15 @@
       "street": "Oogststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
@@ -532,10 +561,14 @@
       "street": "Oogststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "31"
@@ -551,8 +584,7 @@
     {
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "32"
@@ -606,9 +638,13 @@
       "street": "Oogststraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -635,10 +671,10 @@
       "street": "Oogststraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "38"
@@ -798,14 +834,14 @@
     }, 
     {
       "hnrlbls": [
-        "48-50"
+        "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.181056263062, 
-      "lon": 4.440358771458, 
+      "lat": 51.181086658786, 
+      "lon": 4.440335078761, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oogststraat"
     }, 
     {
@@ -833,20 +869,25 @@
       "street": "Oogststraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3"
       ], 
       "hnrlbls": [
-        "48-50"
+        "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.181056263062, 
-      "lon": 4.440358771458, 
+      "lat": 51.181031260095, 
+      "lon": 4.440383044523, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oogststraat"
     }, 
     {

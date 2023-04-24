@@ -29,8 +29,8 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.088787600372, 
-      "lon": 4.270524836015, 
+      "lat": 51.088837578011, 
+      "lon": 4.270633205578, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -41,8 +41,8 @@
         "13A"
       ], 
       "housenumber": "13A", 
-      "lat": 51.088675708818, 
-      "lon": 4.270657092975, 
+      "lat": 51.088717861941, 
+      "lon": 4.270760483209, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -53,8 +53,8 @@
         "13B"
       ], 
       "housenumber": "13B", 
-      "lat": 51.088588141194, 
-      "lon": 4.270855096281, 
+      "lat": 51.088604885226, 
+      "lon": 4.270885177079, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -110,7 +110,7 @@
     }, 
     {
       "hnrlbls": [
-        "18"
+        "18-18A"
       ], 
       "housenumber": "18", 
       "lat": 51.088865040307, 
@@ -122,14 +122,14 @@
     }, 
     {
       "hnrlbls": [
-        "18A"
+        "18-18A"
       ], 
       "housenumber": "18A", 
-      "lat": 51.087989521298, 
-      "lon": 4.265797984621, 
+      "lat": 51.088865040307, 
+      "lon": 4.263549947031, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Klein-Mechelen"
     }, 
     {
@@ -174,8 +174,8 @@
         "18B"
       ], 
       "housenumber": "18B", 
-      "lat": 51.089470063464, 
-      "lon": 4.262222769908, 
+      "lat": 51.08946423662, 
+      "lon": 4.262240481693, 
       "municipality": "Bornem", 
       "pcode": "2880", 
       "source": "afgeleidVanGebouw", 
@@ -575,11 +575,11 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.084788395515, 
-      "lon": 4.273193979932, 
+      "lat": 51.084770924461, 
+      "lon": 4.273265088076, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Klein-Mechelen"
     }, 
     {
@@ -587,11 +587,11 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.08452952921, 
-      "lon": 4.273097886623, 
+      "lat": 51.084615194591, 
+      "lon": 4.273211599882, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Klein-Mechelen"
     }, 
     {
@@ -611,11 +611,11 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.084467491425, 
-      "lon": 4.273079602314, 
+      "lat": 51.084509787757, 
+      "lon": 4.273363662925, 
       "municipality": "Bornem", 
       "pcode": "2880", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Klein-Mechelen"
     }, 
     {
@@ -715,6 +715,12 @@
       "street": "Klein-Mechelen"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
         "68"
       ], 

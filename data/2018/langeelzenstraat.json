@@ -1,15 +1,19 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.202441886548, 
-      "lon": 4.394034658579, 
+      "lat": 51.20245718092, 
+      "lon": 4.393970855103, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Elzenstraat"
     }, 
     {
@@ -61,11 +65,6 @@
       "street": "Lange Elzenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "103"
       ], 
@@ -617,8 +616,8 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.201944254933, 
-      "lon": 4.394174880771, 
+      "lat": 51.201938690654, 
+      "lon": 4.394136104432, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
@@ -697,10 +696,6 @@
       "street": "Lange Elzenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -733,8 +728,8 @@
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 51.201796383946, 
-      "lon": 4.394224301654, 
+      "lat": 51.201791896272, 
+      "lon": 4.394194682783, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
@@ -1053,6 +1048,18 @@
     }, 
     {
       "hnrlbls": [
+        "51"
+      ], 
+      "housenumber": "51", 
+      "lat": 51.200680070394, 
+      "lon": 4.394392069804, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lange Elzenstraat"
+    }, 
+    {
+      "hnrlbls": [
         "52-54"
       ], 
       "housenumber": "52", 
@@ -1272,7 +1279,6 @@
       "apptnrs": [
         "001", 
         "002", 
-        "003", 
         "101", 
         "102", 
         "103", 
@@ -1286,14 +1292,14 @@
         "402"
       ], 
       "hnrlbls": [
-        "67-69"
+        "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.200178367743, 
-      "lon": 4.394645734475, 
+      "lat": 51.200173541046, 
+      "lon": 4.394525124378, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lange Elzenstraat"
     }, 
     {
@@ -1309,18 +1315,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Lange Elzenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "67-69"
-      ], 
-      "housenumber": "69", 
-      "lat": 51.200178367743, 
-      "lon": 4.394645734475, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Lange Elzenstraat"
     }, 
     {
@@ -1431,8 +1425,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "4"
+        "1"
       ], 
       "hnrlbls": [
         "78"

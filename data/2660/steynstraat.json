@@ -211,12 +211,15 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
       ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -315,9 +318,7 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "101", 
-        "201"
+        "101"
       ], 
       "hnrlbls": [
         "12"
@@ -607,6 +608,11 @@
       "street": "Steynstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -1147,11 +1153,11 @@
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.178858820476, 
-      "lon": 4.355589816135, 
+      "lat": 51.178707434868, 
+      "lon": 4.355413676391, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Steynstraat"
     }, 
     {
@@ -1309,6 +1315,14 @@
       "street": "Steynstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "3", 
@@ -2834,6 +2848,20 @@
       "street": "Steynstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -2993,6 +3021,21 @@
       "street": "Steynstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602", 
+        "701"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -3009,14 +3052,14 @@
         "9"
       ], 
       "hnrlbls": [
-        "339-377"
+        "359"
       ], 
       "housenumber": "359", 
-      "lat": 51.184419134002, 
-      "lon": 4.366153141493, 
+      "lat": 51.184442592917, 
+      "lon": 4.366085920677, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Steynstraat"
     }, 
     {
@@ -3182,27 +3225,26 @@
       "street": "Steynstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502", 
+        "601", 
+        "602"
       ], 
       "hnrlbls": [
-        "339-377"
+        "373"
       ], 
       "housenumber": "373", 
-      "lat": 51.184419134002, 
-      "lon": 4.366153141493, 
+      "lat": 51.184661740322, 
+      "lon": 4.36660021725, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
@@ -3382,8 +3424,9 @@
       "street": "Steynstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "42"
@@ -3621,6 +3664,11 @@
       "street": "Steynstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -3814,14 +3862,14 @@
         "201"
       ], 
       "hnrlbls": [
-        "42-72"
+        "72"
       ], 
       "housenumber": "72", 
-      "lat": 51.179643252153, 
-      "lon": 4.357457411426, 
+      "lat": 51.179860123954, 
+      "lon": 4.357221543728, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Steynstraat"
     }, 
     {
@@ -3970,13 +4018,6 @@
       "street": "Steynstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
-      ], 
       "hnrlbls": [
         "83-85"
       ], 

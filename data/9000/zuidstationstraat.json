@@ -385,8 +385,15 @@
       "street": "Zuidstationstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "31-33"
+        "31"
       ], 
       "housenumber": "31", 
       "lat": 51.048534011702, 
@@ -403,18 +410,6 @@
       "housenumber": "32", 
       "lat": 51.048784973694, 
       "lon": 3.732016612737, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Zuidstationstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "31-33"
-      ], 
-      "housenumber": "33", 
-      "lat": 51.048534011702, 
-      "lon": 3.732186592843, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 

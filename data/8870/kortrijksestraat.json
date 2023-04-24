@@ -17,11 +17,11 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 50.912303561434, 
-      "lon": 3.215981119877, 
+      "lat": 50.912311121337, 
+      "lon": 3.215981929783, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -106,11 +106,11 @@
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 50.913696183752, 
-      "lon": 3.215890052012, 
+      "lat": 50.913717525071, 
+      "lon": 3.215829371948, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -138,11 +138,11 @@
         "109"
       ], 
       "housenumber": "109", 
-      "lat": 50.913597187382, 
-      "lon": 3.215879682958, 
+      "lat": 50.91361680637, 
+      "lon": 3.215826724795, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -2208,8 +2208,7 @@
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "273"
@@ -2874,19 +2873,20 @@
       "street": "Kortrijksestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 50.915496153515, 
-      "lon": 3.215166060686, 
+      "lat": 50.91541360703, 
+      "lon": 3.21520122522, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -3010,15 +3010,24 @@
       "street": "Kortrijksestraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
+      ], 
       "hnrlbls": [
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 50.913999385114, 
-      "lon": 3.215638000945, 
+      "lat": 50.913963393783, 
+      "lon": 3.215580008057, 
       "municipality": "Izegem", 
       "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kortrijksestraat"
     }, 
     {
@@ -3028,18 +3037,6 @@
       "housenumber": "51", 
       "lat": 50.91500118246, 
       "lon": 3.216031521596, 
-      "municipality": "Izegem", 
-      "pcode": "8870", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Kortrijksestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "52"
-      ], 
-      "housenumber": "52", 
-      "lat": 50.913936495222, 
-      "lon": 3.215642389355, 
       "municipality": "Izegem", 
       "pcode": "8870", 
       "source": "manueleAanduidingVanPerceel", 

@@ -118,7 +118,7 @@
     }, 
     {
       "busnrs": [
-        "-101", 
+        "0001", 
         "0101", 
         "0201", 
         "0301"
@@ -372,17 +372,18 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0201", 
-        "1", 
-        "2"
+        "0301"
       ], 
       "hnrlbls": [
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.222202878196, 
-      "lon": 2.910044234841, 
+      "lat": 51.222145014474, 
+      "lon": 2.910032300695, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -407,15 +408,21 @@
       "street": "Oude Molenstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.222208226101, 
-      "lon": 2.910135263336, 
+      "lat": 51.222133932565, 
+      "lon": 2.910117829974, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oude Molenstraat"
     }, 
     {
@@ -581,8 +588,8 @@
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.222015697427, 
-      "lon": 2.909293038204, 
+      "lat": 51.222037002848, 
+      "lon": 2.909292944216, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "afgeleidVanGebouw", 

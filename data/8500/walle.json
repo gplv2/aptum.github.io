@@ -161,10 +161,6 @@
       "street": "Walle"
     }, 
     {
-      "busnrs": [
-        "000G", 
-        "000H"
-      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -429,9 +425,6 @@
       "street": "Walle"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "128"
       ], 
@@ -844,8 +837,8 @@
         "154"
       ], 
       "housenumber": "154", 
-      "lat": 50.811073351271, 
-      "lon": 3.269107114787, 
+      "lat": 50.811047332654, 
+      "lon": 3.269055361048, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
@@ -868,8 +861,8 @@
         "156"
       ], 
       "housenumber": "156", 
-      "lat": 50.81100155591, 
-      "lon": 3.269063383678, 
+      "lat": 50.810995171176, 
+      "lon": 3.269082405694, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
@@ -952,11 +945,11 @@
         "164"
       ], 
       "housenumber": "164", 
-      "lat": 50.810705316548, 
-      "lon": 3.268967568772, 
+      "lat": 50.810752402458, 
+      "lon": 3.268715730598, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Walle"
     }, 
     {
@@ -988,11 +981,11 @@
         "166"
       ], 
       "housenumber": "166", 
-      "lat": 50.810499421507, 
-      "lon": 3.269033538137, 
+      "lat": 50.810536670598, 
+      "lon": 3.268998186244, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Walle"
     }, 
     {
@@ -1206,13 +1199,21 @@
       "street": "Walle"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0003", 
+        "0011", 
+        "0013", 
+        "0014", 
+        "0015", 
+        "0021", 
+        "0023", 
+        "0024"
+      ], 
       "busnrs": [
-        "1", 
-        "11", 
-        "12", 
-        "2", 
-        "22", 
-        "5"
+        "0002", 
+        "0012", 
+        "0022"
       ], 
       "hnrlbls": [
         "182A"
@@ -1238,8 +1239,12 @@
       "street": "Walle"
     }, 
     {
-      "busnrs": [
-        "13"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005"
       ], 
       "hnrlbls": [
         "182C"
@@ -1437,11 +1442,11 @@
         "192"
       ], 
       "housenumber": "192", 
-      "lat": 50.809536517838, 
-      "lon": 3.268208200904, 
+      "lat": 50.809352064695, 
+      "lon": 3.267981932071, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Walle"
     }, 
     {
@@ -1596,20 +1601,8 @@
         "206"
       ], 
       "housenumber": "206", 
-      "lat": 50.80945444929, 
-      "lon": 3.267596984779, 
-      "municipality": "Kortrijk", 
-      "pcode": "8500", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Walle"
-    }, 
-    {
-      "hnrlbls": [
-        "206_1"
-      ], 
-      "housenumber": "206_1", 
-      "lat": 50.809498264767, 
-      "lon": 3.267667333824, 
+      "lat": 50.809503696495, 
+      "lon": 3.26765216572, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2016,8 +2009,8 @@
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 50.814699587395, 
-      "lon": 3.269382566484, 
+      "lat": 50.81471443042, 
+      "lon": 3.269268406078, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 
@@ -2584,8 +2577,8 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 50.813823907065, 
-      "lon": 3.269143041471, 
+      "lat": 50.813826194296, 
+      "lon": 3.26912808752, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
       "source": "afgeleidVanGebouw", 

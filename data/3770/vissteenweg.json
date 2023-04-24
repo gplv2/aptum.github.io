@@ -393,8 +393,8 @@
         "127"
       ], 
       "housenumber": "127", 
-      "lat": 50.800096805414, 
-      "lon": 5.610706950246, 
+      "lat": 50.800102710634, 
+      "lon": 5.610743567461, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -405,8 +405,8 @@
         "127A"
       ], 
       "housenumber": "127A", 
-      "lat": 50.800041426502, 
-      "lon": 5.610774295776, 
+      "lat": 50.800057967332, 
+      "lon": 5.610791473601, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -429,8 +429,8 @@
         "129"
       ], 
       "housenumber": "129", 
-      "lat": 50.79995529675, 
-      "lon": 5.610875729465, 
+      "lat": 50.799954203424, 
+      "lon": 5.610902514422, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -441,8 +441,8 @@
         "129A"
       ], 
       "housenumber": "129A", 
-      "lat": 50.799893404382, 
-      "lon": 5.610938362638, 
+      "lat": 50.799909991834, 
+      "lon": 5.610951143667, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -480,11 +480,11 @@
         "131"
       ], 
       "housenumber": "131", 
-      "lat": 50.799790438341, 
-      "lon": 5.610931812227, 
+      "lat": 50.799831235681, 
+      "lon": 5.611171092612, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -1256,6 +1256,9 @@
       "street": "Vis\u00e9steenweg"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "190A"
       ], 
@@ -1268,15 +1271,19 @@
       "street": "Vis\u00e9steenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "192"
       ], 
       "housenumber": "192", 
-      "lat": 50.795281052715, 
-      "lon": 5.618982036799, 
+      "lat": 50.795253954632, 
+      "lon": 5.618926417296, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -1284,11 +1291,11 @@
         "192A"
       ], 
       "housenumber": "192A", 
-      "lat": 50.795253361753, 
-      "lon": 5.619066131895, 
+      "lat": 50.79522487661, 
+      "lon": 5.619022533444, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -1754,14 +1761,14 @@
     }, 
     {
       "hnrlbls": [
-        "219"
+        "219-223"
       ], 
       "housenumber": "219", 
-      "lat": 50.795072664226, 
-      "lon": 5.620578779962, 
+      "lat": 50.794965825087, 
+      "lon": 5.620833549254, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -1794,14 +1801,14 @@
     }, 
     {
       "hnrlbls": [
-        "221"
+        "219-223"
       ], 
       "housenumber": "221", 
-      "lat": 50.795094967016, 
-      "lon": 5.620880963314, 
+      "lat": 50.794965825087, 
+      "lon": 5.620833549254, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -1818,14 +1825,14 @@
     }, 
     {
       "hnrlbls": [
-        "223"
+        "219-223"
       ], 
       "housenumber": "223", 
-      "lat": 50.794982350015, 
-      "lon": 5.621095858102, 
+      "lat": 50.794965825087, 
+      "lon": 5.620833549254, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -2055,6 +2062,27 @@
       "street": "Vis\u00e9steenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
+      ], 
+      "hnrlbls": [
+        "242"
+      ], 
+      "housenumber": "242", 
+      "lat": 50.793101018966, 
+      "lon": 5.625398488174, 
+      "municipality": "Riemst", 
+      "pcode": "3770", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Vis\u00e9steenweg"
+    }, 
+    {
       "hnrlbls": [
         "243"
       ], 
@@ -2260,6 +2288,18 @@
     }, 
     {
       "hnrlbls": [
+        "258A"
+      ], 
+      "housenumber": "258A", 
+      "lat": 50.79297859224, 
+      "lon": 5.62819863081, 
+      "municipality": "Riemst", 
+      "pcode": "3770", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Vis\u00e9steenweg"
+    }, 
+    {
+      "hnrlbls": [
         "259"
       ], 
       "housenumber": "259", 
@@ -2379,15 +2419,21 @@
       "street": "Vis\u00e9steenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
       "hnrlbls": [
         "268"
       ], 
       "housenumber": "268", 
-      "lat": 50.792692651654, 
-      "lon": 5.628944910991, 
+      "lat": 50.792760539495, 
+      "lon": 5.62887750667, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -2446,8 +2492,8 @@
         "272"
       ], 
       "housenumber": "272", 
-      "lat": 50.79251278206, 
-      "lon": 5.62930039135, 
+      "lat": 50.792505900937, 
+      "lon": 5.629288149652, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 
@@ -2827,7 +2873,7 @@
     }, 
     {
       "hnrlbls": [
-        "294-294A"
+        "294"
       ], 
       "housenumber": "294", 
       "lat": 50.791213834181, 
@@ -3286,11 +3332,11 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 50.808625068662, 
-      "lon": 5.601083787206, 
+      "lat": 50.808629568363, 
+      "lon": 5.601151732388, 
       "municipality": "Riemst", 
       "pcode": "3770", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Vis\u00e9steenweg"
     }, 
     {
@@ -3589,8 +3635,8 @@
         "98A"
       ], 
       "housenumber": "98A", 
-      "lat": 50.803168644156, 
-      "lon": 5.606689403973, 
+      "lat": 50.803162882337, 
+      "lon": 5.606715642276, 
       "municipality": "Riemst", 
       "pcode": "3770", 
       "source": "afgeleidVanGebouw", 

@@ -116,15 +116,20 @@
       "street": "Pastorijstraat"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.178577566048, 
-      "lon": 3.748462436872, 
+      "lat": 51.178774676339, 
+      "lon": 3.748476695023, 
       "municipality": "Evergem", 
       "pcode": "9940", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Pastorijstraat"
     }, 
     {
@@ -197,7 +202,7 @@
       "lon": 3.748566865466, 
       "municipality": "Evergem", 
       "pcode": "9940", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Pastorijstraat"
     }, 
     {
@@ -709,6 +714,13 @@
       "street": "Pastorijstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0202"
+      ], 
       "hnrlbls": [
         "54"
       ], 
@@ -717,7 +729,19 @@
       "lon": 3.752048327434, 
       "municipality": "Evergem", 
       "pcode": "9940", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Pastorijstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "54A"
+      ], 
+      "housenumber": "54A", 
+      "lat": 51.178746802696, 
+      "lon": 3.752084596959, 
+      "municipality": "Evergem", 
+      "pcode": "9940", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Pastorijstraat"
     }, 
     {
@@ -737,8 +761,8 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.178639653883, 
-      "lon": 3.752774166216, 
+      "lat": 51.178684901905, 
+      "lon": 3.752728951105, 
       "municipality": "Evergem", 
       "pcode": "9940", 
       "source": "manueleAanduidingVanGebouw", 
@@ -749,8 +773,8 @@
         "58A"
       ], 
       "housenumber": "58A", 
-      "lat": 51.178620209589, 
-      "lon": 3.752941312958, 
+      "lat": 51.178651030914, 
+      "lon": 3.752818491758, 
       "municipality": "Evergem", 
       "pcode": "9940", 
       "source": "manueleAanduidingVanGebouw", 
@@ -783,8 +807,8 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.178596060609, 
-      "lon": 3.753033585371, 
+      "lat": 51.178625516146, 
+      "lon": 3.752924654081, 
       "municipality": "Evergem", 
       "pcode": "9940", 
       "source": "manueleAanduidingVanGebouw", 

@@ -186,6 +186,12 @@
       "street": "Kazernelaan"
     }, 
     {
+      "apptnrs": [
+        "1-1"
+      ], 
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "113"
       ], 
@@ -214,11 +220,11 @@
         "115"
       ], 
       "housenumber": "115", 
-      "lat": 51.060782290665, 
-      "lon": 5.397383921953, 
+      "lat": 51.060771493626, 
+      "lon": 5.397374697053, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kazernelaan"
     }, 
     {
@@ -469,8 +475,8 @@
     }, 
     {
       "apptnrs": [
-        "16", 
-        "16/1-1"
+        "0", 
+        "1-1"
       ], 
       "hnrlbls": [
         "16"
@@ -602,19 +608,17 @@
         "208"
       ], 
       "housenumber": "208", 
-      "lat": 51.062784159669, 
-      "lon": 5.407080394399, 
+      "lat": 51.06241519302, 
+      "lon": 5.407358522947, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kazernelaan"
     }, 
     {
       "apptnrs": [
         "01-1", 
-        "01-2", 
-        "21/1-1", 
-        "21/1-2"
+        "01-2"
       ], 
       "hnrlbls": [
         "21"
@@ -760,6 +764,30 @@
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
       "source": "afgeleidVanGebouw", 
+      "street": "Kazernelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "221"
+      ], 
+      "housenumber": "221", 
+      "lat": 51.063529408718, 
+      "lon": 5.409585742115, 
+      "municipality": "Houthalen-Helchteren", 
+      "pcode": "3530", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Kazernelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "221A"
+      ], 
+      "housenumber": "221A", 
+      "lat": 51.063551228709, 
+      "lon": 5.409639442082, 
+      "municipality": "Houthalen-Helchteren", 
+      "pcode": "3530", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Kazernelaan"
     }, 
     {
@@ -938,11 +966,11 @@
         "233"
       ], 
       "housenumber": "233", 
-      "lat": 51.066128603276, 
-      "lon": 5.399028439336, 
+      "lat": 51.066103118255, 
+      "lon": 5.398940989888, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kazernelaan"
     }, 
     {
@@ -1933,9 +1961,11 @@
     }, 
     {
       "apptnrs": [
-        "01-1", 
-        "46", 
-        "46/1-1"
+        "1-1", 
+        "2"
+      ], 
+      "busnrs": [
+        "1"
       ], 
       "hnrlbls": [
         "46"
@@ -1971,11 +2001,11 @@
         "47A"
       ], 
       "housenumber": "47A", 
-      "lat": 51.058063735057, 
-      "lon": 5.389269625387, 
+      "lat": 51.05809131026, 
+      "lon": 5.389261953616, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Kazernelaan"
     }, 
     {
@@ -2196,11 +2226,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.057996234787, 
-      "lon": 5.390957247076, 
+      "lat": 51.057953578968, 
+      "lon": 5.390869156721, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kazernelaan"
     }, 
     {
@@ -2316,8 +2346,8 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 51.058127497091, 
-      "lon": 5.391307893459, 
+      "lat": 51.058144188735, 
+      "lon": 5.39129057007, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
       "source": "afgeleidVanGebouw", 

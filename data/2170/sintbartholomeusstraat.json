@@ -114,8 +114,8 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.241311484915, 
-      "lon": 4.441134854787, 
+      "lat": 51.241227498883, 
+      "lon": 4.441191714831, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -146,8 +146,9 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "112"
@@ -234,8 +235,6 @@
     }, 
     {
       "apptnrs": [
-        "001", 
-        "101", 
         "201", 
         "301"
       ], 
@@ -916,6 +915,10 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -995,11 +998,11 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 51.242534816397, 
-      "lon": 4.44339287807, 
+      "lat": 51.242354149613, 
+      "lon": 4.443536500792, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
@@ -1105,6 +1108,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Bartholomeusstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "47"
+      ], 
+      "housenumber": "47", 
+      "lat": 51.241883271765, 
+      "lon": 4.442654788364, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
@@ -1651,11 +1666,11 @@
       "street": "Sint-Bartholomeusstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "9"

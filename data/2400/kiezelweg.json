@@ -286,10 +286,12 @@
       "street": "Kiezelweg"
     }, 
     {
-      "busnrs": [
-        "1", 
+      "apptnrs": [
         "101", 
         "102"
+      ], 
+      "busnrs": [
+        "1"
       ], 
       "hnrlbls": [
         "133"
@@ -315,7 +317,7 @@
       "street": "Kiezelweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "101", 
         "102", 
@@ -346,7 +348,7 @@
       "street": "Kiezelweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "101", 
         "102", 
@@ -465,7 +467,9 @@
     }, 
     {
       "apptnrs": [
-        "101"
+        "101", 
+        "102", 
+        "2"
       ], 
       "hnrlbls": [
         "150"
@@ -498,20 +502,23 @@
     }, 
     {
       "apptnrs": [
+        "1", 
         "101", 
+        "102", 
         "105", 
         "2", 
         "201", 
         "202", 
         "203", 
-        "3"
+        "3", 
+        "5"
       ], 
       "hnrlbls": [
         "152"
       ], 
       "housenumber": "152", 
-      "lat": 51.218500036735, 
-      "lon": 5.203553448185, 
+      "lat": 51.218876915592, 
+      "lon": 5.203328464586, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "manueleAanduidingVanPerceel", 
@@ -521,7 +528,10 @@
       "apptnrs": [
         "1", 
         "101", 
+        "102", 
+        "103", 
         "2", 
+        "202", 
         "3"
       ], 
       "hnrlbls": [
@@ -537,7 +547,9 @@
     }, 
     {
       "apptnrs": [
+        "1", 
         "101", 
+        "102", 
         "201"
       ], 
       "hnrlbls": [
@@ -749,11 +761,11 @@
         "179"
       ], 
       "housenumber": "179", 
-      "lat": 51.21981176131, 
-      "lon": 5.204867489319, 
+      "lat": 51.219859152568, 
+      "lon": 5.20476313291, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Kiezelweg"
     }, 
     {
@@ -839,7 +851,7 @@
       "street": "Kiezelweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "101", 
         "2"
@@ -1217,7 +1229,7 @@
       "street": "Kiezelweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "101", 
         "102", 
@@ -1290,8 +1302,8 @@
         "254"
       ], 
       "housenumber": "254", 
-      "lat": 51.222139353208, 
-      "lon": 5.213976547312, 
+      "lat": 51.222177628147, 
+      "lon": 5.213966505787, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanGebouw", 
@@ -1464,8 +1476,8 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.211168069229, 
-      "lon": 5.178691389166, 
+      "lat": 51.211177565384, 
+      "lon": 5.17868296754, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanGebouw", 
@@ -1754,7 +1766,7 @@
       "street": "Kiezelweg"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "101", 
         "102", 

@@ -100,11 +100,11 @@
       "street": "Vondelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "18"
@@ -186,8 +186,11 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
+        "102", 
         "201", 
+        "202", 
         "301", 
         "401"
       ], 
@@ -195,22 +198,26 @@
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.224362483249, 
-      "lon": 4.416760873071, 
+      "lat": 51.22449451966, 
+      "lon": 4.416767738753, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vondelstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "hnrlbls": [
+        "22A"
       ], 
+      "housenumber": "22A", 
+      "lat": 51.224503348066, 
+      "lon": 4.416719651629, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Vondelstraat"
+    }, 
+    {
       "hnrlbls": [
         "23"
       ], 
@@ -299,8 +306,7 @@
     {
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "28"
@@ -355,10 +361,14 @@
       "street": "Vondelstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "6"
@@ -388,11 +398,11 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.224413436907, 
-      "lon": 4.41612737266, 
+      "lat": 51.224476882937, 
+      "lon": 4.416156639408, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vondelstraat"
     }, 
     {

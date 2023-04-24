@@ -52,7 +52,9 @@
       "street": "Koning Leopoldlaan"
     }, 
     {
-      "apptnrs": [
+      "busnrs": [
+        "0-00", 
+        "0-01", 
         "1-01", 
         "1-02"
       ], 
@@ -60,11 +62,11 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.203903012726, 
-      "lon": 3.456572347998, 
+      "lat": 51.203901360724, 
+      "lon": 3.456567944446, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Leopoldlaan"
     }, 
     {
@@ -631,6 +633,11 @@
       "street": "Koning Leopoldlaan"
     }, 
     {
+      "busnrs": [
+        "0-01", 
+        "1-01", 
+        "1-02"
+      ], 
       "hnrlbls": [
         "3"
       ], 

@@ -89,11 +89,11 @@
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.951708873751, 
-      "lon": 4.242787937861, 
+      "lat": 50.951760302566, 
+      "lon": 4.242797619997, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -105,7 +105,7 @@
       "lon": 4.242704007976, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -290,6 +290,18 @@
     }, 
     {
       "hnrlbls": [
+        "136"
+      ], 
+      "housenumber": "136", 
+      "lat": 50.947772181265, 
+      "lon": 4.243861998414, 
+      "municipality": "Merchtem", 
+      "pcode": "1785", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "137"
       ], 
       "housenumber": "137", 
@@ -309,7 +321,7 @@
       "lon": 4.244554504134, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -398,19 +410,25 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
+        "0007", 
+        "0008", 
+        "0009"
       ], 
       "hnrlbls": [
         "149"
       ], 
       "housenumber": "149", 
-      "lat": 50.950454572844, 
-      "lon": 4.245746021715, 
+      "lat": 50.949495800552, 
+      "lon": 4.245507600082, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -484,6 +502,22 @@
     }, 
     {
       "busnrs": [
+        "A001", 
+        "A011"
+      ], 
+      "hnrlbls": [
+        "157"
+      ], 
+      "housenumber": "157", 
+      "lat": 50.949110639778, 
+      "lon": 4.245621453181, 
+      "municipality": "Merchtem", 
+      "pcode": "1785", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "busnrs": [
         "11", 
         "12", 
         "13", 
@@ -522,7 +556,7 @@
       "lon": 4.245254131273, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -796,7 +830,7 @@
       "lon": 4.235363750352, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -1043,6 +1077,18 @@
     }, 
     {
       "hnrlbls": [
+        "216A"
+      ], 
+      "housenumber": "216A", 
+      "lat": 50.942219510584, 
+      "lon": 4.24766198736, 
+      "municipality": "Merchtem", 
+      "pcode": "1785", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "217"
       ], 
       "housenumber": "217", 
@@ -1182,8 +1228,8 @@
         "227"
       ], 
       "housenumber": "227", 
-      "lat": 50.941884125538, 
-      "lon": 4.248635769976, 
+      "lat": 50.94187833077, 
+      "lon": 4.248594807622, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
       "source": "afgeleidVanGebouw", 
@@ -1631,8 +1677,8 @@
         "279"
       ], 
       "housenumber": "279", 
-      "lat": 50.937246257189, 
-      "lon": 4.251290338083, 
+      "lat": 50.937241607192, 
+      "lon": 4.251224479781, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
       "source": "afgeleidVanGebouw", 
@@ -1655,8 +1701,8 @@
         "281"
       ], 
       "housenumber": "281", 
-      "lat": 50.937127785453, 
-      "lon": 4.251387943719, 
+      "lat": 50.937127638599, 
+      "lon": 4.251240128459, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
       "source": "afgeleidVanGebouw", 
@@ -1831,7 +1877,7 @@
       "lon": 4.255643895791, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2119,7 +2165,7 @@
       "lon": 4.26294360624, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2131,7 +2177,7 @@
       "lon": 4.26302579398, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2855,7 +2901,7 @@
       "lon": 4.27584319278, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -2875,11 +2921,11 @@
         "387"
       ], 
       "housenumber": "387", 
-      "lat": 50.924078695946, 
-      "lon": 4.275698496786, 
+      "lat": 50.924128048678, 
+      "lon": 4.275700248614, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3112,11 +3158,11 @@
     }, 
     {
       "apptnrs": [
-        "A001", 
-        "A002", 
-        "A011", 
-        "A012", 
-        "A013"
+        "0001", 
+        "0002", 
+        "0011", 
+        "0012", 
+        "0013"
       ], 
       "hnrlbls": [
         "409A"
@@ -3166,14 +3212,14 @@
         "11"
       ], 
       "hnrlbls": [
-        "413-415A"
+        "413"
       ], 
       "housenumber": "413", 
-      "lat": 50.922100279078, 
-      "lon": 4.279727972205, 
+      "lat": 50.922143543054, 
+      "lon": 4.279522807074, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3182,14 +3228,14 @@
         "11"
       ], 
       "hnrlbls": [
-        "413-415A"
+        "415-415A"
       ], 
       "housenumber": "415", 
       "lat": 50.922100279078, 
       "lon": 4.279727972205, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3198,7 +3244,7 @@
         "11"
       ], 
       "hnrlbls": [
-        "413-415A"
+        "415-415A"
       ], 
       "housenumber": "415A", 
       "lat": 50.922100279078, 
@@ -3217,7 +3263,7 @@
       "lon": 4.280055875507, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3540,7 +3586,7 @@
       "lon": 4.288155952089, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3712,7 +3758,7 @@
       "lon": 4.289966293473, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3795,6 +3841,18 @@
       "municipality": "Merchtem", 
       "pcode": "1785", 
       "source": "afgeleidVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "493"
+      ], 
+      "housenumber": "493", 
+      "lat": 50.917933674143, 
+      "lon": 4.290474010709, 
+      "municipality": "Merchtem", 
+      "pcode": "1785", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -3998,15 +4056,21 @@
       "street": "Brusselsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0011", 
+        "0012", 
+        "0021", 
+        "A000"
+      ], 
       "hnrlbls": [
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 50.954603450535, 
-      "lon": 4.238838931323, 
+      "lat": 50.954572850597, 
+      "lon": 4.238805712719, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Brusselsesteenweg"
     }, 
     {
@@ -4070,6 +4134,18 @@
       "street": "Brusselsesteenweg"
     }, 
     {
+      "hnrlbls": [
+        "60A"
+      ], 
+      "housenumber": "60A", 
+      "lat": 50.954327298586, 
+      "lon": 4.239328274776, 
+      "municipality": "Merchtem", 
+      "pcode": "1785", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Brusselsesteenweg"
+    }, 
+    {
       "apptnrs": [
         "0011", 
         "0012", 
@@ -4114,8 +4190,8 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 50.953891339614, 
-      "lon": 4.239839397159, 
+      "lat": 50.95388439401, 
+      "lon": 4.239817499165, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
       "source": "afgeleidVanGebouw", 
@@ -4279,7 +4355,7 @@
       "lon": 4.241222541282, 
       "municipality": "Merchtem", 
       "pcode": "1785", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Brusselsesteenweg"
     }, 
     {

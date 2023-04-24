@@ -37,8 +37,12 @@
       "street": "Kaasbrug"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4"
@@ -71,11 +75,11 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.224933972322, 
-      "lon": 4.405083827298, 
+      "lat": 51.224899028382, 
+      "lon": 4.40501723708, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kaasbrug"
     }, 
     {
@@ -91,10 +95,14 @@
       "street": "Kaasbrug"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "7"
@@ -109,37 +117,44 @@
     }, 
     {
       "hnrlbls": [
-        "7B"
+        "7A"
       ], 
-      "housenumber": "7B", 
-      "lat": 51.224824756306, 
-      "lon": 4.40510707318, 
+      "housenumber": "7A", 
+      "lat": 51.224786999674, 
+      "lon": 4.405124506837, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kaasbrug"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
         "4", 
         "5", 
         "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.224747998418, 
-      "lon": 4.404809987083, 
+      "lat": 51.224784652808, 
+      "lon": 4.40486841903, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kaasbrug"
     }
   ]

@@ -13,6 +13,9 @@
       "street": "Boechtstraat"
     }, 
     {
+      "busnrs": [
+        "2"
+      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -83,11 +86,23 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 50.935077628065, 
-      "lon": 4.328249064457, 
+      "lat": 50.93500607976, 
+      "lon": 4.328267903571, 
       "municipality": "Meise", 
       "pcode": "1860", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Boechtstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "16A"
+      ], 
+      "housenumber": "16A", 
+      "lat": 50.935024346196, 
+      "lon": 4.328321662611, 
+      "municipality": "Meise", 
+      "pcode": "1860", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boechtstraat"
     }, 
     {
@@ -210,7 +225,8 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "2"
       ], 
       "hnrlbls": [
         "24"
@@ -322,8 +338,8 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 50.934612109922, 
-      "lon": 4.327567610073, 
+      "lat": 50.934606182536, 
+      "lon": 4.327583690501, 
       "municipality": "Meise", 
       "pcode": "1860", 
       "source": "afgeleidVanGebouw", 

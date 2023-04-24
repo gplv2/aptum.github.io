@@ -755,6 +755,18 @@
     }, 
     {
       "hnrlbls": [
+        "160"
+      ], 
+      "housenumber": "160", 
+      "lat": 51.231117522912, 
+      "lon": 5.330079259563, 
+      "municipality": "Lommel", 
+      "pcode": "3920", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Koning Leopoldlaan"
+    }, 
+    {
+      "hnrlbls": [
         "161"
       ], 
       "housenumber": "161", 
@@ -851,15 +863,16 @@
     }, 
     {
       "apptnrs": [
-        "174_0002", 
-        "174_0101", 
-        "174_0102", 
-        "174_0201"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
-        "174_0001"
+        "174"
       ], 
-      "housenumber": "174_0001", 
+      "housenumber": "174", 
       "lat": 51.231830829681, 
       "lon": 5.331158941431, 
       "municipality": "Lommel", 
@@ -1557,18 +1570,6 @@
     }, 
     {
       "hnrlbls": [
-        "35"
-      ], 
-      "housenumber": "35", 
-      "lat": 51.228864114862, 
-      "lon": 5.318855974088, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
         "36"
       ], 
       "housenumber": "36", 
@@ -1584,8 +1585,8 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.229111414776, 
-      "lon": 5.319569994532, 
+      "lat": 51.229313915719, 
+      "lon": 5.319449999115, 
       "municipality": "Lommel", 
       "pcode": "3920", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1596,11 +1597,11 @@
         "37A-37B"
       ], 
       "housenumber": "37A", 
-      "lat": 51.228959179817, 
-      "lon": 5.319363873214, 
+      "lat": 51.229179629756, 
+      "lon": 5.319325707235, 
       "municipality": "Lommel", 
       "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Koning Leopoldlaan"
     }, 
     {
@@ -1608,11 +1609,11 @@
         "37A-37B"
       ], 
       "housenumber": "37B", 
-      "lat": 51.228959179817, 
-      "lon": 5.319363873214, 
+      "lat": 51.229179629756, 
+      "lon": 5.319325707235, 
       "municipality": "Lommel", 
       "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Koning Leopoldlaan"
     }, 
     {
@@ -1629,7 +1630,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-4C"
+        "2A-4C"
       ], 
       "housenumber": "4", 
       "lat": 51.228686477824, 
@@ -1868,25 +1869,10 @@
       "street": "Koning Leopoldlaan"
     }, 
     {
-      "busnrs": [
-        "68"
-      ], 
       "hnrlbls": [
-        "64-72"
+        "64-66"
       ], 
       "housenumber": "64", 
-      "lat": 51.228885953468, 
-      "lon": 5.322427485965, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "64-72"
-      ], 
-      "housenumber": "64A", 
       "lat": 51.228885953468, 
       "lon": 5.322427485965, 
       "municipality": "Lommel", 
@@ -1907,8 +1893,20 @@
       "street": "Koning Leopoldlaan"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0107", 
+        "0108", 
+        "0109", 
+        "0110"
+      ], 
       "hnrlbls": [
-        "64-72"
+        "64-66"
       ], 
       "housenumber": "66", 
       "lat": 51.228885953468, 
@@ -1916,30 +1914,6 @@
       "municipality": "Lommel", 
       "pcode": "3920", 
       "source": "afgeleidVanGebouw", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "66C-72a"
-      ], 
-      "housenumber": "66C", 
-      "lat": 51.22891061328, 
-      "lon": 5.322624275791, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "66C-72a"
-      ], 
-      "housenumber": "66D", 
-      "lat": 51.22891061328, 
-      "lon": 5.322624275791, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Koning Leopoldlaan"
     }, 
     {
@@ -1956,42 +1930,6 @@
     }, 
     {
       "hnrlbls": [
-        "64-72"
-      ], 
-      "housenumber": "68", 
-      "lat": 51.228885953468, 
-      "lon": 5.322427485965, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "4-235A"
-      ], 
-      "housenumber": "68C", 
-      "lat": 51.225605016592, 
-      "lon": 5.302074433678, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "4-235A"
-      ], 
-      "housenumber": "68D", 
-      "lat": 51.225605016592, 
-      "lon": 5.302074433678, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
         "69"
       ], 
       "housenumber": "69", 
@@ -2000,18 +1938,6 @@
       "municipality": "Lommel", 
       "pcode": "3920", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "64-72"
-      ], 
-      "housenumber": "70", 
-      "lat": 51.228885953468, 
-      "lon": 5.322427485965, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanGebouw", 
       "street": "Koning Leopoldlaan"
     }, 
     {
@@ -2029,30 +1955,6 @@
       "municipality": "Lommel", 
       "pcode": "3920", 
       "source": "manueleAanduidingVanPerceel", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "64-72"
-      ], 
-      "housenumber": "72", 
-      "lat": 51.228885953468, 
-      "lon": 5.322427485965, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Koning Leopoldlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "66C-72a"
-      ], 
-      "housenumber": "72a", 
-      "lat": 51.22891061328, 
-      "lon": 5.322624275791, 
-      "municipality": "Lommel", 
-      "pcode": "3920", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Koning Leopoldlaan"
     }, 
     {

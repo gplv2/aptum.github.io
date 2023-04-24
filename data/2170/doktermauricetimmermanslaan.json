@@ -270,8 +270,10 @@
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
-      "busnrs": [
-        "1"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "12"
@@ -434,14 +436,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "2-702"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.247964623129, 
-      "lon": 4.452486420137, 
+      "lat": 51.247960289041, 
+      "lon": 4.45238802289, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
@@ -602,6 +604,12 @@
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "2A"
       ], 
@@ -671,10 +679,13 @@
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "33"
@@ -1176,13 +1187,19 @@
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
-        "6"
+        "5"
       ], 
       "hnrlbls": [
         "68"
@@ -1382,6 +1399,11 @@
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "85"
       ], 
@@ -1529,15 +1551,23 @@
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "95"
       ], 
       "housenumber": "95", 
-      "lat": 51.250064667062, 
-      "lon": 4.449248098022, 
+      "lat": 51.250127716881, 
+      "lon": 4.449317957311, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dokter Maurice Timmermanslaan"
     }, 
     {
@@ -1547,18 +1577,6 @@
       "housenumber": "96", 
       "lat": 51.250400652925, 
       "lon": 4.449765004135, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dokter Maurice Timmermanslaan"
-    }, 
-    {
-      "hnrlbls": [
-        "97"
-      ], 
-      "housenumber": "97", 
-      "lat": 51.2500327331, 
-      "lon": 4.449023040045, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -1581,8 +1599,8 @@
         "99"
       ], 
       "housenumber": "99", 
-      "lat": 51.250171217832, 
-      "lon": 4.449190421661, 
+      "lat": 51.25012274288, 
+      "lon": 4.449100250219, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 

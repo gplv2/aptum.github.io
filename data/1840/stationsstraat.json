@@ -389,6 +389,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "11", 
         "12", 
         "2"
@@ -421,14 +422,14 @@
         "001"
       ], 
       "hnrlbls": [
-        "22A"
+        "22A-22B"
       ], 
       "housenumber": "22A", 
-      "lat": 51.005840626088, 
-      "lon": 4.301841174876, 
+      "lat": 51.005810596539, 
+      "lon": 4.301670958909, 
       "municipality": "Londerzeel", 
       "pcode": "1840", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -439,14 +440,14 @@
         "202"
       ], 
       "hnrlbls": [
-        "22B"
+        "22A-22B"
       ], 
       "housenumber": "22B", 
-      "lat": 51.005890940218, 
-      "lon": 4.301797221175, 
+      "lat": 51.005810596539, 
+      "lon": 4.301670958909, 
       "municipality": "Londerzeel", 
       "pcode": "1840", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1097,11 +1098,11 @@
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.007178966645, 
-      "lon": 4.300970156088, 
+      "lat": 51.007116436959, 
+      "lon": 4.301030372047, 
       "municipality": "Londerzeel", 
       "pcode": "1840", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Stationsstraat"
     }, 
     {

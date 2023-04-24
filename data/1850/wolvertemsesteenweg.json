@@ -33,9 +33,9 @@
     }, 
     {
       "busnrs": [
-        "B002", 
-        "B004", 
-        "B005"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "101"
@@ -69,8 +69,8 @@
         "103"
       ], 
       "housenumber": "103", 
-      "lat": 50.935653173844, 
-      "lon": 4.364977355479, 
+      "lat": 50.935657219333, 
+      "lon": 4.364989305269, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -434,8 +434,8 @@
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 50.936631492557, 
-      "lon": 4.361126448004, 
+      "lat": 50.936630863333, 
+      "lon": 4.361126874893, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -732,8 +732,8 @@
         "173"
       ], 
       "housenumber": "173", 
-      "lat": 50.93694234127, 
-      "lon": 4.359735178289, 
+      "lat": 50.936954926447, 
+      "lon": 4.359737879119, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -991,8 +991,8 @@
         "204"
       ], 
       "housenumber": "204", 
-      "lat": 50.937267763058, 
-      "lon": 4.359877814785, 
+      "lat": 50.937267942824, 
+      "lon": 4.359877530219, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1078,7 +1078,8 @@
     }, 
     {
       "busnrs": [
-        "B001"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "22"
@@ -1099,8 +1100,8 @@
         "220"
       ], 
       "housenumber": "220", 
-      "lat": 50.937448205392, 
-      "lon": 4.359027447476, 
+      "lat": 50.937447666112, 
+      "lon": 4.359028443456, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1192,6 +1193,18 @@
     }, 
     {
       "hnrlbls": [
+        "237"
+      ], 
+      "housenumber": "237", 
+      "lat": 50.937752835585, 
+      "lon": 4.355862189803, 
+      "municipality": "Grimbergen", 
+      "pcode": "1850", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Wolvertemsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "239"
       ], 
       "housenumber": "239", 
@@ -1267,8 +1280,8 @@
         "248"
       ], 
       "housenumber": "248", 
-      "lat": 50.938827028825, 
-      "lon": 4.355625738642, 
+      "lat": 50.938820826078, 
+      "lon": 4.355624317564, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1279,8 +1292,8 @@
         "250"
       ], 
       "housenumber": "250", 
-      "lat": 50.938891449942, 
-      "lon": 4.35532737639, 
+      "lat": 50.93889720329, 
+      "lon": 4.355329366642, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1411,8 +1424,8 @@
         "279"
       ], 
       "housenumber": "279", 
-      "lat": 50.938379188735, 
-      "lon": 4.352638027782, 
+      "lat": 50.938389069264, 
+      "lon": 4.352579693484, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1420,11 +1433,11 @@
     }, 
     {
       "hnrlbls": [
-        "28"
+        "28-30"
       ], 
       "housenumber": "28", 
-      "lat": 50.934632425209, 
-      "lon": 4.371700035641, 
+      "lat": 50.934631076891, 
+      "lon": 4.371697617126, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1522,8 +1535,8 @@
         "296"
       ], 
       "housenumber": "296", 
-      "lat": 50.938879012488, 
-      "lon": 4.352793224851, 
+      "lat": 50.938865616533, 
+      "lon": 4.352778290619, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1542,15 +1555,21 @@
       "street": "Wolvertemsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
-        "30"
+        "28-30"
       ], 
       "housenumber": "30", 
-      "lat": 50.934707751276, 
-      "lon": 4.371830635876, 
+      "lat": 50.934631076891, 
+      "lon": 4.371697617126, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Wolvertemsesteenweg"
     }, 
     {
@@ -1772,8 +1791,8 @@
         "332"
       ], 
       "housenumber": "332", 
-      "lat": 50.939179858052, 
-      "lon": 4.350670410001, 
+      "lat": 50.939179768138, 
+      "lon": 4.350670267761, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
       "source": "afgeleidVanGebouw", 
@@ -1810,17 +1829,18 @@
     }, 
     {
       "busnrs": [
-        "0101"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "335"
       ], 
       "housenumber": "335", 
-      "lat": 50.938994090865, 
-      "lon": 4.34975680365, 
+      "lat": 50.93897008539, 
+      "lon": 4.34973035031, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Wolvertemsesteenweg"
     }, 
     {
@@ -2052,11 +2072,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 50.934927089796, 
-      "lon": 4.371829088628, 
+      "lat": 50.934910637388, 
+      "lon": 4.371891681841, 
       "municipality": "Grimbergen", 
       "pcode": "1850", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Wolvertemsesteenweg"
     }, 
     {

@@ -205,12 +205,16 @@
       "street": "Putsesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.034592776781, 
-      "lon": 4.510350595439, 
+      "lat": 51.034592329399, 
+      "lon": 4.510348883318, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -233,8 +237,8 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.034610351764, 
-      "lon": 4.510386574858, 
+      "lat": 51.034608645926, 
+      "lon": 4.51038485891, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -415,8 +419,7 @@
     {
       "busnrs": [
         "1", 
-        "2", 
-        "9999"
+        "2"
       ], 
       "hnrlbls": [
         "41"
@@ -448,6 +451,18 @@
       "housenumber": "41B", 
       "lat": 51.035307323025, 
       "lon": 4.510639751758, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Putsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "41C"
+      ], 
+      "housenumber": "41C", 
+      "lat": 51.03525741257, 
+      "lon": 4.510434590601, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 

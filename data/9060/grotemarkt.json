@@ -274,17 +274,26 @@
     {
       "busnrs": [
         "0001", 
-        "0101"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502"
       ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.201683037417, 
-      "lon": 3.810501492518, 
+      "lat": 51.201657845367, 
+      "lon": 3.8105155291, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Grote Markt"
     }, 
     {
@@ -297,23 +306,6 @@
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
-      "street": "Grote Markt"
-    }, 
-    {
-      "busnrs": [
-        "0001", 
-        "0002", 
-        "0101"
-      ], 
-      "hnrlbls": [
-        "25"
-      ], 
-      "housenumber": "25", 
-      "lat": 51.201657468608, 
-      "lon": 3.81066433451, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Grote Markt"
     }, 
     {
@@ -338,11 +330,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.20156432818, 
-      "lon": 3.810622524213, 
+      "lat": 51.201541338938, 
+      "lon": 3.810474713786, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Grote Markt"
     }, 
     {
@@ -607,6 +599,10 @@
       "street": "Grote Markt"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "46"
       ], 
@@ -700,8 +696,8 @@
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 51.200802738549, 
-      "lon": 3.811046972362, 
+      "lat": 51.200802464183, 
+      "lon": 3.811045974112, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -883,15 +879,28 @@
       "street": "Grote Markt"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502"
+      ], 
       "hnrlbls": [
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 51.200409545619, 
-      "lon": 3.810393240973, 
+      "lat": 51.200364888317, 
+      "lon": 3.810415808209, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Grote Markt"
     }, 
     {
@@ -909,24 +918,6 @@
       "housenumber": "67", 
       "lat": 51.200433562795, 
       "lon": 3.811369291086, 
-      "municipality": "Zelzate", 
-      "pcode": "9060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Grote Markt"
-    }, 
-    {
-      "busnrs": [
-        "0001", 
-        "0002", 
-        "0101", 
-        "0201"
-      ], 
-      "hnrlbls": [
-        "68"
-      ], 
-      "housenumber": "68", 
-      "lat": 51.200339781523, 
-      "lon": 3.810409813096, 
       "municipality": "Zelzate", 
       "pcode": "9060", 
       "source": "afgeleidVanGebouw", 
@@ -1179,7 +1170,13 @@
     }, 
     {
       "busnrs": [
-        "0002"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0301", 
+        "0401", 
+        "0501"
       ], 
       "hnrlbls": [
         "80"

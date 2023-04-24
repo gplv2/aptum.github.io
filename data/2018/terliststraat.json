@@ -325,8 +325,13 @@
       "street": "Terliststraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
-        "28-30"
+        "28"
       ], 
       "housenumber": "28", 
       "lat": 51.211974767665, 
@@ -334,6 +339,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Terliststraat"
+    }, 
+    {
+      "hnrlbls": [
+        "28A"
+      ], 
+      "housenumber": "28A", 
+      "lat": 51.212064921655, 
+      "lon": 4.419094249163, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Terliststraat"
     }, 
     {
@@ -375,18 +392,6 @@
       "housenumber": "3", 
       "lat": 51.212777289893, 
       "lon": 4.419218673953, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Terliststraat"
-    }, 
-    {
-      "hnrlbls": [
-        "28-30"
-      ], 
-      "housenumber": "30", 
-      "lat": 51.211974767665, 
-      "lon": 4.419094579823, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
@@ -684,10 +689,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "6"

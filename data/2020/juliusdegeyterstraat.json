@@ -330,11 +330,11 @@
         "175"
       ], 
       "housenumber": "175", 
-      "lat": 51.182839687701, 
-      "lon": 4.381091376761, 
+      "lat": 51.182853721854, 
+      "lon": 4.38098154431, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Julius De Geyterstraat"
     }, 
     {
@@ -342,11 +342,11 @@
         "177"
       ], 
       "housenumber": "177", 
-      "lat": 51.182848317341, 
-      "lon": 4.381085372495, 
+      "lat": 51.182837080952, 
+      "lon": 4.381092091114, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Julius De Geyterstraat"
     }, 
     {
@@ -726,6 +726,12 @@
       "street": "Julius De Geyterstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "207"
       ], 
@@ -750,10 +756,10 @@
       "street": "Julius De Geyterstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "209"
@@ -767,14 +773,17 @@
       "street": "Julius De Geyterstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "3"
       ], 
       "hnrlbls": [
         "21"
@@ -916,6 +925,18 @@
       "housenumber": "219", 
       "lat": 51.181858064732, 
       "lon": 4.382521805253, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Julius De Geyterstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "21A"
+      ], 
+      "housenumber": "21A", 
+      "lat": 51.186084003349, 
+      "lon": 4.376009996712, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

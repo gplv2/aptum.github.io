@@ -149,14 +149,14 @@
     }, 
     {
       "busnrs": [
+        "01", 
+        "02", 
         "11", 
         "12", 
         "21", 
         "22", 
-        "3", 
         "31", 
-        "32", 
-        "4"
+        "32"
       ], 
       "hnrlbls": [
         "21"
@@ -167,6 +167,18 @@
       "municipality": "Tervuren", 
       "pcode": "3080", 
       "source": "afgeleidVanGebouw", 
+      "street": "Hoornzeelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "21BIS"
+      ], 
+      "housenumber": "21BIS", 
+      "lat": 50.822338841996, 
+      "lon": 4.512525132199, 
+      "municipality": "Tervuren", 
+      "pcode": "3080", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Hoornzeelstraat"
     }, 
     {
@@ -230,6 +242,11 @@
       "street": "Hoornzeelstraat"
     }, 
     {
+      "busnrs": [
+        "01", 
+        "11", 
+        "21"
+      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -366,6 +383,10 @@
       "street": "Hoornzeelstraat"
     }, 
     {
+      "busnrs": [
+        "01", 
+        "11"
+      ], 
       "hnrlbls": [
         "33"
       ], 

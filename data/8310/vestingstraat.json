@@ -121,6 +121,22 @@
       "street": "Vestingstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
+      "hnrlbls": [
+        "18A-20"
+      ], 
+      "housenumber": "18A", 
+      "lat": 51.201089535365, 
+      "lon": 3.234094220798, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Vestingstraat"
+    }, 
+    {
       "hnrlbls": [
         "19"
       ], 
@@ -134,7 +150,7 @@
     }, 
     {
       "hnrlbls": [
-        "20"
+        "18A-20"
       ], 
       "housenumber": "20", 
       "lat": 51.201089535365, 
@@ -383,8 +399,8 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.20160545835, 
-      "lon": 3.235173743252, 
+      "lat": 51.201615063803, 
+      "lon": 3.235191110063, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 
@@ -800,6 +816,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0027", 
         "10", 
         "11", 
         "12", 

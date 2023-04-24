@@ -1,6 +1,14 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -73,9 +81,6 @@
       "street": "Korte Gasthuisstraat"
     }, 
     {
-      "busnrs": [
-        "101"
-      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -128,8 +133,12 @@
         "001", 
         "101", 
         "102", 
+        "103", 
+        "104", 
         "201", 
         "202", 
+        "203", 
+        "204", 
         "301"
       ], 
       "hnrlbls": [
@@ -412,8 +421,65 @@
       "street": "Korte Gasthuisstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "105", 
+        "106", 
+        "107", 
+        "108", 
+        "109", 
+        "110", 
+        "111", 
+        "112", 
+        "113", 
+        "114", 
+        "115", 
+        "116", 
+        "117", 
+        "118", 
+        "119", 
+        "120", 
+        "121", 
+        "122", 
+        "123", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "205", 
+        "206", 
+        "207", 
+        "208", 
+        "209", 
+        "210", 
+        "211", 
+        "212", 
+        "213", 
+        "214", 
+        "215", 
+        "216", 
+        "217", 
+        "218", 
+        "219", 
+        "301", 
+        "302", 
+        "303", 
+        "304", 
+        "305", 
+        "306", 
+        "307", 
+        "308", 
+        "309", 
+        "401", 
+        "402", 
+        "403", 
+        "404", 
+        "405"
+      ], 
       "busnrs": [
-        "10", 
         "11", 
         "12", 
         "13", 
@@ -427,18 +493,12 @@
         "21", 
         "22", 
         "23", 
-        "24", 
         "25", 
         "26", 
-        "27", 
         "28", 
         "29", 
-        "30", 
         "31", 
         "32", 
-        "33", 
-        "34", 
-        "35", 
         "36", 
         "37", 
         "38", 
@@ -446,38 +506,78 @@
         "40", 
         "41", 
         "42", 
-        "43", 
         "44", 
-        "45", 
         "46", 
         "47", 
         "48", 
         "49", 
         "50", 
-        "51", 
         "52", 
         "53", 
         "54", 
         "55", 
         "56", 
-        "57", 
-        "58", 
         "59", 
         "60", 
         "61", 
-        "62", 
         "63", 
         "64", 
-        "65", 
-        "66", 
-        "9"
+        "66"
       ], 
       "hnrlbls": [
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.216382853895, 
-      "lon": 4.404262691112, 
+      "lat": 51.216385619024, 
+      "lon": 4.404332105953, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "36A"
+      ], 
+      "housenumber": "36A", 
+      "lat": 51.216399449475, 
+      "lon": 4.404370186365, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "36C"
+      ], 
+      "housenumber": "36C", 
+      "lat": 51.216401942201, 
+      "lon": 4.404448331285, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "36D"
+      ], 
+      "housenumber": "36D", 
+      "lat": 51.216360409003, 
+      "lon": 4.404470339183, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "36E"
+      ], 
+      "housenumber": "36E", 
+      "lat": 51.21631008814, 
+      "lon": 4.404424215662, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -521,6 +621,18 @@
     }, 
     {
       "hnrlbls": [
+        "40"
+      ], 
+      "housenumber": "40", 
+      "lat": 51.216195626328, 
+      "lon": 4.404259826507, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
         "41"
       ], 
       "housenumber": "41", 
@@ -529,6 +641,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "42"
+      ], 
+      "housenumber": "42", 
+      "lat": 51.216199387337, 
+      "lon": 4.404305913547, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Korte Gasthuisstraat"
     }, 
     {
@@ -545,6 +669,18 @@
     }, 
     {
       "hnrlbls": [
+        "44"
+      ], 
+      "housenumber": "44", 
+      "lat": 51.216204386388, 
+      "lon": 4.40441812226, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
@@ -553,6 +689,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Korte Gasthuisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "46"
+      ], 
+      "housenumber": "46", 
+      "lat": 51.216123818838, 
+      "lon": 4.404520245805, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Korte Gasthuisstraat"
     }, 
     {

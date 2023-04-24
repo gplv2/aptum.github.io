@@ -229,8 +229,12 @@
       "street": "Aaigemstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
-        "112-114"
+        "112"
       ], 
       "housenumber": "112", 
       "lat": 51.039025561149, 
@@ -247,18 +251,6 @@
       "housenumber": "113", 
       "lat": 51.038751914846, 
       "lon": 3.705103402823, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Aaigemstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "112-114"
-      ], 
-      "housenumber": "114", 
-      "lat": 51.039025561149, 
-      "lon": 3.705792335184, 
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
@@ -1854,9 +1846,6 @@
       "street": "Aaigemstraat"
     }, 
     {
-      "busnrs": [
-        "0101"
-      ], 
       "hnrlbls": [
         "96"
       ], 

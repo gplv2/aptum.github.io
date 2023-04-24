@@ -82,13 +82,12 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "BS01", 
-        "BS02", 
-        "BS03", 
-        "BS04", 
-        "BS05", 
-        "BS06"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "15"
@@ -111,18 +110,6 @@
       "municipality": "Machelen", 
       "pcode": "1831", 
       "source": "afgeleidVanGebouw", 
-      "street": "Kerktorenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "17"
-      ], 
-      "housenumber": "17", 
-      "lat": 50.894546613782, 
-      "lon": 4.435098599884, 
-      "municipality": "Machelen", 
-      "pcode": "1831", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Kerktorenstraat"
     }, 
     {
@@ -361,6 +348,10 @@
       "street": "Kerktorenstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "31"
       ], 

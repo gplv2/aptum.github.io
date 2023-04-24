@@ -54,8 +54,9 @@
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
-      "apptnrs": [
-        "1"
+      "busnrs": [
+        "00/1", 
+        "00/2"
       ], 
       "hnrlbls": [
         "103"
@@ -76,11 +77,11 @@
         "104"
       ], 
       "housenumber": "104", 
-      "lat": 50.931189302112, 
-      "lon": 4.42512537706, 
+      "lat": 50.931134411526, 
+      "lon": 4.42505532385, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
@@ -531,15 +532,21 @@
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1", 
+        "03/1"
+      ], 
       "hnrlbls": [
         "143"
       ], 
       "housenumber": "143", 
-      "lat": 50.930399564247, 
-      "lon": 4.425183591282, 
+      "lat": 50.930398756732, 
+      "lon": 4.425180460872, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
@@ -757,22 +764,6 @@
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 
-      "street": "Rooseveltlaan (Franklin)"
-    }, 
-    {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
-      "hnrlbls": [
-        "177"
-      ], 
-      "housenumber": "177", 
-      "lat": 50.930699793459, 
-      "lon": 4.42390216384, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "afgeleidVanGebouw", 
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
@@ -1008,50 +999,45 @@
     }, 
     {
       "busnrs": [
-        "0004", 
-        "0005", 
-        "0006", 
-        "0009", 
-        "0010", 
-        "0011", 
-        "0012", 
+        "00/1", 
+        "00/2", 
         "01/1", 
         "01/2", 
         "02/1", 
         "02/2", 
+        "03/1", 
         "03/2", 
         "04/1", 
         "04/2", 
         "05/1", 
-        "O/01", 
-        "O/02"
+        "05/2"
       ], 
       "hnrlbls": [
-        "24-24A"
+        "24"
       ], 
       "housenumber": "24", 
-      "lat": 50.93014921124, 
-      "lon": 4.429635014608, 
+      "lat": 50.930130480251, 
+      "lon": 4.429698431682, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "O000"
+        "00/1", 
+        "01/1", 
+        "02/1"
       ], 
       "hnrlbls": [
-        "24-24A"
+        "24A"
       ], 
       "housenumber": "24A", 
-      "lat": 50.93014921124, 
-      "lon": 4.429635014608, 
+      "lat": 50.930030627201, 
+      "lon": 4.429492328956, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
@@ -1268,9 +1254,6 @@
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
-      "busnrs": [
-        "0001"
-      ], 
       "hnrlbls": [
         "39"
       ], 
@@ -1319,9 +1302,6 @@
       "street": "Rooseveltlaan (Franklin)"
     }, 
     {
-      "apptnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "42"
       ], 

@@ -99,7 +99,11 @@
     {
       "apptnrs": [
         "1", 
-        "2"
+        "2", 
+        "4"
+      ], 
+      "busnrs": [
+        "3"
       ], 
       "hnrlbls": [
         "106"
@@ -1151,14 +1155,14 @@
     }, 
     {
       "hnrlbls": [
-        "212-212"
+        "212"
       ], 
       "housenumber": "212", 
       "lat": 50.944826932481, 
       "lon": 5.731705562571, 
       "municipality": "Maasmechelen", 
       "pcode": "3631", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Grotestraat"
     }, 
     {
@@ -1348,6 +1352,18 @@
       "housenumber": "230", 
       "lat": 50.945439608543, 
       "lon": 5.734472783266, 
+      "municipality": "Maasmechelen", 
+      "pcode": "3631", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Grotestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "231"
+      ], 
+      "housenumber": "231", 
+      "lat": 50.945876366569, 
+      "lon": 5.735277932048, 
       "municipality": "Maasmechelen", 
       "pcode": "3631", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2284,6 +2300,24 @@
       "street": "Grotestraat"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
+      "hnrlbls": [
+        "309"
+      ], 
+      "housenumber": "309", 
+      "lat": 50.947947447293, 
+      "lon": 5.744278111503, 
+      "municipality": "Maasmechelen", 
+      "pcode": "3631", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Grotestraat"
+    }, 
+    {
       "hnrlbls": [
         "310"
       ], 
@@ -2293,6 +2327,30 @@
       "municipality": "Maasmechelen", 
       "pcode": "3631", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Grotestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "311"
+      ], 
+      "housenumber": "311", 
+      "lat": 50.947999945167, 
+      "lon": 5.744440051608, 
+      "municipality": "Maasmechelen", 
+      "pcode": "3631", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Grotestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "311A"
+      ], 
+      "housenumber": "311A", 
+      "lat": 50.948015459447, 
+      "lon": 5.744527894136, 
+      "municipality": "Maasmechelen", 
+      "pcode": "3631", 
+      "source": "afgeleidVanGebouw", 
       "street": "Grotestraat"
     }, 
     {
@@ -2645,8 +2703,7 @@
       "apptnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "336"

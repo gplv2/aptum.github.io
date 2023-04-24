@@ -238,9 +238,13 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -279,6 +283,11 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "153"
       ], 
@@ -409,14 +418,6 @@
       "street": "Boomsesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
-      ], 
       "hnrlbls": [
         "171"
       ], 
@@ -482,6 +483,13 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -525,6 +533,13 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "181"
       ], 
@@ -550,6 +565,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "102", 
         "201"
@@ -558,11 +574,23 @@
         "189"
       ], 
       "housenumber": "189", 
-      "lat": 51.173843724101, 
-      "lon": 4.388489520935, 
+      "lat": 51.17382511835, 
+      "lon": 4.388486367046, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Boomsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "189A"
+      ], 
+      "housenumber": "189A", 
+      "lat": 51.173795050428, 
+      "lon": 4.388751597284, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "afgeleidVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -697,13 +725,16 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "1"
       ], 
       "hnrlbls": [
         "205"
@@ -799,6 +830,11 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "233"
       ], 
@@ -973,15 +1009,23 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
+      ], 
       "hnrlbls": [
         "267"
       ], 
       "housenumber": "267", 
-      "lat": 51.17083535537, 
-      "lon": 4.3879004164, 
+      "lat": 51.170883399478, 
+      "lon": 4.387629490793, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1069,6 +1113,10 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "289"
       ], 
@@ -1081,12 +1129,30 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "hnrlbls": [
+        "289A"
+      ], 
+      "housenumber": "289A", 
+      "lat": 51.169941989396, 
+      "lon": 4.387314404726, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Boomsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
         "6"
       ], 
       "hnrlbls": [
@@ -1134,18 +1200,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Boomsesteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "329"
-      ], 
-      "housenumber": "329", 
-      "lat": 51.168946232472, 
-      "lon": 4.388409171018, 
-      "municipality": "Antwerpen", 
-      "pcode": "2610", 
-      "source": "manueleAanduidingVanPerceel", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1399,11 +1453,11 @@
         "378"
       ], 
       "housenumber": "378", 
-      "lat": 51.169782892462, 
-      "lon": 4.386174104994, 
+      "lat": 51.169793673732, 
+      "lon": 4.386206707728, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "afgeleidVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -1754,6 +1808,10 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "432"
       ], 
@@ -2700,11 +2758,11 @@
         "546"
       ], 
       "housenumber": "546", 
-      "lat": 51.164348079407, 
-      "lon": 4.384048762924, 
+      "lat": 51.164344484419, 
+      "lon": 4.384045473626, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boomsesteenweg"
     }, 
     {
@@ -2732,6 +2790,11 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -2749,8 +2812,14 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
@@ -2828,11 +2897,14 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4"
+        "2"
       ], 
       "hnrlbls": [
         "592"
@@ -3741,6 +3813,14 @@
       "street": "Boomsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 

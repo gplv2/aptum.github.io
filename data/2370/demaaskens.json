@@ -74,15 +74,18 @@
     }, 
     {
       "busnrs": [
-        "b001", 
-        "b002", 
-        "b003", 
-        "b004", 
-        "b005", 
-        "b006", 
-        "b007", 
-        "b008", 
-        "b009"
+        "b01", 
+        "b02", 
+        "b03", 
+        "b04", 
+        "b05", 
+        "b06", 
+        "b07", 
+        "b08", 
+        "b09", 
+        "b10", 
+        "b11", 
+        "b12"
       ], 
       "hnrlbls": [
         "12A"
@@ -100,8 +103,7 @@
         "b001", 
         "b002", 
         "b003", 
-        "b004", 
-        "b005"
+        "b004"
       ], 
       "hnrlbls": [
         "12B"
@@ -131,7 +133,10 @@
         "b013", 
         "b014", 
         "b015", 
-        "b016"
+        "b016", 
+        "b17", 
+        "b18", 
+        "b19"
       ], 
       "hnrlbls": [
         "12C"
@@ -180,6 +185,14 @@
       "street": "De Maaskens"
     }, 
     {
+      "busnrs": [
+        "b01", 
+        "b02", 
+        "b03", 
+        "b04", 
+        "b05", 
+        "b06"
+      ], 
       "hnrlbls": [
         "14B"
       ], 
@@ -192,6 +205,28 @@
       "street": "De Maaskens"
     }, 
     {
+      "busnrs": [
+        "b01", 
+        "b02", 
+        "b03", 
+        "b04", 
+        "b05", 
+        "b06", 
+        "b07", 
+        "b08", 
+        "b09", 
+        "b10", 
+        "b11", 
+        "b12", 
+        "b13", 
+        "b14", 
+        "b15", 
+        "b16", 
+        "b17", 
+        "b18", 
+        "b19", 
+        "b20"
+      ], 
       "hnrlbls": [
         "14C"
       ], 
@@ -249,6 +284,18 @@
       "municipality": "Arendonk", 
       "pcode": "2370", 
       "source": "afgeleidVanGebouw", 
+      "street": "De Maaskens"
+    }, 
+    {
+      "hnrlbls": [
+        "2"
+      ], 
+      "housenumber": "2", 
+      "lat": 51.321561372829, 
+      "lon": 5.089297370839, 
+      "municipality": "Arendonk", 
+      "pcode": "2370", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Maaskens"
     }, 
     {
@@ -321,42 +368,6 @@
       "municipality": "Arendonk", 
       "pcode": "2370", 
       "source": "afgeleidVanGebouw", 
-      "street": "De Maaskens"
-    }, 
-    {
-      "hnrlbls": [
-        "2A"
-      ], 
-      "housenumber": "2A", 
-      "lat": 51.321561372829, 
-      "lon": 5.089297370839, 
-      "municipality": "Arendonk", 
-      "pcode": "2370", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "De Maaskens"
-    }, 
-    {
-      "hnrlbls": [
-        "2B"
-      ], 
-      "housenumber": "2B", 
-      "lat": 51.321610640641, 
-      "lon": 5.089266001953, 
-      "municipality": "Arendonk", 
-      "pcode": "2370", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "De Maaskens"
-    }, 
-    {
-      "hnrlbls": [
-        "2C"
-      ], 
-      "housenumber": "2C", 
-      "lat": 51.321659932886, 
-      "lon": 5.089230616793, 
-      "municipality": "Arendonk", 
-      "pcode": "2370", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Maaskens"
     }, 
     {
@@ -472,11 +483,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.321875234891, 
-      "lon": 5.089403082003, 
+      "lat": 51.321610640641, 
+      "lon": 5.089266001953, 
       "municipality": "Arendonk", 
       "pcode": "2370", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Maaskens"
     }, 
     {
@@ -669,6 +680,18 @@
       "municipality": "Arendonk", 
       "pcode": "2370", 
       "source": "afgeleidVanGebouw", 
+      "street": "De Maaskens"
+    }, 
+    {
+      "hnrlbls": [
+        "6"
+      ], 
+      "housenumber": "6", 
+      "lat": 51.321659932886, 
+      "lon": 5.089230616793, 
+      "municipality": "Arendonk", 
+      "pcode": "2370", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Maaskens"
     }, 
     {

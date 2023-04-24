@@ -209,23 +209,6 @@
       "street": "Amsterdamstraat"
     }, 
     {
-      "busnrs": [
-        "0101", 
-        "0201", 
-        "0202"
-      ], 
-      "hnrlbls": [
-        "23"
-      ], 
-      "housenumber": "23", 
-      "lat": 51.225505648664, 
-      "lon": 2.915513716483, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Amsterdamstraat"
-    }, 
-    {
       "hnrlbls": [
         "24"
       ], 
@@ -235,6 +218,23 @@
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
+      "street": "Amsterdamstraat"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0201", 
+        "0202"
+      ], 
+      "hnrlbls": [
+        "25"
+      ], 
+      "housenumber": "25", 
+      "lat": 51.225571122867, 
+      "lon": 2.915501224641, 
+      "municipality": "Oostende", 
+      "pcode": "8400", 
+      "source": "afgeleidVanGebouw", 
       "street": "Amsterdamstraat"
     }, 
     {
@@ -354,7 +354,7 @@
     }, 
     {
       "busnrs": [
-        "0003", 
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -362,8 +362,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.225357367233, 
-      "lon": 2.915767029789, 
+      "lat": 51.225401601956, 
+      "lon": 2.91573071727, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -489,8 +489,7 @@
     {
       "busnrs": [
         "0001", 
-        "0101", 
-        "0201"
+        "0301"
       ], 
       "hnrlbls": [
         "43"

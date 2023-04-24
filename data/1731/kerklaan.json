@@ -2,11 +2,11 @@
   "addresses": [
     {
       "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
+        "1.0"
       ], 
       "busnrs": [
+        "1", 
+        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -21,9 +21,10 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "102"
@@ -37,8 +38,10 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "2.0"
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "104"
@@ -68,10 +71,6 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
@@ -125,8 +124,8 @@
         "166"
       ], 
       "housenumber": "166", 
-      "lat": 50.885429803651, 
-      "lon": 4.265112797445, 
+      "lat": 50.88543997277, 
+      "lon": 4.265125422999, 
       "municipality": "Asse", 
       "pcode": "1731", 
       "source": "afgeleidVanGebouw", 
@@ -482,9 +481,6 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "hnrlbls": [
         "221"
       ], 
@@ -525,11 +521,11 @@
         "228"
       ], 
       "housenumber": "228", 
-      "lat": 50.885878426974, 
-      "lon": 4.261940159964, 
+      "lat": 50.885705561554, 
+      "lon": 4.261445434369, 
       "municipality": "Asse", 
       "pcode": "1731", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Kerklaan"
     }, 
     {
@@ -624,10 +620,6 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "hnrlbls": [
         "72"
       ], 
@@ -653,7 +645,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
@@ -698,10 +689,7 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0", 
-        "3.0"
+        "1.0"
       ], 
       "busnrs": [
         "1", 
@@ -835,13 +823,10 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "busnrs": [
-        "1", 
-        "3"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "90"
@@ -895,8 +880,8 @@
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 50.885967992713, 
-      "lon": 4.268649785136, 
+      "lat": 50.88595737992, 
+      "lon": 4.268643554664, 
       "municipality": "Asse", 
       "pcode": "1731", 
       "source": "afgeleidVanGebouw", 
@@ -915,16 +900,10 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "96"
@@ -950,13 +929,6 @@
       "street": "Kerklaan"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "98"
       ], 

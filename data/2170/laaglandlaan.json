@@ -118,11 +118,11 @@
     }, 
     {
       "apptnrs": [
-        "001", 
         "101", 
-        "102", 
         "201", 
-        "202"
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "123"
@@ -1218,33 +1218,26 @@
       "street": "Laaglandlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "003", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "237"
       ], 
       "housenumber": "237", 
-      "lat": 51.256923114562, 
-      "lon": 4.446397470462, 
+      "lat": 51.25701326995, 
+      "lon": 4.445984363634, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Laaglandlaan"
     }, 
     {
@@ -1280,8 +1273,8 @@
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 51.252411105075, 
-      "lon": 4.447323455687, 
+      "lat": 51.252393523367, 
+      "lon": 4.447270717279, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
@@ -2529,7 +2522,9 @@
     }, 
     {
       "apptnrs": [
-        "2.0"
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "37"
@@ -3500,6 +3495,18 @@
       "street": "Laaglandlaan"
     }, 
     {
+      "hnrlbls": [
+        "797"
+      ], 
+      "housenumber": "797", 
+      "lat": 51.266765600004, 
+      "lon": 4.456839772549, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Laaglandlaan"
+    }, 
+    {
       "busnrs": [
         "1", 
         "2", 
@@ -3879,7 +3886,7 @@
         "9"
       ], 
       "hnrlbls": [
-        "92-94"
+        "92"
       ], 
       "housenumber": "92", 
       "lat": 51.254312083214, 
@@ -3896,18 +3903,6 @@
       "housenumber": "93", 
       "lat": 51.254146746581, 
       "lon": 4.447583228691, 
-      "municipality": "Antwerpen", 
-      "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Laaglandlaan"
-    }, 
-    {
-      "hnrlbls": [
-        "92-94"
-      ], 
-      "housenumber": "94", 
-      "lat": 51.254312083214, 
-      "lon": 4.446983067594, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 

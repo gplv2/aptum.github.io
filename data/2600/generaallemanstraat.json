@@ -168,12 +168,14 @@
       "street": "Generaal Lemanstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "3"
       ], 
       "hnrlbls": [
         "18"
@@ -188,6 +190,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301", 
@@ -280,10 +283,6 @@
       "street": "Generaal Lemanstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
         "26"
       ], 
@@ -404,11 +403,11 @@
       "street": "Generaal Lemanstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "44"
@@ -527,14 +526,14 @@
         "6"
       ], 
       "hnrlbls": [
-        "7-60"
+        "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.195319131705, 
-      "lon": 4.411555277737, 
+      "lat": 51.195256260598, 
+      "lon": 4.411424038468, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Generaal Lemanstraat"
     }, 
     {
@@ -755,6 +754,10 @@
       "street": "Generaal Lemanstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201"
+      ], 
       "hnrlbls": [
         "96"
       ], 

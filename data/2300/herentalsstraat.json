@@ -56,6 +56,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2", 
         "3", 
         "4"
@@ -89,7 +90,6 @@
         "2", 
         "3", 
         "4", 
-        "5", 
         "6", 
         "7"
       ], 
@@ -141,6 +141,10 @@
       "street": "Herentalsstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -207,14 +211,26 @@
     }, 
     {
       "hnrlbls": [
-        "23"
+        "23A"
       ], 
-      "housenumber": "23", 
-      "lat": 51.321579205246, 
-      "lon": 4.949365648505, 
+      "housenumber": "23A", 
+      "lat": 51.321582295588, 
+      "lon": 4.949285356842, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Herentalsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "23B"
+      ], 
+      "housenumber": "23B", 
+      "lat": 51.321562856035, 
+      "lon": 4.949290421519, 
+      "municipality": "Turnhout", 
+      "pcode": "2300", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsstraat"
     }, 
     {
@@ -445,8 +461,8 @@
         "38"
       ], 
       "housenumber": "38", 
-      "lat": 51.320895168724, 
-      "lon": 4.949187980423, 
+      "lat": 51.320893929269, 
+      "lon": 4.949202452866, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
       "source": "manueleAanduidingVanGebouw", 
@@ -486,8 +502,8 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.320857370956, 
-      "lon": 4.949197549433, 
+      "lat": 51.3208543438, 
+      "lon": 4.949209991308, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
       "source": "manueleAanduidingVanGebouw", 
@@ -516,20 +532,8 @@
         "42"
       ], 
       "housenumber": "42", 
-      "lat": 51.320785372989, 
-      "lon": 4.94925288035, 
-      "municipality": "Turnhout", 
-      "pcode": "2300", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Herentalsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "43"
-      ], 
-      "housenumber": "43", 
-      "lat": 51.320658012325, 
-      "lon": 4.949526988872, 
+      "lat": 51.320785722649, 
+      "lon": 4.949254892941, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
       "source": "manueleAanduidingVanGebouw", 
@@ -548,12 +552,17 @@
       "street": "Herentalsstraat"
     }, 
     {
+      "busnrs": [
+        "b001", 
+        "b002", 
+        "b003"
+      ], 
       "hnrlbls": [
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.320617737374, 
-      "lon": 4.949528493738, 
+      "lat": 51.320646895675, 
+      "lon": 4.949521112177, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
       "source": "manueleAanduidingVanGebouw", 
@@ -667,14 +676,26 @@
     }, 
     {
       "hnrlbls": [
-        "54"
+        "54A"
       ], 
-      "housenumber": "54", 
-      "lat": 51.320268600834, 
-      "lon": 4.949241691293, 
+      "housenumber": "54A", 
+      "lat": 51.320271340776, 
+      "lon": 4.949306131371, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Herentalsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "54B"
+      ], 
+      "housenumber": "54B", 
+      "lat": 51.320249150892, 
+      "lon": 4.949303845954, 
+      "municipality": "Turnhout", 
+      "pcode": "2300", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsstraat"
     }, 
     {
@@ -690,15 +711,19 @@
       "street": "Herentalsstraat"
     }, 
     {
+      "busnrs": [
+        "b001", 
+        "b002"
+      ], 
       "hnrlbls": [
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.320211217938, 
-      "lon": 4.949121056399, 
+      "lat": 51.320192362405, 
+      "lon": 4.949300267647, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsstraat"
     }, 
     {
@@ -740,8 +765,8 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.320082532298, 
-      "lon": 4.949207235932, 
+      "lat": 51.319955934425, 
+      "lon": 4.949014303126, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
       "source": "afgeleidVanGebouw", 
@@ -807,11 +832,11 @@
         "63"
       ], 
       "housenumber": "63", 
-      "lat": 51.319965354025, 
-      "lon": 4.94964097512, 
+      "lat": 51.319964738719, 
+      "lon": 4.949601520896, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsstraat"
     }, 
     {
@@ -819,11 +844,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.319999995601, 
-      "lon": 4.948772149377, 
+      "lat": 51.319923150691, 
+      "lon": 4.949211126246, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Herentalsstraat"
     }, 
     {
@@ -839,11 +864,11 @@
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.319882476199, 
-      "lon": 4.949660451301, 
+      "lat": 51.31987257184, 
+      "lon": 4.949627335911, 
       "municipality": "Turnhout", 
       "pcode": "2300", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Herentalsstraat"
     }, 
     {
@@ -899,6 +924,21 @@
       "street": "Herentalsstraat"
     }, 
     {
+      "busnrs": [
+        "K1", 
+        "K10", 
+        "K11", 
+        "K12", 
+        "K13", 
+        "K2", 
+        "K3", 
+        "K4", 
+        "K5", 
+        "K6", 
+        "K7", 
+        "K8", 
+        "K9"
+      ], 
       "hnrlbls": [
         "71"
       ], 

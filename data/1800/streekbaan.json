@@ -732,16 +732,19 @@
       "street": "Streekbaan"
     }, 
     {
-      "apptnrs": [
-        "1/1", 
-        "1/2", 
-        "1/3", 
-        "2/1", 
-        "2/2", 
-        "2/3", 
-        "3/1", 
-        "3/2", 
-        "3/3"
+      "busnrs": [
+        "00/1", 
+        "00/2", 
+        "00/3", 
+        "01/1", 
+        "01/2", 
+        "01/3", 
+        "02/1", 
+        "02/2", 
+        "02/3", 
+        "03/1", 
+        "03/2", 
+        "03/3"
       ], 
       "hnrlbls": [
         "196"
@@ -1137,10 +1140,6 @@
       "street": "Streekbaan"
     }, 
     {
-      "apptnrs": [
-        "0", 
-        "1"
-      ], 
       "hnrlbls": [
         "221"
       ], 
@@ -1742,6 +1741,18 @@
     }, 
     {
       "hnrlbls": [
+        "284"
+      ], 
+      "housenumber": "284", 
+      "lat": 50.91587876171, 
+      "lon": 4.37137108961, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Streekbaan"
+    }, 
+    {
+      "hnrlbls": [
         "288"
       ], 
       "housenumber": "288", 
@@ -1955,18 +1966,6 @@
     }, 
     {
       "hnrlbls": [
-        "45"
-      ], 
-      "housenumber": "45", 
-      "lat": 50.907512119292, 
-      "lon": 4.377711322272, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Streekbaan"
-    }, 
-    {
-      "hnrlbls": [
         "46"
       ], 
       "housenumber": "46", 
@@ -2083,6 +2082,27 @@
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Streekbaan"
+    }, 
+    {
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "01/2", 
+        "01/3", 
+        "02/1", 
+        "02/2", 
+        "02/3"
+      ], 
+      "hnrlbls": [
+        "67"
+      ], 
+      "housenumber": "67", 
+      "lat": 50.907294601827, 
+      "lon": 4.376194395199, 
+      "municipality": "Vilvoorde", 
+      "pcode": "1800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Streekbaan"
     }, 
     {

@@ -204,10 +204,10 @@
       "street": "Boterlaarbaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "123"
@@ -310,6 +310,12 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "130"
       ], 
@@ -322,9 +328,6 @@
       "street": "Boterlaarbaan"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "132"
       ], 
@@ -604,11 +607,11 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.21032652236, 
-      "lon": 4.4608297299, 
+      "lat": 51.209966326618, 
+      "lon": 4.460867077857, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boterlaarbaan"
     }, 
     {
@@ -729,6 +732,23 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Boterlaarbaan"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
+      "hnrlbls": [
+        "17A"
+      ], 
+      "housenumber": "17A", 
+      "lat": 51.210015404163, 
+      "lon": 4.460866173821, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Boterlaarbaan"
     }, 
     {
@@ -1316,6 +1336,11 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "219"
       ], 
@@ -1433,13 +1458,13 @@
       "street": "Boterlaarbaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "226"
@@ -1561,6 +1586,13 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1569,7 +1601,7 @@
         "5"
       ], 
       "hnrlbls": [
-        "24-26"
+        "24"
       ], 
       "housenumber": "24", 
       "lat": 51.209603638483, 
@@ -1932,18 +1964,6 @@
     }, 
     {
       "hnrlbls": [
-        "24-26"
-      ], 
-      "housenumber": "26", 
-      "lat": 51.209603638483, 
-      "lon": 4.461557663751, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boterlaarbaan"
-    }, 
-    {
-      "hnrlbls": [
         "260"
       ], 
       "housenumber": "260", 
@@ -2180,13 +2200,21 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
         "7"
       ], 
       "hnrlbls": [
@@ -2407,10 +2435,10 @@
       "street": "Boterlaarbaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "302"
@@ -2941,9 +2969,12 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -3234,6 +3265,11 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -3292,6 +3328,11 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "2", 
         "3"
@@ -3628,6 +3669,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "002", 
         "101", 
         "102", 
@@ -3744,6 +3786,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Boterlaarbaan"
+    }, 
+    {
+      "hnrlbls": [
+        "431"
+      ], 
+      "housenumber": "431", 
+      "lat": 51.208651085502, 
+      "lon": 4.47820546957, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Boterlaarbaan"
     }, 
     {
@@ -3928,11 +3982,11 @@
       "street": "Boterlaarbaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "457"
@@ -3946,11 +4000,11 @@
       "street": "Boterlaarbaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "459"
@@ -4313,6 +4367,10 @@
       "street": "Boterlaarbaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
         "2"
@@ -4407,6 +4465,18 @@
       "housenumber": "57", 
       "lat": 51.209994479652, 
       "lon": 4.46276935477, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Boterlaarbaan"
+    }, 
+    {
+      "hnrlbls": [
+        "575"
+      ], 
+      "housenumber": "575", 
+      "lat": 51.205621883061, 
+      "lon": 4.485041980425, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -4643,8 +4713,8 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.209582454061, 
-      "lon": 4.460951743601, 
+      "lat": 51.209571490888, 
+      "lon": 4.46094828741, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

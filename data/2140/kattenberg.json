@@ -116,8 +116,8 @@
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.215293672799, 
-      "lon": 4.438774894907, 
+      "lat": 51.215321708736, 
+      "lon": 4.438788104069, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -173,8 +173,8 @@
         "111"
       ], 
       "housenumber": "111", 
-      "lat": 51.215348479557, 
-      "lon": 4.438962602861, 
+      "lat": 51.215262485265, 
+      "lon": 4.438921254831, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
@@ -428,6 +428,14 @@
       "street": "Kattenberg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -924,11 +932,95 @@
         "48"
       ], 
       "housenumber": "48", 
-      "lat": 51.215187486527, 
-      "lon": 4.436073861446, 
+      "lat": 51.215381421485, 
+      "lon": 4.436134539217, 
       "municipality": "Antwerpen", 
       "pcode": "2140", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kattenberg"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
+      "hnrlbls": [
+        "48A"
+      ], 
+      "housenumber": "48A", 
+      "lat": 51.215424237415, 
+      "lon": 4.436080503852, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kattenberg"
+    }, 
+    {
+      "hnrlbls": [
+        "48C"
+      ], 
+      "housenumber": "48C", 
+      "lat": 51.215138702253, 
+      "lon": 4.435877722506, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kattenberg"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
+      "hnrlbls": [
+        "48D"
+      ], 
+      "housenumber": "48D", 
+      "lat": 51.21502169393, 
+      "lon": 4.43584148741, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kattenberg"
+    }, 
+    {
+      "hnrlbls": [
+        "48E"
+      ], 
+      "housenumber": "48E", 
+      "lat": 51.214947456611, 
+      "lon": 4.435829357881, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kattenberg"
+    }, 
+    {
+      "hnrlbls": [
+        "48F"
+      ], 
+      "housenumber": "48F", 
+      "lat": 51.2150869695, 
+      "lon": 4.436120084108, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kattenberg"
+    }, 
+    {
+      "hnrlbls": [
+        "48G"
+      ], 
+      "housenumber": "48G", 
+      "lat": 51.215263087939, 
+      "lon": 4.436214511186, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kattenberg"
     }, 
     {
@@ -1109,9 +1201,6 @@
       "street": "Kattenberg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "66"
       ], 
@@ -1333,8 +1422,13 @@
       "street": "Kattenberg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 

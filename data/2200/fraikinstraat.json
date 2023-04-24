@@ -390,27 +390,44 @@
       "street": "Fraikinstraat"
     }, 
     {
-      "hnrlbls": [
-        "32-34"
+      "busnrs": [
+        "101", 
+        "102", 
+        "103"
       ], 
-      "housenumber": "32", 
-      "lat": 51.180858724675, 
-      "lon": 4.835144609022, 
+      "hnrlbls": [
+        "32A"
+      ], 
+      "housenumber": "32A", 
+      "lat": 51.180838552305, 
+      "lon": 4.835176871019, 
       "municipality": "Herentals", 
       "pcode": "2200", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fraikinstraat"
     }, 
     {
       "hnrlbls": [
-        "32-34"
+        "32B"
       ], 
-      "housenumber": "34", 
-      "lat": 51.180858724675, 
-      "lon": 4.835144609022, 
+      "housenumber": "32B", 
+      "lat": 51.180836972115, 
+      "lon": 4.835280968483, 
       "municipality": "Herentals", 
       "pcode": "2200", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Fraikinstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "34"
+      ], 
+      "housenumber": "34", 
+      "lat": 51.180854677695, 
+      "lon": 4.835008706356, 
+      "municipality": "Herentals", 
+      "pcode": "2200", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Fraikinstraat"
     }, 
     {
@@ -742,7 +759,8 @@
     {
       "busnrs": [
         "A", 
-        "B"
+        "B", 
+        "C"
       ], 
       "hnrlbls": [
         "54"

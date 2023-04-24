@@ -183,8 +183,8 @@
         "110_1-110_"
       ], 
       "housenumber": "110_1", 
-      "lat": 51.029582302665, 
-      "lon": 5.273361471265, 
+      "lat": 51.029581907969, 
+      "lon": 5.273307576514, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -195,8 +195,8 @@
         "110_1-110_"
       ], 
       "housenumber": "110_11", 
-      "lat": 51.029582302665, 
-      "lon": 5.273361471265, 
+      "lat": 51.029581907969, 
+      "lon": 5.273307576514, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -207,8 +207,8 @@
         "110_2-110_"
       ], 
       "housenumber": "110_12", 
-      "lat": 51.029542342808, 
-      "lon": 5.273297260131, 
+      "lat": 51.029548801137, 
+      "lon": 5.273240646749, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -219,8 +219,8 @@
         "110_2-110_"
       ], 
       "housenumber": "110_2", 
-      "lat": 51.029542342808, 
-      "lon": 5.273297260131, 
+      "lat": 51.029548801137, 
+      "lon": 5.273240646749, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -599,8 +599,8 @@
         "141"
       ], 
       "housenumber": "141", 
-      "lat": 51.028531677682, 
-      "lon": 5.27230877172, 
+      "lat": 51.028543985875, 
+      "lon": 5.272274653589, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -1009,8 +1009,8 @@
         "170"
       ], 
       "housenumber": "170", 
-      "lat": 51.026952912644, 
-      "lon": 5.268390504328, 
+      "lat": 51.027033366876, 
+      "lon": 5.268285138349, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -1041,8 +1041,8 @@
         "172"
       ], 
       "housenumber": "172", 
-      "lat": 51.026967652905, 
-      "lon": 5.268179242904, 
+      "lat": 51.026976996996, 
+      "lon": 5.268168161046, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -1433,15 +1433,19 @@
       "street": "G. Gezellelaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002"
+      ], 
       "hnrlbls": [
         "22"
       ], 
       "housenumber": "22", 
-      "lat": 51.032137536391, 
-      "lon": 5.278908952842, 
+      "lat": 51.03225932442, 
+      "lon": 5.278993155599, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "G. Gezellelaan"
     }, 
     {
@@ -1480,8 +1484,8 @@
         "23A"
       ], 
       "housenumber": "23A", 
-      "lat": 51.031743931741, 
-      "lon": 5.27873934116, 
+      "lat": 51.031759715187, 
+      "lon": 5.278686186192, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -1497,8 +1501,8 @@
         "23B"
       ], 
       "housenumber": "23B", 
-      "lat": 51.031431117376, 
-      "lon": 5.278898631091, 
+      "lat": 51.031492238033, 
+      "lon": 5.278923058181, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 
@@ -1709,11 +1713,7 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "0011", 
-        "0012", 
-        "0021"
+        "0001"
       ], 
       "hnrlbls": [
         "44"
@@ -1913,8 +1913,8 @@
         "60_1"
       ], 
       "housenumber": "60_1", 
-      "lat": 51.031531845251, 
-      "lon": 5.277509017959, 
+      "lat": 51.031532915438, 
+      "lon": 5.27749848897, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1925,8 +1925,8 @@
         "60_2"
       ], 
       "housenumber": "60_2", 
-      "lat": 51.03149963636, 
-      "lon": 5.277442527524, 
+      "lat": 51.031508256737, 
+      "lon": 5.277432145191, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1974,6 +1974,9 @@
       "street": "G. Gezellelaan"
     }, 
     {
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -2114,6 +2117,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0002", 
         "0011", 
         "0012", 
@@ -2165,8 +2169,8 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 51.031093753388, 
-      "lon": 5.276254363132, 
+      "lat": 51.03108415457, 
+      "lon": 5.276298371514, 
       "municipality": "Heusden-Zolder", 
       "pcode": "3550", 
       "source": "afgeleidVanGebouw", 

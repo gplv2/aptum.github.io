@@ -90,8 +90,8 @@
         "14-14A"
       ], 
       "housenumber": "14", 
-      "lat": 51.226306939628, 
-      "lon": 4.404815939883, 
+      "lat": 51.226313965316, 
+      "lon": 4.404768419809, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -102,8 +102,8 @@
         "14-14A"
       ], 
       "housenumber": "14A", 
-      "lat": 51.226306939628, 
-      "lon": 4.404815939883, 
+      "lat": 51.226313965316, 
+      "lon": 4.404768419809, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -164,8 +164,8 @@
         "16A"
       ], 
       "housenumber": "16A", 
-      "lat": 51.226190890205, 
-      "lon": 4.404846768586, 
+      "lat": 51.226187924089, 
+      "lon": 4.404846623097, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -326,12 +326,17 @@
       "street": "Falconplein"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "23"
@@ -357,6 +362,11 @@
       "street": "Falconplein"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -370,38 +380,14 @@
     }, 
     {
       "hnrlbls": [
-        "25A-25C"
+        "25A"
       ], 
       "housenumber": "25A", 
-      "lat": 51.225964706283, 
-      "lon": 4.405250984243, 
+      "lat": 51.225976238779, 
+      "lon": 4.405163816068, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Falconplein"
-    }, 
-    {
-      "hnrlbls": [
-        "25A-25C"
-      ], 
-      "housenumber": "25B", 
-      "lat": 51.225964706283, 
-      "lon": 4.405250984243, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Falconplein"
-    }, 
-    {
-      "hnrlbls": [
-        "25A-25C"
-      ], 
-      "housenumber": "25C", 
-      "lat": 51.225964706283, 
-      "lon": 4.405250984243, 
-      "municipality": "Antwerpen", 
-      "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Falconplein"
     }, 
     {
@@ -575,8 +561,8 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.225661062416, 
-      "lon": 4.405304136013, 
+      "lat": 51.225662404177, 
+      "lon": 4.405324750316, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -731,9 +717,6 @@
       "street": "Falconplein"
     }, 
     {
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -766,7 +749,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "2"
       ], 
       "hnrlbls": [
@@ -871,10 +853,6 @@
       "street": "Falconplein"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "101"
-      ], 
       "hnrlbls": [
         "57"
       ], 

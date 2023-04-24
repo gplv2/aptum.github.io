@@ -78,8 +78,8 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.236030975066, 
-      "lon": 2.933182285124, 
+      "lat": 51.235892497429, 
+      "lon": 2.933357535863, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -102,8 +102,8 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.235951831918, 
-      "lon": 2.933327927454, 
+      "lat": 51.235855896137, 
+      "lon": 2.933452891757, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -114,8 +114,8 @@
         "13A"
       ], 
       "housenumber": "13A", 
-      "lat": 51.23588115429, 
-      "lon": 2.933430347047, 
+      "lat": 51.235788929431, 
+      "lon": 2.933535147993, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -139,8 +139,8 @@
         "15"
       ], 
       "housenumber": "15", 
-      "lat": 51.235819289586, 
-      "lon": 2.933518174537, 
+      "lat": 51.235707442562, 
+      "lon": 2.933561714515, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -151,8 +151,8 @@
         "15A"
       ], 
       "housenumber": "15A", 
-      "lat": 51.235730638473, 
-      "lon": 2.933621146717, 
+      "lat": 51.235652406655, 
+      "lon": 2.933693724834, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -175,11 +175,11 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.23567758666, 
-      "lon": 2.933694381955, 
+      "lat": 51.235614474039, 
+      "lon": 2.933783106336, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Victorialaan"
     }, 
     {
@@ -187,23 +187,11 @@
         "17A"
       ], 
       "housenumber": "17A", 
-      "lat": 51.235633521459, 
-      "lon": 2.933767340473, 
+      "lat": 51.235601537304, 
+      "lon": 2.933731950761, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Victorialaan"
-    }, 
-    {
-      "hnrlbls": [
-        "19"
-      ], 
-      "housenumber": "19", 
-      "lat": 51.235066078534, 
-      "lon": 2.934353605108, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Victorialaan"
     }, 
     {
@@ -397,26 +385,27 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.234460130646, 
-      "lon": 2.935353315353, 
+      "lat": 51.234213073299, 
+      "lon": 2.935701153658, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Victorialaan"
     }, 
     {
-      "hnrlbls": [
-        "29"
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502", 
+        "0601"
       ], 
-      "housenumber": "29", 
-      "lat": 51.234401823848, 
-      "lon": 2.935423271293, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Victorialaan"
-    }, 
-    {
       "hnrlbls": [
         "3"
       ], 
@@ -538,30 +527,16 @@
     }, 
     {
       "busnrs": [
-        "0001", 
-        "0002", 
-        "0003", 
         "0101", 
         "0102", 
-        "0103", 
-        "0104", 
         "0201", 
         "0202", 
-        "0203", 
-        "0204", 
         "0301", 
         "0302", 
-        "0303", 
-        "0304", 
         "0401", 
         "0402", 
-        "0403", 
-        "0404", 
         "0501", 
-        "0502", 
-        "0503", 
-        "0504", 
-        "0601"
+        "0502"
       ], 
       "hnrlbls": [
         "5"
@@ -665,18 +640,6 @@
       "housenumber": "69", 
       "lat": 51.231858425945, 
       "lon": 2.93902413705, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Victorialaan"
-    }, 
-    {
-      "hnrlbls": [
-        "69A"
-      ], 
-      "housenumber": "69A", 
-      "lat": 51.231865586947, 
-      "lon": 2.938962058124, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -822,6 +785,8 @@
     {
       "busnrs": [
         "0001", 
+        "0002", 
+        "0003", 
         "0101", 
         "0102", 
         "0201", 
@@ -853,6 +818,7 @@
         "0702", 
         "0703", 
         "0704", 
+        "0705", 
         "0801", 
         "0802", 
         "0803", 

@@ -858,9 +858,6 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "5"
-      ], 
       "hnrlbls": [
         "16"
       ], 
@@ -990,12 +987,18 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.021269352803, 
-      "lon": 4.490411215037, 
+      "lat": 51.021269263802, 
+      "lon": 4.490410359667, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -1079,18 +1082,6 @@
     }, 
     {
       "hnrlbls": [
-        "178"
-      ], 
-      "housenumber": "178", 
-      "lat": 51.015888310938, 
-      "lon": 4.49821848304, 
-      "municipality": "Mechelen", 
-      "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Leuvensesteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "179"
       ], 
       "housenumber": "179", 
@@ -1114,15 +1105,23 @@
       "street": "Leuvensesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "hnrlbls": [
         "180"
       ], 
       "housenumber": "180", 
-      "lat": 51.0158380804, 
-      "lon": 4.498283183828, 
+      "lat": 51.015868922413, 
+      "lon": 4.498274576688, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -1267,9 +1266,6 @@
       "street": "Leuvensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "192"
       ], 
@@ -2578,11 +2574,11 @@
         "323"
       ], 
       "housenumber": "323", 
-      "lat": 51.015988122416, 
-      "lon": 4.498756723513, 
+      "lat": 51.015986420828, 
+      "lon": 4.498751018493, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensesteenweg"
     }, 
     {
@@ -3565,8 +3561,8 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 51.017703126289, 
-      "lon": 4.495328537898, 
+      "lat": 51.017728434301, 
+      "lon": 4.495283430344, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -3593,8 +3589,8 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 51.017728434301, 
-      "lon": 4.495283430344, 
+      "lat": 51.017703126289, 
+      "lon": 4.495328537898, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
       "source": "afgeleidVanGebouw", 
@@ -3798,7 +3794,7 @@
     }, 
     {
       "busnrs": [
-        "0", 
+        "-1", 
         "1", 
         "2"
       ], 

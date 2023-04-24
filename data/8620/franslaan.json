@@ -1425,31 +1425,31 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "103", 
-        "104", 
-        "201", 
-        "202", 
-        "203", 
-        "204", 
-        "301", 
-        "302", 
-        "303", 
-        "304", 
-        "401", 
-        "402", 
-        "501"
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0401", 
+        "0402", 
+        "0501"
       ], 
       "hnrlbls": [
-        "13C"
+        "13C-17"
       ], 
       "housenumber": "13C", 
-      "lat": 51.149928217338, 
-      "lon": 2.720275337413, 
+      "lat": 51.149801346715, 
+      "lon": 2.720416332009, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Franslaan"
     }, 
     {
@@ -1474,18 +1474,6 @@
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Franslaan"
-    }, 
-    {
-      "hnrlbls": [
-        "15"
-      ], 
-      "housenumber": "15", 
-      "lat": 51.149483311514, 
-      "lon": 2.720304761085, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -2020,7 +2008,7 @@
         "0501"
       ], 
       "hnrlbls": [
-        "17"
+        "13C-17"
       ], 
       "housenumber": "17", 
       "lat": 51.149801346715, 
@@ -2253,6 +2241,7 @@
         "0303", 
         "0304", 
         "0305", 
+        "0306", 
         "0401", 
         "0402", 
         "0403", 
@@ -2266,7 +2255,6 @@
         "0505", 
         "0506", 
         "0601", 
-        "0602", 
         "0603", 
         "0604", 
         "0605", 
@@ -2316,23 +2304,11 @@
       "street": "Franslaan"
     }, 
     {
-      "hnrlbls": [
-        "19"
-      ], 
-      "housenumber": "19", 
-      "lat": 51.149627101716, 
-      "lon": 2.720081259905, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Franslaan"
-    }, 
-    {
       "busnrs": [
-        "101", 
-        "301", 
-        "401", 
-        "501"
+        "0101", 
+        "0301", 
+        "0401", 
+        "0501"
       ], 
       "hnrlbls": [
         "19A"
@@ -2461,10 +2437,16 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "301", 
-        "302"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502"
       ], 
       "hnrlbls": [
         "22"
@@ -2519,8 +2501,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "23C"
@@ -2535,9 +2517,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "201"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "25"
@@ -2552,11 +2534,11 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "201", 
-        "202"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "27"
@@ -2592,9 +2574,12 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "201"
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301", 
+        "0401", 
+        "0501"
       ], 
       "hnrlbls": [
         "29"
@@ -2883,7 +2868,7 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
         "39-39A"
@@ -2923,14 +2908,14 @@
         "0601"
       ], 
       "hnrlbls": [
-        "4-92"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.149882204247, 
-      "lon": 2.72215847325, 
+      "lat": 51.149982276845, 
+      "lon": 2.722281314037, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -3041,13 +3026,13 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "2", 
-        "201", 
-        "202", 
-        "301"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
         "46"
@@ -3102,7 +3087,7 @@
         "0504"
       ], 
       "hnrlbls": [
-        "48-50"
+        "48"
       ], 
       "housenumber": "48", 
       "lat": 51.148466025126, 
@@ -3169,18 +3154,6 @@
     }, 
     {
       "hnrlbls": [
-        "48-50"
-      ], 
-      "housenumber": "50", 
-      "lat": 51.148466025126, 
-      "lon": 2.718851876197, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Franslaan"
-    }, 
-    {
-      "hnrlbls": [
         "51"
       ], 
       "housenumber": "51", 
@@ -3193,14 +3166,14 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0001"
       ], 
       "hnrlbls": [
-        "52"
+        "52-56"
       ], 
       "housenumber": "52", 
-      "lat": 51.148373716786, 
-      "lon": 2.718821687142, 
+      "lat": 51.148328813079, 
+      "lon": 2.718715920941, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
@@ -3279,18 +3252,18 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "2", 
-        "201", 
-        "202"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
-        "56"
+        "52-56"
       ], 
       "housenumber": "56", 
-      "lat": 51.148290443355, 
-      "lon": 2.718627363488, 
+      "lat": 51.148328813079, 
+      "lon": 2.718715920941, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
@@ -3433,14 +3406,14 @@
     }, 
     {
       "hnrlbls": [
-        "4-92"
+        "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.149882204247, 
-      "lon": 2.72215847325, 
+      "lat": 51.15005213152, 
+      "lon": 2.722152054512, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanLigplaats", 
       "street": "Franslaan"
     }, 
     {
@@ -3773,7 +3746,7 @@
         "0501", 
         "0502", 
         "0601", 
-        "602"
+        "0602"
       ], 
       "hnrlbls": [
         "77"
@@ -3813,10 +3786,22 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
         "0102", 
         "0103", 
         "0201", 
-        "0202"
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0401", 
+        "0402", 
+        "0403", 
+        "0501", 
+        "0502"
       ], 
       "hnrlbls": [
         "80"
@@ -3995,11 +3980,11 @@
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 51.147348913078, 
-      "lon": 2.716376539726, 
+      "lat": 51.147385667308, 
+      "lon": 2.716362374813, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -4052,11 +4037,11 @@
         "86"
       ], 
       "housenumber": "86", 
-      "lat": 51.147238559316, 
-      "lon": 2.716117000185, 
+      "lat": 51.147313539298, 
+      "lon": 2.71618739132, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -4076,11 +4061,11 @@
         "88"
       ], 
       "housenumber": "88", 
-      "lat": 51.147195911017, 
-      "lon": 2.715973422503, 
+      "lat": 51.147240696238, 
+      "lon": 2.716019151952, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -4127,11 +4112,11 @@
         "90"
       ], 
       "housenumber": "90", 
-      "lat": 51.14715379866, 
-      "lon": 2.715874567021, 
+      "lat": 51.147158822255, 
+      "lon": 2.71583522311, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -4225,11 +4210,11 @@
         "94"
       ], 
       "housenumber": "94", 
-      "lat": 51.146643705298, 
-      "lon": 2.715595441412, 
+      "lat": 51.146696019981, 
+      "lon": 2.715671635791, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {
@@ -4371,11 +4356,11 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 51.146868931181, 
-      "lon": 2.715120624726, 
+      "lat": 51.146830285252, 
+      "lon": 2.715108842121, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Franslaan"
     }, 
     {

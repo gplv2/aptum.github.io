@@ -41,9 +41,6 @@
       "street": "Ten Akkerdreef"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "103"
       ], 
@@ -276,9 +273,12 @@
       "street": "Ten Akkerdreef"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
-        "11", 
-        "21"
+        "0011", 
+        "0021"
       ], 
       "hnrlbls": [
         "14"
@@ -633,13 +633,16 @@
       "street": "Ten Akkerdreef"
     }, 
     {
+      "apptnrs": [
+        "0001"
+      ], 
       "busnrs": [
-        "11", 
-        "12", 
-        "21", 
-        "22", 
-        "31", 
-        "32"
+        "0011", 
+        "0012", 
+        "0021", 
+        "0022", 
+        "0031", 
+        "0032"
       ], 
       "hnrlbls": [
         "55-57"
@@ -717,11 +720,11 @@
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 50.82053136515, 
-      "lon": 3.276363260707, 
+      "lat": 50.820555885593, 
+      "lon": 3.276312448391, 
       "municipality": "Kortrijk", 
       "pcode": "8500", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Ten Akkerdreef"
     }, 
     {

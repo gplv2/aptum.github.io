@@ -216,10 +216,12 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "2,00", 
-        "2.0", 
-        "3.0"
+        "/2", 
+        "/3", 
+        "/4"
+      ], 
+      "busnrs": [
+        "/1"
       ], 
       "hnrlbls": [
         "17"
@@ -254,18 +256,6 @@
       "municipality": "Lennik", 
       "pcode": "1750", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Alfred Algoetstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "2-2B"
-      ], 
-      "housenumber": "2", 
-      "lat": 50.805960539073, 
-      "lon": 4.1558756955, 
-      "municipality": "Lennik", 
-      "pcode": "1750", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Alfred Algoetstraat"
     }, 
     {
@@ -338,11 +328,10 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
-      "busnrs": [
-        "2"
+        "1eVL", 
+        "1eVR", 
+        "2eV.", 
+        "glvl"
       ], 
       "hnrlbls": [
         "27"
@@ -387,7 +376,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-2B"
+        "2A"
       ], 
       "housenumber": "2A", 
       "lat": 50.805960539073, 
@@ -399,14 +388,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-2B"
+        "2B"
       ], 
       "housenumber": "2B", 
-      "lat": 50.805960539073, 
-      "lon": 4.1558756955, 
+      "lat": 50.80595070856, 
+      "lon": 4.156007112336, 
       "municipality": "Lennik", 
       "pcode": "1750", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Alfred Algoetstraat"
     }, 
     {
@@ -1006,11 +995,11 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 50.807385760337, 
-      "lon": 4.162432559162, 
+      "lat": 50.807428273357, 
+      "lon": 4.162786919904, 
       "municipality": "Lennik", 
       "pcode": "1750", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Alfred Algoetstraat"
     }, 
     {
@@ -1122,18 +1111,6 @@
       "municipality": "Lennik", 
       "pcode": "1750", 
       "source": "afgeleidVanGebouw", 
-      "street": "Alfred Algoetstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "8A"
-      ], 
-      "housenumber": "8A", 
-      "lat": 50.806260609516, 
-      "lon": 4.156470062246, 
-      "municipality": "Lennik", 
-      "pcode": "1750", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Alfred Algoetstraat"
     }, 
     {

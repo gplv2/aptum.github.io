@@ -78,7 +78,8 @@
         "B", 
         "C", 
         "D", 
-        "E"
+        "E", 
+        "F"
       ], 
       "hnrlbls": [
         "109"
@@ -201,7 +202,7 @@
     }, 
     {
       "hnrlbls": [
-        "11A-11C"
+        "11A"
       ], 
       "housenumber": "11A", 
       "lat": 50.91971942117, 
@@ -213,26 +214,26 @@
     }, 
     {
       "hnrlbls": [
-        "11A-11C"
+        "11B-11C"
       ], 
       "housenumber": "11B", 
-      "lat": 50.91971942117, 
-      "lon": 3.333694696966, 
+      "lat": 50.919554670642, 
+      "lon": 3.333709421822, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
       "hnrlbls": [
-        "11A-11C"
+        "11B-11C"
       ], 
       "housenumber": "11C", 
-      "lat": 50.91971942117, 
-      "lon": 3.333694696966, 
+      "lat": 50.919554670642, 
+      "lon": 3.333709421822, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -951,11 +952,11 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 50.920604392998, 
-      "lon": 3.330063951616, 
+      "lat": 50.920560762377, 
+      "lon": 3.33012180892, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -975,8 +976,8 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 50.920612990588, 
-      "lon": 3.329643184731, 
+      "lat": 50.920589965719, 
+      "lon": 3.329652228048, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
       "source": "manueleAanduidingVanGebouw", 
@@ -995,12 +996,19 @@
       "street": "Hoogstraat"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
+      ], 
       "hnrlbls": [
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 50.920627404753, 
-      "lon": 3.3295652077, 
+      "lat": 50.920602450841, 
+      "lon": 3.329589939139, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1011,11 +1019,11 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 50.92063073986, 
-      "lon": 3.329515353068, 
+      "lat": 50.920677371716, 
+      "lon": 3.329624123522, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1035,11 +1043,11 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 50.920640296443, 
-      "lon": 3.329457395808, 
+      "lat": 50.920632047194, 
+      "lon": 3.329459854066, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1066,11 +1074,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 50.92064861222, 
-      "lon": 3.32940145722, 
+      "lat": 50.920639714312, 
+      "lon": 3.329411894779, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1093,11 +1101,11 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.920663272694, 
-      "lon": 3.329351351886, 
+      "lat": 50.920648290314, 
+      "lon": 3.329365053207, 
       "municipality": "Oostrozebeke", 
       "pcode": "8780", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Hoogstraat"
     }, 
     {
@@ -1398,6 +1406,15 @@
       "street": "Hoogstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
+      ], 
       "hnrlbls": [
         "89"
       ], 

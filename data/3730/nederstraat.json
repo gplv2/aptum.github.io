@@ -259,6 +259,7 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2"
       ], 
@@ -330,23 +331,28 @@
         "24"
       ], 
       "housenumber": "24", 
-      "lat": 50.870206188203, 
-      "lon": 5.482755379131, 
+      "lat": 50.870193593011, 
+      "lon": 5.482718423563, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
       "source": "afgeleidVanGebouw", 
       "street": "Nederstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 50.870409679316, 
-      "lon": 5.483186734458, 
+      "lat": 50.87024418105, 
+      "lon": 5.482636222551, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Nederstraat"
     }, 
     {
@@ -829,11 +835,47 @@
     }, 
     {
       "hnrlbls": [
+        "4C"
+      ], 
+      "housenumber": "4C", 
+      "lat": 50.867298455312, 
+      "lon": 5.484498942722, 
+      "municipality": "Hoeselt", 
+      "pcode": "3730", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Nederstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "4D"
+      ], 
+      "housenumber": "4D", 
+      "lat": 50.867432950108, 
+      "lon": 5.484470882765, 
+      "municipality": "Hoeselt", 
+      "pcode": "3730", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Nederstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "4E"
+      ], 
+      "housenumber": "4E", 
+      "lat": 50.86752175794, 
+      "lon": 5.484463332069, 
+      "municipality": "Hoeselt", 
+      "pcode": "3730", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Nederstraat"
+    }, 
+    {
+      "hnrlbls": [
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 50.867614442092, 
-      "lon": 5.483934893277, 
+      "lat": 50.86761384647, 
+      "lon": 5.483893536012, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
       "source": "afgeleidVanGebouw", 
@@ -1237,6 +1279,18 @@
     }, 
     {
       "hnrlbls": [
+        "76B"
+      ], 
+      "housenumber": "76B", 
+      "lat": 50.875707220749, 
+      "lon": 5.480685827112, 
+      "municipality": "Hoeselt", 
+      "pcode": "3730", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Nederstraat"
+    }, 
+    {
+      "hnrlbls": [
         "77"
       ], 
       "housenumber": "77", 
@@ -1579,8 +1633,8 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 50.877735859602, 
-      "lon": 5.479249327215, 
+      "lat": 50.877738153298, 
+      "lon": 5.479263449677, 
       "municipality": "Hoeselt", 
       "pcode": "3730", 
       "source": "afgeleidVanGebouw", 

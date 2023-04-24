@@ -135,14 +135,14 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+        "01", 
+        "02", 
+        "03", 
+        "04", 
+        "11", 
+        "12", 
+        "21", 
+        "22"
       ], 
       "hnrlbls": [
         "3A"
@@ -215,15 +215,20 @@
       "street": "Kerkplaats"
     }, 
     {
+      "busnrs": [
+        "01", 
+        "11", 
+        "21"
+      ], 
       "hnrlbls": [
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.81636263546, 
-      "lon": 4.552798608441, 
+      "lat": 50.816357924878, 
+      "lon": 4.552821436195, 
       "municipality": "Tervuren", 
       "pcode": "3080", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kerkplaats"
     }, 
     {

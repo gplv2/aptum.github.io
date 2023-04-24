@@ -25,7 +25,8 @@
       "street": "Oudstrijderslaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1", 
         "2"
       ], 
@@ -33,11 +34,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.00372451955, 
-      "lon": 4.633456185145, 
+      "lat": 51.003434830444, 
+      "lon": 4.633681497661, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijderslaan"
     }, 
     {
@@ -81,8 +82,8 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.002929802426, 
-      "lon": 4.633131273246, 
+      "lat": 51.002940331466, 
+      "lon": 4.63312606151, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "afgeleidVanGebouw", 
@@ -167,7 +168,7 @@
     }, 
     {
       "hnrlbls": [
-        "1A"
+        "1A-1B"
       ], 
       "housenumber": "1A", 
       "lat": 51.003452949451, 
@@ -179,14 +180,14 @@
     }, 
     {
       "hnrlbls": [
-        "1B"
+        "1A-1B"
       ], 
       "housenumber": "1B", 
-      "lat": 51.003372556568, 
-      "lon": 4.634109976574, 
+      "lat": 51.003452949451, 
+      "lon": 4.63417625395, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Oudstrijderslaan"
     }, 
     {
@@ -409,6 +410,23 @@
       "municipality": "Keerbergen", 
       "pcode": "3140", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Oudstrijderslaan"
+    }, 
+    {
+      "apptnrs": [
+        "0.1", 
+        "0.2", 
+        "1.1"
+      ], 
+      "hnrlbls": [
+        "39"
+      ], 
+      "housenumber": "39", 
+      "lat": 51.00293195625, 
+      "lon": 4.629920774856, 
+      "municipality": "Keerbergen", 
+      "pcode": "3140", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijderslaan"
     }, 
     {
@@ -721,7 +739,7 @@
     }, 
     {
       "hnrlbls": [
-        "67"
+        "67-67A"
       ], 
       "housenumber": "67", 
       "lat": 51.003852794725, 
@@ -733,14 +751,14 @@
     }, 
     {
       "hnrlbls": [
-        "67A"
+        "67-67A"
       ], 
       "housenumber": "67A", 
-      "lat": 51.003918568065, 
-      "lon": 4.626112063414, 
+      "lat": 51.003852794725, 
+      "lon": 4.626181654142, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Oudstrijderslaan"
     }, 
     {
@@ -772,11 +790,11 @@
         "69"
       ], 
       "housenumber": "69", 
-      "lat": 51.003978341762, 
-      "lon": 4.626072928223, 
+      "lat": 51.003986732171, 
+      "lon": 4.626059012283, 
       "municipality": "Keerbergen", 
       "pcode": "3140", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Oudstrijderslaan"
     }, 
     {

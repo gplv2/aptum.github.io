@@ -106,7 +106,7 @@
       "lon": 4.703649639005, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leopold Vanderkelenstraat"
     }, 
     {
@@ -183,7 +183,7 @@
       "lon": 4.704073433523, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leopold Vanderkelenstraat"
     }, 
     {
@@ -193,11 +193,11 @@
         "0301"
       ], 
       "hnrlbls": [
-        "19"
+        "14-19"
       ], 
       "housenumber": "19", 
-      "lat": 50.879326528786, 
-      "lon": 4.704375406751, 
+      "lat": 50.879326166769, 
+      "lon": 4.704376256719, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -292,10 +292,10 @@
         "0001", 
         "0101", 
         "0102", 
-        "0103", 
         "0201", 
         "0202", 
-        "0301"
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "24"
@@ -445,7 +445,7 @@
       "lon": 4.703240164286, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leopold Vanderkelenstraat"
     }, 
     {
@@ -635,6 +635,16 @@
       "street": "Leopold Vanderkelenstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
         "41"
       ], 

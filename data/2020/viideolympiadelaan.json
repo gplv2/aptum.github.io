@@ -586,9 +586,6 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "147"
       ], 
@@ -804,6 +801,11 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "18"
       ], 
@@ -817,7 +819,9 @@
     }, 
     {
       "apptnrs": [
-        "001"
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "19"
@@ -828,6 +832,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 
+      "street": "VIIde-Olympiadelaan"
+    }, 
+    {
+      "hnrlbls": [
+        "19A"
+      ], 
+      "housenumber": "19A", 
+      "lat": 51.183870550394, 
+      "lon": 4.388840446249, 
+      "municipality": "Antwerpen", 
+      "pcode": "2020", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "VIIde-Olympiadelaan"
     }, 
     {
@@ -948,13 +964,19 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
         "4", 
-        "5", 
-        "6", 
         "7", 
         "8"
       ], 
@@ -1085,11 +1107,6 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -1208,8 +1225,11 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
-      "busnrs": [
-        "22"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "50"
@@ -1479,10 +1499,10 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "69"
@@ -1496,6 +1516,10 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201"
+      ], 
       "hnrlbls": [
         "71"
       ], 
@@ -1544,29 +1568,38 @@
       "street": "VIIde-Olympiadelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
+      ], 
       "busnrs": [
-        "1", 
         "10", 
         "11", 
-        "12", 
         "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
-        "87-91"
+        "87"
       ], 
       "housenumber": "87", 
-      "lat": 51.182931297635, 
-      "lon": 4.385184244122, 
+      "lat": 51.182933803887, 
+      "lon": 4.385256754333, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "VIIde-Olympiadelaan"
     }, 
     {
@@ -1588,14 +1621,14 @@
     }, 
     {
       "hnrlbls": [
-        "87-91"
+        "89"
       ], 
       "housenumber": "89", 
-      "lat": 51.182931297635, 
-      "lon": 4.385184244122, 
+      "lat": 51.183003027829, 
+      "lon": 4.385171684986, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "VIIde-Olympiadelaan"
     }, 
     {
@@ -1610,18 +1643,6 @@
       "housenumber": "90", 
       "lat": 51.183341780406, 
       "lon": 4.385340999032, 
-      "municipality": "Antwerpen", 
-      "pcode": "2020", 
-      "source": "afgeleidVanGebouw", 
-      "street": "VIIde-Olympiadelaan"
-    }, 
-    {
-      "hnrlbls": [
-        "87-91"
-      ], 
-      "housenumber": "91", 
-      "lat": 51.182931297635, 
-      "lon": 4.385184244122, 
       "municipality": "Antwerpen", 
       "pcode": "2020", 
       "source": "afgeleidVanGebouw", 

@@ -17,11 +17,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.790500412538, 
-      "lon": 3.508600242486, 
+      "lat": 50.790550790268, 
+      "lon": 3.508555637782, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -55,6 +55,18 @@
       "housenumber": "101B", 
       "lat": 50.785354346599, 
       "lon": 3.514026698434, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "102"
+      ], 
+      "housenumber": "102", 
+      "lat": 50.786513467613, 
+      "lon": 3.512229497391, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
       "source": "afgeleidVanGebouw", 
@@ -175,18 +187,6 @@
       "housenumber": "111", 
       "lat": 50.785015604612, 
       "lon": 3.514336474216, 
-      "municipality": "Kluisbergen", 
-      "pcode": "9690", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "112"
-      ], 
-      "housenumber": "112", 
-      "lat": 50.786215305829, 
-      "lon": 3.512457151354, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
       "source": "afgeleidVanGebouw", 
@@ -362,14 +362,38 @@
     }, 
     {
       "hnrlbls": [
-        "125"
+        "125A-125B"
       ], 
-      "housenumber": "125", 
-      "lat": 50.784302739139, 
-      "lon": 3.515270489102, 
+      "housenumber": "125A", 
+      "lat": 50.784260845459, 
+      "lon": 3.515159498404, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "125A-125B"
+      ], 
+      "housenumber": "125B", 
+      "lat": 50.784260845459, 
+      "lon": 3.515159498404, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanPerceelKadaster", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "125C"
+      ], 
+      "housenumber": "125C", 
+      "lat": 50.784321931159, 
+      "lon": 3.51546159102, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Stationsstraat"
     }, 
     {
@@ -440,8 +464,8 @@
         "131"
       ], 
       "housenumber": "131", 
-      "lat": 50.784080283457, 
-      "lon": 3.515265443409, 
+      "lat": 50.784067627583, 
+      "lon": 3.515243549756, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
       "source": "afgeleidVanGebouw", 
@@ -476,8 +500,68 @@
         "133"
       ], 
       "housenumber": "133", 
-      "lat": 50.78394374574, 
-      "lon": 3.515688677537, 
+      "lat": 50.783954093039, 
+      "lon": 3.51549222037, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133A"
+      ], 
+      "housenumber": "133A", 
+      "lat": 50.783943074298, 
+      "lon": 3.515547018111, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133B"
+      ], 
+      "housenumber": "133B", 
+      "lat": 50.783915859923, 
+      "lon": 3.515575306422, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133C"
+      ], 
+      "housenumber": "133C", 
+      "lat": 50.783895490549, 
+      "lon": 3.515617652059, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133D"
+      ], 
+      "housenumber": "133D", 
+      "lat": 50.783871685811, 
+      "lon": 3.515645027674, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "133E"
+      ], 
+      "housenumber": "133E", 
+      "lat": 50.783837129485, 
+      "lon": 3.515652744132, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
       "source": "afgeleidVanGebouw", 
@@ -644,11 +728,23 @@
         "160"
       ], 
       "housenumber": "160", 
-      "lat": 50.782439693296, 
-      "lon": 3.516692267205, 
+      "lat": 50.782661946705, 
+      "lon": 3.516743694835, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "162"
+      ], 
+      "housenumber": "162", 
+      "lat": 50.782594624151, 
+      "lon": 3.516832266955, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -701,6 +797,7 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
         "0101", 
         "0201"
       ], 
@@ -873,11 +970,11 @@
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 50.789606565683, 
-      "lon": 3.509931902585, 
+      "lat": 50.78968040002, 
+      "lon": 3.509959773485, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -903,11 +1000,11 @@
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 50.789508457438, 
-      "lon": 3.509719953167, 
+      "lat": 50.789596591759, 
+      "lon": 3.51003079851, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1464,6 +1561,18 @@
       "housenumber": "88", 
       "lat": 50.787229652423, 
       "lon": 3.511740373508, 
+      "municipality": "Kluisbergen", 
+      "pcode": "9690", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "8A"
+      ], 
+      "housenumber": "8A", 
+      "lat": 50.790570731753, 
+      "lon": 3.507953190255, 
       "municipality": "Kluisbergen", 
       "pcode": "9690", 
       "source": "afgeleidVanGebouw", 

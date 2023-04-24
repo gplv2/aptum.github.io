@@ -397,18 +397,15 @@
       "street": "Oude Vest"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "130"
       ], 
       "housenumber": "130", 
-      "lat": 51.03041366435, 
-      "lon": 4.10380497836, 
+      "lat": 51.030423065318, 
+      "lon": 4.103788246788, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -651,11 +648,11 @@
         "150"
       ], 
       "housenumber": "150", 
-      "lat": 51.031092127278, 
-      "lon": 4.104593176043, 
+      "lat": 51.031137268163, 
+      "lon": 4.104479734491, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -668,18 +665,6 @@
       "municipality": "Dendermonde", 
       "pcode": "9200", 
       "source": "afgeleidVanGebouw", 
-      "street": "Oude Vest"
-    }, 
-    {
-      "hnrlbls": [
-        "152"
-      ], 
-      "housenumber": "152", 
-      "lat": 51.031191493118, 
-      "lon": 4.104609580792, 
-      "municipality": "Dendermonde", 
-      "pcode": "9200", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "Oude Vest"
     }, 
     {
@@ -833,8 +818,10 @@
       "busnrs": [
         "1", 
         "2", 
+        "3", 
         "4", 
         "5", 
+        "6", 
         "7", 
         "8", 
         "9"
@@ -868,6 +855,7 @@
         "10", 
         "11", 
         "12", 
+        "13", 
         "2", 
         "3", 
         "4", 
@@ -926,15 +914,30 @@
     }, 
     {
       "busnrs": [
+        "1", 
+        "10", 
+        "11", 
         "12", 
+        "13", 
         "14", 
         "15", 
+        "16", 
         "17", 
         "18", 
+        "19", 
+        "2", 
+        "20", 
         "21", 
+        "22", 
+        "23", 
         "24", 
+        "25", 
         "3", 
+        "4", 
+        "5", 
         "6", 
+        "7", 
+        "8", 
         "9"
       ], 
       "hnrlbls": [
@@ -1135,11 +1138,23 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 51.028437927295, 
-      "lon": 4.100844342827, 
+      "lat": 51.02849418664, 
+      "lon": 4.100720149677, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oude Vest"
+    }, 
+    {
+      "hnrlbls": [
+        "30A"
+      ], 
+      "housenumber": "30A", 
+      "lat": 51.028511426095, 
+      "lon": 4.10075112619, 
+      "municipality": "Dendermonde", 
+      "pcode": "9200", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -1555,11 +1570,11 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.028823311173, 
-      "lon": 4.101727072462, 
+      "lat": 51.028899882382, 
+      "lon": 4.101442113542, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -1585,11 +1600,11 @@
         "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.028957812204, 
-      "lon": 4.1015392858, 
+      "lat": 51.02892134839, 
+      "lon": 4.101473921805, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -1609,11 +1624,11 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.02898062427, 
-      "lon": 4.101570088657, 
+      "lat": 51.028949151832, 
+      "lon": 4.10152565059, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -1657,6 +1672,9 @@
       "street": "Oude Vest"
     }, 
     {
+      "busnrs": [
+        "1"
+      ], 
       "hnrlbls": [
         "62"
       ], 
@@ -1886,6 +1904,65 @@
       "municipality": "Dendermonde", 
       "pcode": "9200", 
       "source": "afgeleidVanGebouw", 
+      "street": "Oude Vest"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5"
+      ], 
+      "hnrlbls": [
+        "77B"
+      ], 
+      "housenumber": "77B", 
+      "lat": 51.029529821823, 
+      "lon": 4.101872729855, 
+      "municipality": "Dendermonde", 
+      "pcode": "9200", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oude Vest"
+    }, 
+    {
+      "hnrlbls": [
+        "77C"
+      ], 
+      "housenumber": "77C", 
+      "lat": 51.029582879848, 
+      "lon": 4.101962233998, 
+      "municipality": "Dendermonde", 
+      "pcode": "9200", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oude Vest"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "10", 
+        "11", 
+        "12", 
+        "13", 
+        "14", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
+      "hnrlbls": [
+        "77D"
+      ], 
+      "housenumber": "77D", 
+      "lat": 51.029824931279, 
+      "lon": 4.102349591124, 
+      "municipality": "Dendermonde", 
+      "pcode": "9200", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oude Vest"
     }, 
     {
@@ -2260,6 +2337,23 @@
       "street": "Oude Vest"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
+      "hnrlbls": [
+        "96"
+      ], 
+      "housenumber": "96", 
+      "lat": 51.029750627538, 
+      "lon": 4.102883860161, 
+      "municipality": "Dendermonde", 
+      "pcode": "9200", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Oude Vest"
+    }, 
+    {
       "hnrlbls": [
         "97-99"
       ], 
@@ -2276,8 +2370,8 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 51.02890589182, 
-      "lon": 4.103668660242, 
+      "lat": 51.02895614296, 
+      "lon": 4.103669659416, 
       "municipality": "Dendermonde", 
       "pcode": "9200", 
       "source": "afgeleidVanGebouw", 

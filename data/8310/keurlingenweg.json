@@ -1,12 +1,6 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -19,22 +13,51 @@
       "street": "Keurlingenweg"
     }, 
     {
+      "hnrlbls": [
+        "2"
+      ], 
+      "housenumber": "2", 
+      "lat": 51.192853312808, 
+      "lon": 3.248562253488, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Keurlingenweg"
+    }, 
+    {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "103", 
-        "104", 
-        "2", 
-        "3", 
-        "4"
+        "0001", 
+        "0002", 
+        "0101"
       ], 
       "hnrlbls": [
-        "3"
+        "4-5"
       ], 
-      "housenumber": "3", 
-      "lat": 51.192814061161, 
-      "lon": 3.248186224586, 
+      "housenumber": "4", 
+      "lat": 51.192813968575, 
+      "lon": 3.248185940683, 
+      "municipality": "Brugge", 
+      "pcode": "8310", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Keurlingenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104"
+      ], 
+      "hnrlbls": [
+        "4-5"
+      ], 
+      "housenumber": "5", 
+      "lat": 51.192813968575, 
+      "lon": 3.248185940683, 
       "municipality": "Brugge", 
       "pcode": "8310", 
       "source": "afgeleidVanGebouw", 

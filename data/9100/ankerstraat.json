@@ -222,10 +222,9 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "10", 
         "11", 
-        "1A", 
-        "1B", 
         "2", 
         "3", 
         "4", 
@@ -638,7 +637,7 @@
       "street": "Ankerstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "2", 
         "3"
@@ -1308,6 +1307,29 @@
       "street": "Ankerstraat"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
+      ], 
+      "hnrlbls": [
+        "56"
+      ], 
+      "housenumber": "56", 
+      "lat": 51.165992893268, 
+      "lon": 4.145975580331, 
+      "municipality": "Sint-Niklaas", 
+      "pcode": "9100", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Ankerstraat"
+    }, 
+    {
       "hnrlbls": [
         "55-57"
       ], 
@@ -1344,7 +1366,7 @@
       "street": "Ankerstraat"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
         "1", 
         "10", 
         "11", 

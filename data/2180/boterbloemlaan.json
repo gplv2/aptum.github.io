@@ -550,10 +550,13 @@
       "street": "Boterbloemlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "51-53"
@@ -584,11 +587,6 @@
       "street": "Boterbloemlaan"
     }, 
     {
-      "busnrs": [
-        "4", 
-        "5", 
-        "6"
-      ], 
       "hnrlbls": [
         "51-53"
       ], 
@@ -618,13 +616,13 @@
       "street": "Boterbloemlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "55-57"
@@ -649,23 +647,6 @@
       "housenumber": "56", 
       "lat": 51.27965975555, 
       "lon": 4.443855073141, 
-      "municipality": "Antwerpen", 
-      "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Boterbloemlaan"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
-      ], 
-      "hnrlbls": [
-        "55-57"
-      ], 
-      "housenumber": "57", 
-      "lat": 51.28004939304, 
-      "lon": 4.443855134083, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
       "source": "afgeleidVanGebouw", 
@@ -757,8 +738,11 @@
     {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
-        "201"
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "63-65"

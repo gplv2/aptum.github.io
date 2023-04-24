@@ -13,22 +13,15 @@
       "street": "Dorp West"
     }, 
     {
-      "apptnrs": [
-        "V1", 
-        "V2"
-      ], 
-      "busnrs": [
-        "12"
-      ], 
       "hnrlbls": [
-        "10-12"
+        "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.218942417851, 
-      "lon": 4.325714116289, 
+      "lat": 51.219012926311, 
+      "lon": 4.3258244032, 
       "municipality": "Zwijndrecht", 
       "pcode": "2070", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorp West"
     }, 
     {
@@ -321,20 +314,21 @@
     }, 
     {
       "apptnrs": [
-        "V1"
-      ], 
-      "busnrs": [
-        "3"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
-        "10-12"
+        "12"
       ], 
       "housenumber": "12", 
-      "lat": 51.218942417851, 
-      "lon": 4.325714116289, 
+      "lat": 51.219026110947, 
+      "lon": 4.325745241989, 
       "municipality": "Zwijndrecht", 
       "pcode": "2070", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorp West"
     }, 
     {
@@ -419,6 +413,18 @@
       "municipality": "Zwijndrecht", 
       "pcode": "2070", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dorp West"
+    }, 
+    {
+      "hnrlbls": [
+        "12A"
+      ], 
+      "housenumber": "12A", 
+      "lat": 51.219039925436, 
+      "lon": 4.325668083939, 
+      "municipality": "Zwijndrecht", 
+      "pcode": "2070", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorp West"
     }, 
     {
@@ -1228,6 +1234,13 @@
       "street": "Dorp West"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "6"
       ], 
@@ -1335,19 +1348,19 @@
       "street": "Dorp West"
     }, 
     {
-      "busnrs": [
-        "001", 
-        "002"
+      "apptnrs": [
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.219317957569, 
-      "lon": 4.322814575147, 
+      "lat": 51.219225034802, 
+      "lon": 4.322859607401, 
       "municipality": "Zwijndrecht", 
       "pcode": "2070", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorp West"
     }, 
     {
@@ -1396,8 +1409,8 @@
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.218904947829, 
-      "lon": 4.322133263398, 
+      "lat": 51.218911335923, 
+      "lon": 4.322149573553, 
       "municipality": "Zwijndrecht", 
       "pcode": "2070", 
       "source": "afgeleidVanGebouw", 
@@ -1483,8 +1496,8 @@
         "77"
       ], 
       "housenumber": "77", 
-      "lat": 51.219197637429, 
-      "lon": 4.322436405644, 
+      "lat": 51.219190373945, 
+      "lon": 4.322480782299, 
       "municipality": "Zwijndrecht", 
       "pcode": "2070", 
       "source": "afgeleidVanGebouw", 

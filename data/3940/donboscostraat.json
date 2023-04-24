@@ -1,18 +1,6 @@
 {
   "addresses": [
     {
-      "hnrlbls": [
-        "1"
-      ], 
-      "housenumber": "1", 
-      "lat": 51.124818278388, 
-      "lon": 5.365961016519, 
-      "municipality": "Hechtel-Eksel", 
-      "pcode": "3940", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Don Boscostraat"
-    }, 
-    {
       "apptnrs": [
         "1/01", 
         "1/02", 
@@ -523,14 +511,19 @@
         "167"
       ], 
       "housenumber": "167", 
-      "lat": 51.113944278755, 
-      "lon": 5.369480517116, 
+      "lat": 51.113940422086, 
+      "lon": 5.369458297655, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
       "street": "Don Boscostraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -670,11 +663,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 51.123183786467, 
-      "lon": 5.366462353929, 
+      "lat": 51.123119228892, 
+      "lon": 5.366400122011, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Don Boscostraat"
     }, 
     {
@@ -690,6 +683,18 @@
       "housenumber": "28", 
       "lat": 51.12318089745, 
       "lon": 5.366028182113, 
+      "municipality": "Hechtel-Eksel", 
+      "pcode": "3940", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Don Boscostraat"
+    }, 
+    {
+      "hnrlbls": [
+        "3"
+      ], 
+      "housenumber": "3", 
+      "lat": 51.124861136893, 
+      "lon": 5.365952932238, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 
@@ -732,15 +737,21 @@
       "street": "Don Boscostraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4"
+      ], 
       "hnrlbls": [
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.122900180194, 
-      "lon": 5.366811265038, 
+      "lat": 51.12283795553, 
+      "lon": 5.366526529866, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Don Boscostraat"
     }, 
     {
@@ -1196,11 +1207,11 @@
         "73"
       ], 
       "housenumber": "73", 
-      "lat": 51.120340979374, 
-      "lon": 5.366212924754, 
+      "lat": 51.120341912812, 
+      "lon": 5.366283220832, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Don Boscostraat"
     }, 
     {
@@ -1220,8 +1231,8 @@
         "75"
       ], 
       "housenumber": "75", 
-      "lat": 51.12018389809, 
-      "lon": 5.36608944326, 
+      "lat": 51.120189989111, 
+      "lon": 5.366060148889, 
       "municipality": "Hechtel-Eksel", 
       "pcode": "3940", 
       "source": "afgeleidVanGebouw", 

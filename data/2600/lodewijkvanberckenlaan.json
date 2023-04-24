@@ -114,13 +114,13 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "107"
@@ -766,16 +766,6 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
       "hnrlbls": [
         "148"
       ], 
@@ -800,9 +790,12 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -817,16 +810,6 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
       "hnrlbls": [
         "150"
       ], 
@@ -855,16 +838,6 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
       "hnrlbls": [
         "152"
       ], 
@@ -877,16 +850,6 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
-      ], 
       "hnrlbls": [
         "154"
       ], 
@@ -1061,12 +1024,12 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "166"
@@ -1141,6 +1104,10 @@
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "176"
       ], 
@@ -1655,6 +1622,18 @@
     }, 
     {
       "hnrlbls": [
+        "51A"
+      ], 
+      "housenumber": "51A", 
+      "lat": 51.196536923894, 
+      "lon": 4.438818707898, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Lodewijk Van Berckenlaan"
+    }, 
+    {
+      "hnrlbls": [
         "52"
       ], 
       "housenumber": "52", 
@@ -1823,8 +1802,8 @@
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.196587304142, 
-      "lon": 4.43949130124, 
+      "lat": 51.196588141285, 
+      "lon": 4.439444665525, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
       "source": "afgeleidVanGebouw", 
@@ -2296,11 +2275,11 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 51.197144940785, 
-      "lon": 4.441122180511, 
+      "lat": 51.197253926061, 
+      "lon": 4.441049390433, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Lodewijk Van Berckenlaan"
     }, 
     {

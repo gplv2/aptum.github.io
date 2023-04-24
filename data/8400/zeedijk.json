@@ -8,95 +8,17 @@
         "0102", 
         "0201", 
         "0202", 
-        "0301"
+        "0302"
       ], 
       "hnrlbls": [
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 51.222871175005, 
-      "lon": 2.893615275583, 
+      "lat": 51.22269656708, 
+      "lon": 2.893599322872, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Zeedijk"
-    }, 
-    {
-      "busnrs": [
-        "0001", 
-        "0002", 
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0301", 
-        "0302", 
-        "0401", 
-        "0402", 
-        "0501", 
-        "0502"
-      ], 
-      "hnrlbls": [
-        "101"
-      ], 
-      "housenumber": "101", 
-      "lat": 51.222796619596, 
-      "lon": 2.89344010661, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Zeedijk"
-    }, 
-    {
-      "busnrs": [
-        "0001", 
-        "0002", 
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0301", 
-        "0302", 
-        "0401", 
-        "0402", 
-        "0501", 
-        "0502"
-      ], 
-      "hnrlbls": [
-        "101A"
-      ], 
-      "housenumber": "101A", 
-      "lat": 51.222710344488, 
-      "lon": 2.893233525944, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Zeedijk"
-    }, 
-    {
-      "busnrs": [
-        "0001", 
-        "0002", 
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0301", 
-        "0302", 
-        "0401", 
-        "0402", 
-        "0501", 
-        "0502"
-      ], 
-      "hnrlbls": [
-        "101B"
-      ], 
-      "housenumber": "101B", 
-      "lat": 51.22264462038, 
-      "lon": 2.893060083087, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Zeedijk"
     }, 
     {
@@ -123,11 +45,11 @@
         "102"
       ], 
       "housenumber": "102", 
-      "lat": 51.222474772276, 
-      "lon": 2.892993301206, 
+      "lat": 51.222564365696, 
+      "lon": 2.892896549459, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zeedijk"
     }, 
     {
@@ -400,11 +322,11 @@
         "114"
       ], 
       "housenumber": "114", 
-      "lat": 51.221869197161, 
-      "lon": 2.891632216494, 
+      "lat": 51.221965829928, 
+      "lon": 2.891530515987, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Zeedijk"
     }, 
     {
@@ -544,7 +466,6 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
         "0101", 
         "0102", 
         "0103", 
@@ -1432,12 +1353,18 @@
       "street": "Zeedijk"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "145"
       ], 
       "housenumber": "145", 
-      "lat": 51.219011415601, 
-      "lon": 2.885706319639, 
+      "lat": 51.218995860847, 
+      "lon": 2.88565599398, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2020,6 +1947,8 @@
         "0001", 
         "0002", 
         "0003", 
+        "0004", 
+        "0005", 
         "0101", 
         "0102", 
         "0201", 
@@ -2373,8 +2302,8 @@
         "165"
       ], 
       "housenumber": "165", 
-      "lat": 51.217372628027, 
-      "lon": 2.881206231912, 
+      "lat": 51.217380811913, 
+      "lon": 2.881142125714, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -2382,6 +2311,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -2513,8 +2444,10 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
+        "0202", 
         "0301", 
         "0302", 
         "0401", 
@@ -2537,7 +2470,6 @@
     }, 
     {
       "busnrs": [
-        "-101", 
         "0001", 
         "0002", 
         "0101", 
@@ -2568,8 +2500,6 @@
     }, 
     {
       "busnrs": [
-        "-101", 
-        "-102", 
         "0001", 
         "0002", 
         "0101", 
@@ -3340,6 +3270,7 @@
         "0111", 
         "0112", 
         "0113", 
+        "0114", 
         "0201", 
         "0202", 
         "0203", 
@@ -3786,8 +3717,8 @@
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.224612703478, 
-      "lon": 2.896953379927, 
+      "lat": 51.22460733015, 
+      "lon": 2.896947822598, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -3944,8 +3875,7 @@
         "1504", 
         "1601", 
         "1602", 
-        "1603", 
-        "1701"
+        "1603"
       ], 
       "hnrlbls": [
         "93A"
@@ -3971,7 +3901,6 @@
         "0202", 
         "0203", 
         "0204", 
-        "0301", 
         "0302", 
         "0303", 
         "0304", 

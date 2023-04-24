@@ -661,8 +661,14 @@
       "street": "Lange Violettestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "140-142"
+        "140"
       ], 
       "housenumber": "140", 
       "lat": 51.045712078897, 
@@ -682,18 +688,6 @@
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
-      "street": "Lange Violettestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "140-142"
-      ], 
-      "housenumber": "142", 
-      "lat": 51.045712078897, 
-      "lon": 3.734585996302, 
-      "municipality": "Gent", 
-      "pcode": "9000", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Violettestraat"
     }, 
     {
@@ -2171,6 +2165,22 @@
       "street": "Lange Violettestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0004", 
+        "0005", 
+        "0006", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0105", 
+        "0106", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "231"
       ], 
@@ -2180,6 +2190,30 @@
       "municipality": "Gent", 
       "pcode": "9000", 
       "source": "manueleAanduidingVanPerceel", 
+      "street": "Lange Violettestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "231A"
+      ], 
+      "housenumber": "231A", 
+      "lat": 51.046313258766, 
+      "lon": 3.737228013689, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Lange Violettestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "231B"
+      ], 
+      "housenumber": "231B", 
+      "lat": 51.046251703639, 
+      "lon": 3.737248807869, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Violettestraat"
     }, 
     {
@@ -2803,7 +2837,7 @@
       "lon": 3.735520552044, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Violettestraat"
     }, 
     {
@@ -2815,7 +2849,7 @@
       "lon": 3.735520552044, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Violettestraat"
     }, 
     {
@@ -3171,14 +3205,38 @@
     }, 
     {
       "hnrlbls": [
-        "33-39"
+        "33-33B"
       ], 
       "housenumber": "33", 
-      "lat": 51.048036923146, 
-      "lon": 3.734258330015, 
+      "lat": 51.048082457889, 
+      "lon": 3.73425072552, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Lange Violettestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "33-33B"
+      ], 
+      "housenumber": "33A", 
+      "lat": 51.048082457889, 
+      "lon": 3.73425072552, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Lange Violettestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "33-33B"
+      ], 
+      "housenumber": "33B", 
+      "lat": 51.048082457889, 
+      "lon": 3.73425072552, 
+      "municipality": "Gent", 
+      "pcode": "9000", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Lange Violettestraat"
     }, 
     {
@@ -3201,7 +3259,7 @@
     }, 
     {
       "hnrlbls": [
-        "33-39"
+        "35-39"
       ], 
       "housenumber": "35", 
       "lat": 51.048036923146, 
@@ -3225,7 +3283,7 @@
     }, 
     {
       "hnrlbls": [
-        "33-39"
+        "35-39"
       ], 
       "housenumber": "37", 
       "lat": 51.048036923146, 
@@ -3266,7 +3324,7 @@
     }, 
     {
       "hnrlbls": [
-        "33-39"
+        "35-39"
       ], 
       "housenumber": "39", 
       "lat": 51.048036923146, 

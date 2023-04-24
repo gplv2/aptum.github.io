@@ -425,7 +425,6 @@
       "busnrs": [
         "10", 
         "11", 
-        "12", 
         "7", 
         "8", 
         "9"
@@ -536,17 +535,17 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "0101"
       ], 
       "hnrlbls": [
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.909772414789, 
-      "lon": 4.199712615506, 
+      "lat": 50.909779196216, 
+      "lon": 4.200368488338, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Arsenaalstraat"
     }, 
     {
@@ -589,15 +588,22 @@
       "street": "Arsenaalstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
       "hnrlbls": [
         "9"
       ], 
       "housenumber": "9", 
-      "lat": 50.909629941464, 
-      "lon": 4.198095640522, 
+      "lat": 50.909310477969, 
+      "lon": 4.197984472516, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Arsenaalstraat"
     }
   ]

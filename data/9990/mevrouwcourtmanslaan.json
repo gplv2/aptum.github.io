@@ -169,15 +169,23 @@
       "street": "Mevrouw Courtmanslaan"
     }, 
     {
+      "busnrs": [
+        "1-01", 
+        "1-02", 
+        "2-01", 
+        "2-02", 
+        "3-01", 
+        "3-02"
+      ], 
       "hnrlbls": [
         "70"
       ], 
       "housenumber": "70", 
-      "lat": 51.209108529308, 
-      "lon": 3.449293627839, 
+      "lat": 51.209156642238, 
+      "lon": 3.44940044013, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Mevrouw Courtmanslaan"
     }, 
     {
@@ -199,18 +207,6 @@
       "housenumber": "71A", 
       "lat": 51.208566182439, 
       "lon": 3.449971901018, 
-      "municipality": "Maldegem", 
-      "pcode": "9990", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Mevrouw Courtmanslaan"
-    }, 
-    {
-      "hnrlbls": [
-        "72"
-      ], 
-      "housenumber": "72", 
-      "lat": 51.209085857433, 
-      "lon": 3.449453066917, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
       "source": "afgeleidVanGebouw", 
@@ -242,9 +238,11 @@
     }, 
     {
       "busnrs": [
+        "A001", 
         "A002", 
         "A003", 
         "A004", 
+        "B001", 
         "B002", 
         "B003", 
         "B004"

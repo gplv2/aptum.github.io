@@ -77,12 +77,12 @@
       "street": "Geuzenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "14"
@@ -139,8 +139,8 @@
         "17"
       ], 
       "housenumber": "17", 
-      "lat": 51.211485286779, 
-      "lon": 4.39766537622, 
+      "lat": 51.211484305038, 
+      "lon": 4.397637470334, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -198,6 +198,12 @@
       "street": "Geuzenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -352,12 +358,6 @@
       "street": "Geuzenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
         "3"
       ], 
@@ -613,12 +613,14 @@
       "street": "Geuzenstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "3"
       ], 
       "hnrlbls": [
         "7"
@@ -629,6 +631,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Geuzenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "7A"
+      ], 
+      "housenumber": "7A", 
+      "lat": 51.211745939803, 
+      "lon": 4.397349280269, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Geuzenstraat"
     }, 
     {

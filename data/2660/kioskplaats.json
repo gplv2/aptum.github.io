@@ -1,20 +1,25 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3"
       ], 
       "hnrlbls": [
-        "10-12"
+        "10"
       ], 
       "housenumber": "10", 
-      "lat": 51.174837818513, 
-      "lon": 4.351387367868, 
+      "lat": 51.17479393402, 
+      "lon": 4.351243534182, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
@@ -54,22 +59,14 @@
       "street": "Kioskplaats"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
-        "107-109"
+        "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.177046952438, 
-      "lon": 4.349703059573, 
-      "municipality": "Antwerpen", 
-      "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kioskplaats"
-    }, 
-    {
-      "hnrlbls": [
-        "107-109"
-      ], 
-      "housenumber": "109", 
       "lat": 51.177046952438, 
       "lon": 4.349703059573, 
       "municipality": "Antwerpen", 
@@ -159,7 +156,7 @@
     }, 
     {
       "hnrlbls": [
-        "10-12"
+        "12"
       ], 
       "housenumber": "12", 
       "lat": 51.174837818513, 
@@ -608,41 +605,41 @@
       "street": "Kioskplaats"
     }, 
     {
-      "busnrs": [
-        "4"
-      ], 
       "hnrlbls": [
-        "41-43"
+        "41"
       ], 
       "housenumber": "41", 
-      "lat": 51.1752041761, 
-      "lon": 4.350056833204, 
+      "lat": 51.175253476347, 
+      "lon": 4.350341369904, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
       "hnrlbls": [
-        "42-44"
+        "42"
       ], 
       "housenumber": "42", 
-      "lat": 51.175528773653, 
-      "lon": 4.350801276018, 
+      "lat": 51.175472854594, 
+      "lon": 4.350730800902, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
         "4"
       ], 
       "hnrlbls": [
-        "41-43"
+        "43"
       ], 
       "housenumber": "43", 
       "lat": 51.1752041761, 
@@ -654,14 +651,14 @@
     }, 
     {
       "hnrlbls": [
-        "42-44"
+        "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.175528773653, 
-      "lon": 4.350801276018, 
+      "lat": 51.175520038713, 
+      "lon": 4.350691746121, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
@@ -669,8 +666,8 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.175302892927, 
-      "lon": 4.350205793807, 
+      "lat": 51.175326364844, 
+      "lon": 4.350284145017, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -690,14 +687,14 @@
     }, 
     {
       "hnrlbls": [
-        "1-47"
+        "47"
       ], 
       "housenumber": "47", 
-      "lat": 51.175292420822, 
-      "lon": 4.349907943517, 
+      "lat": 51.175406266512, 
+      "lon": 4.350241073608, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
@@ -749,6 +746,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
+      "street": "Kioskplaats"
+    }, 
+    {
+      "hnrlbls": [
+        "51"
+      ], 
+      "housenumber": "51", 
+      "lat": 51.175736760635, 
+      "lon": 4.350144426285, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
@@ -843,6 +852,16 @@
       "street": "Kioskplaats"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -854,7 +873,7 @@
         "8"
       ], 
       "hnrlbls": [
-        "60-62"
+        "60"
       ], 
       "housenumber": "60", 
       "lat": 51.17603274997, 
@@ -862,6 +881,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2660", 
       "source": "afgeleidVanGebouw", 
+      "street": "Kioskplaats"
+    }, 
+    {
+      "hnrlbls": [
+        "60A"
+      ], 
+      "housenumber": "60A", 
+      "lat": 51.175958648336, 
+      "lon": 4.350480379325, 
+      "municipality": "Antwerpen", 
+      "pcode": "2660", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
@@ -878,14 +909,14 @@
     }, 
     {
       "hnrlbls": [
-        "60-62"
+        "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.17603274997, 
-      "lon": 4.350724301242, 
+      "lat": 51.176014010293, 
+      "lon": 4.350430310171, 
       "municipality": "Antwerpen", 
       "pcode": "2660", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kioskplaats"
     }, 
     {
@@ -1104,8 +1135,7 @@
         "1", 
         "2", 
         "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "76-78"

@@ -300,34 +300,36 @@
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "18A-18B"
+        "18A"
       ], 
       "housenumber": "18A", 
-      "lat": 51.212043182694, 
-      "lon": 3.449441183742, 
+      "lat": 51.212036828422, 
+      "lon": 3.449398517057, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bloemestraat"
     }, 
     {
       "busnrs": [
+        "0", 
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "18A-18B"
+        "18B"
       ], 
       "housenumber": "18B", 
-      "lat": 51.212043182694, 
-      "lon": 3.449441183742, 
+      "lat": 51.212046895117, 
+      "lon": 3.449490915189, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bloemestraat"
     }, 
     {
@@ -729,10 +731,10 @@
     }, 
     {
       "busnrs": [
-        "A001", 
-        "A002", 
-        "B001", 
-        "B002"
+        "0-01", 
+        "0-02", 
+        "1-01", 
+        "1-02"
       ], 
       "hnrlbls": [
         "38"
@@ -759,10 +761,10 @@
     }, 
     {
       "busnrs": [
-        "A1", 
-        "A2", 
-        "B1", 
-        "B2"
+        "0-01", 
+        "0-02", 
+        "1-01", 
+        "1-02"
       ], 
       "hnrlbls": [
         "40"
@@ -1265,9 +1267,10 @@
     }, 
     {
       "busnrs": [
-        "A", 
-        "B", 
-        "C"
+        "0-01", 
+        "0-02", 
+        "1-01", 
+        "1-02"
       ], 
       "hnrlbls": [
         "61"
@@ -1329,6 +1332,9 @@
       "street": "Bloemestraat"
     }, 
     {
+      "busnrs": [
+        "65A"
+      ], 
       "hnrlbls": [
         "65"
       ], 
@@ -1342,11 +1348,23 @@
     }, 
     {
       "hnrlbls": [
-        "66"
+        "65B"
       ], 
-      "housenumber": "66", 
-      "lat": 51.215321852654, 
-      "lon": 3.457386386681, 
+      "housenumber": "65B", 
+      "lat": 51.213445224834, 
+      "lon": 3.455233287061, 
+      "municipality": "Maldegem", 
+      "pcode": "9990", 
+      "source": "afgeleidVanPerceelGrb", 
+      "street": "Bloemestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "65C"
+      ], 
+      "housenumber": "65C", 
+      "lat": 51.213669815798, 
+      "lon": 3.454761742397, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
       "source": "afgeleidVanGebouw", 
@@ -1354,11 +1372,23 @@
     }, 
     {
       "hnrlbls": [
-        "67"
+        "65D"
       ], 
-      "housenumber": "67", 
-      "lat": 51.213669815798, 
-      "lon": 3.454761742397, 
+      "housenumber": "65D", 
+      "lat": 51.213691861618, 
+      "lon": 3.454787931238, 
+      "municipality": "Maldegem", 
+      "pcode": "9990", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bloemestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "66"
+      ], 
+      "housenumber": "66", 
+      "lat": 51.215321852654, 
+      "lon": 3.457386386681, 
       "municipality": "Maldegem", 
       "pcode": "9990", 
       "source": "afgeleidVanGebouw", 

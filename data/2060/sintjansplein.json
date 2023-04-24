@@ -76,11 +76,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.225656133874, 
-      "lon": 4.41858434805, 
+      "lat": 51.225652629083, 
+      "lon": 4.41858276963, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jansplein"
     }, 
     {
@@ -97,6 +97,7 @@
     }, 
     {
       "apptnrs": [
+        "001", 
         "101", 
         "201", 
         "301"
@@ -307,23 +308,40 @@
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.22460549697, 
-      "lon": 4.418970700868, 
+      "lat": 51.224579074549, 
+      "lon": 4.418962799089, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
       "street": "Sint-Jansplein"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 51.224551226983, 
-      "lon": 4.41892469237, 
+      "lat": 51.224542797794, 
+      "lon": 4.418878447658, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Sint-Jansplein"
+    }, 
+    {
+      "hnrlbls": [
+        "29A"
+      ], 
+      "housenumber": "29A", 
+      "lat": 51.224628366225, 
+      "lon": 4.418880544946, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jansplein"
     }, 
     {
@@ -404,8 +422,8 @@
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.224561445883, 
-      "lon": 4.418359427582, 
+      "lat": 51.224510658906, 
+      "lon": 4.418365671123, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -772,26 +790,26 @@
     }, 
     {
       "hnrlbls": [
-        "58-59"
+        "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.225435393626, 
-      "lon": 4.416619705944, 
+      "lat": 51.225421700715, 
+      "lon": 4.416694127971, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jansplein"
     }, 
     {
       "hnrlbls": [
-        "58-59"
+        "59"
       ], 
       "housenumber": "59", 
-      "lat": 51.225435393626, 
-      "lon": 4.416619705944, 
+      "lat": 51.225472042994, 
+      "lon": 4.416676143981, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Jansplein"
     }, 
     {
@@ -819,6 +837,16 @@
       "street": "Sint-Jansplein"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "61"
       ], 

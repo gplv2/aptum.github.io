@@ -13,6 +13,11 @@
       "street": "Londenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "10"
       ], 
@@ -45,8 +50,11 @@
     {
       "apptnrs": [
         "101", 
+        "102", 
         "201", 
-        "301"
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "13"
@@ -136,14 +144,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-18"
+        "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.230752761996, 
-      "lon": 4.408925505273, 
+      "lat": 51.230792569894, 
+      "lon": 4.408955890766, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Londenstraat"
     }, 
     {
@@ -227,16 +235,14 @@
       "apptnrs": [
         "12", 
         "23", 
-        "33", 
-        "43"
+        "33"
       ], 
       "busnrs": [
         "21", 
         "22", 
         "31", 
         "32", 
-        "41", 
-        "42"
+        "41"
       ], 
       "hnrlbls": [
         "22"
@@ -529,11 +535,11 @@
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.230758730187, 
-      "lon": 4.410357284563, 
+      "lat": 51.230746782797, 
+      "lon": 4.410337374059, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Londenstraat"
     }, 
     {
@@ -757,26 +763,26 @@
     }, 
     {
       "hnrlbls": [
-        "5-58"
+        "56"
       ], 
       "housenumber": "56", 
-      "lat": 51.230367083873, 
-      "lon": 4.412385533172, 
+      "lat": 51.230800961388, 
+      "lon": 4.411877143635, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Londenstraat"
     }, 
     {
       "hnrlbls": [
-        "5-58"
+        "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.230367083873, 
-      "lon": 4.412385533172, 
+      "lat": 51.230797031833, 
+      "lon": 4.412292026923, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Londenstraat"
     }, 
     {
@@ -942,11 +948,11 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.230750118014, 
-      "lon": 4.4120365795, 
+      "lat": 51.230796992055, 
+      "lon": 4.412398253987, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Londenstraat"
     }, 
     {

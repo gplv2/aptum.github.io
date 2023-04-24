@@ -66,14 +66,14 @@
     }, 
     {
       "hnrlbls": [
-        "14-14A"
+        "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.024329556784, 
-      "lon": 3.002396754796, 
+      "lat": 51.024357467502, 
+      "lon": 3.002570714587, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kronevoordestraat"
     }, 
     {
@@ -82,14 +82,14 @@
         "0201"
       ], 
       "hnrlbls": [
-        "14-14A"
+        "14A"
       ], 
       "housenumber": "14A", 
-      "lat": 51.024329556784, 
-      "lon": 3.002396754796, 
+      "lat": 51.024261056891, 
+      "lon": 3.00250595472, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kronevoordestraat"
     }, 
     {
@@ -153,9 +153,6 @@
       "street": "Kronevoordestraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "19"
       ], 
@@ -1157,19 +1154,15 @@
       "street": "Kronevoordestraat"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "101"
-      ], 
       "hnrlbls": [
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.020317823145, 
-      "lon": 3.004516636926, 
+      "lat": 51.019911937337, 
+      "lon": 3.004240519776, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersPerceelGrb", 
       "street": "Kronevoordestraat"
     }, 
     {
@@ -1178,8 +1171,11 @@
         "002", 
         "101", 
         "102", 
+        "103", 
+        "104", 
         "201", 
-        "202"
+        "202", 
+        "203"
       ], 
       "hnrlbls": [
         "79A"
@@ -1193,20 +1189,15 @@
       "street": "Kronevoordestraat"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "101", 
-        "201"
-      ], 
       "hnrlbls": [
         "79B"
       ], 
       "housenumber": "79B", 
-      "lat": 51.020071962959, 
-      "lon": 3.004573686119, 
+      "lat": 51.020079805532, 
+      "lon": 3.004606527755, 
       "municipality": "Kortemark", 
       "pcode": "8610", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kronevoordestraat"
     }, 
     {

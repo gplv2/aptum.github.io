@@ -97,9 +97,6 @@
       "street": "August Van Landeghemstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "109"
       ], 
@@ -203,14 +200,14 @@
     }, 
     {
       "hnrlbls": [
-        "115"
+        "115-115A"
       ], 
       "housenumber": "115", 
-      "lat": 51.06457233158, 
-      "lon": 4.362153855517, 
+      "lat": 51.064604402135, 
+      "lon": 4.361770681103, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -223,14 +220,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "115A"
+        "115-115A"
       ], 
       "housenumber": "115A", 
-      "lat": 51.064597498198, 
-      "lon": 4.362107917552, 
+      "lat": 51.064604402135, 
+      "lon": 4.361770681103, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -243,6 +240,18 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
+      "street": "August Van Landeghemstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "117"
+      ], 
+      "housenumber": "117", 
+      "lat": 51.06448519717, 
+      "lon": 4.361547871148, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanStraat", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -418,18 +427,6 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "August Van Landeghemstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "13-15"
-      ], 
-      "housenumber": "13", 
-      "lat": 51.061091807262, 
-      "lon": 4.360281808005, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -635,10 +632,12 @@
     }, 
     {
       "busnrs": [
-        "201"
+        "0001", 
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
-        "13-15"
+        "15"
       ], 
       "housenumber": "15", 
       "lat": 51.061091807262, 
@@ -749,11 +748,11 @@
     }, 
     {
       "hnrlbls": [
-        "16-30"
+        "16-30A"
       ], 
       "housenumber": "16", 
-      "lat": 51.061297774773, 
-      "lon": 4.360774468072, 
+      "lat": 51.061303348578, 
+      "lon": 4.360785450837, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -790,6 +789,27 @@
       "housenumber": "162", 
       "lat": 51.066343809585, 
       "lon": 4.361150875113, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "August Van Landeghemstraat"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204"
+      ], 
+      "hnrlbls": [
+        "163"
+      ], 
+      "housenumber": "163", 
+      "lat": 51.066578256655, 
+      "lon": 4.359997571716, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1016,14 +1036,19 @@
         "1-2"
       ], 
       "housenumber": "2", 
-      "lat": 51.060839240994, 
-      "lon": 4.360626190586, 
+      "lat": 51.060840859179, 
+      "lon": 4.360629043193, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "20"
       ], 
@@ -1117,18 +1142,6 @@
       "housenumber": "27", 
       "lat": 51.061335870393, 
       "lon": 4.360498729982, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "August Van Landeghemstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "27A"
-      ], 
-      "housenumber": "27A", 
-      "lat": 51.061368950326, 
-      "lon": 4.360510136218, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1292,7 +1305,7 @@
     }, 
     {
       "hnrlbls": [
-        "40"
+        "11-40"
       ], 
       "housenumber": "40", 
       "lat": 51.062825232091, 
@@ -1340,9 +1353,9 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "201", 
-        "202"
+        "0101", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "41-43"
@@ -1365,22 +1378,6 @@
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
-      "street": "August Van Landeghemstraat"
-    }, 
-    {
-      "busnrs": [
-        "202", 
-        "4"
-      ], 
-      "hnrlbls": [
-        "45"
-      ], 
-      "housenumber": "45", 
-      "lat": 51.061895779493, 
-      "lon": 4.360340444653, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -1425,18 +1422,6 @@
     }, 
     {
       "hnrlbls": [
-        "49-51"
-      ], 
-      "housenumber": "49", 
-      "lat": 51.061997195248, 
-      "lon": 4.360665234437, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van Landeghemstraat"
-    }, 
-    {
-      "hnrlbls": [
         "4A"
       ], 
       "housenumber": "4A", 
@@ -1461,7 +1446,7 @@
     }, 
     {
       "hnrlbls": [
-        "49-51"
+        "51"
       ], 
       "housenumber": "51", 
       "lat": 51.061997195248, 
@@ -1631,6 +1616,11 @@
       "street": "August Van Landeghemstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "61"
       ], 
@@ -1696,9 +1686,11 @@
     }, 
     {
       "busnrs": [
-        "001", 
-        "101", 
-        "201"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "65"
@@ -1773,11 +1765,11 @@
     }, 
     {
       "hnrlbls": [
-        "73"
+        "2-73"
       ], 
       "housenumber": "73", 
-      "lat": 51.062778906794, 
-      "lon": 4.361261526664, 
+      "lat": 51.062777917965, 
+      "lon": 4.361260670913, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -1824,14 +1816,14 @@
         "0402"
       ], 
       "hnrlbls": [
-        "76"
+        "76-78"
       ], 
       "housenumber": "76", 
-      "lat": 51.064575228738, 
-      "lon": 4.362582532079, 
+      "lat": 51.064646693989, 
+      "lon": 4.362657702775, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -1858,14 +1850,14 @@
         "78/0401"
       ], 
       "hnrlbls": [
-        "78"
+        "76-78"
       ], 
       "housenumber": "78", 
-      "lat": 51.064718874304, 
-      "lon": 4.362645140801, 
+      "lat": 51.064646693989, 
+      "lon": 4.362657702775, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -1908,14 +1900,14 @@
         "0302"
       ], 
       "hnrlbls": [
-        "80"
+        "80-82"
       ], 
       "housenumber": "80", 
-      "lat": 51.0648680076, 
-      "lon": 4.362808606678, 
+      "lat": 51.064841677467, 
+      "lon": 4.362976229686, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "August Van Landeghemstraat"
     }, 
     {
@@ -1954,7 +1946,7 @@
         "82/0203"
       ], 
       "hnrlbls": [
-        "82"
+        "80-82"
       ], 
       "housenumber": "82", 
       "lat": 51.064841677467, 

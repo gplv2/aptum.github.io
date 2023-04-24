@@ -181,10 +181,6 @@
       "street": "Markt"
     }, 
     {
-      "apptnrs": [
-        "001", 
-        "002"
-      ], 
       "hnrlbls": [
         "15J"
       ], 
@@ -225,11 +221,11 @@
         "15M"
       ], 
       "housenumber": "15M", 
-      "lat": 51.105307891288, 
-      "lon": 3.990128910775, 
+      "lat": 51.105360378894, 
+      "lon": 3.98995829162, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Markt"
     }, 
     {
@@ -422,8 +418,8 @@
         "24B"
       ], 
       "housenumber": "24B", 
-      "lat": 51.104868832231, 
-      "lon": 3.990733561616, 
+      "lat": 51.104502998867, 
+      "lon": 3.990653845951, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -431,11 +427,31 @@
     }, 
     {
       "hnrlbls": [
+        "24C"
+      ], 
+      "housenumber": "24C", 
+      "lat": 51.104516553538, 
+      "lon": 3.990563786195, 
+      "municipality": "Lokeren", 
+      "pcode": "9160", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Markt"
+    }, 
+    {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
         "25"
       ], 
       "housenumber": "25", 
-      "lat": 51.104853798783, 
-      "lon": 3.990614319454, 
+      "lat": 51.104808214869, 
+      "lon": 3.990442638607, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
       "source": "manueleAanduidingVanGebouw", 
@@ -451,14 +467,63 @@
         "0302"
       ], 
       "hnrlbls": [
+        "25A"
+      ], 
+      "housenumber": "25A", 
+      "lat": 51.104820084451, 
+      "lon": 3.99061244999, 
+      "municipality": "Lokeren", 
+      "pcode": "9160", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Markt"
+    }, 
+    {
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "25B"
+      ], 
+      "housenumber": "25B", 
+      "lat": 51.104639561987, 
+      "lon": 3.99043600539, 
+      "municipality": "Lokeren", 
+      "pcode": "9160", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Markt"
+    }, 
+    {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
         "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.104793304932, 
-      "lon": 3.990165624747, 
+      "lat": 51.104805269428, 
+      "lon": 3.990280750819, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Markt"
+    }, 
+    {
+      "hnrlbls": [
+        "26A"
+      ], 
+      "housenumber": "26A", 
+      "lat": 51.104669989196, 
+      "lon": 3.990169334427, 
+      "municipality": "Lokeren", 
+      "pcode": "9160", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Markt"
     }, 
     {
@@ -529,8 +594,8 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.104478136971, 
-      "lon": 3.990356639742, 
+      "lat": 51.104526904252, 
+      "lon": 3.990343395659, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
       "source": "afgeleidVanGebouw", 
@@ -554,18 +619,12 @@
       "street": "Markt"
     }, 
     {
-      "apptnrs": [
-        "0001", 
-        "0101", 
-        "0201", 
-        "0301"
-      ], 
       "hnrlbls": [
-        "36"
+        "35"
       ], 
-      "housenumber": "36", 
-      "lat": 51.104375752992, 
-      "lon": 3.990440706482, 
+      "housenumber": "35", 
+      "lat": 51.104411770098, 
+      "lon": 3.990431848856, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -668,8 +727,8 @@
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.104335670684, 
-      "lon": 3.991061399524, 
+      "lat": 51.104523807526, 
+      "lon": 3.991117421894, 
       "municipality": "Lokeren", 
       "pcode": "9160", 
       "source": "afgeleidVanGebouw", 
@@ -1053,6 +1112,7 @@
     }, 
     {
       "apptnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301"

@@ -816,11 +816,11 @@
         "0002"
       ], 
       "hnrlbls": [
-        "14"
+        "14-14C"
       ], 
       "housenumber": "14", 
-      "lat": 50.878490182749, 
-      "lon": 4.703104526026, 
+      "lat": 50.878490811192, 
+      "lon": 4.70310481469, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -1034,7 +1034,7 @@
         "0401"
       ], 
       "hnrlbls": [
-        "14C"
+        "14-14C"
       ], 
       "housenumber": "14C", 
       "lat": 50.878490811192, 
@@ -1223,6 +1223,15 @@
       "street": "Tiensestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104"
+      ], 
       "hnrlbls": [
         "159"
       ], 
@@ -1799,6 +1808,8 @@
       ], 
       "busnrs": [
         "0001", 
+        "0003", 
+        "0004", 
         "0101", 
         "0102", 
         "0201", 
@@ -1807,23 +1818,11 @@
         "0302"
       ], 
       "hnrlbls": [
-        "190-190C"
+        "190"
       ], 
       "housenumber": "190", 
-      "lat": 50.874604170227, 
-      "lon": 4.710677195074, 
-      "municipality": "Leuven", 
-      "pcode": "3000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Tiensestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "190-190C"
-      ], 
-      "housenumber": "190C", 
-      "lat": 50.874604170227, 
-      "lon": 4.710677195074, 
+      "lat": 50.874578292112, 
+      "lon": 4.710673170213, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -1950,14 +1949,14 @@
     }, 
     {
       "hnrlbls": [
-        "200"
+        "200-202"
       ], 
       "housenumber": "200", 
-      "lat": 50.874464941229, 
-      "lon": 4.711193772686, 
+      "lat": 50.874464581655, 
+      "lon": 4.71119377006, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensestraat"
     }, 
     {
@@ -1996,11 +1995,11 @@
         "5"
       ], 
       "hnrlbls": [
-        "202"
+        "200-202"
       ], 
       "housenumber": "202", 
-      "lat": 50.874467191889, 
-      "lon": 4.711192652494, 
+      "lat": 50.874464581655, 
+      "lon": 4.71119377006, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2073,15 +2072,6 @@
       "street": "Tiensestraat"
     }, 
     {
-      "apptnrs": [
-        "0001"
-      ], 
-      "busnrs": [
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202"
-      ], 
       "hnrlbls": [
         "209"
       ], 
@@ -2384,31 +2374,26 @@
       "street": "Tiensestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
         "224"
       ], 
       "housenumber": "224", 
       "lat": 50.874204985578, 
       "lon": 4.711862055936, 
-      "municipality": "Leuven", 
-      "pcode": "3000", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Tiensestraat"
-    }, 
-    {
-      "busnrs": [
-        "0101", 
-        "0102", 
-        "0201", 
-        "0202", 
-        "0203"
-      ], 
-      "hnrlbls": [
-        "224A"
-      ], 
-      "housenumber": "224A", 
-      "lat": 50.874224000951, 
-      "lon": 4.711876544974, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2671,8 +2656,8 @@
         "242"
       ], 
       "housenumber": "242", 
-      "lat": 50.874004285755, 
-      "lon": 4.712309551787, 
+      "lat": 50.873928026756, 
+      "lon": 4.712257703146, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2702,8 +2687,8 @@
         "244"
       ], 
       "housenumber": "244", 
-      "lat": 50.873970077196, 
-      "lon": 4.712387301559, 
+      "lat": 50.873976336388, 
+      "lon": 4.712398713618, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2723,11 +2708,11 @@
     }, 
     {
       "hnrlbls": [
-        "246"
+        "246-246A"
       ], 
       "housenumber": "246", 
-      "lat": 50.87400710698, 
-      "lon": 4.712481628197, 
+      "lat": 50.874008266422, 
+      "lon": 4.7124847624, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2742,14 +2727,14 @@
         "302"
       ], 
       "hnrlbls": [
-        "246A"
+        "246-246A"
       ], 
       "housenumber": "246A", 
-      "lat": 50.873959109046, 
-      "lon": 4.712448882702, 
+      "lat": 50.874008266422, 
+      "lon": 4.7124847624, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensestraat"
     }, 
     {
@@ -2799,8 +2784,8 @@
         "248"
       ], 
       "housenumber": "248", 
-      "lat": 50.873997251728, 
-      "lon": 4.712592802532, 
+      "lat": 50.873984287666, 
+      "lon": 4.71256869639, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3617,23 +3602,6 @@
       "busnrs": [
         "0101", 
         "0201", 
-        "0301"
-      ], 
-      "hnrlbls": [
-        "36A"
-      ], 
-      "housenumber": "36A", 
-      "lat": 50.878015527952, 
-      "lon": 4.703453522544, 
-      "municipality": "Leuven", 
-      "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Tiensestraat"
-    }, 
-    {
-      "busnrs": [
-        "0101", 
-        "0201", 
         "0202", 
         "0301", 
         "0302"
@@ -3924,7 +3892,7 @@
     }, 
     {
       "hnrlbls": [
-        "51"
+        "51-51A"
       ], 
       "housenumber": "51", 
       "lat": 50.877383841899, 
@@ -3936,14 +3904,14 @@
     }, 
     {
       "hnrlbls": [
-        "51A"
+        "51-51A"
       ], 
       "housenumber": "51A", 
-      "lat": 50.877416961396, 
-      "lon": 4.704850091174, 
+      "lat": 50.877383841899, 
+      "lon": 4.70480069144, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensestraat"
     }, 
     {
@@ -4284,11 +4252,11 @@
     }, 
     {
       "hnrlbls": [
-        "71"
+        "71-71C"
       ], 
       "housenumber": "71", 
-      "lat": 50.877076815746, 
-      "lon": 4.705375930681, 
+      "lat": 50.87707681983, 
+      "lon": 4.705374509844, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -4308,7 +4276,7 @@
         "0403"
       ], 
       "hnrlbls": [
-        "71C"
+        "71-71C"
       ], 
       "housenumber": "71C", 
       "lat": 50.87707681983, 
@@ -4328,11 +4296,11 @@
         "0302"
       ], 
       "hnrlbls": [
-        "72"
+        "72-72A"
       ], 
       "housenumber": "72", 
-      "lat": 50.87698651146, 
-      "lon": 4.704954990835, 
+      "lat": 50.876986687984, 
+      "lon": 4.704956128792, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -4340,14 +4308,14 @@
     }, 
     {
       "hnrlbls": [
-        "72A"
+        "72-72A"
       ], 
       "housenumber": "72A", 
-      "lat": 50.876987865164, 
-      "lon": 4.704953153421, 
+      "lat": 50.876986687984, 
+      "lon": 4.704956128792, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensestraat"
     }, 
     {
@@ -4422,7 +4390,7 @@
     }, 
     {
       "hnrlbls": [
-        "4-8"
+        "6-8"
       ], 
       "housenumber": "8", 
       "lat": 50.878508316735, 
@@ -4603,7 +4571,7 @@
         "0406"
       ], 
       "hnrlbls": [
-        "86"
+        "86-88"
       ], 
       "housenumber": "86", 
       "lat": 50.876462585764, 
@@ -4633,14 +4601,14 @@
     }, 
     {
       "hnrlbls": [
-        "88"
+        "86-88"
       ], 
       "housenumber": "88", 
-      "lat": 50.876421518382, 
-      "lon": 4.706143313451, 
+      "lat": 50.876462585764, 
+      "lon": 4.706148439879, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Tiensestraat"
     }, 
     {
@@ -4679,8 +4647,8 @@
         "90-90A"
       ], 
       "housenumber": "90", 
-      "lat": 50.876432566998, 
-      "lon": 4.706239868465, 
+      "lat": 50.876411622003, 
+      "lon": 4.706208459073, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -4697,8 +4665,8 @@
         "90-90A"
       ], 
       "housenumber": "90A", 
-      "lat": 50.876432566998, 
-      "lon": 4.706239868465, 
+      "lat": 50.876411622003, 
+      "lon": 4.706208459073, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 

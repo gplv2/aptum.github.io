@@ -1,15 +1,26 @@
 {
   "addresses": [
     {
-      "hnrlbls": [
-        "10"
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
       ], 
-      "housenumber": "10", 
-      "lat": 51.178933571572, 
-      "lon": 3.934149823525, 
+      "hnrlbls": [
+        "1"
+      ], 
+      "housenumber": "1", 
+      "lat": 51.178737163184, 
+      "lon": 3.931610719815, 
       "municipality": "Moerbeke", 
       "pcode": "9180", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dorpvaart"
     }, 
     {
@@ -89,11 +100,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.17855273527, 
-      "lon": 3.93246847483, 
+      "lat": 51.178402844233, 
+      "lon": 3.932333161083, 
       "municipality": "Moerbeke", 
       "pcode": "9180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Dorpvaart"
     }, 
     {
@@ -301,15 +312,22 @@
       "street": "Dorpvaart"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.178736559392, 
-      "lon": 3.931763598838, 
+      "lat": 51.178707039285, 
+      "lon": 3.931802200378, 
       "municipality": "Moerbeke", 
       "pcode": "9180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Dorpvaart"
     }, 
     {
@@ -341,8 +359,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.178482427201, 
-      "lon": 3.938033032244, 
+      "lat": 51.178574245439, 
+      "lon": 3.938045056712, 
       "municipality": "Moerbeke", 
       "pcode": "9180", 
       "source": "afgeleidVanGebouw", 
@@ -413,11 +431,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.178736283515, 
-      "lon": 3.932931674069, 
+      "lat": 51.178753890202, 
+      "lon": 3.932928649795, 
       "municipality": "Moerbeke", 
       "pcode": "9180", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorpvaart"
     }, 
     {
@@ -571,18 +589,6 @@
       "housenumber": "49", 
       "lat": 51.178004894215, 
       "lon": 3.936637712384, 
-      "municipality": "Moerbeke", 
-      "pcode": "9180", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Dorpvaart"
-    }, 
-    {
-      "hnrlbls": [
-        "5"
-      ], 
-      "housenumber": "5", 
-      "lat": 51.178657272608, 
-      "lon": 3.931834841862, 
       "municipality": "Moerbeke", 
       "pcode": "9180", 
       "source": "afgeleidVanGebouw", 
@@ -1054,6 +1060,30 @@
       "municipality": "Moerbeke", 
       "pcode": "9180", 
       "source": "afgeleidVanGebouw", 
+      "street": "Dorpvaart"
+    }, 
+    {
+      "hnrlbls": [
+        "8A"
+      ], 
+      "housenumber": "8A", 
+      "lat": 51.178556691477, 
+      "lon": 3.933542694461, 
+      "municipality": "Moerbeke", 
+      "pcode": "9180", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Dorpvaart"
+    }, 
+    {
+      "hnrlbls": [
+        "8B"
+      ], 
+      "housenumber": "8B", 
+      "lat": 51.178530729507, 
+      "lon": 3.933669066859, 
+      "municipality": "Moerbeke", 
+      "pcode": "9180", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Dorpvaart"
     }, 
     {

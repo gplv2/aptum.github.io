@@ -93,8 +93,8 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.234871214054, 
-      "lon": 4.421163195425, 
+      "lat": 51.23487281028, 
+      "lon": 4.421211447467, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -153,17 +153,34 @@
     }, 
     {
       "hnrlbls": [
-        "18-26"
+        "26"
       ], 
       "housenumber": "26", 
-      "lat": 51.234799395583, 
-      "lon": 4.421764021238, 
+      "lat": 51.23489880149, 
+      "lon": 4.42177530348, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "IJzerlaan"
     }, 
     {
+      "hnrlbls": [
+        "26A"
+      ], 
+      "housenumber": "26A", 
+      "lat": 51.234894255508, 
+      "lon": 4.421889266183, 
+      "municipality": "Antwerpen", 
+      "pcode": "2060", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "IJzerlaan"
+    }, 
+    {
+      "apptnrs": [
+        "201", 
+        "301", 
+        "601"
+      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -844,8 +861,11 @@
       "street": "IJzerlaan"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "9"

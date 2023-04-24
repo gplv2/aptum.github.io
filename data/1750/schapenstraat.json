@@ -2,10 +2,8 @@
   "addresses": [
     {
       "apptnrs": [
-        "1.0"
-      ], 
-      "busnrs": [
-        "1"
+        "bus 1", 
+        "bus 2"
       ], 
       "hnrlbls": [
         "1"
@@ -966,7 +964,10 @@
     }, 
     {
       "apptnrs": [
-        "1.0"
+        "/2"
+      ], 
+      "busnrs": [
+        "/1"
       ], 
       "hnrlbls": [
         "28-30"
@@ -1413,6 +1414,18 @@
       "municipality": "Lennik", 
       "pcode": "1750", 
       "source": "afgeleidVanGebouw", 
+      "street": "Schapenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "7"
+      ], 
+      "housenumber": "7", 
+      "lat": 50.813056904036, 
+      "lon": 4.168588741271, 
+      "municipality": "Lennik", 
+      "pcode": "1750", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Schapenstraat"
     }, 
     {

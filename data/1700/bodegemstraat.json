@@ -47,6 +47,22 @@
       "street": "Bodegemstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "106"
+      ], 
+      "housenumber": "106", 
+      "lat": 50.846052089111, 
+      "lon": 4.236313974279, 
+      "municipality": "Dilbeek", 
+      "pcode": "1700", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bodegemstraat"
+    }, 
+    {
       "hnrlbls": [
         "107"
       ], 
@@ -99,11 +115,11 @@
         "113"
       ], 
       "housenumber": "113", 
-      "lat": 50.847225465083, 
-      "lon": 4.237253675496, 
+      "lat": 50.846669123535, 
+      "lon": 4.237030163963, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Bodegemstraat"
     }, 
     {
@@ -867,9 +883,6 @@
       "street": "Bodegemstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "188"
       ], 
@@ -2027,26 +2040,29 @@
       "street": "Bodegemstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "202"
+        "001"
       ], 
       "hnrlbls": [
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 50.844719305677, 
-      "lon": 4.238740727697, 
+      "lat": 50.844630092534, 
+      "lon": 4.238707180137, 
       "municipality": "Dilbeek", 
       "pcode": "1700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bodegemstraat"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "301", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "59"
@@ -2085,8 +2101,7 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "2.0"
+        "101"
       ], 
       "busnrs": [
         "201"

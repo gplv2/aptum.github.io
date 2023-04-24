@@ -652,11 +652,11 @@
         "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.044049635399, 
-      "lon": 4.474229084379, 
+      "lat": 51.044049891571, 
+      "lon": 4.474244057135, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Eikestraat"
     }, 
     {
@@ -794,17 +794,30 @@
     }, 
     {
       "busnrs": [
-        "9999"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.043944535933, 
-      "lon": 4.470803505405, 
+      "lat": 51.043827553765, 
+      "lon": 4.470947266002, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Eikestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "92A"
+      ], 
+      "housenumber": "92A", 
+      "lat": 51.043809793236, 
+      "lon": 4.470904164361, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Eikestraat"
     }, 
     {

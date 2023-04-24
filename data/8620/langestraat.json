@@ -2,11 +2,11 @@
   "addresses": [
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "202", 
-        "302"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0202", 
+        "0302"
       ], 
       "hnrlbls": [
         "1"
@@ -45,7 +45,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "103"
@@ -100,7 +100,7 @@
     }, 
     {
       "busnrs": [
-        "201"
+        "0201"
       ], 
       "hnrlbls": [
         "107"
@@ -199,7 +199,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "121"
@@ -214,7 +214,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "123"
@@ -253,8 +253,8 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101"
+        "0001", 
+        "0101"
       ], 
       "hnrlbls": [
         "129"
@@ -389,7 +389,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "149"
@@ -755,12 +755,12 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "103", 
-        "201", 
-        "202"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "42"
@@ -835,6 +835,12 @@
       "street": "Langestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "47"
       ], 
@@ -865,7 +871,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "5"
@@ -921,9 +927,9 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "201"
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "54A-56"
@@ -977,23 +983,23 @@
         "58"
       ], 
       "housenumber": "58", 
-      "lat": 51.132035105154, 
-      "lon": 2.751931630275, 
+      "lat": 51.132060731219, 
+      "lon": 2.752076210239, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Langestraat"
     }, 
     {
       "hnrlbls": [
-        "58A-60"
+        "58A"
       ], 
       "housenumber": "58A", 
-      "lat": 51.132023653156, 
-      "lon": 2.751830714384, 
+      "lat": 51.132046465243, 
+      "lon": 2.752032406498, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Langestraat"
     }, 
     {
@@ -1010,17 +1016,17 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
-        "58A-60"
+        "60"
       ], 
       "housenumber": "60", 
-      "lat": 51.132023653156, 
-      "lon": 2.751830714384, 
+      "lat": 51.132023655113, 
+      "lon": 2.75183085721, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "afgeleidVanGebouw", 
@@ -1043,19 +1049,19 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 51.131959706177, 
-      "lon": 2.751651880044, 
+      "lat": 51.131864091819, 
+      "lon": 2.751688197187, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "afgeleidVanGebouw", 
@@ -1078,6 +1084,10 @@
       "street": "Langestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "64"
       ], 
@@ -1103,9 +1113,9 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "201"
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "66"
@@ -1168,11 +1178,11 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "201", 
-        "202", 
-        "301", 
-        "303"
+        "0101", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0303"
       ], 
       "hnrlbls": [
         "70"
@@ -1319,7 +1329,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "79"
@@ -1341,8 +1351,8 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.131732327323, 
-      "lon": 2.756956805888, 
+      "lat": 51.131732532934, 
+      "lon": 2.757017957115, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1350,7 +1360,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "80"
@@ -1466,26 +1476,30 @@
     }, 
     {
       "hnrlbls": [
-        "91-91A"
+        "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.132260554816, 
-      "lon": 2.75204686274, 
+      "lat": 51.132224458994, 
+      "lon": 2.752096267118, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Langestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
-        "91-91A"
+        "91A"
       ], 
       "housenumber": "91A", 
-      "lat": 51.132260554816, 
-      "lon": 2.75204686274, 
+      "lat": 51.132260556772, 
+      "lon": 2.752047005567, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Langestraat"
     }, 
     {
@@ -1502,7 +1516,7 @@
     }, 
     {
       "busnrs": [
-        "101"
+        "0101"
       ], 
       "hnrlbls": [
         "93"
@@ -1529,8 +1543,8 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "201"
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "95"

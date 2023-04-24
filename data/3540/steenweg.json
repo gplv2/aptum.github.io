@@ -255,11 +255,11 @@
         "137"
       ], 
       "housenumber": "137", 
-      "lat": 50.945100021586, 
-      "lon": 5.185512885009, 
+      "lat": 50.94510020037, 
+      "lon": 5.185513030425, 
       "municipality": "Herk-de-Stad", 
       "pcode": "3540", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Steenweg"
     }, 
     {
@@ -498,19 +498,27 @@
       "street": "Steenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "19"
       ], 
       "housenumber": "19", 
-      "lat": 50.948045542291, 
-      "lon": 5.213494506396, 
+      "lat": 50.948047622067, 
+      "lon": 5.21355530998, 
       "municipality": "Herk-de-Stad", 
       "pcode": "3540", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "19A"
+      ], 
+      "housenumber": "19A", 
+      "lat": 50.948047651334, 
+      "lon": 5.213438759143, 
+      "municipality": "Herk-de-Stad", 
+      "pcode": "3540", 
+      "source": "afgeleidVanGebouw", 
       "street": "Steenweg"
     }, 
     {
@@ -556,6 +564,18 @@
       "housenumber": "22", 
       "lat": 50.947511193131, 
       "lon": 5.213793540367, 
+      "municipality": "Herk-de-Stad", 
+      "pcode": "3540", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "23A"
+      ], 
+      "housenumber": "23A", 
+      "lat": 50.948016455683, 
+      "lon": 5.212663607608, 
       "municipality": "Herk-de-Stad", 
       "pcode": "3540", 
       "source": "afgeleidVanGebouw", 
@@ -1171,17 +1191,22 @@
     }, 
     {
       "busnrs": [
-        "1"
+        "1", 
+        "101", 
+        "102", 
+        "2", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 50.946871327143, 
-      "lon": 5.204859435684, 
+      "lat": 50.946845418285, 
+      "lon": 5.204824108608, 
       "municipality": "Herk-de-Stad", 
       "pcode": "3540", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Steenweg"
     }, 
     {

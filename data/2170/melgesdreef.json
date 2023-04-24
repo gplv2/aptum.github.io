@@ -246,7 +246,6 @@
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6"
@@ -276,8 +275,7 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "1"
       ], 
       "hnrlbls": [
         "118"
@@ -1760,23 +1758,27 @@
       "street": "Melgesdreef"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
-        "4", 
-        "5", 
         "6"
       ], 
       "hnrlbls": [
         "28"
       ], 
       "housenumber": "28", 
-      "lat": 51.255546335227, 
-      "lon": 4.459609412906, 
+      "lat": 51.255493707257, 
+      "lon": 4.459553446217, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Melgesdreef"
     }, 
     {
@@ -1792,9 +1794,13 @@
       "street": "Melgesdreef"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -1829,6 +1835,11 @@
       "street": "Melgesdreef"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "32"
       ], 
@@ -2164,6 +2175,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanGebouw", 
+      "street": "Melgesdreef"
+    }, 
+    {
+      "hnrlbls": [
+        "65"
+      ], 
+      "housenumber": "65", 
+      "lat": 51.255602907444, 
+      "lon": 4.457327145721, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Melgesdreef"
     }, 
     {

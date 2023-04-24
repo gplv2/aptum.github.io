@@ -213,12 +213,16 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4", 
-        "5"
+        "4"
       ], 
       "hnrlbls": [
         "111"
@@ -740,11 +744,12 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
         "5"
       ], 
       "hnrlbls": [
@@ -771,6 +776,11 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "144"
       ], 
@@ -905,13 +915,9 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
-      "apptnrs": [
-        "2.0"
-      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "158"
@@ -967,9 +973,6 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
       "hnrlbls": [
         "166"
       ], 
@@ -1082,8 +1085,8 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 51.204077842605, 
-      "lon": 4.409571897894, 
+      "lat": 51.204067340792, 
+      "lon": 4.409530108847, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1379,14 +1382,20 @@
     }, 
     {
       "busnrs": [
+        "001", 
+        "002", 
+        "003", 
         "101", 
+        "102", 
         "103", 
         "201", 
         "202", 
         "203", 
         "301", 
+        "302", 
         "303", 
-        "401"
+        "401", 
+        "403"
       ], 
       "hnrlbls": [
         "36"
@@ -1793,6 +1802,11 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "71"
       ], 
@@ -1854,14 +1868,14 @@
     }, 
     {
       "hnrlbls": [
-        "76-157"
+        "76"
       ], 
       "housenumber": "76", 
-      "lat": 51.201791580448, 
-      "lon": 4.406254262098, 
+      "lat": 51.20174849507, 
+      "lon": 4.406349084916, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Van Schoonbekestraat"
     }, 
     {
@@ -1990,13 +2004,13 @@
       "street": "Van Schoonbekestraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "90"

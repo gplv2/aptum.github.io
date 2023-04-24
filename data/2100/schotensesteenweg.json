@@ -444,6 +444,10 @@
       "street": "Schotensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "150"
       ], 
@@ -537,6 +541,10 @@
       "street": "Schotensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "156"
       ], 
@@ -634,12 +642,32 @@
       "street": "Schotensesteenweg"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6"
+      ], 
       "hnrlbls": [
         "160"
       ], 
       "housenumber": "160", 
-      "lat": 51.22342458172, 
-      "lon": 4.481386030108, 
+      "lat": 51.223361262179, 
+      "lon": 4.481429104642, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Schotensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "162"
+      ], 
+      "housenumber": "162", 
+      "lat": 51.223487003641, 
+      "lon": 4.481341665009, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -655,11 +683,11 @@
         "164"
       ], 
       "housenumber": "164", 
-      "lat": 51.223643515368, 
-      "lon": 4.481316709251, 
+      "lat": 51.223607917325, 
+      "lon": 4.481320917018, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schotensesteenweg"
     }, 
     {
@@ -676,11 +704,11 @@
         "166"
       ], 
       "housenumber": "166", 
-      "lat": 51.223764363142, 
-      "lon": 4.481270911159, 
+      "lat": 51.223697827854, 
+      "lon": 4.481293079685, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schotensesteenweg"
     }, 
     {
@@ -733,11 +761,11 @@
         "170"
       ], 
       "housenumber": "170", 
-      "lat": 51.223887710372, 
-      "lon": 4.481243154805, 
+      "lat": 51.223823074983, 
+      "lon": 4.481252445267, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schotensesteenweg"
     }, 
     {
@@ -791,31 +819,45 @@
       "street": "Schotensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
-        "6", 
-        "7"
+        "6"
       ], 
       "hnrlbls": [
         "174"
       ], 
       "housenumber": "174", 
-      "lat": 51.224013583921, 
-      "lon": 4.481205384459, 
+      "lat": 51.22394706235, 
+      "lon": 4.481213238998, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Schotensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -825,8 +867,8 @@
         "178"
       ], 
       "housenumber": "178", 
-      "lat": 51.22410207051, 
-      "lon": 4.481162656355, 
+      "lat": 51.224071770001, 
+      "lon": 4.481172745983, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -866,19 +908,18 @@
       "street": "Schotensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "183"
@@ -1001,10 +1042,13 @@
         "002", 
         "101", 
         "102", 
+        "103", 
         "201", 
         "202", 
+        "203", 
         "301", 
-        "302"
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "193"
@@ -1018,18 +1062,18 @@
       "street": "Schotensesteenweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
       ], 
       "hnrlbls": [
         "197"
@@ -1067,6 +1111,19 @@
       "street": "Schotensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -2152,6 +2209,18 @@
       "street": "Schotensesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
+      ], 
       "hnrlbls": [
         "409"
       ], 
@@ -2173,6 +2242,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Schotensesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "411"
+      ], 
+      "housenumber": "411", 
+      "lat": 51.229808823634, 
+      "lon": 4.482621705082, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Schotensesteenweg"
     }, 
     {

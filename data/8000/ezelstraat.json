@@ -634,14 +634,14 @@
     }, 
     {
       "hnrlbls": [
-        "16"
+        "16-25"
       ], 
       "housenumber": "16", 
-      "lat": 51.211909010051, 
-      "lon": 3.220068363983, 
+      "lat": 51.211945663502, 
+      "lon": 3.220130721793, 
       "municipality": "Brugge", 
       "pcode": "8000", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Ezelstraat"
     }, 
     {
@@ -850,8 +850,8 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 51.213008986331, 
-      "lon": 3.218840173908, 
+      "lat": 51.213043698519, 
+      "lon": 3.218915461404, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1010,8 +1010,8 @@
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 51.212584055744, 
-      "lon": 3.218858947092, 
+      "lat": 51.212552676051, 
+      "lon": 3.218812059993, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1034,8 +1034,8 @@
         "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.212626112643, 
-      "lon": 3.218792788983, 
+      "lat": 51.212606396154, 
+      "lon": 3.21875277066, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1078,12 +1078,29 @@
       "street": "Ezelstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "49"
+        "49-49A"
       ], 
       "housenumber": "49", 
-      "lat": 51.212706060152, 
-      "lon": 3.218657283224, 
+      "lat": 51.212703623267, 
+      "lon": 3.218647038302, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Ezelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "49-49A"
+      ], 
+      "housenumber": "49A", 
+      "lat": 51.212703623267, 
+      "lon": 3.218647038302, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1106,23 +1123,32 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.21335914173, 
-      "lon": 3.21851809682, 
+      "lat": 51.213370590339, 
+      "lon": 3.218475162793, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
       "street": "Ezelstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
-        "51"
+        "51-51A"
       ], 
       "housenumber": "51", 
-      "lat": 51.21275452995, 
-      "lon": 3.218594258558, 
+      "lat": 51.212755358858, 
+      "lon": 3.218605544998, 
+      "municipality": "Brugge", 
+      "pcode": "8000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Ezelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "51-51A"
+      ], 
+      "housenumber": "51A", 
+      "lat": 51.212755358858, 
+      "lon": 3.218605544998, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1133,8 +1159,8 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 51.212720455153, 
-      "lon": 3.218455122362, 
+      "lat": 51.212799203912, 
+      "lon": 3.218547643592, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1209,8 +1235,8 @@
         "1-68"
       ], 
       "housenumber": "60", 
-      "lat": 51.213838715838, 
-      "lon": 3.218442582496, 
+      "lat": 51.21378919818, 
+      "lon": 3.218286934811, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1233,8 +1259,8 @@
         "1-68"
       ], 
       "housenumber": "62", 
-      "lat": 51.213838715838, 
-      "lon": 3.218442582496, 
+      "lat": 51.21378919818, 
+      "lon": 3.218286934811, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1264,8 +1290,8 @@
         "1-68"
       ], 
       "housenumber": "64", 
-      "lat": 51.213838715838, 
-      "lon": 3.218442582496, 
+      "lat": 51.21378919818, 
+      "lon": 3.218286934811, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1294,8 +1320,8 @@
         "1-68"
       ], 
       "housenumber": "66", 
-      "lat": 51.213838715838, 
-      "lon": 3.218442582496, 
+      "lat": 51.21378919818, 
+      "lon": 3.218286934811, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1321,8 +1347,8 @@
         "1-68"
       ], 
       "housenumber": "68", 
-      "lat": 51.213838715838, 
-      "lon": 3.218442582496, 
+      "lat": 51.21378919818, 
+      "lon": 3.218286934811, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1503,8 +1529,8 @@
         "79"
       ], 
       "housenumber": "79", 
-      "lat": 51.213513894581, 
-      "lon": 3.217737100661, 
+      "lat": 51.213525513942, 
+      "lon": 3.217748693604, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 
@@ -1693,8 +1719,8 @@
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 51.2143417604, 
-      "lon": 3.21720384409, 
+      "lat": 51.214334369214, 
+      "lon": 3.217192576116, 
       "municipality": "Brugge", 
       "pcode": "8000", 
       "source": "afgeleidVanGebouw", 

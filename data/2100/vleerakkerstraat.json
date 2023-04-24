@@ -159,11 +159,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.20258564473, 
-      "lon": 4.474815108234, 
+      "lat": 51.202693511849, 
+      "lon": 4.474709334985, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vleerakkerstraat"
     }, 
     {
@@ -235,10 +235,10 @@
       "street": "Vleerakkerstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "26"
@@ -252,6 +252,11 @@
       "street": "Vleerakkerstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "26A"
       ], 
@@ -287,6 +292,30 @@
       "housenumber": "29", 
       "lat": 51.201866009363, 
       "lon": 4.4755305509, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Vleerakkerstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2A"
+      ], 
+      "housenumber": "2A", 
+      "lat": 51.202667561083, 
+      "lon": 4.474780241844, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Vleerakkerstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2C"
+      ], 
+      "housenumber": "2C", 
+      "lat": 51.202641878246, 
+      "lon": 4.474853009238, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -349,7 +378,7 @@
         "202"
       ], 
       "hnrlbls": [
-        "33-35"
+        "33"
       ], 
       "housenumber": "33", 
       "lat": 51.201762650849, 
@@ -387,18 +416,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Vleerakkerstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "33-35"
-      ], 
-      "housenumber": "35", 
-      "lat": 51.201762650849, 
-      "lon": 4.475520869873, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
       "street": "Vleerakkerstraat"
     }, 
     {
@@ -626,8 +643,11 @@
       "street": "Vleerakkerstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 

@@ -100,6 +100,7 @@
     {
       "busnrs": [
         "A", 
+        "B", 
         "C", 
         "D", 
         "E", 
@@ -150,15 +151,19 @@
       "street": "Gemeentestraat"
     }, 
     {
+      "apptnrs": [
+        "A", 
+        "B"
+      ], 
       "hnrlbls": [
-        "19-21"
+        "19"
       ], 
       "housenumber": "19", 
-      "lat": 51.161045239488, 
-      "lon": 4.67218023507, 
+      "lat": 51.161193873411, 
+      "lon": 4.672160332403, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gemeentestraat"
     }, 
     {
@@ -195,15 +200,14 @@
         "F"
       ], 
       "hnrlbls": [
-        "19-21", 
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.161045239488, 
-      "lon": 4.67218023507, 
+      "lat": 51.161194490926, 
+      "lon": 4.67223467092, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Gemeentestraat"
     }, 
     {
@@ -456,8 +460,8 @@
         "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.161626249129, 
-      "lon": 4.673475736493, 
+      "lat": 51.161563246014, 
+      "lon": 4.673577106242, 
       "municipality": "Nijlen", 
       "pcode": "2560", 
       "source": "afgeleidVanGebouw", 

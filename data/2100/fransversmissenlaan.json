@@ -1,11 +1,11 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "1"
@@ -355,11 +355,11 @@
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 51.227384054309, 
-      "lon": 4.478149806698, 
+      "lat": 51.227125752618, 
+      "lon": 4.478027231191, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Frans Versmissenlaan"
     }, 
     {
@@ -489,6 +489,10 @@
       "street": "Frans Versmissenlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
         "1"
       ], 

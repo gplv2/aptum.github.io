@@ -30,15 +30,24 @@
       "street": "Groenplaats"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501", 
+        "502"
+      ], 
       "busnrs": [
         "1", 
         "10", 
-        "2", 
         "3", 
         "4", 
         "5", 
-        "6", 
-        "7", 
         "8", 
         "9"
       ], 
@@ -51,6 +60,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Groenplaats"
+    }, 
+    {
+      "hnrlbls": [
+        "11A"
+      ], 
+      "housenumber": "11A", 
+      "lat": 51.219618565068, 
+      "lon": 4.400954489253, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Groenplaats"
     }, 
     {
@@ -369,6 +390,7 @@
     }, 
     {
       "apptnrs": [
+        "101", 
         "201", 
         "301"
       ], 

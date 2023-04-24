@@ -35,10 +35,16 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
         "4", 
         "5"
       ], 
@@ -206,11 +212,23 @@
         "117"
       ], 
       "housenumber": "117", 
-      "lat": 51.178241321257, 
-      "lon": 4.424907046089, 
+      "lat": 51.178235254162, 
+      "lon": 4.424813229391, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Prins Boudewijnlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "117A"
+      ], 
+      "housenumber": "117A", 
+      "lat": 51.178215117928, 
+      "lon": 4.424817208959, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Prins Boudewijnlaan"
     }, 
     {
@@ -363,14 +381,14 @@
     }, 
     {
       "hnrlbls": [
-        "108-134"
+        "134"
       ], 
       "housenumber": "134", 
-      "lat": 51.175688001456, 
-      "lon": 4.424417041006, 
+      "lat": 51.175618932055, 
+      "lon": 4.424495318306, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Prins Boudewijnlaan"
     }, 
     {
@@ -386,14 +404,18 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "3"
       ], 
       "hnrlbls": [
         "136-136A"
@@ -436,21 +458,33 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "11", 
         "12", 
-        "13", 
-        "14", 
         "2", 
         "3", 
         "4", 
         "5", 
         "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
         "138"
@@ -476,26 +510,15 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
-      ], 
       "hnrlbls": [
         "140"
       ], 
       "housenumber": "140", 
-      "lat": 51.175245264866, 
-      "lon": 4.424710928661, 
+      "lat": 51.175245152836, 
+      "lon": 4.424569508614, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Prins Boudewijnlaan"
     }, 
     {
@@ -511,25 +534,15 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "301", 
-        "302", 
-        "401", 
-        "402"
-      ], 
       "hnrlbls": [
         "142"
       ], 
       "housenumber": "142", 
-      "lat": 51.175147900162, 
-      "lon": 4.424749990439, 
+      "lat": 51.175124704393, 
+      "lon": 4.424573509566, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Prins Boudewijnlaan"
     }, 
     {
@@ -599,9 +612,12 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -613,6 +629,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
+      "street": "Prins Boudewijnlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "150A"
+      ], 
+      "housenumber": "150A", 
+      "lat": 51.174602930224, 
+      "lon": 4.424925064304, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Prins Boudewijnlaan"
     }, 
     {
@@ -721,7 +749,6 @@
         "3", 
         "4", 
         "6", 
-        "7", 
         "8"
       ], 
       "hnrlbls": [
@@ -1989,17 +2016,27 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
-        "7", 
-        "8", 
-        "9"
+        "7"
       ], 
       "hnrlbls": [
         "78-78A"
@@ -2046,6 +2083,18 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
         "10", 
@@ -2070,10 +2119,13 @@
       "street": "Prins Boudewijnlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
         "4"
       ], 
       "hnrlbls": [
@@ -2101,7 +2153,9 @@
         "303", 
         "401", 
         "402", 
-        "403"
+        "403", 
+        "501", 
+        "502"
       ], 
       "hnrlbls": [
         "84"

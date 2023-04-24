@@ -326,8 +326,8 @@
         "129"
       ], 
       "housenumber": "129", 
-      "lat": 51.277581544967, 
-      "lon": 5.06511911199, 
+      "lat": 51.277585614346, 
+      "lon": 5.06509968229, 
       "municipality": "Retie", 
       "pcode": "2470", 
       "source": "afgeleidVanGebouw", 
@@ -846,6 +846,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0002", 
         "0003", 
         "0004", 
@@ -863,6 +864,23 @@
       "municipality": "Retie", 
       "pcode": "2470", 
       "source": "afgeleidVanGebouw", 
+      "street": "Turnhoutsebaan"
+    }, 
+    {
+      "busnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "34A"
+      ], 
+      "housenumber": "34A", 
+      "lat": 51.270391407901, 
+      "lon": 5.079363849162, 
+      "municipality": "Retie", 
+      "pcode": "2470", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -1266,6 +1284,18 @@
     }, 
     {
       "hnrlbls": [
+        "73"
+      ], 
+      "housenumber": "73", 
+      "lat": 51.272118452284, 
+      "lon": 5.075183033514, 
+      "municipality": "Retie", 
+      "pcode": "2470", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Turnhoutsebaan"
+    }, 
+    {
+      "hnrlbls": [
         "74"
       ], 
       "housenumber": "74", 
@@ -1536,11 +1566,11 @@
         "97"
       ], 
       "housenumber": "97", 
-      "lat": 51.274525845509, 
-      "lon": 5.070673694937, 
+      "lat": 51.274435244877, 
+      "lon": 5.070642664212, 
       "municipality": "Retie", 
       "pcode": "2470", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Turnhoutsebaan"
     }, 
     {
@@ -1548,11 +1578,11 @@
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 51.275011777374, 
-      "lon": 5.071353415529, 
+      "lat": 51.274942906358, 
+      "lon": 5.07112953574, 
       "municipality": "Retie", 
       "pcode": "2470", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Turnhoutsebaan"
     }
   ]

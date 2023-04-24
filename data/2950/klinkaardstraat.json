@@ -113,11 +113,11 @@
         "107A"
       ], 
       "housenumber": "107A", 
-      "lat": 51.35043732094, 
-      "lon": 4.407839243437, 
+      "lat": 51.350473187834, 
+      "lon": 4.407823916235, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Klinkaardstraat"
     }, 
     {
@@ -137,11 +137,11 @@
         "109"
       ], 
       "housenumber": "109", 
-      "lat": 51.350661663571, 
-      "lon": 4.407825943353, 
+      "lat": 51.3505124433, 
+      "lon": 4.407888539121, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Klinkaardstraat"
     }, 
     {
@@ -286,8 +286,8 @@
         "122"
       ], 
       "housenumber": "122", 
-      "lat": 51.349669067545, 
-      "lon": 4.40692645806, 
+      "lat": 51.349679587913, 
+      "lon": 4.406912688048, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanPerceelGrb", 
@@ -819,6 +819,18 @@
       "municipality": "Kapellen", 
       "pcode": "2950", 
       "source": "afgeleidVanGebouw", 
+      "street": "Klinkaardstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "179"
+      ], 
+      "housenumber": "179", 
+      "lat": 51.355553354701, 
+      "lon": 4.422468084306, 
+      "municipality": "Kapellen", 
+      "pcode": "2950", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Klinkaardstraat"
     }, 
     {
@@ -2231,11 +2243,11 @@
         "84"
       ], 
       "housenumber": "84", 
-      "lat": 51.348970253594, 
-      "lon": 4.404092937142, 
+      "lat": 51.349135887261, 
+      "lon": 4.40413755905, 
       "municipality": "Kapellen", 
       "pcode": "2950", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Klinkaardstraat"
     }, 
     {
@@ -2371,10 +2383,10 @@
       "street": "Klinkaardstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003"
       ], 
       "hnrlbls": [
         "95"

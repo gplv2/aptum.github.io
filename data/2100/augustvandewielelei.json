@@ -527,6 +527,10 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "181"
       ], 
@@ -731,15 +735,15 @@
       "street": "August Van de Wielelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
       ], 
       "hnrlbls": [
         "219"
@@ -865,6 +869,16 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1132,6 +1146,17 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1140,11 +1165,10 @@
         "5", 
         "6", 
         "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
-        "249-251"
+        "249"
       ], 
       "housenumber": "249", 
       "lat": 51.220812508643, 
@@ -1177,18 +1201,6 @@
       "housenumber": "250", 
       "lat": 51.220145941769, 
       "lon": 4.48474721412, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "hnrlbls": [
-        "249-251"
-      ], 
-      "housenumber": "251", 
-      "lat": 51.220812508643, 
-      "lon": 4.485486445056, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1264,12 +1276,18 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
         "4", 
-        "5", 
         "6", 
         "7", 
         "8"
@@ -1430,11 +1448,11 @@
         "302"
       ], 
       "hnrlbls": [
-        "269"
+        "269-271"
       ], 
       "housenumber": "269", 
-      "lat": 51.221055892051, 
-      "lon": 4.486679502813, 
+      "lat": 51.221064476367, 
+      "lon": 4.486723896032, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1470,11 +1488,11 @@
     }, 
     {
       "hnrlbls": [
-        "271"
+        "269-271"
       ], 
       "housenumber": "271", 
-      "lat": 51.22107279116, 
-      "lon": 4.486768145447, 
+      "lat": 51.221064476367, 
+      "lon": 4.486723896032, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1522,22 +1540,22 @@
       "street": "August Van de Wielelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
-        "275"
+        "275-277"
       ], 
       "housenumber": "275", 
-      "lat": 51.221104242558, 
-      "lon": 4.486955014875, 
+      "lat": 51.221113095271, 
+      "lon": 4.487000553944, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1560,11 +1578,11 @@
         "4"
       ], 
       "hnrlbls": [
-        "277"
+        "275-277"
       ], 
       "housenumber": "277", 
-      "lat": 51.221121230768, 
-      "lon": 4.487044230463, 
+      "lat": 51.221113095271, 
+      "lon": 4.487000553944, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1631,8 +1649,8 @@
         "281"
       ], 
       "housenumber": "281", 
-      "lat": 51.221165628017, 
-      "lon": 4.487228127551, 
+      "lat": 51.221176904021, 
+      "lon": 4.487277108139, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1704,18 +1722,6 @@
       "street": "August Van de Wielelei"
     }, 
     {
-      "hnrlbls": [
-        "287"
-      ], 
-      "housenumber": "287", 
-      "lat": 51.221261582677, 
-      "lon": 4.487891656169, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
       "busnrs": [
         "2"
       ], 
@@ -1742,7 +1748,7 @@
         "302"
       ], 
       "hnrlbls": [
-        "289-291"
+        "289"
       ], 
       "housenumber": "289", 
       "lat": 51.221323396172, 
@@ -1771,21 +1777,6 @@
       "housenumber": "290", 
       "lat": 51.220289003995, 
       "lon": 4.48640832229, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "289-291"
-      ], 
-      "housenumber": "291", 
-      "lat": 51.221323396172, 
-      "lon": 4.488006608725, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -1823,21 +1814,9 @@
         "302"
       ], 
       "hnrlbls": [
-        "293-295"
+        "293"
       ], 
       "housenumber": "293", 
-      "lat": 51.221357642767, 
-      "lon": 4.488182895255, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "hnrlbls": [
-        "293-295"
-      ], 
-      "housenumber": "295", 
       "lat": 51.221357642767, 
       "lon": 4.488182895255, 
       "municipality": "Antwerpen", 
@@ -1869,7 +1848,7 @@
         "302"
       ], 
       "hnrlbls": [
-        "297-299"
+        "297"
       ], 
       "housenumber": "297", 
       "lat": 51.221393057004, 
@@ -1893,18 +1872,6 @@
     }, 
     {
       "hnrlbls": [
-        "297-299"
-      ], 
-      "housenumber": "299", 
-      "lat": 51.221393057004, 
-      "lon": 4.488359757595, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
@@ -1916,18 +1883,25 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
-        "7", 
-        "8"
+        "7"
       ], 
       "hnrlbls": [
-        "301-303"
+        "301"
       ], 
       "housenumber": "301", 
       "lat": 51.221428469956, 
@@ -1950,18 +1924,6 @@
       "street": "August Van de Wielelei"
     }, 
     {
-      "hnrlbls": [
-        "301-303"
-      ], 
-      "housenumber": "303", 
-      "lat": 51.221428469956, 
-      "lon": 4.488537622144, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
       "apptnrs": [
         "101", 
         "201"
@@ -1978,15 +1940,15 @@
       "street": "August Van de Wielelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "305"
@@ -2017,16 +1979,15 @@
       "street": "August Van de Wielelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "310", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "308-310"
+        "308"
       ], 
       "housenumber": "308", 
       "lat": 51.220422924606, 
@@ -2038,6 +1999,8 @@
     }, 
     {
       "apptnrs": [
+        "001", 
+        "002", 
         "101", 
         "102", 
         "201", 
@@ -2054,30 +2017,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "hnrlbls": [
-        "308-310"
-      ], 
-      "housenumber": "310", 
-      "lat": 51.220422924606, 
-      "lon": 4.487131046954, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "hnrlbls": [
-        "311"
-      ], 
-      "housenumber": "311", 
-      "lat": 51.221479336515, 
-      "lon": 4.488985479117, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "August Van de Wielelei"
     }, 
     {
@@ -2428,11 +2367,11 @@
         "370"
       ], 
       "housenumber": "370", 
-      "lat": 51.220914549853, 
-      "lon": 4.489556117111, 
+      "lat": 51.220914192965, 
+      "lon": 4.489553539786, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "August Van de Wielelei"
     }, 
     {
@@ -2440,8 +2379,8 @@
         "372"
       ], 
       "housenumber": "372", 
-      "lat": 51.220932253405, 
-      "lon": 4.489647052751, 
+      "lat": 51.220921516654, 
+      "lon": 4.48959907518, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -3222,9 +3161,17 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
         "3", 
         "4", 
         "5", 
@@ -3267,10 +3214,18 @@
       "street": "August Van de Wielelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -3278,7 +3233,7 @@
         "8"
       ], 
       "hnrlbls": [
-        "91-93"
+        "91"
       ], 
       "housenumber": "91", 
       "lat": 51.219606742254, 
@@ -3295,18 +3250,6 @@
       "housenumber": "92", 
       "lat": 51.218940734479, 
       "lon": 4.478810297936, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "August Van de Wielelei"
-    }, 
-    {
-      "hnrlbls": [
-        "91-93"
-      ], 
-      "housenumber": "93", 
-      "lat": 51.219606742254, 
-      "lon": 4.479514786255, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 

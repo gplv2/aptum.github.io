@@ -636,6 +636,18 @@
       "street": "Auwegemvaart"
     }, 
     {
+      "hnrlbls": [
+        "166"
+      ], 
+      "housenumber": "166", 
+      "lat": 51.033905268612, 
+      "lon": 4.453851617317, 
+      "municipality": "Mechelen", 
+      "pcode": "2800", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Auwegemvaart"
+    }, 
+    {
       "busnrs": [
         "1"
       ], 
@@ -655,11 +667,11 @@
         "169"
       ], 
       "housenumber": "169", 
-      "lat": 51.034260862924, 
-      "lon": 4.453495292979, 
+      "lat": 51.034211561961, 
+      "lon": 4.453428198814, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Auwegemvaart"
     }, 
     {
@@ -1160,7 +1172,6 @@
     }, 
     {
       "busnrs": [
-        "1", 
         "101", 
         "102", 
         "201", 

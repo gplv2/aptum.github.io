@@ -60,14 +60,15 @@
     {
       "busnrs": [
         "1", 
+        "2", 
         "3"
       ], 
       "hnrlbls": [
-        "99-101"
+        "101"
       ], 
       "housenumber": "101", 
-      "lat": 50.809864483434, 
-      "lon": 4.931684003013, 
+      "lat": 50.809864232178, 
+      "lon": 4.931680169074, 
       "municipality": "Tienen", 
       "pcode": "3300", 
       "source": "afgeleidVanGebouw", 
@@ -465,6 +466,18 @@
       "street": "Leuvensestraat"
     }, 
     {
+      "hnrlbls": [
+        "126"
+      ], 
+      "housenumber": "126", 
+      "lat": 50.809616925621, 
+      "lon": 4.930481679057, 
+      "municipality": "Tienen", 
+      "pcode": "3300", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Leuvensestraat"
+    }, 
+    {
       "busnrs": [
         "2"
       ], 
@@ -507,23 +520,11 @@
         "131"
       ], 
       "housenumber": "131", 
-      "lat": 50.809772459742, 
-      "lon": 4.930011200125, 
+      "lat": 50.809820831075, 
+      "lon": 4.92997247547, 
       "municipality": "Tienen", 
       "pcode": "3300", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Leuvensestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "132"
-      ], 
-      "housenumber": "132", 
-      "lat": 50.809606507536, 
-      "lon": 4.930517025873, 
-      "municipality": "Tienen", 
-      "pcode": "3300", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -576,11 +577,11 @@
         "14"
       ], 
       "housenumber": "14", 
-      "lat": 50.808220653686, 
-      "lon": 4.935286823583, 
+      "lat": 50.808294593705, 
+      "lon": 4.935389302261, 
       "municipality": "Tienen", 
       "pcode": "3300", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -615,11 +616,23 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 50.808300598087, 
-      "lon": 4.935188895985, 
+      "lat": 50.80839074991, 
+      "lon": 4.935285185462, 
       "municipality": "Tienen", 
       "pcode": "3300", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Leuvensestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "17"
+      ], 
+      "housenumber": "17", 
+      "lat": 50.808624841556, 
+      "lon": 4.93563888344, 
+      "municipality": "Tienen", 
+      "pcode": "3300", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -746,15 +759,19 @@
       "street": "Leuvensestraat"
     }, 
     {
+      "busnrs": [
+        "0", 
+        "1"
+      ], 
       "hnrlbls": [
-        "28-30"
+        "28"
       ], 
       "housenumber": "28", 
-      "lat": 50.808404071814, 
-      "lon": 4.934389503811, 
+      "lat": 50.80850641709, 
+      "lon": 4.934567095382, 
       "municipality": "Tienen", 
       "pcode": "3300", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -786,14 +803,14 @@
     }, 
     {
       "hnrlbls": [
-        "28-30"
+        "30"
       ], 
       "housenumber": "30", 
-      "lat": 50.808404071814, 
-      "lon": 4.934389503811, 
+      "lat": 50.808708576103, 
+      "lon": 4.934869328061, 
       "municipality": "Tienen", 
       "pcode": "3300", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -1370,7 +1387,7 @@
     }, 
     {
       "hnrlbls": [
-        "71"
+        "71-73"
       ], 
       "housenumber": "71", 
       "lat": 50.809686610195, 
@@ -1406,14 +1423,14 @@
         "6"
       ], 
       "hnrlbls": [
-        "73"
+        "71-73"
       ], 
       "housenumber": "73", 
-      "lat": 50.809650690735, 
-      "lon": 4.933478423039, 
+      "lat": 50.809686610195, 
+      "lon": 4.933523974408, 
       "municipality": "Tienen", 
       "pcode": "3300", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Leuvensestraat"
     }, 
     {
@@ -1643,8 +1660,8 @@
         "92"
       ], 
       "housenumber": "92", 
-      "lat": 50.809386084214, 
-      "lon": 4.93255327524, 
+      "lat": 50.809400217301, 
+      "lon": 4.93254933016, 
       "municipality": "Tienen", 
       "pcode": "3300", 
       "source": "afgeleidVanGebouw", 
@@ -1734,7 +1751,7 @@
     }, 
     {
       "hnrlbls": [
-        "99-101"
+        "99"
       ], 
       "housenumber": "99", 
       "lat": 50.809864483434, 

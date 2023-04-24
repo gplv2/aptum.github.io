@@ -931,11 +931,16 @@
       "street": "Bouwhandelstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
-        "3", 
-        "4"
+        "3"
       ], 
       "hnrlbls": [
         "53"
@@ -1199,6 +1204,11 @@
       "street": "Bouwhandelstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
+      ], 
       "hnrlbls": [
         "72"
       ], 
@@ -1208,6 +1218,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bouwhandelstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "72A"
+      ], 
+      "housenumber": "72A", 
+      "lat": 51.202491451254, 
+      "lon": 4.446057247025, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bouwhandelstraat"
     }, 
     {

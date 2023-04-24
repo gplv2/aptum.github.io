@@ -1173,8 +1173,8 @@
         "235"
       ], 
       "housenumber": "235", 
-      "lat": 51.154107380671, 
-      "lon": 5.741562898877, 
+      "lat": 51.154104003551, 
+      "lon": 5.741536353322, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
       "source": "afgeleidVanGebouw", 
@@ -1257,11 +1257,11 @@
         "260"
       ], 
       "housenumber": "260", 
-      "lat": 51.159011455281, 
-      "lon": 5.742308784649, 
+      "lat": 51.159150398832, 
+      "lon": 5.742374350846, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Weertersteenweg"
     }, 
     {
@@ -1422,11 +1422,11 @@
     }, 
     {
       "hnrlbls": [
-        "280A"
+        "280A-280B"
       ], 
       "housenumber": "280A", 
-      "lat": 51.161302718332, 
-      "lon": 5.742429134462, 
+      "lat": 51.161302889755, 
+      "lon": 5.742429854381, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
       "source": "afgeleidVanGebouw", 
@@ -1434,14 +1434,14 @@
     }, 
     {
       "hnrlbls": [
-        "280B"
+        "280A-280B"
       ], 
       "housenumber": "280B", 
-      "lat": 51.161096330233, 
-      "lon": 5.741855308959, 
+      "lat": 51.161302889755, 
+      "lon": 5.742429854381, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Weertersteenweg"
     }, 
     {
@@ -1736,15 +1736,63 @@
       "street": "Weertersteenweg"
     }, 
     {
-      "hnrlbls": [
-        "333"
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8"
       ], 
-      "housenumber": "333", 
-      "lat": 51.166648211217, 
-      "lon": 5.7387347798, 
+      "hnrlbls": [
+        "333A"
+      ], 
+      "housenumber": "333A", 
+      "lat": 51.166809549048, 
+      "lon": 5.738753244575, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanLot", 
+      "street": "Weertersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7"
+      ], 
+      "hnrlbls": [
+        "333B"
+      ], 
+      "housenumber": "333B", 
+      "lat": 51.166639986488, 
+      "lon": 5.738831486033, 
+      "municipality": "Kinrooi", 
+      "pcode": "3640", 
+      "source": "manueleAanduidingVanLot", 
+      "street": "Weertersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
+      "hnrlbls": [
+        "333C"
+      ], 
+      "housenumber": "333C", 
+      "lat": 51.166649584197, 
+      "lon": 5.738461564699, 
+      "municipality": "Kinrooi", 
+      "pcode": "3640", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Weertersteenweg"
     }, 
     {
@@ -2164,11 +2212,11 @@
         "373"
       ], 
       "housenumber": "373", 
-      "lat": 51.170128006825, 
-      "lon": 5.737146120763, 
+      "lat": 51.170154491189, 
+      "lon": 5.736738199397, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Weertersteenweg"
     }, 
     {
@@ -2184,6 +2232,32 @@
       "municipality": "Kinrooi", 
       "pcode": "3640", 
       "source": "afgeleidVanGebouw", 
+      "street": "Weertersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "1", 
+        "10", 
+        "11", 
+        "12", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
+      "hnrlbls": [
+        "375"
+      ], 
+      "housenumber": "375", 
+      "lat": 51.17032721616, 
+      "lon": 5.73644896628, 
+      "municipality": "Kinrooi", 
+      "pcode": "3640", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Weertersteenweg"
     }, 
     {
@@ -2245,9 +2319,21 @@
     }, 
     {
       "hnrlbls": [
-        "380"
+        "380-380A"
       ], 
       "housenumber": "380", 
+      "lat": 51.170959839757, 
+      "lon": 5.736969457486, 
+      "municipality": "Kinrooi", 
+      "pcode": "3640", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Weertersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "380-380A"
+      ], 
+      "housenumber": "380A", 
       "lat": 51.170959839757, 
       "lon": 5.736969457486, 
       "municipality": "Kinrooi", 
@@ -2965,6 +3051,18 @@
     }, 
     {
       "hnrlbls": [
+        "460"
+      ], 
+      "housenumber": "460", 
+      "lat": 51.179084233297, 
+      "lon": 5.727732561665, 
+      "municipality": "Kinrooi", 
+      "pcode": "3640", 
+      "source": "manueleAanduidingVanLot", 
+      "street": "Weertersteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "461"
       ], 
       "housenumber": "461", 
@@ -2992,8 +3090,8 @@
         "463"
       ], 
       "housenumber": "463", 
-      "lat": 51.179322555063, 
-      "lon": 5.726951700586, 
+      "lat": 51.179316332787, 
+      "lon": 5.726929921985, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
       "source": "afgeleidVanGebouw", 
@@ -3223,11 +3321,11 @@
         "504"
       ], 
       "housenumber": "504", 
-      "lat": 51.183585915535, 
-      "lon": 5.725902342306, 
+      "lat": 51.18317550365, 
+      "lon": 5.726099382228, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Weertersteenweg"
     }, 
     {
@@ -3445,6 +3543,18 @@
       "housenumber": "61", 
       "lat": 51.13677334426, 
       "lon": 5.754538331243, 
+      "municipality": "Kinrooi", 
+      "pcode": "3640", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Weertersteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "62"
+      ], 
+      "housenumber": "62", 
+      "lat": 51.137187789984, 
+      "lon": 5.754928893111, 
       "municipality": "Kinrooi", 
       "pcode": "3640", 
       "source": "afgeleidVanGebouw", 

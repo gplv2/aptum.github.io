@@ -110,19 +110,43 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301"
       ], 
       "hnrlbls": [
         "112"
       ], 
       "housenumber": "112", 
-      "lat": 50.772291170957, 
-      "lon": 5.461453100357, 
+      "lat": 50.771935036373, 
+      "lon": 5.46147389512, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302"
+      ], 
+      "hnrlbls": [
+        "114"
+      ], 
+      "housenumber": "114", 
+      "lat": 50.772095708188, 
+      "lon": 5.461386317902, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -135,6 +159,24 @@
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "busnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
+      ], 
+      "hnrlbls": [
+        "116"
+      ], 
+      "housenumber": "116", 
+      "lat": 50.772144548795, 
+      "lon": 5.461143300303, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -157,11 +199,11 @@
         "118"
       ], 
       "housenumber": "118", 
-      "lat": 50.771954590269, 
-      "lon": 5.461305485349, 
+      "lat": 50.771935779268, 
+      "lon": 5.461259536129, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -254,11 +296,11 @@
         "130"
       ], 
       "housenumber": "130", 
-      "lat": 50.770866591983, 
-      "lon": 5.462647123126, 
+      "lat": 50.770409395987, 
+      "lon": 5.46475339181, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -608,30 +650,6 @@
     }, 
     {
       "hnrlbls": [
-        "178"
-      ], 
-      "housenumber": "178", 
-      "lat": 50.768041012561, 
-      "lon": 5.467099130064, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Luikersteenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "180"
-      ], 
-      "housenumber": "180", 
-      "lat": 50.767874891319, 
-      "lon": 5.467316557303, 
-      "municipality": "Tongeren", 
-      "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Luikersteenweg"
-    }, 
-    {
-      "hnrlbls": [
         "186"
       ], 
       "housenumber": "186", 
@@ -743,11 +761,11 @@
         "214"
       ], 
       "housenumber": "214", 
-      "lat": 50.764971854317, 
-      "lon": 5.47106715874, 
+      "lat": 50.765343513033, 
+      "lon": 5.472356416007, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -755,11 +773,11 @@
         "216"
       ], 
       "housenumber": "216", 
-      "lat": 50.764471839407, 
-      "lon": 5.471787074987, 
+      "lat": 50.765074077802, 
+      "lon": 5.47145840878, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -767,8 +785,8 @@
         "220"
       ], 
       "housenumber": "220", 
-      "lat": 50.764458752936, 
-      "lon": 5.473155187488, 
+      "lat": 50.764307728094, 
+      "lon": 5.472867413166, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -779,11 +797,11 @@
         "222"
       ], 
       "housenumber": "222", 
-      "lat": 50.763930402597, 
-      "lon": 5.473618249228, 
+      "lat": 50.764271523512, 
+      "lon": 5.474206909234, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -1323,11 +1341,11 @@
         "338"
       ], 
       "housenumber": "338", 
-      "lat": 50.755490787282, 
-      "lon": 5.485286837037, 
+      "lat": 50.755505513151, 
+      "lon": 5.485298241647, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -1347,11 +1365,11 @@
         "340"
       ], 
       "housenumber": "340", 
-      "lat": 50.755832046041, 
-      "lon": 5.486005593856, 
+      "lat": 50.755431660816, 
+      "lon": 5.485518870737, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -1440,6 +1458,18 @@
     }, 
     {
       "hnrlbls": [
+        "350A"
+      ], 
+      "housenumber": "350A", 
+      "lat": 50.754993488989, 
+      "lon": 5.488186235211, 
+      "municipality": "Tongeren", 
+      "pcode": "3700", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Luikersteenweg"
+    }, 
+    {
+      "hnrlbls": [
         "352"
       ], 
       "housenumber": "352", 
@@ -1491,8 +1521,8 @@
         "39"
       ], 
       "housenumber": "39", 
-      "lat": 50.773469127929, 
-      "lon": 5.460248888771, 
+      "lat": 50.773464459003, 
+      "lon": 5.460277138018, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 
@@ -2407,11 +2437,11 @@
         "545"
       ], 
       "housenumber": "545", 
-      "lat": 50.749616923609, 
-      "lon": 5.490241810243, 
+      "lat": 50.749724739909, 
+      "lon": 5.490052493773, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -2539,11 +2569,11 @@
         "57"
       ], 
       "housenumber": "57", 
-      "lat": 50.772792245348, 
-      "lon": 5.460419776096, 
+      "lat": 50.772784676433, 
+      "lon": 5.460392661186, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Luikersteenweg"
     }, 
     {
@@ -2747,8 +2777,8 @@
         "619"
       ], 
       "housenumber": "619", 
-      "lat": 50.745278442109, 
-      "lon": 5.494591363015, 
+      "lat": 50.745265454969, 
+      "lon": 5.494576882049, 
       "municipality": "Tongeren", 
       "pcode": "3700", 
       "source": "afgeleidVanGebouw", 

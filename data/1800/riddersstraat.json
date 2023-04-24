@@ -39,6 +39,8 @@
     }, 
     {
       "busnrs": [
+        "01/1", 
+        "02/1", 
         "03/1"
       ], 
       "hnrlbls": [
@@ -94,15 +96,29 @@
       "street": "Riddersstraat"
     }, 
     {
-      "hnrlbls": [
-        "27"
+      "busnrs": [
+        "00/1", 
+        "00/2", 
+        "00/3", 
+        "01/1", 
+        "01/2", 
+        "01/3", 
+        "01/4", 
+        "02/1", 
+        "02/2", 
+        "02/3", 
+        "03/1", 
+        "03/2"
       ], 
-      "housenumber": "27", 
-      "lat": 50.928872490183, 
-      "lon": 4.427837960267, 
+      "hnrlbls": [
+        "28"
+      ], 
+      "housenumber": "28", 
+      "lat": 50.928265703906, 
+      "lon": 4.428382109541, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Riddersstraat"
     }, 
     {
@@ -463,8 +479,13 @@
       "street": "Riddersstraat"
     }, 
     {
+      "busnrs": [
+        "00/1", 
+        "01/1", 
+        "02/1"
+      ], 
       "hnrlbls": [
-        "7-9"
+        "7"
       ], 
       "housenumber": "7", 
       "lat": 50.928733471354, 
@@ -481,18 +502,6 @@
       "housenumber": "8", 
       "lat": 50.928495937693, 
       "lon": 4.427287008308, 
-      "municipality": "Vilvoorde", 
-      "pcode": "1800", 
-      "source": "manueleAanduidingVanPerceel", 
-      "street": "Riddersstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "7-9"
-      ], 
-      "housenumber": "9", 
-      "lat": 50.928733471354, 
-      "lon": 4.427570937895, 
       "municipality": "Vilvoorde", 
       "pcode": "1800", 
       "source": "manueleAanduidingVanPerceel", 

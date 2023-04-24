@@ -77,11 +77,11 @@
         "103"
       ], 
       "housenumber": "103", 
-      "lat": 51.171723626776, 
-      "lon": 3.327526296099, 
+      "lat": 51.171835542581, 
+      "lon": 3.327546394577, 
       "municipality": "Beernem", 
       "pcode": "8730", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Bruggestraat"
     }, 
     {
@@ -101,11 +101,11 @@
         "105"
       ], 
       "housenumber": "105", 
-      "lat": 51.171854067636, 
-      "lon": 3.327363518119, 
+      "lat": 51.171968404779, 
+      "lon": 3.327270737789, 
       "municipality": "Beernem", 
       "pcode": "8730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bruggestraat"
     }, 
     {
@@ -125,8 +125,8 @@
         "107"
       ], 
       "housenumber": "107", 
-      "lat": 51.171983478883, 
-      "lon": 3.327206339062, 
+      "lat": 51.172009939591, 
+      "lon": 3.327169141768, 
       "municipality": "Beernem", 
       "pcode": "8730", 
       "source": "afgeleidVanGebouw", 
@@ -1376,8 +1376,8 @@
         "198"
       ], 
       "housenumber": "198", 
-      "lat": 51.187336058441, 
-      "lon": 3.293538956589, 
+      "lat": 51.18724621291, 
+      "lon": 3.29372226311, 
       "municipality": "Beernem", 
       "pcode": "8730", 
       "source": "afgeleidVanGebouw", 
@@ -2285,18 +2285,6 @@
     }, 
     {
       "hnrlbls": [
-        "4"
-      ], 
-      "housenumber": "4", 
-      "lat": 51.168754039136, 
-      "lon": 3.33801494548, 
-      "municipality": "Beernem", 
-      "pcode": "8730", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Bruggestraat"
-    }, 
-    {
-      "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
@@ -2677,7 +2665,8 @@
     {
       "busnrs": [
         "1", 
-        "101"
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "6B"

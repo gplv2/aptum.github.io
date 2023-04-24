@@ -2,11 +2,11 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-3"
+        "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.206393497207, 
-      "lon": 4.387354779266, 
+      "lat": 51.206384683349, 
+      "lon": 4.387386541213, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
@@ -127,14 +127,14 @@
     }, 
     {
       "hnrlbls": [
-        "2-9"
+        "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.205877953488, 
-      "lon": 4.387699548038, 
+      "lat": 51.206085192383, 
+      "lon": 4.387363380051, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pacificatiestraat"
     }, 
     {
@@ -292,14 +292,14 @@
     }, 
     {
       "hnrlbls": [
-        "1-3"
+        "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.206393497207, 
-      "lon": 4.387354779266, 
+      "lat": 51.206419644294, 
+      "lon": 4.387411453076, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pacificatiestraat"
     }, 
     {
@@ -422,35 +422,43 @@
       "street": "Pacificatiestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "busnrs": [
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "37-37A"
+        "37"
       ], 
       "housenumber": "37", 
-      "lat": 51.206416294375, 
-      "lon": 4.389129942855, 
+      "lat": 51.206285599238, 
+      "lon": 4.389148199072, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pacificatiestraat"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "1", 
         "2"
       ], 
       "hnrlbls": [
-        "37-37A"
+        "37A"
       ], 
       "housenumber": "37A", 
-      "lat": 51.206416294375, 
-      "lon": 4.389129942855, 
+      "lat": 51.206286867613, 
+      "lon": 4.389092109165, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pacificatiestraat"
     }, 
     {
@@ -499,14 +507,14 @@
         "402"
       ], 
       "hnrlbls": [
-        "2-9"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.205877953488, 
-      "lon": 4.387699548038, 
+      "lat": 51.206130395444, 
+      "lon": 4.3879583565, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Pacificatiestraat"
     }, 
     {
@@ -661,6 +669,12 @@
       "street": "Pacificatiestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -1135,6 +1149,10 @@
       "street": "Pacificatiestraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "93"
       ], 

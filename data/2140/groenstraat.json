@@ -97,11 +97,6 @@
       "street": "Groenstraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201", 
-        "301"
-      ], 
       "hnrlbls": [
         "17"
       ], 
@@ -123,6 +118,22 @@
       "municipality": "Antwerpen", 
       "pcode": "2140", 
       "source": "afgeleidVanGebouw", 
+      "street": "Groenstraat"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "19"
+      ], 
+      "housenumber": "19", 
+      "lat": 51.21736904866, 
+      "lon": 4.43387511114, 
+      "municipality": "Antwerpen", 
+      "pcode": "2140", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Groenstraat"
     }, 
     {
@@ -150,6 +161,16 @@
       "street": "Groenstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
+      "busnrs": [
+        "1", 
+        "2", 
+        "3"
+      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -373,7 +394,6 @@
     {
       "apptnrs": [
         "001", 
-        "101", 
         "201"
       ], 
       "hnrlbls": [

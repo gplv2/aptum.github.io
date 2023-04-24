@@ -516,14 +516,13 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "303", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401"
       ], 
       "hnrlbls": [
         "130-132"
@@ -713,35 +712,23 @@
     }, 
     {
       "busnrs": [
+        "0301", 
+        "0801", 
         "1", 
-        "10", 
         "101", 
         "102", 
-        "11", 
-        "12", 
-        "13", 
-        "14", 
-        "15", 
-        "16", 
         "2", 
         "201", 
         "202", 
-        "3", 
         "302", 
-        "4", 
         "401", 
         "402", 
-        "5", 
         "501", 
         "502", 
-        "6", 
         "601", 
         "602", 
-        "7", 
         "701", 
-        "702", 
-        "8", 
-        "9"
+        "702"
       ], 
       "hnrlbls": [
         "142"
@@ -1478,18 +1465,6 @@
       "street": "Gistelse Steenweg"
     }, 
     {
-      "hnrlbls": [
-        "189"
-      ], 
-      "housenumber": "189", 
-      "lat": 51.201082987572, 
-      "lon": 3.199918525276, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
       "busnrs": [
         "0002", 
         "0101", 
@@ -1513,9 +1488,21 @@
     }, 
     {
       "hnrlbls": [
-        "2-191"
+        "2-191A"
       ], 
       "housenumber": "191", 
+      "lat": 51.200939765024, 
+      "lon": 3.199607458724, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gistelse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "2-191A"
+      ], 
+      "housenumber": "191A", 
       "lat": 51.200939765024, 
       "lon": 3.199607458724, 
       "municipality": "Brugge", 
@@ -1671,7 +1658,7 @@
     }, 
     {
       "hnrlbls": [
-        "203"
+        "203-203A"
       ], 
       "housenumber": "203", 
       "lat": 51.20072547286, 
@@ -1682,15 +1669,19 @@
       "street": "Gistelse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "203A"
+        "203-203A"
       ], 
       "housenumber": "203A", 
-      "lat": 51.200885091642, 
-      "lon": 3.199096712308, 
+      "lat": 51.20072547286, 
+      "lon": 3.199109440908, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gistelse Steenweg"
     }, 
     {
@@ -2182,21 +2173,6 @@
       "street": "Gistelse Steenweg"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
-      "hnrlbls": [
-        "238"
-      ], 
-      "housenumber": "238", 
-      "lat": 51.200927448607, 
-      "lon": 3.197263964763, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
       "hnrlbls": [
         "239"
       ], 
@@ -2232,18 +2208,6 @@
     }, 
     {
       "hnrlbls": [
-        "240"
-      ], 
-      "housenumber": "240", 
-      "lat": 51.200920191965, 
-      "lon": 3.197193890061, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
         "241"
       ], 
       "housenumber": "241", 
@@ -2255,12 +2219,25 @@
       "street": "Gistelse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302"
+      ], 
       "hnrlbls": [
-        "242"
+        "242-244"
       ], 
       "housenumber": "242", 
-      "lat": 51.200845246961, 
-      "lon": 3.197160428313, 
+      "lat": 51.20082329652, 
+      "lon": 3.197204192202, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -2280,11 +2257,11 @@
     }, 
     {
       "hnrlbls": [
-        "244"
+        "242-244"
       ], 
       "housenumber": "244", 
-      "lat": 51.200815229877, 
-      "lon": 3.197106808003, 
+      "lat": 51.20082329652, 
+      "lon": 3.197204192202, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -2303,18 +2280,6 @@
       "housenumber": "245", 
       "lat": 51.200159304415, 
       "lon": 3.196004905997, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "246"
-      ], 
-      "housenumber": "246", 
-      "lat": 51.200800187605, 
-      "lon": 3.197049377689, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3012,15 +2977,21 @@
       "street": "Gistelse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
-        "300"
+        "300-302"
       ], 
       "housenumber": "300", 
-      "lat": 51.200599771846, 
-      "lon": 3.19354888697, 
+      "lat": 51.200654583597, 
+      "lon": 3.193492131532, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gistelse Steenweg"
     }, 
     {
@@ -3034,6 +3005,23 @@
       "housenumber": "301", 
       "lat": 51.199066465778, 
       "lon": 3.191059919352, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gistelse Steenweg"
+    }, 
+    {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0301"
+      ], 
+      "hnrlbls": [
+        "300-302"
+      ], 
+      "housenumber": "302", 
+      "lat": 51.200654583597, 
+      "lon": 3.193492131532, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -3702,6 +3690,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "101", 
         "102", 
         "201", 
@@ -3737,6 +3727,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "101", 
         "102", 
         "201", 
@@ -3781,6 +3773,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "101", 
         "102", 
         "201", 
@@ -3813,6 +3807,8 @@
     }, 
     {
       "busnrs": [
+        "0001", 
+        "0002", 
         "101", 
         "102", 
         "201", 
@@ -3847,7 +3843,20 @@
       "street": "Gistelse Steenweg"
     }, 
     {
+      "hnrlbls": [
+        "363A"
+      ], 
+      "housenumber": "363A", 
+      "lat": 51.198383161961, 
+      "lon": 3.187508701347, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gistelse Steenweg"
+    }, 
+    {
       "busnrs": [
+        "0001", 
         "101", 
         "102", 
         "2", 
@@ -3857,21 +3866,9 @@
         "302"
       ], 
       "hnrlbls": [
-        "364-364A"
+        "364"
       ], 
       "housenumber": "364", 
-      "lat": 51.199286326495, 
-      "lon": 3.190200300413, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "364-364A"
-      ], 
-      "housenumber": "364A", 
       "lat": 51.199286326495, 
       "lon": 3.190200300413, 
       "municipality": "Brugge", 
@@ -4187,18 +4184,6 @@
     }, 
     {
       "hnrlbls": [
-        "392"
-      ], 
-      "housenumber": "392", 
-      "lat": 51.199064561803, 
-      "lon": 3.188894107476, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
         "395"
       ], 
       "housenumber": "395", 
@@ -4265,11 +4250,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.206930601116, 
-      "lon": 3.210866041223, 
+      "lat": 51.206972922815, 
+      "lon": 3.210818195002, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gistelse Steenweg"
     }, 
     {
@@ -4346,11 +4331,23 @@
     }, 
     {
       "hnrlbls": [
-        "404"
+        "404-404A"
       ], 
       "housenumber": "404", 
-      "lat": 51.198968827461, 
-      "lon": 3.188426211803, 
+      "lat": 51.199015144876, 
+      "lon": 3.18841030287, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gistelse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "404-404A"
+      ], 
+      "housenumber": "404A", 
+      "lat": 51.199015144876, 
+      "lon": 3.18841030287, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -5933,15 +5930,19 @@
       "street": "Gistelse Steenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
-        "524"
+        "1-524"
       ], 
       "housenumber": "524", 
-      "lat": 51.19756009704, 
-      "lon": 3.181291556135, 
+      "lat": 51.197564756961, 
+      "lon": 3.181021589646, 
       "municipality": "Brugge", 
       "pcode": "8200", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gistelse Steenweg"
     }, 
     {
@@ -5951,18 +5952,6 @@
       "housenumber": "525", 
       "lat": 51.196437647912, 
       "lon": 3.177296668588, 
-      "municipality": "Brugge", 
-      "pcode": "8200", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Gistelse Steenweg"
-    }, 
-    {
-      "hnrlbls": [
-        "526"
-      ], 
-      "housenumber": "526", 
-      "lat": 51.197564756961, 
-      "lon": 3.181021589646, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -6685,11 +6674,8 @@
       "street": "Gistelse Steenweg"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
-        "58"
+        "2A-58"
       ], 
       "housenumber": "58", 
       "lat": 51.203798741467, 
@@ -6928,11 +6914,23 @@
     }, 
     {
       "hnrlbls": [
-        "598"
+        "598-598A"
       ], 
       "housenumber": "598", 
-      "lat": 51.19647012421, 
-      "lon": 3.175934897996, 
+      "lat": 51.196470208311, 
+      "lon": 3.175934323542, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gistelse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "598-598A"
+      ], 
+      "housenumber": "598A", 
+      "lat": 51.196470208311, 
+      "lon": 3.175934323542, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -7015,8 +7013,8 @@
         "604"
       ], 
       "housenumber": "604", 
-      "lat": 51.196420254461, 
-      "lon": 3.175580771253, 
+      "lat": 51.196497774617, 
+      "lon": 3.175539157459, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 
@@ -7101,6 +7099,18 @@
       "housenumber": "612", 
       "lat": 51.196327831507, 
       "lon": 3.175339332529, 
+      "municipality": "Brugge", 
+      "pcode": "8200", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Gistelse Steenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "613"
+      ], 
+      "housenumber": "613", 
+      "lat": 51.192884015569, 
+      "lon": 3.163855380788, 
       "municipality": "Brugge", 
       "pcode": "8200", 
       "source": "afgeleidVanGebouw", 

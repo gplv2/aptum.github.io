@@ -2,14 +2,14 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1"
+        "1-8"
       ], 
       "housenumber": "1", 
-      "lat": 51.329197283908, 
-      "lon": 3.183287282495, 
+      "lat": 51.329144984273, 
+      "lon": 3.183226055551, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -158,12 +158,10 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2", 
-        "201", 
-        "4", 
-        "5", 
-        "6"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102"
       ], 
       "hnrlbls": [
         "19"
@@ -196,11 +194,11 @@
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.329316941024, 
-      "lon": 3.183009748483, 
+      "lat": 51.329379697386, 
+      "lon": 3.183001979764, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -368,11 +366,19 @@
     }, 
     {
       "busnrs": [
-        "101", 
-        "102", 
-        "201", 
-        "202", 
-        "302"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0401", 
+        "0402", 
+        "0501"
       ], 
       "hnrlbls": [
         "28"
@@ -411,14 +417,14 @@
     }, 
     {
       "hnrlbls": [
-        "30"
+        "6-32"
       ], 
       "housenumber": "30", 
-      "lat": 51.328642200783, 
-      "lon": 3.180242658265, 
+      "lat": 51.328733455989, 
+      "lon": 3.179975171401, 
       "municipality": "Brugge", 
       "pcode": "8380", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Brusselstraat"
     }, 
     {
@@ -450,11 +456,11 @@
         "0501"
       ], 
       "hnrlbls": [
-        "32"
+        "6-32"
       ], 
       "housenumber": "32", 
-      "lat": 51.328806589367, 
-      "lon": 3.179666536321, 
+      "lat": 51.328733455989, 
+      "lon": 3.179975171401, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 
@@ -592,8 +598,25 @@
       "street": "Brusselstraat"
     }, 
     {
+      "hnrlbls": [
+        "4-4"
+      ], 
+      "housenumber": "4", 
+      "lat": 51.329412582066, 
+      "lon": 3.18284761302, 
+      "municipality": "Brugge", 
+      "pcode": "8380", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Brusselstraat"
+    }, 
+    {
       "busnrs": [
-        "2"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "40"
@@ -608,14 +631,14 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "102", 
-        "201", 
-        "202", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0103", 
+        "0201", 
+        "0202", 
+        "0203"
       ], 
       "hnrlbls": [
         "41"
@@ -623,24 +646,6 @@
       "housenumber": "41", 
       "lat": 51.328020229824, 
       "lon": 3.178681974135, 
-      "municipality": "Brugge", 
-      "pcode": "8380", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Brusselstraat"
-    }, 
-    {
-      "busnrs": [
-        "1", 
-        "101", 
-        "2", 
-        "201"
-      ], 
-      "hnrlbls": [
-        "42"
-      ], 
-      "housenumber": "42", 
-      "lat": 51.328514893299, 
-      "lon": 3.179317148303, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 
@@ -664,19 +669,24 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "101", 
-        "2", 
-        "201", 
-        "3", 
-        "4"
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402", 
+        "0501", 
+        "0502"
       ], 
       "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.328466405576, 
-      "lon": 3.179250807369, 
+      "lat": 51.328515369598, 
+      "lon": 3.179266056425, 
       "municipality": "Brugge", 
       "pcode": "8380", 
       "source": "afgeleidVanGebouw", 

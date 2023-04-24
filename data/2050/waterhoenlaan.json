@@ -23,29 +23,30 @@
       "street": "Waterhoenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "10", 
-        "11", 
-        "12", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8", 
-        "9"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103", 
+        "104", 
+        "201", 
+        "202", 
+        "203", 
+        "204", 
+        "301", 
+        "302", 
+        "303", 
+        "304"
       ], 
       "hnrlbls": [
-        "11-51"
+        "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.220052078893, 
-      "lon": 4.382542525797, 
+      "lat": 51.220028992391, 
+      "lon": 4.382430590867, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
@@ -111,14 +112,15 @@
       "street": "Waterhoenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6", 
-        "7"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "15"
@@ -149,15 +151,24 @@
       "street": "Waterhoenlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "11", 
         "2", 
         "3", 
-        "5", 
         "6", 
-        "7", 
         "8", 
         "9"
       ], 
@@ -177,16 +188,32 @@
         "17A"
       ], 
       "housenumber": "17A", 
-      "lat": 51.219621450617, 
-      "lon": 4.3824975927, 
+      "lat": 51.219672335832, 
+      "lon": 4.382407866553, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
+      "hnrlbls": [
+        "17C"
+      ], 
+      "housenumber": "17C", 
+      "lat": 51.21957499224, 
+      "lon": 4.382402254577, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Waterhoenlaan"
+    }, 
+    {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -261,11 +288,11 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.221326624725, 
-      "lon": 4.382603324299, 
+      "lat": 51.221333006989, 
+      "lon": 4.3825991754, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
@@ -283,11 +310,11 @@
         "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.221326011271, 
-      "lon": 4.381717753379, 
+      "lat": 51.221327092256, 
+      "lon": 4.381697142384, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
@@ -305,11 +332,11 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.22114568926, 
-      "lon": 4.382597399384, 
+      "lat": 51.221148475553, 
+      "lon": 4.382598259054, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
@@ -327,16 +354,17 @@
         "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.221132222155, 
-      "lon": 4.381713688873, 
+      "lat": 51.221128807213, 
+      "lon": 4.381708105666, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
       "apptnrs": [
         "001", 
+        "002", 
         "101", 
         "102", 
         "201", 
@@ -369,19 +397,28 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 51.220940949491, 
-      "lon": 4.381712058397, 
+      "lat": 51.220933219827, 
+      "lon": 4.381709050342, 
       "municipality": "Antwerpen", 
       "pcode": "2050", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Waterhoenlaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401"
+      ], 
       "busnrs": [
         "1", 
         "3", 
         "4", 
-        "5", 
         "6", 
         "7", 
         "8", 
@@ -396,6 +433,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2050", 
       "source": "afgeleidVanGebouw", 
+      "street": "Waterhoenlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "9A"
+      ], 
+      "housenumber": "9A", 
+      "lat": 51.220703284243, 
+      "lon": 4.382570066325, 
+      "municipality": "Antwerpen", 
+      "pcode": "2050", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Waterhoenlaan"
     }
   ]

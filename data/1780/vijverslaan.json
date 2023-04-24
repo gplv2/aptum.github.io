@@ -331,7 +331,8 @@
       "street": "Vijverslaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1", 
         "2"
       ], 
@@ -419,6 +420,24 @@
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 
+      "street": "Vijverslaan"
+    }, 
+    {
+      "apptnrs": [
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B"
+      ], 
+      "hnrlbls": [
+        "14"
+      ], 
+      "housenumber": "14", 
+      "lat": 50.904655889815, 
+      "lon": 4.308178184571, 
+      "municipality": "Wemmel", 
+      "pcode": "1780", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vijverslaan"
     }, 
     {
@@ -594,7 +613,8 @@
       "street": "Vijverslaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1", 
         "2"
       ], 
@@ -607,6 +627,18 @@
       "municipality": "Wemmel", 
       "pcode": "1780", 
       "source": "afgeleidVanGebouw", 
+      "street": "Vijverslaan"
+    }, 
+    {
+      "hnrlbls": [
+        "16"
+      ], 
+      "housenumber": "16", 
+      "lat": 50.904594194299, 
+      "lon": 4.308122391048, 
+      "municipality": "Wemmel", 
+      "pcode": "1780", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Vijverslaan"
     }, 
     {
@@ -1031,7 +1063,8 @@
       "street": "Vijverslaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1", 
         "2", 
         "3"
@@ -1144,7 +1177,8 @@
       "street": "Vijverslaan"
     }, 
     {
-      "busnrs": [
+      "apptnrs": [
+        "0", 
         "1", 
         "2", 
         "3"
@@ -1327,10 +1361,15 @@
       "street": "Vijverslaan"
     }, 
     {
+      "apptnrs": [
+        "0", 
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B"
+      ], 
       "busnrs": [
-        "2", 
-        "3", 
-        "A"
+        "3"
       ], 
       "hnrlbls": [
         "39"
@@ -1659,29 +1698,20 @@
       "street": "Vijverslaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "6", 
-        "A"
+      "apptnrs": [
+        "0A", 
+        "0B", 
+        "1A", 
+        "1B", 
+        "2A", 
+        "2B", 
+        "3A", 
+        "3B"
       ], 
       "hnrlbls": [
         "88-149"
       ], 
       "housenumber": "88", 
-      "lat": 50.90282710669, 
-      "lon": 4.306296144684, 
-      "municipality": "Wemmel", 
-      "pcode": "1780", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Vijverslaan"
-    }, 
-    {
-      "hnrlbls": [
-        "88-149"
-      ], 
-      "housenumber": "88B", 
       "lat": 50.90282710669, 
       "lon": 4.306296144684, 
       "municipality": "Wemmel", 

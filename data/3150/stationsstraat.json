@@ -841,11 +841,11 @@
         "18"
       ], 
       "housenumber": "18", 
-      "lat": 50.977034248407, 
-      "lon": 4.636011319991, 
+      "lat": 50.97704297757, 
+      "lon": 4.636007098216, 
       "municipality": "Haacht", 
       "pcode": "3150", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1197,11 +1197,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 50.976852412331, 
-      "lon": 4.634897229632, 
+      "lat": 50.976881129425, 
+      "lon": 4.634641093638, 
       "municipality": "Haacht", 
       "pcode": "3150", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1217,15 +1217,22 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301"
+      ], 
       "hnrlbls": [
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 50.976870003652, 
-      "lon": 4.634830122369, 
+      "lat": 50.97688714498, 
+      "lon": 4.634564949944, 
       "municipality": "Haacht", 
       "pcode": "3150", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1241,66 +1248,35 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "A"
-      ], 
       "hnrlbls": [
         "31"
       ], 
       "housenumber": "31", 
-      "lat": 50.976912543688, 
-      "lon": 4.634701929868, 
+      "lat": 50.976892774149, 
+      "lon": 4.634500622289, 
       "municipality": "Haacht", 
       "pcode": "3150", 
       "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
-      "hnrlbls": [
-        "33"
+      "busnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
-      "housenumber": "33", 
-      "lat": 50.976916581356, 
-      "lon": 4.634625917271, 
-      "municipality": "Haacht", 
-      "pcode": "3150", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
       "hnrlbls": [
-        "34"
+        "32"
       ], 
-      "housenumber": "34", 
-      "lat": 50.977057211443, 
-      "lon": 4.634965603095, 
+      "housenumber": "32", 
+      "lat": 50.977081314303, 
+      "lon": 4.635039640327, 
       "municipality": "Haacht", 
       "pcode": "3150", 
       "source": "afgeleidVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "35"
-      ], 
-      "housenumber": "35", 
-      "lat": 50.976921251116, 
-      "lon": 4.634548626756, 
-      "municipality": "Haacht", 
-      "pcode": "3150", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "37"
-      ], 
-      "housenumber": "37", 
-      "lat": 50.976917851496, 
-      "lon": 4.634501761548, 
-      "municipality": "Haacht", 
-      "pcode": "3150", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1660,8 +1636,8 @@
         "62"
       ], 
       "housenumber": "62", 
-      "lat": 50.976424168539, 
-      "lon": 4.632348054587, 
+      "lat": 50.976438431145, 
+      "lon": 4.632361519398, 
       "municipality": "Haacht", 
       "pcode": "3150", 
       "source": "afgeleidVanGebouw", 
@@ -1708,8 +1684,8 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.976485734339, 
-      "lon": 4.631912269175, 
+      "lat": 50.976438677859, 
+      "lon": 4.631931368974, 
       "municipality": "Haacht", 
       "pcode": "3150", 
       "source": "afgeleidVanGebouw", 
@@ -1911,15 +1887,22 @@
       "street": "Stationsstraat"
     }, 
     {
+      "busnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201"
+      ], 
       "hnrlbls": [
         "80"
       ], 
       "housenumber": "80", 
-      "lat": 50.975566346328, 
-      "lon": 4.630371903925, 
+      "lat": 50.97562041759, 
+      "lon": 4.630472160571, 
       "municipality": "Haacht", 
       "pcode": "3150", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1932,6 +1915,25 @@
       "municipality": "Haacht", 
       "pcode": "3150", 
       "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "busnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201"
+      ], 
+      "hnrlbls": [
+        "82"
+      ], 
+      "housenumber": "82", 
+      "lat": 50.975525025233, 
+      "lon": 4.630278126129, 
+      "municipality": "Haacht", 
+      "pcode": "3150", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -2079,11 +2081,11 @@
         "96"
       ], 
       "housenumber": "96", 
-      "lat": 50.974895035894, 
-      "lon": 4.629036301433, 
+      "lat": 50.974876027474, 
+      "lon": 4.629054847714, 
       "municipality": "Haacht", 
       "pcode": "3150", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {

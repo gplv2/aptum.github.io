@@ -9,7 +9,7 @@
       "lon": 4.699868384177, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dirk Boutslaan"
     }, 
     {
@@ -259,9 +259,6 @@
       "street": "Dirk Boutslaan"
     }, 
     {
-      "apptnrs": [
-        "0001"
-      ], 
       "busnrs": [
         "0101", 
         "0102", 
@@ -270,7 +267,9 @@
         "0201", 
         "0202", 
         "0203", 
-        "0204"
+        "0204", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "21-21A"
@@ -388,8 +387,8 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 50.880314437963, 
-      "lon": 4.699044913113, 
+      "lat": 50.880326640621, 
+      "lon": 4.699053098589, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -459,14 +458,14 @@
         "0302"
       ], 
       "hnrlbls": [
-        "3"
+        "3-3A"
       ], 
       "housenumber": "3", 
-      "lat": 50.880020456246, 
-      "lon": 4.699722342286, 
+      "lat": 50.880042230467, 
+      "lon": 4.699747220648, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dirk Boutslaan"
     }, 
     {
@@ -484,10 +483,9 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0003", 
         "0101", 
         "0102", 
+        "0103", 
         "0201", 
         "0202", 
         "0203"
@@ -518,15 +516,11 @@
     {
       "busnrs": [
         "0001", 
-        "0002", 
-        "0003", 
-        "0004", 
         "0101", 
         "0102", 
         "0201", 
         "0202", 
-        "0301", 
-        "0302"
+        "0301"
       ], 
       "hnrlbls": [
         "32"
@@ -680,14 +674,14 @@
     }, 
     {
       "hnrlbls": [
-        "3A"
+        "3-3A"
       ], 
       "housenumber": "3A", 
-      "lat": 50.88002144427, 
-      "lon": 4.699722633453, 
+      "lat": 50.880042230467, 
+      "lon": 4.699747220648, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dirk Boutslaan"
     }, 
     {
@@ -958,7 +952,7 @@
     }, 
     {
       "hnrlbls": [
-        "64"
+        "41-64"
       ], 
       "housenumber": "64", 
       "lat": 50.882188287057, 

@@ -386,11 +386,11 @@
         "148"
       ], 
       "housenumber": "148", 
-      "lat": 50.997673042109, 
-      "lon": 4.788681633873, 
+      "lat": 50.997458503912, 
+      "lon": 4.788696944695, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "afgeleidVanGebouw", 
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
@@ -1511,6 +1511,18 @@
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
+      "hnrlbls": [
+        "43"
+      ], 
+      "housenumber": "43", 
+      "lat": 50.988008393129, 
+      "lon": 4.78276349392, 
+      "municipality": "Begijnendijk", 
+      "pcode": "3130", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Prof.Scharp\u00e9laan"
+    }, 
+    {
       "apptnrs": [
         "0011"
       ], 
@@ -1520,6 +1532,18 @@
       "housenumber": "44", 
       "lat": 50.98676157673, 
       "lon": 4.781462136871, 
+      "municipality": "Begijnendijk", 
+      "pcode": "3130", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Prof.Scharp\u00e9laan"
+    }, 
+    {
+      "hnrlbls": [
+        "45"
+      ], 
+      "housenumber": "45", 
+      "lat": 50.987709088285, 
+      "lon": 4.782727233621, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
       "source": "afgeleidVanGebouw", 
@@ -1538,8 +1562,10 @@
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
+      "apptnrs": [
+        "0011"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3"
       ], 
@@ -1571,11 +1597,11 @@
         "51"
       ], 
       "housenumber": "51", 
-      "lat": 50.989488987047, 
-      "lon": 4.783052052199, 
+      "lat": 50.989495824296, 
+      "lon": 4.782974062081, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLigplaats", 
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
@@ -1595,11 +1621,11 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.989491911853, 
-      "lon": 4.782936426394, 
+      "lat": 50.989502787039, 
+      "lon": 4.782860465991, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLigplaats", 
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
@@ -1619,11 +1645,11 @@
         "55"
       ], 
       "housenumber": "55", 
-      "lat": 50.989501156956, 
-      "lon": 4.782812880532, 
+      "lat": 50.989506221417, 
+      "lon": 4.782804237231, 
       "municipality": "Begijnendijk", 
       "pcode": "3130", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanLigplaats", 
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
@@ -1770,12 +1796,12 @@
     }, 
     {
       "apptnrs": [
-        "0001", 
         "0002", 
-        "0005"
+        "0005", 
+        "0011", 
+        "0012"
       ], 
       "busnrs": [
-        "3", 
         "4"
       ], 
       "hnrlbls": [
@@ -1819,11 +1845,11 @@
     }, 
     {
       "apptnrs": [
-        "0002"
+        "0002", 
+        "0012"
       ], 
       "busnrs": [
         "1", 
-        "3", 
         "4", 
         "5"
       ], 
@@ -2067,10 +2093,12 @@
       "street": "Prof.Scharp\u00e9laan"
     }, 
     {
+      "apptnrs": [
+        "0021"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3"
+        "2"
       ], 
       "hnrlbls": [
         "9"

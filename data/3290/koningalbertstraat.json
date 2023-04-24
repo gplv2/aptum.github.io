@@ -343,8 +343,12 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "0002", 
+        "B001"
+      ], 
       "busnrs": [
-        "0001"
+        "0019"
       ], 
       "hnrlbls": [
         "19"
@@ -389,6 +393,12 @@
       "street": "Koning Albertstraat"
     }, 
     {
+      "apptnrs": [
+        "19A001"
+      ], 
+      "busnrs": [
+        "0021"
+      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -444,8 +454,8 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 50.985557458024, 
-      "lon": 5.052880712371, 
+      "lat": 50.985579378279, 
+      "lon": 5.052852263805, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "afgeleidVanGebouw", 
@@ -491,6 +501,9 @@
       "apptnrs": [
         "0001", 
         "0002"
+      ], 
+      "busnrs": [
+        "0027"
       ], 
       "hnrlbls": [
         "27"
@@ -578,11 +591,11 @@
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.986165827825, 
-      "lon": 5.05296494334, 
+      "lat": 50.98612104112, 
+      "lon": 5.053029945265, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {
@@ -602,19 +615,15 @@
       "street": "Koning Albertstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "34"
       ], 
       "housenumber": "34", 
-      "lat": 50.986197992977, 
-      "lon": 5.053060551326, 
+      "lat": 50.986162946928, 
+      "lon": 5.053104617146, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {
@@ -752,6 +761,9 @@
         "0001", 
         "0002"
       ], 
+      "busnrs": [
+        "0042"
+      ], 
       "hnrlbls": [
         "42"
       ], 
@@ -769,15 +781,18 @@
         "0002", 
         "0003"
       ], 
+      "busnrs": [
+        "0043"
+      ], 
       "hnrlbls": [
         "43"
       ], 
       "housenumber": "43", 
-      "lat": 50.986009447379, 
-      "lon": 5.053545019324, 
+      "lat": 50.986077068301, 
+      "lon": 5.053433637688, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {
@@ -853,8 +868,8 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 50.98517568776, 
-      "lon": 5.052213882869, 
+      "lat": 50.985200377366, 
+      "lon": 5.05217294178, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "manueleAanduidingVanGebouw", 
@@ -908,18 +923,20 @@
     }, 
     {
       "apptnrs": [
-        "0001", 
-        "A000"
+        "0001"
+      ], 
+      "busnrs": [
+        "0053"
       ], 
       "hnrlbls": [
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 50.986292452065, 
-      "lon": 5.053897238911, 
+      "lat": 50.986323236942, 
+      "lon": 5.053843996168, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {
@@ -1121,7 +1138,11 @@
     }, 
     {
       "apptnrs": [
-        "0001"
+        "0001", 
+        "0002"
+      ], 
+      "busnrs": [
+        "0067"
       ], 
       "hnrlbls": [
         "67A"
@@ -1161,6 +1182,18 @@
       "housenumber": "69", 
       "lat": 50.986701062675, 
       "lon": 5.054599812378, 
+      "municipality": "Diest", 
+      "pcode": "3290", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Koning Albertstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "7"
+      ], 
+      "housenumber": "7", 
+      "lat": 50.985255517869, 
+      "lon": 5.052213339193, 
       "municipality": "Diest", 
       "pcode": "3290", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1624,18 +1657,18 @@
     {
       "busnrs": [
         "0001", 
-        "000A", 
-        "000B"
+        "A000", 
+        "B000"
       ], 
       "hnrlbls": [
         "98"
       ], 
       "housenumber": "98", 
-      "lat": 50.987606981408, 
-      "lon": 5.05585404451, 
+      "lat": 50.987539367585, 
+      "lon": 5.055902331638, 
       "municipality": "Diest", 
       "pcode": "3290", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Koning Albertstraat"
     }, 
     {

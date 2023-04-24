@@ -145,9 +145,9 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
-        "0201", 
-        "0301"
+        "0201"
       ], 
       "hnrlbls": [
         "28"
@@ -233,6 +233,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301"
@@ -330,14 +331,14 @@
     {
       "busnrs": [
         "0101", 
-        "3"
+        "0201"
       ], 
       "hnrlbls": [
         "38"
       ], 
       "housenumber": "38", 
-      "lat": 51.231119634275, 
-      "lon": 2.919922187531, 
+      "lat": 51.231118559384, 
+      "lon": 2.919922507308, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -427,11 +428,11 @@
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.23141144591, 
-      "lon": 2.920553191115, 
+      "lat": 51.231378387048, 
+      "lon": 2.920584574492, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ooststraat"
     }, 
     {
@@ -464,21 +465,9 @@
         "0202"
       ], 
       "hnrlbls": [
-        "46-48"
+        "46"
       ], 
       "housenumber": "46", 
-      "lat": 51.231438628992, 
-      "lon": 2.920761551023, 
-      "municipality": "Oostende", 
-      "pcode": "8400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Ooststraat"
-    }, 
-    {
-      "hnrlbls": [
-        "46-48"
-      ], 
-      "housenumber": "48", 
       "lat": 51.231438628992, 
       "lon": 2.920761551023, 
       "municipality": "Oostende", 
@@ -491,11 +480,11 @@
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 51.230975307761, 
-      "lon": 2.920132150511, 
+      "lat": 51.231012245707, 
+      "lon": 2.920167946394, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Ooststraat"
     }, 
     {
@@ -519,11 +508,11 @@
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.231573137337, 
-      "lon": 2.92081436523, 
+      "lat": 51.231495273244, 
+      "lon": 2.920879644369, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ooststraat"
     }, 
     {
@@ -551,11 +540,11 @@
         "53"
       ], 
       "housenumber": "53", 
-      "lat": 51.231074038274, 
-      "lon": 2.92017046588, 
+      "lat": 51.231065461923, 
+      "lon": 2.92017488483, 
       "municipality": "Oostende", 
       "pcode": "8400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Ooststraat"
     }, 
     {
@@ -720,6 +709,7 @@
     }, 
     {
       "busnrs": [
+        "0001", 
         "0101", 
         "0201", 
         "0301", 
@@ -754,17 +744,21 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
+        "0102", 
         "0201", 
-        "0301"
+        "0202", 
+        "0301", 
+        "0302", 
+        "0401", 
+        "0402"
       ], 
       "hnrlbls": [
         "67"
       ], 
       "housenumber": "67", 
-      "lat": 51.2316226384, 
-      "lon": 2.921671269846, 
+      "lat": 51.231656398971, 
+      "lon": 2.921638433379, 
       "municipality": "Oostende", 
       "pcode": "8400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -772,9 +766,9 @@
     }, 
     {
       "busnrs": [
-        "0301", 
-        "2", 
-        "3"
+        "0101", 
+        "0201", 
+        "0301"
       ], 
       "hnrlbls": [
         "68"

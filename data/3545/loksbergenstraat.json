@@ -17,11 +17,11 @@
         "100"
       ], 
       "housenumber": "100", 
-      "lat": 50.931750330973, 
-      "lon": 5.063636533895, 
+      "lat": 50.931797918258, 
+      "lon": 5.063813353642, 
       "municipality": "Halen", 
       "pcode": "3545", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Loksbergenstraat"
     }, 
     {
@@ -226,11 +226,11 @@
         "29"
       ], 
       "housenumber": "29", 
-      "lat": 50.935321974892, 
-      "lon": 5.070098794248, 
+      "lat": 50.935359160349, 
+      "lon": 5.070074026962, 
       "municipality": "Halen", 
       "pcode": "3545", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Loksbergenstraat"
     }, 
     {
@@ -250,8 +250,8 @@
         "30"
       ], 
       "housenumber": "30", 
-      "lat": 50.934213039954, 
-      "lon": 5.070755112521, 
+      "lat": 50.934223103531, 
+      "lon": 5.070740894521, 
       "municipality": "Halen", 
       "pcode": "3545", 
       "source": "afgeleidVanGebouw", 
@@ -388,6 +388,10 @@
       "street": "Loksbergenstraat"
     }, 
     {
+      "apptnrs": [
+        "B101", 
+        "B102"
+      ], 
       "hnrlbls": [
         "40"
       ], 
@@ -499,15 +503,19 @@
       "street": "Loksbergenstraat"
     }, 
     {
+      "apptnrs": [
+        "B001", 
+        "B002"
+      ], 
       "hnrlbls": [
         "47"
       ], 
       "housenumber": "47", 
-      "lat": 50.933374580332, 
-      "lon": 5.067725747611, 
+      "lat": 50.933352351259, 
+      "lon": 5.067820447067, 
       "municipality": "Halen", 
       "pcode": "3545", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Loksbergenstraat"
     }, 
     {
@@ -523,15 +531,40 @@
       "street": "Loksbergenstraat"
     }, 
     {
+      "apptnrs": [
+        "B001", 
+        "B002", 
+        "B101", 
+        "B102", 
+        "B103", 
+        "B104", 
+        "B105", 
+        "B201", 
+        "B202", 
+        "B203", 
+        "B204"
+      ], 
       "hnrlbls": [
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 50.933300436015, 
-      "lon": 5.067556204078, 
+      "lat": 50.933271134138, 
+      "lon": 5.06769134257, 
       "municipality": "Halen", 
       "pcode": "3545", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Loksbergenstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "49A"
+      ], 
+      "housenumber": "49A", 
+      "lat": 50.933214743858, 
+      "lon": 5.06754454145, 
+      "municipality": "Halen", 
+      "pcode": "3545", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Loksbergenstraat"
     }, 
     {
@@ -949,11 +982,11 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 50.932453798872, 
-      "lon": 5.066980235957, 
+      "lat": 50.932463194899, 
+      "lon": 5.066987488878, 
       "municipality": "Halen", 
       "pcode": "3545", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Loksbergenstraat"
     }, 
     {
@@ -1021,8 +1054,8 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 50.932158821416, 
-      "lon": 5.064167949128, 
+      "lat": 50.93214699793, 
+      "lon": 5.064175882431, 
       "municipality": "Halen", 
       "pcode": "3545", 
       "source": "afgeleidVanGebouw", 
@@ -1101,6 +1134,14 @@
       "street": "Loksbergenstraat"
     }, 
     {
+      "apptnrs": [
+        "B001", 
+        "B002", 
+        "B003", 
+        "B004", 
+        "B005", 
+        "B006"
+      ], 
       "hnrlbls": [
         "90"
       ], 

@@ -125,11 +125,11 @@
         "107A"
       ], 
       "housenumber": "107A", 
-      "lat": 51.026383364181, 
-      "lon": 5.356315482263, 
+      "lat": 51.026381318519, 
+      "lon": 5.356923133198, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -137,8 +137,8 @@
         "107B"
       ], 
       "housenumber": "107B", 
-      "lat": 51.026362733935, 
-      "lon": 5.35686671826, 
+      "lat": 51.026342960507, 
+      "lon": 5.356812701624, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
       "source": "afgeleidVanGebouw", 
@@ -212,11 +212,11 @@
         "109A"
       ], 
       "housenumber": "109A", 
-      "lat": 51.026386852838, 
-      "lon": 5.356317551606, 
+      "lat": 51.026153990113, 
+      "lon": 5.356042219245, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "geinterpoleerdObvWegverbinding", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -224,11 +224,11 @@
         "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.030413759648, 
-      "lon": 5.369773559048, 
+      "lat": 51.030411013181, 
+      "lon": 5.369758246001, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanPerceelKadaster", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1041,11 +1041,11 @@
         "43A"
       ], 
       "housenumber": "43A", 
-      "lat": 51.029664597769, 
-      "lon": 5.366232137237, 
+      "lat": 51.029671962392, 
+      "lon": 5.366296589292, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1109,6 +1109,21 @@
       "street": "Stationsstraat"
     }, 
     {
+      "apptnrs": [
+        "1-1"
+      ], 
+      "hnrlbls": [
+        "48A"
+      ], 
+      "housenumber": "48A", 
+      "lat": 51.029763009615, 
+      "lon": 5.364579668494, 
+      "municipality": "Houthalen-Helchteren", 
+      "pcode": "3530", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
       "hnrlbls": [
         "49"
       ], 
@@ -1145,18 +1160,15 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "50"
       ], 
       "housenumber": "50", 
-      "lat": 51.029763009615, 
-      "lon": 5.364579668494, 
+      "lat": 51.029715811671, 
+      "lon": 5.364409871506, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1164,11 +1176,11 @@
         "50A"
       ], 
       "housenumber": "50A", 
-      "lat": 51.030220905409, 
-      "lon": 5.363617992323, 
+      "lat": 51.029693868125, 
+      "lon": 5.364304622131, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1176,11 +1188,23 @@
         "50B"
       ], 
       "housenumber": "50B", 
-      "lat": 51.029673935073, 
-      "lon": 5.364067974363, 
+      "lat": 51.029667823754, 
+      "lon": 5.364078393871, 
       "municipality": "Houthalen-Helchteren", 
       "pcode": "3530", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "50_1"
+      ], 
+      "housenumber": "50_1", 
+      "lat": 51.030213205688, 
+      "lon": 5.363614264531, 
+      "municipality": "Houthalen-Helchteren", 
+      "pcode": "3530", 
+      "source": "manueleAanduidingVanPerceel", 
       "street": "Stationsstraat"
     }, 
     {

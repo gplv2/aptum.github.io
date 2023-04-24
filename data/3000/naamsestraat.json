@@ -206,11 +206,11 @@
     }, 
     {
       "hnrlbls": [
-        "1-102A"
+        "1-102C"
       ], 
       "housenumber": "102A", 
-      "lat": 50.872492115257, 
-      "lon": 4.699457935151, 
+      "lat": 50.872496375582, 
+      "lon": 4.699477287093, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -218,7 +218,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-102C"
+        "1-102C"
       ], 
       "housenumber": "102B", 
       "lat": 50.872496375582, 
@@ -230,7 +230,7 @@
     }, 
     {
       "hnrlbls": [
-        "2-102C"
+        "1-102C"
       ], 
       "housenumber": "102C", 
       "lat": 50.872496375582, 
@@ -565,14 +565,14 @@
     }, 
     {
       "hnrlbls": [
-        "117"
+        "117-119"
       ], 
       "housenumber": "117", 
-      "lat": 50.871645109575, 
-      "lon": 4.699811966507, 
+      "lat": 50.871666349087, 
+      "lon": 4.699739802741, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Naamsestraat"
     }, 
     {
@@ -612,7 +612,7 @@
         "0301"
       ], 
       "hnrlbls": [
-        "119"
+        "117-119"
       ], 
       "housenumber": "119", 
       "lat": 50.871666349087, 
@@ -624,7 +624,7 @@
     }, 
     {
       "hnrlbls": [
-        "12"
+        "1A-12"
       ], 
       "housenumber": "12", 
       "lat": 50.87859406307, 
@@ -1797,6 +1797,7 @@
         "0011", 
         "0012", 
         "0013", 
+        "0014", 
         "0101", 
         "0102", 
         "0103", 
@@ -2065,8 +2066,8 @@
         "13-22"
       ], 
       "housenumber": "22", 
-      "lat": 50.877943794602, 
-      "lon": 4.700323637436, 
+      "lat": 50.877946124396, 
+      "lon": 4.700294525626, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2131,8 +2132,11 @@
     }, 
     {
       "busnrs": [
+        "0101", 
         "0201", 
-        "0301"
+        "0202", 
+        "0301", 
+        "0302"
       ], 
       "hnrlbls": [
         "26-26C"
@@ -2374,7 +2378,7 @@
     }, 
     {
       "hnrlbls": [
-        "35"
+        "35-35A"
       ], 
       "housenumber": "35", 
       "lat": 50.877108029106, 
@@ -2386,14 +2390,14 @@
     }, 
     {
       "hnrlbls": [
-        "35A"
+        "35-35A"
       ], 
       "housenumber": "35A", 
-      "lat": 50.877107656322, 
-      "lon": 4.700902694436, 
+      "lat": 50.877108029106, 
+      "lon": 4.700834637557, 
       "municipality": "Leuven", 
       "pcode": "3000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Naamsestraat"
     }, 
     {
@@ -2666,9 +2670,7 @@
         "0001", 
         "0101", 
         "0102", 
-        "0201", 
-        "0202", 
-        "0203"
+        "0201"
       ], 
       "hnrlbls": [
         "43"
@@ -2727,8 +2729,8 @@
         "46"
       ], 
       "housenumber": "46", 
-      "lat": 50.87622880475, 
-      "lon": 4.700153652502, 
+      "lat": 50.876191178944, 
+      "lon": 4.700107635506, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -2913,8 +2915,8 @@
         "60"
       ], 
       "housenumber": "60", 
-      "lat": 50.875903400989, 
-      "lon": 4.700115831458, 
+      "lat": 50.875913539091, 
+      "lon": 4.700154691793, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3112,8 +3114,8 @@
         "72"
       ], 
       "housenumber": "72", 
-      "lat": 50.875371814059, 
-      "lon": 4.69984254567, 
+      "lat": 50.87535226963, 
+      "lon": 4.699760284614, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3144,8 +3146,8 @@
         "74-74A"
       ], 
       "housenumber": "74", 
-      "lat": 50.875291880414, 
-      "lon": 4.700039189835, 
+      "lat": 50.875271809619, 
+      "lon": 4.699952378521, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3156,8 +3158,8 @@
         "74-74A"
       ], 
       "housenumber": "74A", 
-      "lat": 50.875291880414, 
-      "lon": 4.700039189835, 
+      "lat": 50.875271809619, 
+      "lon": 4.699952378521, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3227,8 +3229,8 @@
         "78"
       ], 
       "housenumber": "78", 
-      "lat": 50.87518938736, 
-      "lon": 4.700043580482, 
+      "lat": 50.875195444515, 
+      "lon": 4.69999972029, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 
@@ -3551,10 +3553,27 @@
       "street": "Naamsestraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102"
+      ], 
       "hnrlbls": [
-        "94"
+        "94-94C"
       ], 
       "housenumber": "94", 
+      "lat": 50.874056597972, 
+      "lon": 4.699732240399, 
+      "municipality": "Leuven", 
+      "pcode": "3000", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Naamsestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "94-94C"
+      ], 
+      "housenumber": "94C", 
       "lat": 50.874056597972, 
       "lon": 4.699732240399, 
       "municipality": "Leuven", 
@@ -3573,8 +3592,8 @@
         "95"
       ], 
       "housenumber": "95", 
-      "lat": 50.872944010126, 
-      "lon": 4.700001856655, 
+      "lat": 50.872935019966, 
+      "lon": 4.700002077285, 
       "municipality": "Leuven", 
       "pcode": "3000", 
       "source": "afgeleidVanGebouw", 

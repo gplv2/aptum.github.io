@@ -33,9 +33,30 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "2.0"
+      "hnrlbls": [
+        "100A"
       ], 
+      "housenumber": "100A", 
+      "lat": 50.905771081241, 
+      "lon": 4.207689895281, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "100B"
+      ], 
+      "housenumber": "100B", 
+      "lat": 50.905746771965, 
+      "lon": 4.207727938315, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
       "busnrs": [
         "1", 
         "2", 
@@ -116,8 +137,8 @@
         "110"
       ], 
       "housenumber": "110", 
-      "lat": 50.905511708909, 
-      "lon": 4.208460640237, 
+      "lat": 50.905518233639, 
+      "lon": 4.208433036772, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -128,11 +149,11 @@
         "112"
       ], 
       "housenumber": "112", 
-      "lat": 50.905515026983, 
-      "lon": 4.2085209097, 
+      "lat": 50.905501697649, 
+      "lon": 4.208502472698, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -353,11 +374,11 @@
         "27"
       ], 
       "housenumber": "27", 
-      "lat": 50.908136255679, 
-      "lon": 4.204998319523, 
+      "lat": 50.908049873994, 
+      "lon": 4.204873359643, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -410,18 +431,6 @@
     }, 
     {
       "hnrlbls": [
-        "23-31"
-      ], 
-      "housenumber": "31", 
-      "lat": 50.907801556246, 
-      "lon": 4.205239479385, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "hnrlbls": [
         "32"
       ], 
       "housenumber": "32", 
@@ -458,6 +467,7 @@
     }, 
     {
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [
@@ -646,11 +656,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
-      ], 
       "hnrlbls": [
         "46"
       ], 
@@ -675,9 +680,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "hnrlbls": [
         "49"
       ], 
@@ -691,7 +693,7 @@
     }, 
     {
       "hnrlbls": [
-        "5-6"
+        "5"
       ], 
       "housenumber": "5", 
       "lat": 50.908516104578, 
@@ -715,8 +717,9 @@
     }, 
     {
       "busnrs": [
-        "1", 
-        "2"
+        "0001", 
+        "0002", 
+        "0101"
       ], 
       "hnrlbls": [
         "52"
@@ -771,10 +774,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
         "1", 
         "2"
@@ -792,8 +791,10 @@
     }, 
     {
       "apptnrs": [
-        "0.0", 
-        "1.0"
+        "0.0"
+      ], 
+      "busnrs": [
+        "1"
       ], 
       "hnrlbls": [
         "57"
@@ -807,9 +808,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "1.0"
-      ], 
       "hnrlbls": [
         "58-58C"
       ], 
@@ -1077,9 +1075,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "busnrs": [
-        "2"
-      ], 
       "hnrlbls": [
         "74"
       ], 
@@ -1104,9 +1099,6 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "2.0"
-      ], 
       "hnrlbls": [
         "76"
       ], 
@@ -1206,11 +1198,23 @@
         "79D"
       ], 
       "housenumber": "79D", 
-      "lat": 50.906717007164, 
-      "lon": 4.207276061991, 
+      "lat": 50.906764620278, 
+      "lon": 4.20725371957, 
       "municipality": "Asse", 
       "pcode": "1730", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Stationsstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "79E"
+      ], 
+      "housenumber": "79E", 
+      "lat": 50.906726976786, 
+      "lon": 4.207335457096, 
+      "municipality": "Asse", 
+      "pcode": "1730", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Stationsstraat"
     }, 
     {
@@ -1219,9 +1223,9 @@
         "0201"
       ], 
       "hnrlbls": [
-        "79E"
+        "79F"
       ], 
-      "housenumber": "79E", 
+      "housenumber": "79F", 
       "lat": 50.906667993506, 
       "lon": 4.207325991125, 
       "municipality": "Asse", 
@@ -1237,9 +1241,9 @@
         "0102"
       ], 
       "hnrlbls": [
-        "79F"
+        "79G"
       ], 
-      "housenumber": "79F", 
+      "housenumber": "79G", 
       "lat": 50.906613765972, 
       "lon": 4.207244568398, 
       "municipality": "Asse", 
@@ -1317,13 +1321,8 @@
       "street": "Stationsstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0"
-      ], 
       "busnrs": [
-        "1", 
-        "2"
+        "1"
       ], 
       "hnrlbls": [
         "84"
@@ -1353,8 +1352,8 @@
         "89"
       ], 
       "housenumber": "89", 
-      "lat": 50.906170828492, 
-      "lon": 4.208275706514, 
+      "lat": 50.906126625128, 
+      "lon": 4.208293628637, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 
@@ -1408,21 +1407,6 @@
       "housenumber": "94", 
       "lat": 50.905856383381, 
       "lon": 4.207948215849, 
-      "municipality": "Asse", 
-      "pcode": "1730", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Stationsstraat"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "94A"
-      ], 
-      "housenumber": "94A", 
-      "lat": 50.905771081241, 
-      "lon": 4.207689895281, 
       "municipality": "Asse", 
       "pcode": "1730", 
       "source": "afgeleidVanGebouw", 

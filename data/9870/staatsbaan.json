@@ -364,6 +364,7 @@
     {
       "busnrs": [
         "0000", 
+        "A000", 
         "B000"
       ], 
       "hnrlbls": [
@@ -862,15 +863,21 @@
       "street": "Staatsbaan"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "hnrlbls": [
         "179"
       ], 
       "housenumber": "179", 
-      "lat": 50.920449345822, 
-      "lon": 3.442923615273, 
+      "lat": 50.920609119424, 
+      "lon": 3.442652365889, 
       "municipality": "Zulte", 
       "pcode": "9870", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Staatsbaan"
     }, 
     {
@@ -1050,11 +1057,11 @@
         "198"
       ], 
       "housenumber": "198", 
-      "lat": 50.920315310792, 
-      "lon": 3.438790149241, 
+      "lat": 50.920319876916, 
+      "lon": 3.438674143635, 
       "municipality": "Zulte", 
       "pcode": "9870", 
-      "source": "afgeleidVanGebouw", 
+      "source": "afgeleidVanPerceelGrb", 
       "street": "Staatsbaan"
     }, 
     {
@@ -1929,6 +1936,10 @@
       "street": "Staatsbaan"
     }, 
     {
+      "busnrs": [
+        "0000", 
+        "0001"
+      ], 
       "hnrlbls": [
         "304"
       ], 
@@ -2081,8 +2092,8 @@
         "31A"
       ], 
       "housenumber": "31A", 
-      "lat": 50.925788249316, 
-      "lon": 3.450466655837, 
+      "lat": 50.925794277057, 
+      "lon": 3.450444205733, 
       "municipality": "Zulte", 
       "pcode": "9870", 
       "source": "afgeleidVanGebouw", 
@@ -2285,11 +2296,11 @@
         "357"
       ], 
       "housenumber": "357", 
-      "lat": 50.907117214229, 
-      "lon": 3.419374084506, 
+      "lat": 50.921013524104, 
+      "lon": 3.4423942103, 
       "municipality": "Zulte", 
       "pcode": "9870", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanStraat", 
       "street": "Staatsbaan"
     }, 
     {
@@ -2581,23 +2592,11 @@
         "64"
       ], 
       "housenumber": "64", 
-      "lat": 50.924812246194, 
-      "lon": 3.447702234157, 
+      "lat": 50.924593605814, 
+      "lon": 3.447724728989, 
       "municipality": "Zulte", 
       "pcode": "9870", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Staatsbaan"
-    }, 
-    {
-      "hnrlbls": [
-        "64A"
-      ], 
-      "housenumber": "64A", 
-      "lat": 50.924645512768, 
-      "lon": 3.447809481776, 
-      "municipality": "Zulte", 
-      "pcode": "9870", 
-      "source": "afgeleidVanGebouw", 
       "street": "Staatsbaan"
     }, 
     {
@@ -2637,11 +2636,11 @@
         "68"
       ], 
       "housenumber": "68", 
-      "lat": 50.924592279442, 
-      "lon": 3.447716078365, 
+      "lat": 50.924592908934, 
+      "lon": 3.447796431599, 
       "municipality": "Zulte", 
       "pcode": "9870", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Staatsbaan"
     }, 
     {
@@ -2933,6 +2932,10 @@
       "street": "Staatsbaan"
     }, 
     {
+      "busnrs": [
+        "0000", 
+        "0101"
+      ], 
       "hnrlbls": [
         "90"
       ], 

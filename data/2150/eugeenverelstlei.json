@@ -291,10 +291,11 @@
       "street": "Eugeen Verelstlei"
     }, 
     {
-      "apptnrs": [
-        "0.0"
-      ], 
       "busnrs": [
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R", 
         "gelL", 
         "gelR"
       ], 
@@ -342,7 +343,7 @@
         "2"
       ], 
       "hnrlbls": [
-        "34"
+        "34-34B"
       ], 
       "housenumber": "34", 
       "lat": 51.19683430381, 
@@ -354,14 +355,14 @@
     }, 
     {
       "hnrlbls": [
-        "34B"
+        "34-34B"
       ], 
       "housenumber": "34B", 
-      "lat": 51.196409518222, 
-      "lon": 4.49268721012, 
+      "lat": 51.19683430381, 
+      "lon": 4.492526258864, 
       "municipality": "Borsbeek", 
       "pcode": "2150", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Eugeen Verelstlei"
     }, 
     {
@@ -550,12 +551,12 @@
       "street": "Eugeen Verelstlei"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "2.0"
-      ], 
       "busnrs": [
-        "1"
+        "001L", 
+        "001R", 
+        "002L", 
+        "002R", 
+        "gel0"
       ], 
       "hnrlbls": [
         "50"

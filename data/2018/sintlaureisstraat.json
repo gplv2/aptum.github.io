@@ -341,11 +341,9 @@
       "street": "Sint-Laureisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
+      "apptnrs": [
+        "001", 
+        "101"
       ], 
       "hnrlbls": [
         "146"
@@ -522,10 +520,6 @@
       "street": "Sint-Laureisstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "28"
       ], 
@@ -1666,7 +1660,9 @@
     {
       "apptnrs": [
         "001", 
-        "201"
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "95"
@@ -1701,6 +1697,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2018", 
       "source": "afgeleidVanGebouw", 
+      "street": "Sint-Laureisstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "98A"
+      ], 
+      "housenumber": "98A", 
+      "lat": 51.203134279487, 
+      "lon": 4.39707159478, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Sint-Laureisstraat"
     }
   ]

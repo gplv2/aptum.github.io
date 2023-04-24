@@ -85,33 +85,33 @@
       "street": "Gijzelaarsstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4"
-      ], 
       "hnrlbls": [
-        "14-14A"
+        "14"
       ], 
       "housenumber": "14", 
-      "lat": 51.207479093738, 
-      "lon": 4.388580664992, 
+      "lat": 51.207479253003, 
+      "lon": 4.388698429464, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gijzelaarsstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
-        "14-14A"
+        "14A"
       ], 
       "housenumber": "14A", 
-      "lat": 51.207479093738, 
-      "lon": 4.388580664992, 
+      "lat": 51.207454087139, 
+      "lon": 4.38868840192, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gijzelaarsstraat"
     }, 
     {
@@ -600,15 +600,19 @@
       "street": "Gijzelaarsstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "40"
       ], 
       "housenumber": "40", 
-      "lat": 51.206788716623, 
-      "lon": 4.388438702636, 
+      "lat": 51.206763714533, 
+      "lon": 4.388521111219, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Gijzelaarsstraat"
     }, 
     {
@@ -650,7 +654,6 @@
     {
       "apptnrs": [
         "001", 
-        "002", 
         "101", 
         "102", 
         "201", 
@@ -736,11 +739,11 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.207607825841, 
-      "lon": 4.38899211117, 
+      "lat": 51.207583993727, 
+      "lon": 4.389064075719, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Gijzelaarsstraat"
     }, 
     {
@@ -1150,7 +1153,7 @@
     }, 
     {
       "hnrlbls": [
-        "29-84"
+        "39-84"
       ], 
       "housenumber": "82", 
       "lat": 51.205329597175, 
@@ -1162,7 +1165,7 @@
     }, 
     {
       "hnrlbls": [
-        "29-84"
+        "39-84"
       ], 
       "housenumber": "84", 
       "lat": 51.205329597175, 

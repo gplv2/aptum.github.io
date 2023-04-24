@@ -1,15 +1,20 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.222564685231, 
-      "lon": 4.437053380495, 
+      "lat": 51.222577384474, 
+      "lon": 4.437009455918, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Somm\u00e9straat"
     }, 
     {
@@ -174,12 +179,19 @@
       "street": "Somm\u00e9straat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "21"
       ], 
       "housenumber": "21", 
-      "lat": 51.222576452003, 
-      "lon": 4.437832927488, 
+      "lat": 51.222575172847, 
+      "lon": 4.437868137522, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -192,18 +204,6 @@
       "housenumber": "22", 
       "lat": 51.222250511173, 
       "lon": 4.438927867252, 
-      "municipality": "Antwerpen", 
-      "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Somm\u00e9straat"
-    }, 
-    {
-      "hnrlbls": [
-        "23"
-      ], 
-      "housenumber": "23", 
-      "lat": 51.222585577555, 
-      "lon": 4.437905082713, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -246,6 +246,11 @@
       "street": "Somm\u00e9straat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "27"
       ], 
@@ -502,15 +507,19 @@
       "street": "Somm\u00e9straat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "49"
       ], 
       "housenumber": "49", 
-      "lat": 51.222515923183, 
-      "lon": 4.438952890366, 
+      "lat": 51.2224670615, 
+      "lon": 4.438894272765, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Somm\u00e9straat"
     }, 
     {
@@ -704,14 +713,6 @@
       "street": "Somm\u00e9straat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
-      ], 
       "hnrlbls": [
         "9"
       ], 

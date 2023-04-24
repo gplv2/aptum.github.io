@@ -2,11 +2,11 @@
   "addresses": [
     {
       "hnrlbls": [
-        "1-2"
+        "1-4A"
       ], 
       "housenumber": "1", 
-      "lat": 51.169104122268, 
-      "lon": 4.394101320219, 
+      "lat": 51.16922955561, 
+      "lon": 4.393906230176, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -885,6 +885,7 @@
         "102", 
         "201", 
         "301", 
+        "302", 
         "401", 
         "402", 
         "501", 
@@ -973,11 +974,11 @@
     }, 
     {
       "hnrlbls": [
-        "1-2"
+        "1-4A"
       ], 
       "housenumber": "2", 
-      "lat": 51.169104122268, 
-      "lon": 4.394101320219, 
+      "lat": 51.16922955561, 
+      "lon": 4.393906230176, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -1166,14 +1167,14 @@
     }, 
     {
       "hnrlbls": [
-        "3"
+        "1-4A"
       ], 
       "housenumber": "3", 
-      "lat": 51.169408762516, 
-      "lon": 4.394020566364, 
+      "lat": 51.16922955561, 
+      "lon": 4.393906230176, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bist"
     }, 
     {
@@ -1306,26 +1307,32 @@
     }, 
     {
       "hnrlbls": [
-        "36-36A"
+        "36"
       ], 
       "housenumber": "36", 
-      "lat": 51.170403147268, 
-      "lon": 4.392858565549, 
+      "lat": 51.170265434832, 
+      "lon": 4.392895094639, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bist"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401"
+      ], 
       "hnrlbls": [
-        "36-36A"
+        "36A"
       ], 
       "housenumber": "36A", 
-      "lat": 51.170403147268, 
-      "lon": 4.392858565549, 
+      "lat": 51.170280521283, 
+      "lon": 4.392963159999, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bist"
     }, 
     {
@@ -1395,14 +1402,14 @@
         "1"
       ], 
       "hnrlbls": [
-        "4"
+        "1-4A"
       ], 
       "housenumber": "4", 
-      "lat": 51.169416961028, 
-      "lon": 4.393934357031, 
+      "lat": 51.16922955561, 
+      "lon": 4.393906230176, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bist"
     }, 
     {
@@ -1477,51 +1484,68 @@
       "street": "Bist"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "hnrlbls": [
-        "44-46A"
+        "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.170551466609, 
-      "lon": 4.393663183922, 
+      "lat": 51.170438398703, 
+      "lon": 4.393625375692, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bist"
     }, 
     {
       "busnrs": [
         "1", 
-        "10", 
         "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
         "7", 
-        "8", 
-        "9"
+        "8"
       ], 
       "hnrlbls": [
-        "44-46A"
+        "45"
       ], 
       "housenumber": "45", 
-      "lat": 51.170551466609, 
-      "lon": 4.393663183922, 
+      "lat": 51.170482428764, 
+      "lon": 4.393689454046, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bist"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "hnrlbls": [
-        "44-46A"
+        "46"
       ], 
       "housenumber": "46", 
-      "lat": 51.170551466609, 
-      "lon": 4.393663183922, 
+      "lat": 51.170462265648, 
+      "lon": 4.393821554784, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bist"
     }, 
     {
@@ -1536,7 +1560,7 @@
         "8"
       ], 
       "hnrlbls": [
-        "44-46A"
+        "46A"
       ], 
       "housenumber": "46A", 
       "lat": 51.170551466609, 
@@ -1547,14 +1571,17 @@
       "street": "Bist"
     }, 
     {
+      "apptnrs": [
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "busnrs": [
-        "1", 
         "2", 
         "3", 
         "4", 
-        "5", 
-        "6", 
-        "7"
+        "5"
       ], 
       "hnrlbls": [
         "47"
@@ -1562,6 +1589,18 @@
       "housenumber": "47", 
       "lat": 51.170764275908, 
       "lon": 4.393846170885, 
+      "municipality": "Antwerpen", 
+      "pcode": "2610", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Bist"
+    }, 
+    {
+      "hnrlbls": [
+        "47A"
+      ], 
+      "housenumber": "47A", 
+      "lat": 51.170633484438, 
+      "lon": 4.393882415215, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
       "source": "afgeleidVanGebouw", 
@@ -1593,14 +1632,14 @@
     }, 
     {
       "hnrlbls": [
-        "4A"
+        "1-4A"
       ], 
       "housenumber": "4A", 
-      "lat": 51.169421831023, 
-      "lon": 4.393860441675, 
+      "lat": 51.16922955561, 
+      "lon": 4.393906230176, 
       "municipality": "Antwerpen", 
       "pcode": "2610", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bist"
     }, 
     {

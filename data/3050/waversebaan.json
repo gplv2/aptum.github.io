@@ -101,8 +101,8 @@
         "111"
       ], 
       "housenumber": "111", 
-      "lat": 50.83117117127, 
-      "lon": 4.660762349816, 
+      "lat": 50.831188859992, 
+      "lon": 4.660770692881, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3050", 
       "source": "afgeleidVanGebouw", 
@@ -437,11 +437,11 @@
         "139"
       ], 
       "housenumber": "139", 
-      "lat": 50.826777718049, 
-      "lon": 4.656244204768, 
+      "lat": 50.827108437141, 
+      "lon": 4.655698929014, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Waversebaan"
     }, 
     {
@@ -449,11 +449,11 @@
         "139A"
       ], 
       "housenumber": "139A", 
-      "lat": 50.827069723816, 
-      "lon": 4.655722537337, 
+      "lat": 50.827050232367, 
+      "lon": 4.655569412095, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Waversebaan"
     }, 
     {
@@ -1135,12 +1135,12 @@
       "street": "Waversebaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "11", 
-        "2", 
-        "21", 
-        "22"
+      "apptnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202"
       ], 
       "hnrlbls": [
         "190"
@@ -1587,14 +1587,14 @@
     }, 
     {
       "hnrlbls": [
-        "234A-236A"
+        "234A"
       ], 
       "housenumber": "234A", 
-      "lat": 50.827092838108, 
-      "lon": 4.654101494822, 
+      "lat": 50.827306431961, 
+      "lon": 4.653990806592, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3050", 
-      "source": "afgeleidVanGebouw", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Waversebaan"
     }, 
     {
@@ -1614,11 +1614,11 @@
         "1"
       ], 
       "hnrlbls": [
-        "234A-236A"
+        "236A"
       ], 
       "housenumber": "236A", 
-      "lat": 50.827092838108, 
-      "lon": 4.654101494822, 
+      "lat": 50.82707355003, 
+      "lon": 4.654122100037, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3050", 
       "source": "afgeleidVanGebouw", 
@@ -2507,7 +2507,7 @@
       "lon": 4.666756705409, 
       "municipality": "Oud-Heverlee", 
       "pcode": "3050", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Waversebaan"
     }, 
     {

@@ -415,6 +415,18 @@
     }, 
     {
       "hnrlbls": [
+        "140a"
+      ], 
+      "housenumber": "140a", 
+      "lat": 50.798457499709, 
+      "lon": 4.154834884872, 
+      "municipality": "Lennik", 
+      "pcode": "1750", 
+      "source": "manueleAanduidingVanPerceel", 
+      "street": "Frans Van der Steenstraat"
+    }, 
+    {
+      "hnrlbls": [
         "142"
       ], 
       "housenumber": "142", 
@@ -1299,8 +1311,11 @@
     }, 
     {
       "apptnrs": [
-        "1.0", 
-        "3.0"
+        "/2", 
+        "/3"
+      ], 
+      "busnrs": [
+        "/1"
       ], 
       "hnrlbls": [
         "4"
@@ -1350,15 +1365,24 @@
       "street": "Frans Van der Steenstraat"
     }, 
     {
+      "apptnrs": [
+        "bus 1", 
+        "bus 2", 
+        "bus 3", 
+        "bus 4", 
+        "bus 5", 
+        "bus 6", 
+        "bus 7"
+      ], 
       "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 50.803273061304, 
-      "lon": 4.155368029483, 
+      "lat": 50.8032432666, 
+      "lon": 4.155198070681, 
       "municipality": "Lennik", 
       "pcode": "1750", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Frans Van der Steenstraat"
     }, 
     {
@@ -1422,30 +1446,6 @@
       "municipality": "Lennik", 
       "pcode": "1750", 
       "source": "afgeleidVanGebouw", 
-      "street": "Frans Van der Steenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "4A"
-      ], 
-      "housenumber": "4A", 
-      "lat": 50.804992130447, 
-      "lon": 4.154861166403, 
-      "municipality": "Lennik", 
-      "pcode": "1750", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Frans Van der Steenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "4B"
-      ], 
-      "housenumber": "4B", 
-      "lat": 50.805026688106, 
-      "lon": 4.154881722562, 
-      "municipality": "Lennik", 
-      "pcode": "1750", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Frans Van der Steenstraat"
     }, 
     {
@@ -1767,7 +1767,7 @@
     {
       "apptnrs": [
         "1.0", 
-        "3"
+        "2.0"
       ], 
       "hnrlbls": [
         "71"

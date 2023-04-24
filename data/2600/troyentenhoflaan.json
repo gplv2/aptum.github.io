@@ -276,11 +276,11 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.184542605005, 
-      "lon": 4.428941058693, 
+      "lat": 51.184535500398, 
+      "lon": 4.428948200489, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Troyentenhoflaan"
     }, 
     {
@@ -340,6 +340,14 @@
       "street": "Troyentenhoflaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -687,6 +695,18 @@
       "street": "Troyentenhoflaan"
     }, 
     {
+      "hnrlbls": [
+        "42"
+      ], 
+      "housenumber": "42", 
+      "lat": 51.184143140655, 
+      "lon": 4.427200411947, 
+      "municipality": "Antwerpen", 
+      "pcode": "2600", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Troyentenhoflaan"
+    }, 
+    {
       "apptnrs": [
         "101", 
         "201"
@@ -703,19 +723,22 @@
       "street": "Troyentenhoflaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2"
+        "1"
       ], 
       "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.184117821248, 
-      "lon": 4.427144029969, 
+      "lat": 51.184105447985, 
+      "lon": 4.427082229669, 
       "municipality": "Antwerpen", 
       "pcode": "2600", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Troyentenhoflaan"
     }, 
     {
@@ -1019,14 +1042,18 @@
       "street": "Troyentenhoflaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
         "6", 
-        "7", 
         "8"
       ], 
       "hnrlbls": [
@@ -1244,13 +1271,13 @@
       "street": "Troyentenhoflaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
       ], 
       "hnrlbls": [
         "84"

@@ -1,15 +1,22 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "203"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 51.244407202793, 
-      "lon": 4.444465073767, 
+      "lat": 51.244225378044, 
+      "lon": 4.444312262867, 
       "municipality": "Antwerpen", 
       "pcode": "2170", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Van Roiestraat"
     }, 
     {
@@ -465,8 +472,10 @@
       "street": "Van Roiestraat"
     }, 
     {
-      "busnrs": [
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "48"

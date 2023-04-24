@@ -511,10 +511,10 @@
       "street": "Van Geertstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "59"
@@ -646,12 +646,12 @@
       "street": "Van Geertstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "79"
@@ -732,6 +732,16 @@
       "street": "Van Geertstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -743,21 +753,9 @@
         "8"
       ], 
       "hnrlbls": [
-        "91-95"
+        "91"
       ], 
       "housenumber": "91", 
-      "lat": 51.214767957073, 
-      "lon": 4.427476246718, 
-      "municipality": "Antwerpen", 
-      "pcode": "2140", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Van Geertstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "91-95"
-      ], 
-      "housenumber": "95", 
       "lat": 51.214767957073, 
       "lon": 4.427476246718, 
       "municipality": "Antwerpen", 

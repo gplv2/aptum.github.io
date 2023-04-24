@@ -49,11 +49,8 @@
       "street": "Dorpsstraat"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
+        "1", 
         "2"
       ], 
       "hnrlbls": [
@@ -127,6 +124,10 @@
       "street": "Dorpsstraat"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "24"
       ], 
@@ -203,11 +204,11 @@
         "33"
       ], 
       "housenumber": "33", 
-      "lat": 50.89998612622, 
-      "lon": 4.280104776054, 
+      "lat": 50.899956153992, 
+      "lon": 4.280174630059, 
       "municipality": "Asse", 
       "pcode": "1731", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -227,11 +228,11 @@
         "35"
       ], 
       "housenumber": "35", 
-      "lat": 50.89994323057, 
-      "lon": 4.279963128411, 
+      "lat": 50.89984629583, 
+      "lon": 4.280044053855, 
       "municipality": "Asse", 
       "pcode": "1731", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Dorpsstraat"
     }, 
     {
@@ -247,12 +248,9 @@
       "street": "Dorpsstraat"
     }, 
     {
-      "apptnrs": [
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
         "1", 
+        "2", 
         "3"
       ], 
       "hnrlbls": [
@@ -267,12 +265,8 @@
       "street": "Dorpsstraat"
     }, 
     {
-      "apptnrs": [
-        "0.0", 
-        "1.0", 
-        "2.0"
-      ], 
       "busnrs": [
+        "1", 
         "2", 
         "3"
       ], 
@@ -612,9 +606,6 @@
       "street": "Dorpsstraat"
     }, 
     {
-      "busnrs": [
-        "1"
-      ], 
       "hnrlbls": [
         "67"
       ], 

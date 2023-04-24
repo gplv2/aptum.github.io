@@ -171,10 +171,14 @@
       "street": "De Borrekensstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4"
       ], 
       "hnrlbls": [
@@ -189,6 +193,12 @@
       "street": "De Borrekensstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
+      ], 
       "busnrs": [
         "1", 
         "2", 
@@ -510,6 +520,10 @@
       "street": "De Borrekensstraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102"
+      ], 
       "hnrlbls": [
         "21"
       ], 
@@ -698,16 +712,18 @@
       "street": "De Borrekensstraat"
     }, 
     {
-      "busnrs": [
-        "3", 
-        "37"
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "35-37"
+        "35"
       ], 
       "housenumber": "35", 
-      "lat": 51.204426345623, 
-      "lon": 4.456470437888, 
+      "lat": 51.204426345409, 
+      "lon": 4.456470724052, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
@@ -720,18 +736,6 @@
       "housenumber": "36", 
       "lat": 51.204651333213, 
       "lon": 4.456341231102, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "De Borrekensstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "35-37"
-      ], 
-      "housenumber": "37", 
-      "lat": 51.204426345623, 
-      "lon": 4.456470437888, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
