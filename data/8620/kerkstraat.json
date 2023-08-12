@@ -194,6 +194,10 @@
       "street": "Kerkstraat"
     }, 
     {
+      "busnrs": [
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "25"
       ], 
@@ -223,7 +227,7 @@
         "0101"
       ], 
       "hnrlbls": [
-        "27-27B"
+        "27"
       ], 
       "housenumber": "27", 
       "lat": 51.129322946959, 
@@ -235,26 +239,14 @@
     }, 
     {
       "hnrlbls": [
-        "27-27B"
-      ], 
-      "housenumber": "27A", 
-      "lat": 51.129322946959, 
-      "lon": 2.749099580739, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
-      "street": "Kerkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "27-27B"
+        "27B-27C"
       ], 
       "housenumber": "27B", 
-      "lat": 51.129322946959, 
-      "lon": 2.749099580739, 
+      "lat": 51.129288317589, 
+      "lon": 2.748541667435, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -271,7 +263,7 @@
         "0303"
       ], 
       "hnrlbls": [
-        "27C"
+        "27B-27C"
       ], 
       "housenumber": "27C", 
       "lat": 51.129288317589, 

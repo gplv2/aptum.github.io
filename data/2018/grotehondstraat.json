@@ -316,6 +316,10 @@
       "street": "Grotehondstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "201"
+      ], 
       "hnrlbls": [
         "32"
       ], 
@@ -964,21 +968,6 @@
       "street": "Grotehondstraat"
     }, 
     {
-      "busnrs": [
-        "3"
-      ], 
-      "hnrlbls": [
-        "97H"
-      ], 
-      "housenumber": "97H", 
-      "lat": 51.206003455021, 
-      "lon": 4.431581698727, 
-      "municipality": "Antwerpen", 
-      "pcode": "2018", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Grotehondstraat"
-    }, 
-    {
       "apptnrs": [
         "001", 
         "101", 
@@ -987,14 +976,14 @@
         "202"
       ], 
       "hnrlbls": [
-        "38-99"
+        "99"
       ], 
       "housenumber": "99", 
-      "lat": 51.206022460407, 
-      "lon": 4.431674874375, 
+      "lat": 51.205953446317, 
+      "lon": 4.431643014937, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Grotehondstraat"
     }
   ]

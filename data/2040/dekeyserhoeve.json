@@ -342,23 +342,28 @@
       "street": "De Keyserhoeve"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "103"
+      ], 
       "busnrs": [
         "1", 
         "10", 
         "11", 
         "12", 
-        "13", 
         "2"
       ], 
       "hnrlbls": [
         "31A"
       ], 
       "housenumber": "31A", 
-      "lat": 51.359937954465, 
-      "lon": 4.310128915857, 
+      "lat": 51.359826696701, 
+      "lon": 4.310338078713, 
       "municipality": "Antwerpen", 
       "pcode": "2040", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Keyserhoeve"
     }, 
     {
@@ -374,15 +379,19 @@
       "street": "De Keyserhoeve"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
-        "2-33"
+        "33"
       ], 
       "housenumber": "33", 
-      "lat": 51.359940784786, 
-      "lon": 4.31040383153, 
+      "lat": 51.359817952098, 
+      "lon": 4.310468729681, 
       "municipality": "Antwerpen", 
       "pcode": "2040", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "De Keyserhoeve"
     }, 
     {
@@ -683,14 +692,26 @@
     }, 
     {
       "hnrlbls": [
-        "54-54A"
+        "54"
       ], 
       "housenumber": "54", 
-      "lat": 51.35947164644, 
-      "lon": 4.311020714248, 
+      "lat": 51.359533292654, 
+      "lon": 4.310998673981, 
       "municipality": "Antwerpen", 
       "pcode": "2040", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
+      "street": "De Keyserhoeve"
+    }, 
+    {
+      "hnrlbls": [
+        "54A"
+      ], 
+      "housenumber": "54A", 
+      "lat": 51.35951904142, 
+      "lon": 4.311080807585, 
+      "municipality": "Antwerpen", 
+      "pcode": "2040", 
+      "source": "afgeleidVanGebouw", 
       "street": "De Keyserhoeve"
     }, 
     {
@@ -703,6 +724,18 @@
       "housenumber": "55", 
       "lat": 51.359657770892, 
       "lon": 4.311742880128, 
+      "municipality": "Antwerpen", 
+      "pcode": "2040", 
+      "source": "afgeleidVanGebouw", 
+      "street": "De Keyserhoeve"
+    }, 
+    {
+      "hnrlbls": [
+        "55A"
+      ], 
+      "housenumber": "55A", 
+      "lat": 51.359655373123, 
+      "lon": 4.311803896056, 
       "municipality": "Antwerpen", 
       "pcode": "2040", 
       "source": "afgeleidVanGebouw", 

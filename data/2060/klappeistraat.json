@@ -155,6 +155,10 @@
       "street": "Klappeistraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "18"
       ], 
@@ -546,14 +550,17 @@
     {
       "apptnrs": [
         "001", 
-        "101"
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
         "44"
       ], 
       "housenumber": "44", 
-      "lat": 51.220100229289, 
-      "lon": 4.429770980703, 
+      "lat": 51.220128941063, 
+      "lon": 4.429696590853, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
       "source": "afgeleidVanGebouw", 
@@ -564,11 +571,11 @@
         "44A"
       ], 
       "housenumber": "44A", 
-      "lat": 51.220096731276, 
-      "lon": 4.429584190926, 
+      "lat": 51.220070887757, 
+      "lon": 4.429846371539, 
       "municipality": "Antwerpen", 
       "pcode": "2060", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Klappeistraat"
     }, 
     {
@@ -888,7 +895,8 @@
     {
       "apptnrs": [
         "101", 
-        "201"
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "68"

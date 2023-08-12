@@ -3925,12 +3925,28 @@
     {
       "busnrs": [
         "0001", 
-        "0002"
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
       ], 
       "hnrlbls": [
-        "340"
+        "340-340C"
       ], 
       "housenumber": "340", 
+      "lat": 50.857027937148, 
+      "lon": 4.695482803543, 
+      "municipality": "Leuven", 
+      "pcode": "3001", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Naamsesteenweg"
+    }, 
+    {
+      "hnrlbls": [
+        "340-340C"
+      ], 
+      "housenumber": "340C", 
       "lat": 50.857027937148, 
       "lon": 4.695482803543, 
       "municipality": "Leuven", 
@@ -4092,8 +4108,8 @@
         "353-353C"
       ], 
       "housenumber": "353", 
-      "lat": 50.859068786148, 
-      "lon": 4.697876628171, 
+      "lat": 50.858821919852, 
+      "lon": 4.69826462976, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -4133,8 +4149,8 @@
         "353-353C"
       ], 
       "housenumber": "353C", 
-      "lat": 50.859068786148, 
-      "lon": 4.697876628171, 
+      "lat": 50.858821919852, 
+      "lon": 4.69826462976, 
       "municipality": "Leuven", 
       "pcode": "3001", 
       "source": "afgeleidVanGebouw", 
@@ -5361,7 +5377,11 @@
     }, 
     {
       "busnrs": [
-        "2"
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "0201"
       ], 
       "hnrlbls": [
         "445"

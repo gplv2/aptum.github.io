@@ -140,6 +140,10 @@
       "street": "Vuurkruisenlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "hnrlbls": [
         "2"
       ], 
@@ -197,16 +201,16 @@
       "street": "Vuurkruisenlaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+      "apptnrs": [
+        "001", 
+        "002", 
+        "101", 
+        "102", 
+        "201", 
+        "202"
       ], 
       "hnrlbls": [
-        "23"
+        "23-25"
       ], 
       "housenumber": "23", 
       "lat": 51.244921180581, 
@@ -226,6 +230,22 @@
       "municipality": "Antwerpen", 
       "pcode": "2170", 
       "source": "afgeleidVanPerceelGrb", 
+      "street": "Vuurkruisenlaan"
+    }, 
+    {
+      "busnrs": [
+        "2", 
+        "3"
+      ], 
+      "hnrlbls": [
+        "23-25"
+      ], 
+      "housenumber": "25", 
+      "lat": 51.244921180581, 
+      "lon": 4.439384371898, 
+      "municipality": "Antwerpen", 
+      "pcode": "2170", 
+      "source": "afgeleidVanGebouw", 
       "street": "Vuurkruisenlaan"
     }, 
     {

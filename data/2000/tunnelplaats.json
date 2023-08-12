@@ -1,12 +1,18 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "602", 
+        "603"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3", 
         "4", 
-        "5", 
         "6", 
         "7"
       ], 
@@ -31,6 +37,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanGebouw", 
+      "street": "Tunnelplaats"
+    }, 
+    {
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 51.227030857515, 
+      "lon": 4.412668950767, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Tunnelplaats"
     }, 
     {
@@ -142,6 +160,18 @@
       "housenumber": "8", 
       "lat": 51.226927125031, 
       "lon": 4.41362954007, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Tunnelplaats"
+    }, 
+    {
+      "hnrlbls": [
+        "9"
+      ], 
+      "housenumber": "9", 
+      "lat": 51.22657186266, 
+      "lon": 4.413970749287, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

@@ -1,12 +1,16 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "1"
       ], 
       "housenumber": "1", 
-      "lat": 50.765187734104, 
-      "lon": 3.888547244568, 
+      "lat": 50.765554856775, 
+      "lon": 3.888146318065, 
       "municipality": "Geraardsbergen", 
       "pcode": "9500", 
       "source": "afgeleidVanGebouw", 
@@ -25,19 +29,27 @@
       "street": "Doornweg"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 50.765660676281, 
-      "lon": 3.888016812326, 
+      "lat": 50.765187734104, 
+      "lon": 3.888547244568, 
       "municipality": "Geraardsbergen", 
       "pcode": "9500", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Doornweg"
+    }, 
+    {
+      "hnrlbls": [
+        "5"
+      ], 
+      "housenumber": "5", 
+      "lat": 50.765057872171, 
+      "lon": 3.888755096888, 
+      "municipality": "Geraardsbergen", 
+      "pcode": "9500", 
+      "source": "manueleAanduidingVanLot", 
       "street": "Doornweg"
     }
   ]

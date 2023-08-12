@@ -257,11 +257,23 @@
         "223"
       ], 
       "housenumber": "223", 
-      "lat": 50.988238555817, 
-      "lon": 4.735569014379, 
+      "lat": 50.988298516294, 
+      "lon": 4.735366815089, 
       "municipality": "Tremelo", 
       "pcode": "3128", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Veldonkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "223A"
+      ], 
+      "housenumber": "223A", 
+      "lat": 50.988286329315, 
+      "lon": 4.735527231493, 
+      "municipality": "Tremelo", 
+      "pcode": "3128", 
+      "source": "afgeleidVanGebouw", 
       "street": "Veldonkstraat"
     }, 
     {
@@ -326,6 +338,18 @@
     }, 
     {
       "hnrlbls": [
+        "235A"
+      ], 
+      "housenumber": "235A", 
+      "lat": 50.988199778372, 
+      "lon": 4.736815061042, 
+      "municipality": "Tremelo", 
+      "pcode": "3128", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Veldonkstraat"
+    }, 
+    {
+      "hnrlbls": [
         "237B"
       ], 
       "housenumber": "237B", 
@@ -386,38 +410,14 @@
     }, 
     {
       "hnrlbls": [
-        "247A-249"
-      ], 
-      "housenumber": "247A", 
-      "lat": 50.988163841389, 
-      "lon": 4.740092090525, 
-      "municipality": "Tremelo", 
-      "pcode": "3128", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Veldonkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "247A-249"
+        "249"
       ], 
       "housenumber": "249", 
-      "lat": 50.988163841389, 
-      "lon": 4.740092090525, 
+      "lat": 50.988153785398, 
+      "lon": 4.74008830768, 
       "municipality": "Tremelo", 
       "pcode": "3128", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Veldonkstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "251"
-      ], 
-      "housenumber": "251", 
-      "lat": 50.988149386871, 
-      "lon": 4.740398898841, 
-      "municipality": "Tremelo", 
-      "pcode": "3128", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Veldonkstraat"
     }, 
     {
@@ -818,19 +818,19 @@
     }, 
     {
       "hnrlbls": [
-        "309"
+        "309-311"
       ], 
       "housenumber": "309", 
-      "lat": 50.988775741914, 
-      "lon": 4.75239511871, 
+      "lat": 50.988454401705, 
+      "lon": 4.752662378275, 
       "municipality": "Tremelo", 
       "pcode": "3128", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Veldonkstraat"
     }, 
     {
       "hnrlbls": [
-        "311"
+        "309-311"
       ], 
       "housenumber": "311", 
       "lat": 50.988454401705, 
@@ -998,11 +998,11 @@
     }, 
     {
       "hnrlbls": [
-        "343-343B"
+        "343"
       ], 
       "housenumber": "343", 
-      "lat": 50.989449792539, 
-      "lon": 4.759094468421, 
+      "lat": 50.989373749436, 
+      "lon": 4.758659714584, 
       "municipality": "Tremelo", 
       "pcode": "3128", 
       "source": "afgeleidVanGebouw", 
@@ -1022,7 +1022,7 @@
     }, 
     {
       "hnrlbls": [
-        "343-343B"
+        "343B"
       ], 
       "housenumber": "343B", 
       "lat": 50.989449792539, 

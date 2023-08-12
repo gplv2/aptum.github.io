@@ -1339,6 +1339,10 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "203"
       ], 
@@ -1387,6 +1391,10 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101"
+      ], 
       "hnrlbls": [
         "209"
       ], 
@@ -2631,7 +2639,8 @@
         "101", 
         "102", 
         "201", 
-        "202"
+        "202", 
+        "9999"
       ], 
       "hnrlbls": [
         "31"
@@ -5855,6 +5864,9 @@
       "street": "Liersesteenweg"
     }, 
     {
+      "busnrs": [
+        "0101"
+      ], 
       "hnrlbls": [
         "79"
       ], 
@@ -5868,14 +5880,14 @@
     }, 
     {
       "hnrlbls": [
-        "79C"
+        "79A"
       ], 
-      "housenumber": "79C", 
-      "lat": 51.035776316972, 
-      "lon": 4.481868591469, 
+      "housenumber": "79A", 
+      "lat": 51.035807281549, 
+      "lon": 4.48191770981, 
       "municipality": "Mechelen", 
       "pcode": "2800", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Liersesteenweg"
     }, 
     {

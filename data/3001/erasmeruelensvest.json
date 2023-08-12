@@ -538,6 +538,9 @@
       "street": "Erasme Ruelensvest"
     }, 
     {
+      "busnrs": [
+        "03K1"
+      ], 
       "hnrlbls": [
         "169"
       ], 
@@ -1275,6 +1278,8 @@
         "0001", 
         "0002", 
         "0003", 
+        "0004", 
+        "0005", 
         "0101", 
         "0102", 
         "0201", 
@@ -1293,25 +1298,16 @@
       "street": "Erasme Ruelensvest"
     }, 
     {
-      "hnrlbls": [
-        "75-77"
-      ], 
-      "housenumber": "75", 
-      "lat": 50.867679132733, 
-      "lon": 4.701513949117, 
-      "municipality": "Leuven", 
-      "pcode": "3001", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Erasme Ruelensvest"
-    }, 
-    {
       "busnrs": [
+        "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0103", 
         "0104", 
         "0105", 
         "0106", 
+        "0107", 
         "0201", 
         "0202", 
         "0203", 
@@ -1330,13 +1326,12 @@
         "0403", 
         "0404", 
         "0405", 
-        "0406", 
-        "0407"
+        "0406"
       ], 
       "hnrlbls": [
-        "75-77"
+        "75"
       ], 
-      "housenumber": "77", 
+      "housenumber": "75", 
       "lat": 50.867679132733, 
       "lon": 4.701513949117, 
       "municipality": "Leuven", 

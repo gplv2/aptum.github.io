@@ -1,6 +1,24 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
+      "hnrlbls": [
+        "1"
+      ], 
+      "housenumber": "1", 
+      "lat": 51.063929794605, 
+      "lon": 4.361955934849, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Kerkstraat"
+    }, 
+    {
       "hnrlbls": [
         "10"
       ], 
@@ -14,11 +32,11 @@
     }, 
     {
       "hnrlbls": [
-        "9-11"
+        "11"
       ], 
       "housenumber": "11", 
-      "lat": 51.064252241497, 
-      "lon": 4.360648044874, 
+      "lat": 51.064269229134, 
+      "lon": 4.360625930871, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -138,18 +156,6 @@
     }, 
     {
       "hnrlbls": [
-        "1A"
-      ], 
-      "housenumber": "1A", 
-      "lat": 51.064108528332, 
-      "lon": 4.360963473711, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kerkstraat"
-    }, 
-    {
-      "hnrlbls": [
         "1B"
       ], 
       "housenumber": "1B", 
@@ -161,33 +167,15 @@
       "street": "Kerkstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "101", 
-        "102", 
-        "201"
-      ], 
-      "hnrlbls": [
-        "1C"
-      ], 
-      "housenumber": "1C", 
-      "lat": 51.063929794605, 
-      "lon": 4.361955934849, 
-      "municipality": "Willebroek", 
-      "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Kerkstraat"
-    }, 
-    {
       "hnrlbls": [
         "2"
       ], 
       "housenumber": "2", 
-      "lat": 51.064505118913, 
-      "lon": 4.360965553367, 
+      "lat": 51.064531043194, 
+      "lon": 4.361595368687, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Kerkstraat"
     }, 
     {
@@ -315,8 +303,32 @@
         "2A"
       ], 
       "housenumber": "2A", 
-      "lat": 51.064804033141, 
-      "lon": 4.360079333626, 
+      "lat": 51.064549907884, 
+      "lon": 4.361380100478, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Kerkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2B"
+      ], 
+      "housenumber": "2B", 
+      "lat": 51.064592384944, 
+      "lon": 4.360701058497, 
+      "municipality": "Willebroek", 
+      "pcode": "2830", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Kerkstraat"
+    }, 
+    {
+      "hnrlbls": [
+        "2C"
+      ], 
+      "housenumber": "2C", 
+      "lat": 51.064804482992, 
+      "lon": 4.36008532507, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -327,8 +339,8 @@
         "3"
       ], 
       "housenumber": "3", 
-      "lat": 51.064170995067, 
-      "lon": 4.360862037725, 
+      "lat": 51.064139447077, 
+      "lon": 4.360912399167, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -425,14 +437,14 @@
     }, 
     {
       "hnrlbls": [
-        "4-10"
+        "4"
       ], 
       "housenumber": "4", 
-      "lat": 51.065342568355, 
-      "lon": 4.360229887435, 
+      "lat": 51.064967080151, 
+      "lon": 4.359908689539, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanToegangTotDeWeg", 
       "street": "Kerkstraat"
     }, 
     {
@@ -464,8 +476,8 @@
         "5"
       ], 
       "housenumber": "5", 
-      "lat": 51.064187260782, 
-      "lon": 4.360793561605, 
+      "lat": 51.0641788133, 
+      "lon": 4.360827514413, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -488,8 +500,8 @@
         "7"
       ], 
       "housenumber": "7", 
-      "lat": 51.064214673283, 
-      "lon": 4.360734498818, 
+      "lat": 51.064200922092, 
+      "lon": 4.360764030227, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 
@@ -509,11 +521,11 @@
     }, 
     {
       "hnrlbls": [
-        "9-11"
+        "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.064252241497, 
-      "lon": 4.360648044874, 
+      "lat": 51.064214673283, 
+      "lon": 4.360734498818, 
       "municipality": "Willebroek", 
       "pcode": "2830", 
       "source": "afgeleidVanGebouw", 

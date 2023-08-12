@@ -846,7 +846,6 @@
     }, 
     {
       "busnrs": [
-        "0001", 
         "0101", 
         "0102", 
         "0201", 
@@ -876,8 +875,8 @@
         "132A"
       ], 
       "housenumber": "132A", 
-      "lat": 51.149374720092, 
-      "lon": 2.717886181916, 
+      "lat": 51.149371674699, 
+      "lon": 2.717887004286, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1429,11 +1428,11 @@
         "159"
       ], 
       "housenumber": "159", 
-      "lat": 51.149759300388, 
-      "lon": 2.72029616526, 
+      "lat": 51.149883189293, 
+      "lon": 2.720160564856, 
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Albert I laan"
     }, 
     {
@@ -1810,9 +1809,21 @@
         "0302"
       ], 
       "hnrlbls": [
-        "173E"
+        "173E-173F"
       ], 
       "housenumber": "173E", 
+      "lat": 51.149409517819, 
+      "lon": 2.719044411358, 
+      "municipality": "Nieuwpoort", 
+      "pcode": "8620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Albert I laan"
+    }, 
+    {
+      "hnrlbls": [
+        "173E-173F"
+      ], 
+      "housenumber": "173F", 
       "lat": 51.149409517819, 
       "lon": 2.719044411358, 
       "municipality": "Nieuwpoort", 
@@ -2845,6 +2856,35 @@
     }, 
     {
       "busnrs": [
+        "0101", 
+        "0102", 
+        "0103", 
+        "0104", 
+        "0201", 
+        "0202", 
+        "0203", 
+        "0204", 
+        "0301", 
+        "0302", 
+        "0303", 
+        "0304", 
+        "0401", 
+        "0402", 
+        "0501"
+      ], 
+      "hnrlbls": [
+        "22"
+      ], 
+      "housenumber": "22", 
+      "lat": 51.141036693965, 
+      "lon": 2.736588565966, 
+      "municipality": "Nieuwpoort", 
+      "pcode": "8620", 
+      "source": "afgeleidVanGebouw", 
+      "street": "Albert I laan"
+    }, 
+    {
+      "busnrs": [
         "0001", 
         "0101", 
         "0103", 
@@ -3670,6 +3710,13 @@
     {
       "busnrs": [
         "0104", 
+        "0204", 
+        "0205", 
+        "0304", 
+        "0305", 
+        "0404", 
+        "0505", 
+        "0602", 
         "0603"
       ], 
       "hnrlbls": [
@@ -6245,6 +6292,7 @@
     {
       "busnrs": [
         "0001", 
+        "0002", 
         "0101", 
         "0102", 
         "0201", 
@@ -6280,7 +6328,8 @@
         "0401", 
         "0402", 
         "0403", 
-        "0501"
+        "0501", 
+        "0502"
       ], 
       "hnrlbls": [
         "68N"
@@ -6300,6 +6349,7 @@
         "0101", 
         "0102", 
         "0201", 
+        "0202", 
         "0301", 
         "0302", 
         "0401", 
@@ -7311,18 +7361,6 @@
       "municipality": "Nieuwpoort", 
       "pcode": "8620", 
       "source": "manueleAanduidingVanGebouw", 
-      "street": "Albert I laan"
-    }, 
-    {
-      "hnrlbls": [
-        "94"
-      ], 
-      "housenumber": "94", 
-      "lat": 51.149987467708, 
-      "lon": 2.721950772242, 
-      "municipality": "Nieuwpoort", 
-      "pcode": "8620", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Albert I laan"
     }, 
     {

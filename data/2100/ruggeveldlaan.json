@@ -456,10 +456,19 @@
       "street": "Ruggeveldlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302", 
+        "401", 
+        "402", 
+        "501"
+      ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
         "4", 
         "5", 
         "6", 
@@ -505,7 +514,6 @@
     {
       "apptnrs": [
         "101", 
-        "102", 
         "201", 
         "202", 
         "203", 
@@ -542,7 +550,8 @@
     }, 
     {
       "apptnrs": [
-        "101"
+        "101", 
+        "102"
       ], 
       "hnrlbls": [
         "501"
@@ -550,6 +559,18 @@
       "housenumber": "501", 
       "lat": 51.21909474262, 
       "lon": 4.48067446895, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Ruggeveldlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "501A"
+      ], 
+      "housenumber": "501A", 
+      "lat": 51.219147910176, 
+      "lon": 4.4805316129, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
@@ -1377,7 +1398,7 @@
     }, 
     {
       "apptnrs": [
-        "002", 
+        "001", 
         "101", 
         "102", 
         "201", 
@@ -1388,7 +1409,7 @@
         "402", 
         "501", 
         "502", 
-        "602"
+        "601"
       ], 
       "hnrlbls": [
         "566"
@@ -1427,6 +1448,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Ruggeveldlaan"
+    }, 
+    {
+      "hnrlbls": [
+        "571"
+      ], 
+      "housenumber": "571", 
+      "lat": 51.221723823378, 
+      "lon": 4.479372703561, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "afgeleidVanGebouw", 
       "street": "Ruggeveldlaan"
     }, 
     {
@@ -1695,18 +1728,6 @@
       "street": "Ruggeveldlaan"
     }, 
     {
-      "hnrlbls": [
-        "593-595"
-      ], 
-      "housenumber": "593", 
-      "lat": 51.222736506316, 
-      "lon": 4.478551931152, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ruggeveldlaan"
-    }, 
-    {
       "apptnrs": [
         "001", 
         "002", 
@@ -1734,14 +1755,14 @@
     }, 
     {
       "hnrlbls": [
-        "593-595"
+        "595"
       ], 
       "housenumber": "595", 
-      "lat": 51.222736506316, 
-      "lon": 4.478551931152, 
+      "lat": 51.222663406779, 
+      "lon": 4.478865660367, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ruggeveldlaan"
     }, 
     {
@@ -1784,14 +1805,14 @@
     }, 
     {
       "hnrlbls": [
-        "601-603"
+        "601"
       ], 
       "housenumber": "601", 
-      "lat": 51.222868326675, 
-      "lon": 4.478786132659, 
+      "lat": 51.222759082461, 
+      "lon": 4.478823804973, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ruggeveldlaan"
     }, 
     {
@@ -1822,14 +1843,14 @@
     }, 
     {
       "hnrlbls": [
-        "601-603"
+        "603"
       ], 
       "housenumber": "603", 
-      "lat": 51.222868326675, 
-      "lon": 4.478786132659, 
+      "lat": 51.22289122463, 
+      "lon": 4.478810091261, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ruggeveldlaan"
     }, 
     {
@@ -1903,6 +1924,23 @@
       "street": "Ruggeveldlaan"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "102", 
+        "103", 
+        "201", 
+        "202", 
+        "203", 
+        "301", 
+        "302", 
+        "303", 
+        "401", 
+        "402", 
+        "403", 
+        "501", 
+        "502", 
+        "503"
+      ], 
       "hnrlbls": [
         "609"
       ], 
@@ -2413,6 +2451,12 @@
         "401", 
         "402"
       ], 
+      "busnrs": [
+        "10", 
+        "4", 
+        "6", 
+        "8"
+      ], 
       "hnrlbls": [
         "645"
       ], 
@@ -2434,21 +2478,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Ruggeveldlaan"
-    }, 
-    {
-      "busnrs": [
-        "1"
-      ], 
-      "hnrlbls": [
-        "645B"
-      ], 
-      "housenumber": "645B", 
-      "lat": 51.225154251548, 
-      "lon": 4.478595308341, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
       "street": "Ruggeveldlaan"
     }, 
     {

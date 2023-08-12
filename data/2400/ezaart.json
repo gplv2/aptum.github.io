@@ -285,18 +285,6 @@
       "street": "Ezaart"
     }, 
     {
-      "hnrlbls": [
-        "122"
-      ], 
-      "housenumber": "122", 
-      "lat": 51.178932267623, 
-      "lon": 5.094938092408, 
-      "municipality": "Mol", 
-      "pcode": "2400", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Ezaart"
-    }, 
-    {
       "apptnrs": [
         "1", 
         "10", 
@@ -327,8 +315,8 @@
         "124"
       ], 
       "housenumber": "124", 
-      "lat": 51.178899958333, 
-      "lon": 5.094783709537, 
+      "lat": 51.178917924701, 
+      "lon": 5.094858640986, 
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "manueleAanduidingVanGebouw", 
@@ -508,6 +496,7 @@
         "101", 
         "102", 
         "103", 
+        "2", 
         "201", 
         "202", 
         "203"
@@ -576,7 +565,9 @@
       "apptnrs": [
         "1", 
         "101", 
+        "102", 
         "103", 
+        "2", 
         "201", 
         "202", 
         "3"
@@ -608,6 +599,7 @@
       "apptnrs": [
         "1", 
         "101", 
+        "102", 
         "103", 
         "201", 
         "3"
@@ -1269,17 +1261,17 @@
     }, 
     {
       "apptnrs": [
-        "101"
+        "1"
       ], 
       "hnrlbls": [
         "208"
       ], 
       "housenumber": "208", 
-      "lat": 51.17723035276, 
-      "lon": 5.088502358535, 
+      "lat": 51.177284253369, 
+      "lon": 5.088463577982, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ezaart"
     }, 
     {
@@ -1321,7 +1313,9 @@
     {
       "apptnrs": [
         "1", 
+        "101", 
         "102", 
+        "103", 
         "2", 
         "3"
       ], 
@@ -2301,7 +2295,11 @@
     }, 
     {
       "apptnrs": [
+        "101", 
         "102"
+      ], 
+      "busnrs": [
+        "1"
       ], 
       "hnrlbls": [
         "318"
@@ -2802,7 +2800,8 @@
     {
       "apptnrs": [
         "101", 
-        "102"
+        "102", 
+        "2"
       ], 
       "hnrlbls": [
         "5"

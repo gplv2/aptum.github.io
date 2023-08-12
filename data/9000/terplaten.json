@@ -26,7 +26,7 @@
     }, 
     {
       "hnrlbls": [
-        "12-12A"
+        "12"
       ], 
       "housenumber": "12", 
       "lat": 51.040659243177, 
@@ -38,14 +38,14 @@
     }, 
     {
       "hnrlbls": [
-        "12-12A"
+        "12A"
       ], 
       "housenumber": "12A", 
-      "lat": 51.040659243177, 
-      "lon": 3.730197964321, 
+      "lat": 51.040455313475, 
+      "lon": 3.730387531241, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ter Platen"
     }, 
     {
@@ -53,11 +53,11 @@
         "13"
       ], 
       "housenumber": "13", 
-      "lat": 51.040552777418, 
-      "lon": 3.730274985984, 
+      "lat": 51.040549273046, 
+      "lon": 3.730823279202, 
       "municipality": "Gent", 
       "pcode": "9000", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Ter Platen"
     }, 
     {
@@ -1044,6 +1044,11 @@
       "street": "Ter Platen"
     }, 
     {
+      "busnrs": [
+        "0001", 
+        "0101", 
+        "0201"
+      ], 
       "hnrlbls": [
         "77"
       ], 

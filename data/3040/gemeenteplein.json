@@ -1,6 +1,9 @@
 {
   "addresses": [
     {
+      "busnrs": [
+        "A"
+      ], 
       "hnrlbls": [
         "1"
       ], 
@@ -61,6 +64,12 @@
       "street": "Gemeenteplein"
     }, 
     {
+      "apptnrs": [
+        "0101"
+      ], 
+      "busnrs": [
+        "0001"
+      ], 
       "hnrlbls": [
         "14"
       ], 
@@ -274,26 +283,26 @@
         "301"
       ], 
       "hnrlbls": [
-        "6"
+        "6-7"
       ], 
       "housenumber": "6", 
-      "lat": 50.788786082428, 
-      "lon": 4.582945216406, 
+      "lat": 50.788884125782, 
+      "lon": 4.583061814205, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gemeenteplein"
     }, 
     {
       "hnrlbls": [
-        "7"
+        "6-7"
       ], 
       "housenumber": "7", 
-      "lat": 50.788924055545, 
-      "lon": 4.583053345604, 
+      "lat": 50.788884125782, 
+      "lon": 4.583061814205, 
       "municipality": "Huldenberg", 
       "pcode": "3040", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Gemeenteplein"
     }, 
     {

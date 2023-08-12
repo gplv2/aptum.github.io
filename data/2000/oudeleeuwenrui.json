@@ -104,11 +104,11 @@
         "16"
       ], 
       "housenumber": "16", 
-      "lat": 51.226710160881, 
-      "lon": 4.406777851193, 
+      "lat": 51.226746211438, 
+      "lon": 4.406755835914, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oudeleeuwenrui"
     }, 
     {
@@ -121,6 +121,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "afgeleidVanPerceelGrb", 
+      "street": "Oudeleeuwenrui"
+    }, 
+    {
+      "hnrlbls": [
+        "18"
+      ], 
+      "housenumber": "18", 
+      "lat": 51.226748703892, 
+      "lon": 4.406829990084, 
+      "municipality": "Antwerpen", 
+      "pcode": "2000", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oudeleeuwenrui"
     }, 
     {
@@ -165,15 +177,19 @@
       "street": "Oudeleeuwenrui"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "2"
+      ], 
       "hnrlbls": [
         "20"
       ], 
       "housenumber": "20", 
-      "lat": 51.22667283834, 
-      "lon": 4.406841379037, 
+      "lat": 51.22674616479, 
+      "lon": 4.406898127736, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Oudeleeuwenrui"
     }, 
     {
@@ -196,7 +212,10 @@
     }, 
     {
       "apptnrs": [
-        "001"
+        "001", 
+        "101", 
+        "201", 
+        "301"
       ], 
       "hnrlbls": [
         "22"

@@ -97,15 +97,41 @@
       "street": "Heuvenstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "10", 
+        "11", 
+        "12", 
+        "13", 
+        "14", 
+        "15", 
+        "16", 
+        "17", 
+        "18", 
+        "19", 
+        "2", 
+        "20", 
+        "21", 
+        "22", 
+        "23", 
+        "24", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
       "hnrlbls": [
         "106"
       ], 
       "housenumber": "106", 
-      "lat": 50.985641815792, 
-      "lon": 5.366659222926, 
+      "lat": 50.985539333389, 
+      "lon": 5.3668176967, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {
@@ -665,15 +691,29 @@
       "street": "Heuvenstraat"
     }, 
     {
+      "busnrs": [
+        "1", 
+        "10", 
+        "11", 
+        "12", 
+        "2", 
+        "3", 
+        "4", 
+        "5", 
+        "6", 
+        "7", 
+        "8", 
+        "9"
+      ], 
       "hnrlbls": [
-        "37-41A"
+        "37"
       ], 
       "housenumber": "37", 
-      "lat": 50.988719114489, 
-      "lon": 5.367247398491, 
+      "lat": 50.988804458005, 
+      "lon": 5.367000523585, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {
@@ -717,19 +757,15 @@
       "street": "Heuvenstraat"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
-        "37-41A"
+        "39"
       ], 
       "housenumber": "39", 
-      "lat": 50.988719114489, 
-      "lon": 5.367247398491, 
+      "lat": 50.988721786893, 
+      "lon": 5.366953893788, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {
@@ -749,23 +785,23 @@
         "41"
       ], 
       "housenumber": "41", 
-      "lat": 50.988718487726, 
-      "lon": 5.367247100254, 
+      "lat": 50.988699593217, 
+      "lon": 5.367121923041, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {
       "hnrlbls": [
-        "37-41A"
+        "41A"
       ], 
       "housenumber": "41A", 
-      "lat": 50.988719114489, 
-      "lon": 5.367247398491, 
+      "lat": 50.988683504831, 
+      "lon": 5.367312017532, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "afgeleidVanPerceelKadaster", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {
@@ -1281,7 +1317,7 @@
     }, 
     {
       "hnrlbls": [
-        "76-78A"
+        "2-76"
       ], 
       "housenumber": "76", 
       "lat": 50.987203547921, 
@@ -1312,30 +1348,6 @@
       "housenumber": "77", 
       "lat": 50.986653217539, 
       "lon": 5.3676715193, 
-      "municipality": "Zonhoven", 
-      "pcode": "3520", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Heuvenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "78"
-      ], 
-      "housenumber": "78", 
-      "lat": 50.987202085604, 
-      "lon": 5.366979898136, 
-      "municipality": "Zonhoven", 
-      "pcode": "3520", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Heuvenstraat"
-    }, 
-    {
-      "hnrlbls": [
-        "76-78A"
-      ], 
-      "housenumber": "78A", 
-      "lat": 50.987203547921, 
-      "lon": 5.366977080668, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
       "source": "afgeleidVanGebouw", 
@@ -1439,11 +1451,11 @@
         "83"
       ], 
       "housenumber": "83", 
-      "lat": 50.985718665802, 
-      "lon": 5.36759233567, 
+      "lat": 50.985729247823, 
+      "lon": 5.367595409914, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {
@@ -1484,11 +1496,11 @@
         "85"
       ], 
       "housenumber": "85", 
-      "lat": 50.9855032373, 
-      "lon": 5.367542876575, 
+      "lat": 50.985508082525, 
+      "lon": 5.367543976896, 
       "municipality": "Zonhoven", 
       "pcode": "3520", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Heuvenstraat"
     }, 
     {

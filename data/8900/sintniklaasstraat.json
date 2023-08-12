@@ -17,11 +17,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.850960392088, 
-      "lon": 2.88087292886, 
+      "lat": 50.850947290643, 
+      "lon": 2.880825335716, 
       "municipality": "Ieper", 
       "pcode": "8900", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Sint-Niklaasstraat"
     }, 
     {
@@ -41,8 +41,8 @@
         "1A"
       ], 
       "hnrlbls": [
-        "10-32", 
-        "12"
+        "12", 
+        "12-32"
       ], 
       "housenumber": "12", 
       "lat": 50.850978337961, 
@@ -215,7 +215,7 @@
       ], 
       "hnrlbls": [
         "24", 
-        "10-32"
+        "12-32"
       ], 
       "housenumber": "24", 
       "lat": 50.851264780749, 
@@ -327,7 +327,8 @@
     }, 
     {
       "apptnrs": [
-        "1A"
+        "1A", 
+        "2A"
       ], 
       "hnrlbls": [
         "4-8", 

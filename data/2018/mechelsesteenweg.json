@@ -1870,14 +1870,11 @@
         "10", 
         "11", 
         "13", 
-        "14", 
         "15", 
         "16", 
         "17", 
         "18", 
-        "19", 
         "20", 
-        "21", 
         "23", 
         "24", 
         "26", 
@@ -1886,7 +1883,6 @@
         "3", 
         "30", 
         "31", 
-        "5", 
         "6", 
         "8", 
         "9"
@@ -2259,10 +2255,9 @@
     }, 
     {
       "apptnrs": [
-        "002", 
+        "001", 
         "101", 
         "102", 
-        "201", 
         "301", 
         "302", 
         "401", 
@@ -2271,8 +2266,8 @@
         "502", 
         "601", 
         "602", 
-        "702", 
-        "802"
+        "701", 
+        "801"
       ], 
       "hnrlbls": [
         "213"
@@ -2568,11 +2563,11 @@
         "235"
       ], 
       "housenumber": "235", 
-      "lat": 51.201774307689, 
-      "lon": 4.412945825247, 
+      "lat": 51.201787697927, 
+      "lon": 4.412952562618, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "manueleAanduidingVanToegangTotDeWeg", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
@@ -2596,14 +2591,14 @@
         "9"
       ], 
       "hnrlbls": [
-        "239-243"
+        "239"
       ], 
       "housenumber": "239", 
-      "lat": 51.201774031362, 
-      "lon": 4.413199352354, 
+      "lat": 51.201772683968, 
+      "lon": 4.413197061864, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
@@ -2620,26 +2615,26 @@
     }, 
     {
       "hnrlbls": [
-        "239-243"
+        "241"
       ], 
       "housenumber": "241", 
-      "lat": 51.201774031362, 
-      "lon": 4.413199352354, 
+      "lat": 51.201766389757, 
+      "lon": 4.413203064886, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
       "hnrlbls": [
-        "239-243"
+        "243"
       ], 
       "housenumber": "243", 
-      "lat": 51.201774031362, 
-      "lon": 4.413199352354, 
+      "lat": 51.201768908054, 
+      "lon": 4.413199061248, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
@@ -2830,44 +2825,83 @@
       "busnrs": [
         "1", 
         "10", 
-        "11", 
-        "12", 
         "13", 
-        "14", 
         "15", 
-        "16", 
-        "17", 
-        "18", 
-        "2", 
         "3", 
         "4", 
         "5", 
         "6", 
-        "7", 
         "8", 
         "9"
       ], 
       "hnrlbls": [
-        "255-257"
+        "255"
       ], 
       "housenumber": "255", 
-      "lat": 51.200912762786, 
-      "lon": 4.413886263615, 
+      "lat": 51.200886586924, 
+      "lon": 4.413704251058, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001"
+      ], 
       "hnrlbls": [
-        "255-257"
+        "257"
       ], 
       "housenumber": "257", 
-      "lat": 51.200912762786, 
-      "lon": 4.413886263615, 
+      "lat": 51.200829939536, 
+      "lon": 4.413756273561, 
       "municipality": "Antwerpen", 
       "pcode": "2018", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Mechelsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701", 
+        "801"
+      ], 
+      "hnrlbls": [
+        "257A"
+      ], 
+      "housenumber": "257A", 
+      "lat": 51.200910450513, 
+      "lon": 4.413822451459, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Mechelsesteenweg"
+    }, 
+    {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701", 
+        "801"
+      ], 
+      "hnrlbls": [
+        "257C"
+      ], 
+      "housenumber": "257C", 
+      "lat": 51.200852547795, 
+      "lon": 4.413866460619, 
+      "municipality": "Antwerpen", 
+      "pcode": "2018", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Mechelsesteenweg"
     }, 
     {
@@ -2948,15 +2982,19 @@
       "street": "Mechelsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501", 
+        "601", 
+        "701"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
         "4", 
-        "5", 
-        "6", 
-        "7", 
-        "8"
+        "6"
       ], 
       "hnrlbls": [
         "265"
@@ -4129,11 +4167,15 @@
       "street": "Mechelsesteenweg"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
         "5"
       ], 
       "hnrlbls": [

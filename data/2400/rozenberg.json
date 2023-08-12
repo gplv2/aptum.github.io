@@ -197,9 +197,11 @@
         "101", 
         "102", 
         "103", 
+        "201", 
         "202", 
         "203", 
-        "3"
+        "3", 
+        "301"
       ], 
       "hnrlbls": [
         "111"
@@ -1043,6 +1045,7 @@
     }, 
     {
       "apptnrs": [
+        "1", 
         "101", 
         "201"
       ], 
@@ -1054,7 +1057,7 @@
       "lon": 5.120713461566, 
       "municipality": "Mol", 
       "pcode": "2400", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "afgeleidVanGebouw", 
       "street": "Rozenberg"
     }, 
     {
@@ -1201,7 +1204,8 @@
       "apptnrs": [
         "101", 
         "102", 
-        "202"
+        "202", 
+        "301"
       ], 
       "hnrlbls": [
         "19"
@@ -1954,8 +1958,11 @@
     }, 
     {
       "apptnrs": [
+        "1", 
         "101", 
         "102", 
+        "2", 
+        "201", 
         "202", 
         "301"
       ], 
@@ -2020,6 +2027,24 @@
       "municipality": "Mol", 
       "pcode": "2400", 
       "source": "afgeleidVanGebouw", 
+      "street": "Rozenberg"
+    }, 
+    {
+      "apptnrs": [
+        "101"
+      ], 
+      "busnrs": [
+        "1"
+      ], 
+      "hnrlbls": [
+        "9"
+      ], 
+      "housenumber": "9", 
+      "lat": 51.18800937099, 
+      "lon": 5.1205003868, 
+      "municipality": "Mol", 
+      "pcode": "2400", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Rozenberg"
     }, 
     {

@@ -12,8 +12,7 @@
         "508", 
         "509", 
         "510", 
-        "511", 
-        "512"
+        "511"
       ], 
       "hnrlbls": [
         "10"
@@ -238,14 +237,6 @@
         "202", 
         "301", 
         "401"
-      ], 
-      "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
       ], 
       "hnrlbls": [
         "110"
@@ -518,7 +509,8 @@
       "apptnrs": [
         "101", 
         "201", 
-        "301"
+        "301", 
+        "401"
       ], 
       "hnrlbls": [
         "125"
@@ -616,6 +608,13 @@
       "street": "Nationalestraat"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201", 
+        "301", 
+        "401", 
+        "501"
+      ], 
       "hnrlbls": [
         "130"
       ], 
@@ -2149,20 +2148,15 @@
       "street": "Nationalestraat"
     }, 
     {
-      "apptnrs": [
-        "101", 
-        "201", 
-        "301"
-      ], 
       "hnrlbls": [
         "65"
       ], 
       "housenumber": "65", 
-      "lat": 51.215400654021, 
-      "lon": 4.399012579266, 
+      "lat": 51.215393450059, 
+      "lon": 4.399063094401, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Nationalestraat"
     }, 
     {
@@ -2170,8 +2164,8 @@
         "65A"
       ], 
       "housenumber": "65A", 
-      "lat": 51.215393125203, 
-      "lon": 4.398930568854, 
+      "lat": 51.215398333469, 
+      "lon": 4.398949749836, 
       "municipality": "Antwerpen", 
       "pcode": "2000", 
       "source": "manueleAanduidingVanIngangVanGebouw", 

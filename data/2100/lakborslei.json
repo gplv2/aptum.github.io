@@ -519,6 +519,10 @@
         "301", 
         "302"
       ], 
+      "busnrs": [
+        "4", 
+        "7"
+      ], 
       "hnrlbls": [
         "149"
       ], 
@@ -567,11 +571,7 @@
       ], 
       "busnrs": [
         "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5", 
-        "6"
+        "4"
       ], 
       "hnrlbls": [
         "153"
@@ -602,6 +602,9 @@
       "street": "Lakborslei"
     }, 
     {
+      "busnrs": [
+        "5"
+      ], 
       "hnrlbls": [
         "155"
       ], 
@@ -1456,20 +1459,22 @@
       "street": "Lakborslei"
     }, 
     {
+      "apptnrs": [
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
         "3"
       ], 
       "hnrlbls": [
         "239"
       ], 
       "housenumber": "239", 
-      "lat": 51.226633802671, 
-      "lon": 4.454075127008, 
+      "lat": 51.226595101462, 
+      "lon": 4.454268881217, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Lakborslei"
     }, 
     {

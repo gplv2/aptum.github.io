@@ -1229,8 +1229,16 @@
       "street": "Grote Steenweg"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0101", 
+        "0102", 
+        "A001", 
+        "A101"
+      ], 
       "hnrlbls": [
-        "213"
+        "213-213B"
       ], 
       "housenumber": "213", 
       "lat": 50.843532999255, 
@@ -1238,6 +1246,22 @@
       "municipality": "Linter", 
       "pcode": "3350", 
       "source": "afgeleidVanGebouw", 
+      "street": "Grote Steenweg"
+    }, 
+    {
+      "busnrs": [
+        "213B", 
+        "213C"
+      ], 
+      "hnrlbls": [
+        "213-213B"
+      ], 
+      "housenumber": "213B", 
+      "lat": 50.843532999255, 
+      "lon": 5.042796982069, 
+      "municipality": "Linter", 
+      "pcode": "3350", 
+      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
       "street": "Grote Steenweg"
     }, 
     {

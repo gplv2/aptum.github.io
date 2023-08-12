@@ -2252,15 +2252,25 @@
       "street": "Bredabaan"
     }, 
     {
+      "busnrs": [
+        "bus1", 
+        "bus10", 
+        "bus2", 
+        "bus3", 
+        "bus4", 
+        "bus5", 
+        "bus6", 
+        "bus9"
+      ], 
       "hnrlbls": [
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 51.423903197697, 
-      "lon": 4.622567788163, 
+      "lat": 51.423896785491, 
+      "lon": 4.622540294938, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "afgeleidVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -2504,6 +2514,27 @@
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
       "source": "afgeleidVanGebouw", 
+      "street": "Bredabaan"
+    }, 
+    {
+      "apptnrs": [
+        "bus1"
+      ], 
+      "busnrs": [
+        "bus2", 
+        "bus3", 
+        "bus4", 
+        "bus5"
+      ], 
+      "hnrlbls": [
+        "258"
+      ], 
+      "housenumber": "258", 
+      "lat": 51.399333254642, 
+      "lon": 4.602515466842, 
+      "municipality": "Wuustwezel", 
+      "pcode": "2990", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -4903,6 +4934,7 @@
     }, 
     {
       "apptnrs": [
+        "VER1", 
         "VER2"
       ], 
       "hnrlbls": [
@@ -7780,14 +7812,14 @@
         "5"
       ], 
       "hnrlbls": [
-        "1-754"
+        "752"
       ], 
       "housenumber": "752", 
-      "lat": 51.359790754665, 
-      "lon": 4.553907831832, 
+      "lat": 51.35966534085, 
+      "lon": 4.553871296752, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -7801,14 +7833,14 @@
         "3"
       ], 
       "hnrlbls": [
-        "1-754"
+        "754"
       ], 
       "housenumber": "754", 
-      "lat": 51.359790754665, 
-      "lon": 4.553907831832, 
+      "lat": 51.359537229405, 
+      "lon": 4.553720764372, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -8700,7 +8732,7 @@
       "lon": 4.547916924349, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -8718,7 +8750,7 @@
       "lon": 4.547873144415, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {
@@ -8738,7 +8770,7 @@
       "lon": 4.547741767084, 
       "municipality": "Wuustwezel", 
       "pcode": "2990", 
-      "source": "manueleAanduidingVanPerceel", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Bredabaan"
     }, 
     {

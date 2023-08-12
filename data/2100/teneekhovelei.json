@@ -38,18 +38,6 @@
     }, 
     {
       "hnrlbls": [
-        "99-101"
-      ], 
-      "housenumber": "101", 
-      "lat": 51.225480118799, 
-      "lon": 4.450708758932, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
-      "street": "Ten Eekhovelei"
-    }, 
-    {
-      "hnrlbls": [
         "102"
       ], 
       "housenumber": "102", 
@@ -1090,10 +1078,6 @@
       "street": "Ten Eekhovelei"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
-      ], 
       "hnrlbls": [
         "187"
       ], 
@@ -1618,10 +1602,13 @@
       "street": "Ten Eekhovelei"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "1"
       ], 
       "hnrlbls": [
         "224"
@@ -3264,6 +3251,18 @@
     }, 
     {
       "hnrlbls": [
+        "45"
+      ], 
+      "housenumber": "45", 
+      "lat": 51.223829008125, 
+      "lon": 4.453415651026, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
+      "street": "Ten Eekhovelei"
+    }, 
+    {
+      "hnrlbls": [
         "46"
       ], 
       "housenumber": "46", 
@@ -3272,6 +3271,18 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
+      "street": "Ten Eekhovelei"
+    }, 
+    {
+      "hnrlbls": [
+        "47"
+      ], 
+      "housenumber": "47", 
+      "lat": 51.223630410627, 
+      "lon": 4.453102666913, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ten Eekhovelei"
     }, 
     {
@@ -3838,14 +3849,14 @@
     }, 
     {
       "hnrlbls": [
-        "99-101"
+        "99"
       ], 
       "housenumber": "99", 
-      "lat": 51.225480118799, 
-      "lon": 4.450708758932, 
+      "lat": 51.225548979157, 
+      "lon": 4.45082382817, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanPerceelGrb", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Ten Eekhovelei"
     }
   ]

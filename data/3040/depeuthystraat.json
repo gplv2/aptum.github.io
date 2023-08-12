@@ -1,10 +1,9 @@
 {
   "addresses": [
     {
-      "busnrs": [
-        "1", 
-        "2", 
-        "3"
+      "apptnrs": [
+        "0101", 
+        "0201"
       ], 
       "hnrlbls": [
         "1"
@@ -119,6 +118,21 @@
       "street": "de Peuthystraat"
     }, 
     {
+      "apptnrs": [
+        "0101"
+      ], 
+      "hnrlbls": [
+        "1A"
+      ], 
+      "housenumber": "1A", 
+      "lat": 50.789313022751, 
+      "lon": 4.582424728837, 
+      "municipality": "Huldenberg", 
+      "pcode": "3040", 
+      "source": "afgeleidVanGebouw", 
+      "street": "de Peuthystraat"
+    }, 
+    {
       "busnrs": [
         "1"
       ], 
@@ -185,15 +199,19 @@
       "street": "de Peuthystraat"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0102", 
+        "0201", 
+        "0202", 
+        "0301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3", 
-        "4", 
-        "5"
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
-        "3-5B"
+        "3-5"
       ], 
       "housenumber": "3", 
       "lat": 50.789359355033, 
@@ -351,13 +369,17 @@
       "street": "de Peuthystraat"
     }, 
     {
+      "apptnrs": [
+        "0101", 
+        "0201", 
+        "0301"
+      ], 
       "busnrs": [
-        "1", 
-        "2", 
-        "3"
+        "0001", 
+        "0002"
       ], 
       "hnrlbls": [
-        "3-5B"
+        "3-5"
       ], 
       "housenumber": "5", 
       "lat": 50.789359355033, 

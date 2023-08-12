@@ -31,11 +31,11 @@
         "10"
       ], 
       "housenumber": "10", 
-      "lat": 50.883641113715, 
-      "lon": 3.42548702704, 
+      "lat": 50.883639932632, 
+      "lon": 3.425485487461, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -51,31 +51,15 @@
       "street": "Henri Lebbestraat"
     }, 
     {
-      "apptnrs": [
-        "11", 
-        "12"
-      ], 
       "hnrlbls": [
-        "108-108A"
-      ], 
-      "housenumber": "108", 
-      "lat": 50.878847095958, 
-      "lon": 3.423427111437, 
-      "municipality": "Waregem", 
-      "pcode": "8790", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Henri Lebbestraat"
-    }, 
-    {
-      "hnrlbls": [
-        "108-108A"
+        "108A"
       ], 
       "housenumber": "108A", 
-      "lat": 50.878847095958, 
-      "lon": 3.423427111437, 
+      "lat": 50.878835372219, 
+      "lon": 3.423433741792, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -231,11 +215,11 @@
         "12"
       ], 
       "housenumber": "12", 
-      "lat": 50.883600996224, 
-      "lon": 3.425461966953, 
+      "lat": 50.883599463582, 
+      "lon": 3.425461429246, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -376,11 +360,11 @@
         "12A"
       ], 
       "housenumber": "12A", 
-      "lat": 50.883561535325, 
-      "lon": 3.425440304521, 
+      "lat": 50.883560284896, 
+      "lon": 3.42544132443, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -630,18 +614,6 @@
     }, 
     {
       "hnrlbls": [
-        "154"
-      ], 
-      "housenumber": "154", 
-      "lat": 50.876918466019, 
-      "lon": 3.422392642155, 
-      "municipality": "Waregem", 
-      "pcode": "8790", 
-      "source": "manueleAanduidingVanGebouw", 
-      "street": "Henri Lebbestraat"
-    }, 
-    {
-      "hnrlbls": [
         "156"
       ], 
       "housenumber": "156", 
@@ -674,8 +646,8 @@
         "158"
       ], 
       "housenumber": "158", 
-      "lat": 50.876785801397, 
-      "lon": 3.422229060746, 
+      "lat": 50.876784540687, 
+      "lon": 3.422228801938, 
       "municipality": "Waregem", 
       "pcode": "8790", 
       "source": "manueleAanduidingVanGebouw", 
@@ -710,8 +682,8 @@
         "160"
       ], 
       "housenumber": "160", 
-      "lat": 50.877000139353, 
-      "lon": 3.421951777748, 
+      "lat": 50.876999219865, 
+      "lon": 3.42194923853, 
       "municipality": "Waregem", 
       "pcode": "8790", 
       "source": "manueleAanduidingVanGebouw", 
@@ -775,11 +747,11 @@
         "165-167"
       ], 
       "housenumber": "165", 
-      "lat": 50.876638195827, 
-      "lon": 3.42239800014, 
+      "lat": 50.876599311194, 
+      "lon": 3.4224925658, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -805,11 +777,11 @@
         "165-167"
       ], 
       "housenumber": "167", 
-      "lat": 50.876638195827, 
-      "lon": 3.42239800014, 
+      "lat": 50.876599311194, 
+      "lon": 3.4224925658, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -1197,8 +1169,8 @@
         "23"
       ], 
       "housenumber": "23", 
-      "lat": 50.882295277749, 
-      "lon": 3.425037958364, 
+      "lat": 50.882311522089, 
+      "lon": 3.424989740317, 
       "municipality": "Waregem", 
       "pcode": "8790", 
       "source": "afgeleidVanGebouw", 
@@ -1311,15 +1283,23 @@
       "street": "Henri Lebbestraat"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "2", 
+        "21", 
+        "22"
+      ], 
       "hnrlbls": [
         "32"
       ], 
       "housenumber": "32", 
-      "lat": 50.882733723089, 
-      "lon": 3.424768945181, 
+      "lat": 50.882719835771, 
+      "lon": 3.424718915828, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "afgeleidVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -1329,6 +1309,37 @@
       "housenumber": "33", 
       "lat": 50.881856551216, 
       "lon": 3.424858043198, 
+      "municipality": "Waregem", 
+      "pcode": "8790", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Henri Lebbestraat"
+    }, 
+    {
+      "apptnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "21", 
+        "22"
+      ], 
+      "hnrlbls": [
+        "34"
+      ], 
+      "housenumber": "34", 
+      "lat": 50.8826351303, 
+      "lon": 3.424604794603, 
+      "municipality": "Waregem", 
+      "pcode": "8790", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Henri Lebbestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "34A"
+      ], 
+      "housenumber": "34A", 
+      "lat": 50.882583204166, 
+      "lon": 3.424721233631, 
       "municipality": "Waregem", 
       "pcode": "8790", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1347,12 +1358,31 @@
       "street": "Henri Lebbestraat"
     }, 
     {
+      "apptnrs": [
+        "1", 
+        "11", 
+        "12", 
+        "21", 
+        "22"
+      ], 
       "hnrlbls": [
         "36"
       ], 
       "housenumber": "36", 
-      "lat": 50.882669417208, 
-      "lon": 3.424609079866, 
+      "lat": 50.882541479703, 
+      "lon": 3.42454101944, 
+      "municipality": "Waregem", 
+      "pcode": "8790", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Henri Lebbestraat"
+    }, 
+    {
+      "hnrlbls": [
+        "36A"
+      ], 
+      "housenumber": "36A", 
+      "lat": 50.882483261543, 
+      "lon": 3.424657584687, 
       "municipality": "Waregem", 
       "pcode": "8790", 
       "source": "manueleAanduidingVanGebouw", 
@@ -1751,11 +1781,11 @@
         "66"
       ], 
       "housenumber": "66", 
-      "lat": 50.881302925232, 
-      "lon": 3.42426377422, 
+      "lat": 50.881326980285, 
+      "lon": 3.424214263089, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "afgeleidVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {
@@ -1911,11 +1941,11 @@
         "8"
       ], 
       "housenumber": "8", 
-      "lat": 50.883675532948, 
-      "lon": 3.425507795908, 
+      "lat": 50.883674085628, 
+      "lon": 3.42550668802, 
       "municipality": "Waregem", 
       "pcode": "8790", 
-      "source": "manueleAanduidingVanLot", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "Henri Lebbestraat"
     }, 
     {

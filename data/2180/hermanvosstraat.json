@@ -58,10 +58,6 @@
       "apptnrs": [
         "001", 
         "002", 
-        "003", 
-        "101", 
-        "102", 
-        "103", 
         "201", 
         "202", 
         "203"
@@ -78,6 +74,12 @@
       "street": "Herman Vosstraat"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "002", 
+        "201", 
+        "202"
+      ], 
       "hnrlbls": [
         "13"
       ], 
@@ -105,8 +107,6 @@
       "apptnrs": [
         "001", 
         "002", 
-        "101", 
-        "102", 
         "201", 
         "202"
       ], 
@@ -125,8 +125,6 @@
       "apptnrs": [
         "001", 
         "002", 
-        "101", 
-        "102", 
         "201", 
         "202"
       ], 
@@ -145,8 +143,6 @@
       "apptnrs": [
         "001", 
         "002", 
-        "101", 
-        "102", 
         "201", 
         "202"
       ], 
@@ -283,26 +279,26 @@
     }, 
     {
       "hnrlbls": [
-        "7-9"
+        "7"
       ], 
       "housenumber": "7", 
-      "lat": 51.27085887819, 
-      "lon": 4.412292674962, 
+      "lat": 51.270883596504, 
+      "lon": 4.412290692427, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Herman Vosstraat"
     }, 
     {
       "hnrlbls": [
-        "7-9"
+        "9"
       ], 
       "housenumber": "9", 
-      "lat": 51.27085887819, 
-      "lon": 4.412292674962, 
+      "lat": 51.27084965329, 
+      "lon": 4.412204401829, 
       "municipality": "Antwerpen", 
       "pcode": "2180", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Herman Vosstraat"
     }
   ]

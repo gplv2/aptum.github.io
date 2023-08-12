@@ -1,6 +1,22 @@
 {
   "addresses": [
     {
+      "apptnrs": [
+        "0001", 
+        "0101"
+      ], 
+      "hnrlbls": [
+        "1"
+      ], 
+      "housenumber": "1", 
+      "lat": 51.251725650444, 
+      "lon": 5.481188776395, 
+      "municipality": "Hamont-Achel", 
+      "pcode": "3930", 
+      "source": "afgeleidVanStraat", 
+      "street": "De Leonaerdtslaan"
+    }, 
+    {
       "hnrlbls": [
         "10"
       ], 
@@ -217,27 +233,23 @@
       "street": "De Leonaerdtslaan"
     }, 
     {
+      "apptnrs": [
+        "0001", 
+        "0002", 
+        "0003", 
+        "0101", 
+        "0102", 
+        "0201"
+      ], 
       "hnrlbls": [
-        "6-6A"
+        "6"
       ], 
       "housenumber": "6", 
-      "lat": 51.251470294271, 
-      "lon": 5.480143736103, 
+      "lat": 51.251411117837, 
+      "lon": 5.480299604036, 
       "municipality": "Hamont-Achel", 
       "pcode": "3930", 
-      "source": "afgeleidVanGebouw", 
-      "street": "De Leonaerdtslaan"
-    }, 
-    {
-      "hnrlbls": [
-        "6-6A"
-      ], 
-      "housenumber": "6A", 
-      "lat": 51.251470294271, 
-      "lon": 5.480143736103, 
-      "municipality": "Hamont-Achel", 
-      "pcode": "3930", 
-      "source": "geinterpoleerdObvNevenliggendeHuisnummersGebouw", 
+      "source": "manueleAanduidingVanGebouw", 
       "street": "De Leonaerdtslaan"
     }, 
     {

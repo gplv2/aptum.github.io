@@ -1069,6 +1069,10 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101"
+      ], 
       "hnrlbls": [
         "174"
       ], 
@@ -1644,9 +1648,10 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "1", 
-        "2"
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201"
       ], 
       "hnrlbls": [
         "208"
@@ -2973,6 +2978,12 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "201", 
+        "301"
+      ], 
       "busnrs": [
         "4"
       ], 
@@ -3114,21 +3125,6 @@
       "street": "Ter Heydelaan"
     }, 
     {
-      "busnrs": [
-        "350"
-      ], 
-      "hnrlbls": [
-        "348-350"
-      ], 
-      "housenumber": "348", 
-      "lat": 51.229855890364, 
-      "lon": 4.47397822217, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
       "apptnrs": [
         "001", 
         "002", 
@@ -3179,11 +3175,10 @@
         "5", 
         "6", 
         "7", 
-        "8", 
         "9"
       ], 
       "hnrlbls": [
-        "348-350"
+        "350"
       ], 
       "housenumber": "350", 
       "lat": 51.229855890364, 
@@ -3804,29 +3799,20 @@
       "street": "Ter Heydelaan"
     }, 
     {
+      "apptnrs": [
+        "001", 
+        "101", 
+        "102", 
+        "201", 
+        "202", 
+        "301", 
+        "302"
+      ], 
       "busnrs": [
-        "3", 
+        "4"
+      ], 
+      "hnrlbls": [
         "426"
-      ], 
-      "hnrlbls": [
-        "424-426"
-      ], 
-      "housenumber": "424", 
-      "lat": 51.231392841714, 
-      "lon": 4.477497564379, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
-      "street": "Ter Heydelaan"
-    }, 
-    {
-      "busnrs": [
-        "2", 
-        "4", 
-        "5"
-      ], 
-      "hnrlbls": [
-        "424-426"
       ], 
       "housenumber": "426", 
       "lat": 51.231392841714, 

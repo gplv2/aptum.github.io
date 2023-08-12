@@ -721,11 +721,11 @@
         "150"
       ], 
       "housenumber": "150", 
-      "lat": 51.231020969363, 
-      "lon": 4.450361531541, 
+      "lat": 51.231083950653, 
+      "lon": 4.450400440219, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "manueleAanduidingVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -2404,6 +2404,9 @@
         "101", 
         "201"
       ], 
+      "busnrs": [
+        "2"
+      ], 
       "hnrlbls": [
         "270-274"
       ], 
@@ -2732,6 +2735,15 @@
         "402", 
         "501", 
         "502"
+      ], 
+      "busnrs": [
+        "10", 
+        "12", 
+        "2", 
+        "3", 
+        "5", 
+        "8", 
+        "9"
       ], 
       "hnrlbls": [
         "293"
@@ -3351,14 +3363,30 @@
     }, 
     {
       "hnrlbls": [
+        "316"
+      ], 
+      "housenumber": "316", 
+      "lat": 51.232917977826, 
+      "lon": 4.461014566205, 
+      "municipality": "Antwerpen", 
+      "pcode": "2100", 
+      "source": "manueleAanduidingVanGebouw", 
+      "street": "Bisschoppenhoflaan"
+    }, 
+    {
+      "apptnrs": [
+        "201", 
+        "301"
+      ], 
+      "hnrlbls": [
         "318"
       ], 
       "housenumber": "318", 
-      "lat": 51.232873512401, 
-      "lon": 4.461094652554, 
+      "lat": 51.232938026581, 
+      "lon": 4.461122842607, 
       "municipality": "Antwerpen", 
       "pcode": "2100", 
-      "source": "afgeleidVanGebouw", 
+      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -4463,13 +4491,7 @@
       "busnrs": [
         "1", 
         "10", 
-        "11", 
-        "2", 
-        "3", 
         "4", 
-        "5", 
-        "6", 
-        "7", 
         "8", 
         "9"
       ], 
@@ -4661,18 +4683,6 @@
     }, 
     {
       "hnrlbls": [
-        "404"
-      ], 
-      "housenumber": "404", 
-      "lat": 51.233864697305, 
-      "lon": 4.467561165713, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
-      "street": "Bisschoppenhoflaan"
-    }, 
-    {
-      "hnrlbls": [
         "405"
       ], 
       "housenumber": "405", 
@@ -4740,18 +4750,6 @@
       "municipality": "Antwerpen", 
       "pcode": "2100", 
       "source": "afgeleidVanGebouw", 
-      "street": "Bisschoppenhoflaan"
-    }, 
-    {
-      "hnrlbls": [
-        "408"
-      ], 
-      "housenumber": "408", 
-      "lat": 51.233863859442, 
-      "lon": 4.467595525381, 
-      "municipality": "Antwerpen", 
-      "pcode": "2100", 
-      "source": "manueleAanduidingVanIngangVanGebouw", 
       "street": "Bisschoppenhoflaan"
     }, 
     {
@@ -5055,6 +5053,16 @@
         "401", 
         "402", 
         "501"
+      ], 
+      "busnrs": [
+        "1", 
+        "10", 
+        "11", 
+        "2", 
+        "3", 
+        "6", 
+        "7", 
+        "9"
       ], 
       "hnrlbls": [
         "425"
