@@ -742,18 +742,23 @@ function renderMap() {
 		bbox.b = bbox.b > street.b ? street.b : bbox.b;
 		bbox.l = bbox.l > street.l ? street.l : bbox.l;
 		bbox.r = bbox.r < street.r ? street.r : bbox.r;
-		// A coloured circle per street (the Mapbox marker service this used is gone).
-		// Without OSM data there is no completeness: one neutral colour.
-		var colour = street.completeness === undefined ? "#3388ff" : hslToRgb(Math.floor(street.completeness * 10) / 30, 1, 0.5);
-		var marker = L.circleMarker([(street.t + street.b) / 2, (street.l + street.r) / 2],
-			{radius: 8, color: "#333", weight: 1, fillColor: colour, fillOpacity: 0.9}).addTo(mapObj);
-		marker.bindPopup(getMapPopup(i)).openPopup();
 	}
 	L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 		attribution: 'Map data &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors',
 		maxZoom: 18
 	}).addTo(mapObj);
 	mapObj.setView([(bbox.t + bbox.b) / 2, (bbox.l + bbox.r) / 2], 13);
+	// A coloured circle per street (the Mapbox marker service this used is gone). Circles
+	// are drawn after the view is set: a popup cannot open on a map without a view.
+	for (var i = 0; i < streets.length; i++)
+	{
+		var street = streets[i];
+		// Without OSM data there is no completeness: one neutral colour.
+		var colour = street.completeness === undefined ? "#3388ff" : hslToRgb(Math.floor(street.completeness * 10) / 30, 1, 0.5);
+		var marker = L.circleMarker([(street.t + street.b) / 2, (street.l + street.r) / 2],
+			{radius: 8, color: "#333", weight: 1, fillColor: colour, fillOpacity: 0.9}).addTo(mapObj);
+		marker.bindPopup(getMapPopup(i)).openPopup();
+	}
 }
 
 // HELPER FUNCTIONS
