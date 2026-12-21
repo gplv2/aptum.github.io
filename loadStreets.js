@@ -735,12 +735,6 @@ function sortTable(col, reverse) {
 function renderMap() {
 	var bbox = {t: -90, b: 90, l: 180, r: -180};
 	mapObj = L.map('map');
-	var icons = [];
-	for (var i = 0; i <= 10; i++)
-	{
-		var colour = hslToRgb(i / 30, 1, 0.5);
-		icons[i] = L.MakiMarkers.icon({icon: "circle", color: colour, size: "m"});
-	}
 	for (var i = 0; i < streets.length; i++)
 	{
 		var street = streets[i];
@@ -748,8 +742,11 @@ function renderMap() {
 		bbox.b = bbox.b > street.b ? street.b : bbox.b;
 		bbox.l = bbox.l > street.l ? street.l : bbox.l;
 		bbox.r = bbox.r < street.r ? street.r : bbox.r;
-		var icon = icons[Math.floor(street.completeness * 10)];
-		var marker = L.marker([(street.t + street.b) / 2, (street.l + street.r) / 2], {icon: icon}).addTo(mapObj);
+		// A coloured circle per street (the Mapbox marker service this used is gone).
+		// Without OSM data there is no completeness: one neutral colour.
+		var colour = street.completeness === undefined ? "#3388ff" : hslToRgb(Math.floor(street.completeness * 10) / 30, 1, 0.5);
+		var marker = L.circleMarker([(street.t + street.b) / 2, (street.l + street.r) / 2],
+			{radius: 8, color: "#333", weight: 1, fillColor: colour, fillOpacity: 0.9}).addTo(mapObj);
 		marker.bindPopup(getMapPopup(i)).openPopup();
 	}
 	L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
